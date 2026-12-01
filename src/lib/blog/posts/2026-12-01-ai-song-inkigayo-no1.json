@@ -1,0 +1,130 @@
+{
+	"slug": "2026-12-01-ai-song-inkigayo-no1",
+	"title": "인기가요 1위 AI 노래, 딸깍으로 나온 곡이 아닙니다",
+	"description": "AI 노래가 인기가요 1위를 했지만, 그 뒤에는 사람이 기획하고 고르고 다듬은 다섯 달이 있었습니다.",
+	"publishedAt": "2026-12-01T11:06:45.389Z",
+	"updatedAt": "2026-12-01T09:05:36.325+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "SBS 인기가요 11월 29일 점수 (헤럴드경제, 메트로신문 보도 기준)",
+			"caption": [
+				{
+					"text": "SBS 인기가요 11월 29일 점수 (헤럴드경제, 메트로신문 보도 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 노래가 SBS 인기가요 1위를 했습니다. 그런데 이 노래는 AI가 혼자 만든 곡이 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "머무르의 「꿈꾸던 어른이 되었나요?」는 작곡가 이용석, 최성혁의 프로듀싱팀 글로리웨이브가 만든 곡입니다. 기획과 가사는 사람이 맡았고, 멜로디와 편곡, 보컬은 음악 생성 AI 수노(Suno)로 뽑은 뒤 후반 작업을 거쳐 6월 23일에 냈습니다. 그리고 다섯 달 가까이 릴스와 쇼츠 배경음악으로 퍼진 끝에 11월 13일 멜론, 11월 29일 인기가요에서 1위에 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "GxChUrrY4bc",
+			"title": "MEOMURU, The Adult I Dreamed Of (꿈꾸던 어른이 되었나요?)",
+			"thumbnail": {
+				"src": "/blog/2026-12-01-ai-song-inkigayo-no1/5bbdbab50b667608b1383d81.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "방송은 무대도 앙코르도 없이 \"그럼 저희는 여기서 인사드려 볼까요?\"로 마무리됐습니다. 총점 4,997점 중 4,883점이 음원 점수였고, SNS, 음반, 실시간 투표는 모두 0점이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이후 이야기는 AI 음악을 사람의 음악과 똑같이 인정해야 하느냐로 이어졌습니다. 5년, 10년 전에도 나왔던 질문이라, 저는 조금 다른 이야기를 해 보고 싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이렇게만 보면 AI가 \"이런 곡을 만들어 볼까\" 하고 혼자 만든 것처럼 보입니다. 하지만 결과물 뒤에는 사람이 한 일이 훨씬 많습니다. 작곡이든 개발이든 마케팅이든, AI로 결과물을 내려면 고르고, 고치고, 다시 시키는 일이 끝없이 붙습니다. 차라리 손으로 하는 게 빠르겠다 싶을 때도 많습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 만들어 준 건 맞지만, 괜히 나온 결과는 아닙니다. AI 시대에도 딸깍은 없는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고: "
+				},
+				{
+					"text": "헤럴드경제",
+					"href": "https://mbiz.heraldcorp.com/article/10953957"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "메트로신문",
+					"href": "https://www.metroseoul.co.kr/article/20261130500073"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴스와",
+					"href": "https://www.news-wa.com/article/entertainment/broadcast/2026/11/29/20261129500065"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "SBS 인기가요 11월 29일 점수 (헤럴드경제, 메트로신문 보도 기준)",
+			"url": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-01-ai-song-inkigayo-no1",
+		"bodySha256": "ef86e648a367198e20d1e25d05ba25a7363a5c6cdb480e222ac257b6ec660aee",
+		"source": "dashboard",
+		"savedAt": "2026-12-01T09:05:36.325+00:00"
+	}
+}
