@@ -1,0 +1,99 @@
+{
+	"slug": "2026-12-01-seed-audio-15-dubbing",
+	"title": "축구 해설을 같은 목소리로 5개 국어 더빙, ByteDance Seed Audio 1.5",
+	"description": "ByteDance가 영상만 넣으면 대사, 효과음, 음악을 붙이고 30개 넘는 언어로 더빙하는 Seed Audio 1.5를 공개했습니다.",
+	"publishedAt": "2026-12-01T08:31:28.242Z",
+	"updatedAt": "2026-12-01T08:28:06.992+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-01-seed-audio-15-dubbing/d438340f0eac8c3c4b70612f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Seed Audio 1.5 다국어 더빙 데모 (ByteDance)",
+			"caption": [
+				{
+					"text": "Seed Audio 1.5 다국어 더빙 데모 (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "축구 중계 해설 하나를 같은 목소리로 5개 국어로 바꿨습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ByteDance가 11월 30일 공개한 오디오 AI, Seed Audio 1.5의 데모입니다. 영어 해설이 스페인어, 러시아어, 독일어, 중국어로 바뀌는데, 해설자 목소리와 흥분한 톤은 그대로입니다. 지원 언어는 30개가 넘습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상만 넣으면 소리도 알아서 붙입니다. 입 모양을 보고 대사 타이밍을, 물건이 부딪히는 장면을 보고 효과음을 넣는 식입니다. 대사, 효과음, 배경 소리를 따로따로 뽑을 수 있고, 한 번에 6분까지 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금 CapCut의 AI 제작 도구 드리미나(Dreamina)에서 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "해외 시청자를 노리는 유튜버나 광고 대행사라면, 더빙 외주를 어디까지 줄일 수 있을지 따져 볼 때가 됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "ByteDance Seed 공식 발표",
+					"href": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Seed Audio 1.5 다국어 더빙 데모 (ByteDance)",
+			"url": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-01-seed-audio-15-dubbing",
+		"bodySha256": "5b425eb885a9abd97646ae3c42958ebac71683f10e2fb3bbe1b8a5ef5df12030",
+		"source": "dashboard",
+		"savedAt": "2026-12-01T08:28:06.992+00:00"
+	}
+}
