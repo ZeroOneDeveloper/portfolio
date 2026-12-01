@@ -1,0 +1,98 @@
+{
+	"slug": "2026-11-30-siri-ai-news-sources",
+	"title": "조선일보와 BBC가 Siri AI 뉴스 제휴 명단에 올랐습니다",
+	"description": "Apple이 조선일보, BBC, AP 등과 제휴했습니다. Siri AI가 이들 언론사의 기사를 참고하면 답변에서 원문을 열 수 있습니다.",
+	"publishedAt": "2026-12-01T03:03:37.682Z",
+	"updatedAt": "2026-12-01T02:34:35.086809+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Apple 로고 (Apple)",
+			"caption": [
+				{
+					"text": "Apple 로고 ("
+				},
+				{
+					"text": "Apple",
+					"href": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+				},
+				{
+					"text": ")"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "뉴스를 물었을 때 Siri AI가 참고한 기사가 있다면, 답변에서 언론사 원문으로 바로 넘어갈 수 있습니다. Siri AI가 웹에서 정보를 찾아 답하는 기능은 "
+				},
+				{
+					"text": "9월에 공개됐을 때",
+					"href": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+				},
+				{
+					"text": "부터 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Apple은 "
+				},
+				{
+					"text": "11월 30일",
+					"href": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+				},
+				{
+					"text": " 조선일보, BBC, AP 등 언론사와 제휴했다고 밝혔습니다. Siri AI는 이제 이들 매체의 최신 보도뿐 아니라 지난 기사도 답변에 참고합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국어 Siri AI는 "
+				},
+				{
+					"text": "10월 26일부터",
+					"href": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
+				},
+				{
+					"text": " 베타로 제공됩니다. Apple Intelligence를 지원하는 iPhone에서 iOS 27.2 이상을 쓰고 언어를 한국어로 설정하면 사용할 수 있습니다. Apple은 한국어 답변에 제휴 기사 링크가 언제부터 뜨는지는 밝히지 않았습니다."
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Apple 로고 (Apple)",
+			"url": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-11-30-siri-ai-news-sources",
+		"bodySha256": "24094527fe5c2cd6bc28f832194260f96cd5cbf154192f1ae0b88e174361650d",
+		"source": "dashboard",
+		"savedAt": "2026-12-01T02:34:35.086809+00:00"
+	}
+}
