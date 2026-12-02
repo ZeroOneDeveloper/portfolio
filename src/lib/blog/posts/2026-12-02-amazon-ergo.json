@@ -1,0 +1,148 @@
+{
+	"slug": "2026-12-02-amazon-ergo",
+	"title": "Amazon이 처음 내놓은 오픈소스 AI 'Ergo', Claude Opus 5.5보다 3배 빠르고 값은 4분의 1 이하",
+	"description": "Amazon이 첫 오픈소스 모델 Ergo를 공개했습니다. Claude Opus 5.5보다 3배 넘게 빠르고 값은 4분의 1 이하지만, 어려운 코딩 과제 점수는 아직 Opus 5.5의 절반 수준입니다.",
+	"publishedAt": "2026-12-02T03:04:53.675Z",
+	"updatedAt": "2026-12-02T02:28:06.242+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-02-amazon-ergo/bc1b5edd5f3566cbd213dc70.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Ergo가 프롬프트 한 번에 만든 프로그램 실행 화면 (Amazon)",
+			"caption": [
+				{
+					"text": "Ergo가 프롬프트 한 번에 만든 프로그램 실행 화면 (Amazon)"
+				}
+			],
+			"poster": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon이 처음으로 오픈소스 AI 모델을 냈습니다. 이름은 Ergo, 코딩과 업무 자동화에 맞춘 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 1일 AWS re:Invent에서 공개했고, 모델 파일을 Hugging Face에서 내려받아 회사 서버에서 직접 돌릴 수 있습니다. Amazon이 따로 만든 라이선스로 공개해 상업적으로 써도 되고, 사용료도 없습니다. 영상은 Amazon이 공개한 Ergo의 결과물을 그대로 실행한 것으로, 프롬프트 한 번에 사람 손 없이 만든 프로그램입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-amazon-ergo/93a240b0b38d18ccf1222efd.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Ergo 속도와 값, Claude Opus 5.5와 비교 (Amazon, Anthropic)",
+			"caption": [
+				{
+					"text": "Ergo 속도와 값, Claude Opus 5.5와 비교 (Amazon, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ergo의 강점은 속도와 값입니다. Amazon 클라우드에서 1초에 400토큰 넘게 씁니다. Amazon이 인용한 Artificial Analysis 측정으로 Claude Opus 5.5(최대 추론)는 초당 115토큰이라, 3배 넘게 빠릅니다. 일부 고객에게 먼저 여는 터보 모드는 초당 2,200토큰까지 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 100만 토큰당 입력 1달러(약 1,330원), 출력 3달러(약 4,000원)입니다. Claude Opus 5.5의 입력 4달러, 출력 20달러와 비교하면 4분의 1에서 7분의 1 수준입니다. Amazon 클라우드 말고 OpenRouter, Amazon의 코딩 도구 Kiro에서도 바로 써 볼 수 있습니다. 직접 돌리려면 가장 작은 모델 파일도 626GB라, 대부분은 클라우드로 쓰게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 전반적인 지능 수준은 Opus급이 아닙니다. Amazon이 직접 낸 표에서도 어려운 코딩 과제(FrontierSWE v2)는 31.5점으로 Opus 5.5(62.3점)의 절반 수준이고, 이미지는 읽지 못합니다. 오픈소스 모델끼리 비교해도 중국 Moonshot의 Kimi K3.1 Pro가 앞서는 시험이 더 많습니다. X에는 같은 요청으로 두 모델에 3D 장면을 만들게 한 비교 영상도 올라왔는데, 비용은 Ergo 1.35달러, Kimi 1.78달러였습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-amazon-ergo/4f8ba62d614b6d9d4e5f98f3.jpg",
+			"width": 1080,
+			"height": 1779,
+			"alt": "같은 요청으로 Ergo와 Kimi K3.1이 만든 3D 장면 (X @dadtheebuilder)",
+			"caption": [
+				{
+					"text": "같은 요청으로 Ergo와 Kimi K3.1이 만든 3D 장면 (X @dadtheebuilder)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래서 이 모델은 '가장 똑똑한 AI'보다 '빠르고 싸게, 우리 서버에서 돌리는 AI'를 찾던 회사를 노린 것 같습니다. 쓸 만한 미국산 오픈소스 모델이 드물었던 만큼, 중국 모델을 쓰기 어려운 기업에는 반가운 선택지일 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing Amazon Ergo (Amazon)",
+					"href": "https://www.aboutamazon.com/amazon-ergo"
+				},
+				{
+					"text": ", 모델 카드: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/Amazon-FMR/Ergo"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Ergo가 프롬프트 한 번에 만든 프로그램 실행 화면 (Amazon)",
+			"url": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Ergo 속도와 값, Claude Opus 5.5와 비교 (Amazon, Anthropic)",
+			"url": "/blog/2026-12-02-amazon-ergo/93a240b0b38d18ccf1222efd.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "같은 요청으로 Ergo와 Kimi K3.1이 만든 3D 장면 (X @dadtheebuilder)",
+			"url": "/blog/2026-12-02-amazon-ergo/4f8ba62d614b6d9d4e5f98f3.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-02-amazon-ergo",
+		"bodySha256": "7a14a938ae52f14d3b2232b9111182f71c7eb3a660e0c5e7136f537ee581bde4",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T02:28:06.242+00:00"
+	}
+}
