@@ -1,0 +1,120 @@
+{
+	"slug": "2026-12-02-claude-apple-watch",
+	"title": "Claude가 Apple Watch에 들어왔습니다, 무료 요금제도 손목에서 바로 음성 대화",
+	"description": "Anthropic이 Apple Watch용 Claude 앱을 내놨습니다. 무료 요금제를 포함한 모든 요금제에서 손목으로 음성 대화를 하고, 설정 후에는 아이폰 없이도 됩니다.",
+	"publishedAt": "2026-12-02T14:01:25.440Z",
+	"updatedAt": "2026-12-02T10:34:38.254+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Apple Watch용 Claude 앱 화면 (Anthropic)",
+			"caption": [
+				{
+					"text": "Apple Watch용 Claude 앱 화면 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이제 손목을 들고 Claude에게 말로 물어볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 1일 Apple Watch용 Claude 앱을 내놨습니다. 무료부터 Pro, Max, Ultra, 팀, 기업 요금제까지 모두 쓸 수 있습니다. 워치에서 새 대화를 시작하면 바로 음성으로 이야기하고, 최근 대화를 골라 이어 갈 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "처음에 아이폰 옆에서 설정하고 나면 와이파이나 셀룰러로 아이폰 없이도 됩니다. 다만 14일쯤마다 한 번은 아이폰 근처에서 다시 로그인해야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대화 중에 목소리, 언어, 말하기 속도, 모델을 바꿀 수 있고, 허락하면 위치, 캘린더, 미리 알림도 읽습니다. 예를 들어 걸어가다 '오후 회의가 몇 시였지?' 하고 물으면 캘린더를 보고 답하는 식입니다. 일정이나 미리 알림을 새로 만들거나 고치지는 못합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "watchOS 26 이상과 최신 Claude 아이폰 앱이 필요하고, 기업 요금제는 처음엔 꺼져 있어 관리자가 켜야 합니다. 음성 대화도 요금제의 사용 한도에 포함됩니다. 9to5Mac은 이번 출시로 Anthropic이 OpenAI보다 먼저 Apple Watch에 올라갔다고 짚었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 비서가 책상 앞에서 화면을 보며 쓰는 도구에서, 걸으면서 말로 부르는 도구로 넘어가는 것 같습니다. 손목에서 Siri 대신 Claude를 부르는 사람이 꽤 늘 듯싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "안내: "
+				},
+				{
+					"text": "Use Claude for Apple Watch (Claude 도움말 센터)",
+					"href": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "릴리스 노트",
+					"href": "https://support.claude.com/en/articles/12138966-release-notes"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Apple Watch용 Claude 앱 화면 (Anthropic)",
+			"url": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-02-claude-apple-watch",
+		"bodySha256": "09bd15f5da751257e0f9c7d79f407755d33a88c8b858403f4a3fae015a348a85",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T10:34:38.254+00:00"
+	}
+}
