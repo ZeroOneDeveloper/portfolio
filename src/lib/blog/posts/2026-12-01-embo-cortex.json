@@ -1,0 +1,114 @@
+{
+	"slug": "2026-12-01-embo-cortex",
+	"title": "찬장에서 식기세척기까지 혼자 하는 로봇, 조종하는 AI는 클라우드에 있습니다",
+	"description": "Embo가 로봇을 움직이는 AI Cortex를 공개했습니다. 그릇 정리 같은 집안일을 사람 조종 없이 이어서 해냅니다.",
+	"publishedAt": "2026-12-02T11:03:40.071Z",
+	"updatedAt": "2026-12-01T11:29:06.909+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-01-embo-cortex/5f3c3cdef28d09cade7ebac5.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Cortex 데모, 4배속 (Embo)",
+			"caption": [
+				{
+					"text": "Cortex 데모, 4배속 (Embo)"
+				}
+			],
+			"poster": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로봇이 찬장에서 그릇을 꺼내 식탁에 놓고, 식기세척기에 넣었다가 다시 꺼내 정리합니다. 중간에 사람이 조종하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로봇 스타트업 Embo가 11월 30일 공개한 AI 'Cortex'로 로봇을 움직인 데모입니다. 첨부 영상은 4배속이고, 원본은 2분 38초짜리 무편집 실시간 영상입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cortex는 350억 개 매개변수의 AI 모델 하나로 40가지가 넘는 동작을 해냅니다. 인터넷 영상으로 먼저 배우고, 실제 로봇이 움직인 데이터로 다듬었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 AI는 로봇 안이 아니라 클라우드에서 돌아갑니다. 초당 30번 판단을 내려 로봇에 보내고, 넘어지지 않게 균형을 잡는 일은 System 0이라는 별도 제어기가 맡습니다. Embo는 구글 딥마인드에서 10년을 일한 다니자르 하프너가 이끄는 회사로, 11월 23일 앤드리슨 호로위츠 주도로 1억 1,000만 달러(약 1,475억 원)를 투자받았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 아직은 회사 시험장에서 회사가 잰 결과입니다. 작업마다 성공률도 크게 다릅니다. 외신 보도 기준으로 그릇을 식탁에 놓는 일은 100%, 식기세척기에서 꺼내는 일은 24%였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래도 로봇에서도 학습량을 늘릴수록 성공률이 일정하게 오른다는 결과가 나온 건 의미가 있어 보입니다. 집안일 로봇이 집에 오는 시점도 생각보다 빨라질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing Cortex (Embo)",
+					"href": "https://embo.com/cortex"
+				},
+				{
+					"text": ", 성공률: "
+				},
+				{
+					"text": "Interesting Engineering",
+					"href": "https://interestingengineering.com/ai-robotics/new-humanoid-brain-with-35-billion-parameters"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Cortex 데모, 4배속 (Embo)",
+			"url": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-01-embo-cortex",
+		"bodySha256": "c6b5362cbaef42ea7201ba6f8ffc76a295d64389ab624acc74349f67ad88afa6",
+		"source": "dashboard",
+		"savedAt": "2026-12-01T11:29:06.909+00:00"
+	}
+}
