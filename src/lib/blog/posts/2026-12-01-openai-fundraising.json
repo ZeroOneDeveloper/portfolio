@@ -1,0 +1,112 @@
+{
+	"slug": "2026-12-01-openai-fundraising",
+	"title": "OpenAI도 돈 구하기가 쉽지 않습니다, 목표 300억 달러에서 200억 달러로",
+	"description": "OpenAI가 투자 유치 목표를 300억 달러에서 200억 달러로 낮췄지만, 12월 1일까지도 마감하지 못했다고 FT가 보도했습니다.",
+	"publishedAt": "2026-12-02T00:06:17.153Z",
+	"updatedAt": "2026-12-01T23:40:19.147+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI 투자 유치 목표 변화 (FT 보도 기준)",
+			"caption": [
+				{
+					"text": "OpenAI 투자 유치 목표 변화 (FT 보도 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT를 만든 OpenAI가 투자금을 모으는 데 애를 먹고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Financial Times 보도에 따르면, OpenAI는 9월에 기업가치 1조 4,000억 달러(약 1,877조 원) 이상으로 300억 달러(약 40조 원)를 모으려 했습니다. 10월 말에는 목표를 200억 달러(약 27조 원), 기업가치 1조 2,500억 달러로 낮췄고, 12월 1일까지도 마감하지 못해 투자 약정 기한을 늘렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사에 모두 투자한 한 투자자는 FT에 \"Anthropic 상장의 가장 큰 패자는 OpenAI\"라고 말했습니다. Anthropic은 지난달 기업가치 1조 5,000억 달러로 상장했고, OpenAI의 상장은 2027년 상반기로 전망됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 3분기 연환산 매출이 70% 넘게 늘었고 기업 고객 매출은 두 배가 됐다며 반박했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 회사의 몸값을 보는 눈이 '얼마나 대단한 모델을 만드느냐'에서 '얼마나 벌어서 버티느냐'로 옮겨 가는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고: "
+				},
+				{
+					"text": "Techzine",
+					"href": "https://techzine.eu/news/applications/146178/openai-is-struggling-to-raise-new-capital"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CNBC",
+					"href": "https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "StockAnalysis",
+					"href": "https://stockanalysis.com/news/openai-struggles-to-close-20b-funding-round/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "OpenAI 투자 유치 목표 변화 (FT 보도 기준)",
+			"url": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-01-openai-fundraising",
+		"bodySha256": "8e0b5fb527a1ecf9b201295d6109ec06835d3e325327c29c3ef424f8a6dfec59",
+		"source": "dashboard",
+		"savedAt": "2026-12-01T23:40:19.147+00:00"
+	}
+}
