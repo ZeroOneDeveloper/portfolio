@@ -1,9 +1,9 @@
 {
 	"slug": "2026-12-02-claude-apple-watch",
 	"title": "Claude가 Apple Watch에 들어왔습니다, 무료 요금제도 손목에서 바로 음성 대화",
-	"description": "Anthropic이 Apple Watch용 Claude 앱을 내놨습니다. 무료 요금제를 포함한 모든 요금제에서 손목으로 음성 대화를 하고, 설정 후에는 아이폰 없이도 됩니다.",
-	"publishedAt": "2026-12-02T14:01:25.440Z",
-	"updatedAt": "2026-12-02T10:34:38.254+00:00",
+	"description": "Anthropic이 Apple Watch용 Claude 앱을 출시했습니다. 무료 요금제를 포함한 모든 요금제에서 손목으로 음성 대화를 하고, 설정 후에는 아이폰 없이도 됩니다.",
+	"publishedAt": "2026-12-02",
+	"updatedAt": "2026-12-02T14:04:51.864569+00:00",
 	"readingMinutes": 2,
 	"tags": [],
 	"cover": {
@@ -41,7 +41,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Anthropic이 12월 1일 Apple Watch용 Claude 앱을 내놨습니다. 무료부터 Pro, Max, Ultra, 팀, 기업 요금제까지 모두 쓸 수 있습니다. 워치에서 새 대화를 시작하면 바로 음성으로 이야기하고, 최근 대화를 골라 이어 갈 수도 있습니다."
+					"text": "Anthropic이 12월 1일 Apple Watch용 Claude 앱을 출시했습니다. 무료부터 Pro, Max, Ultra, 팀, 기업 요금제까지 모두 쓸 수 있습니다. 워치에서 새 대화를 시작하면 바로 음성으로 이야기하고, 최근 대화를 골라 이어 갈 수도 있습니다."
 				}
 			]
 		},
@@ -113,8 +113,8 @@
 	],
 	"provenance": {
 		"dashboardId": "2026-12-02-claude-apple-watch",
-		"bodySha256": "09bd15f5da751257e0f9c7d79f407755d33a88c8b858403f4a3fae015a348a85",
+		"bodySha256": "f0bcdd638b4963e054cf19d6e30e8c1093790952e9131e1e466f48224e9de25e",
 		"source": "dashboard",
-		"savedAt": "2026-12-02T10:34:38.254+00:00"
+		"savedAt": "2026-12-02T14:04:51.864569+00:00"
 	}
 }
