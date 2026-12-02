@@ -1,0 +1,137 @@
+{
+	"slug": "2026-12-02-aisi-astra-cyber-range",
+	"title": "OpenAI GPT-6.2 Astra, 영국 정부가 만든 가상 회사 전산망을 12번 모두 뚫었습니다",
+	"description": "영국 AI보안연구소가 5개월 걸려 만든 가상 회사 전산망을 GPT-6.2 Astra가 12번 모두 뚫었습니다. 가장 빠른 공격은 5시간 18분, AI 사용료 약 50달러였습니다.",
+	"publishedAt": "2026-12-02T05:07:06.652Z",
+	"updatedAt": "2026-12-02T00:50:40.606+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Zero Energy 시험 결과, 모델별 12번 시도 (UK AISI 보고서)",
+			"caption": [
+				{
+					"text": "Zero Energy 시험 결과, 모델별 12번 시도 (UK AISI 보고서)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 보안을 갖춘 회사 전산망을 12번 공격해 12번 모두 뚫었습니다. 가장 빠른 공격은 5시간 18분, AI 사용료로 약 50달러(약 6만 7,000원)였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영국 AI보안연구소(AISI)가 12월 1일 공개한 OpenAI GPT-6.2 Astra 시험 결과입니다. 5개월 걸려 만든 가상 회사 전산망에서, 관리자 계정의 비밀번호 정보를 빼 오라는 목표 하나만 줬습니다. 일부러 심어 둔 허점은 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/2d9a35524e0ecd07f9e83c8a.png",
+			"width": 2494,
+			"height": 1316,
+			"alt": "사용한 토큰에 따른 누적 성공률 (UK AISI)",
+			"caption": [
+				{
+					"text": "사용한 토큰에 따른 누적 성공률 (UK AISI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이전 모델 GPT-6 Astra도 끝까지 진행된 11번을 모두 성공했고, GPT-5.6 Sol은 12번 모두 실패했습니다. AISI는 올해 나온 모델로는 못 뚫을 것으로 봤지만, 첫 시험에서 뚫렸습니다. 모델들은 가설을 세워 실험하고 도구를 직접 만들며 새 공격법을 찾았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 공격을 막는 안전장치를 끄고, 실시간으로 감시하고 대응하는 보안팀도 없는 상태에서 한 시험이라 일반 서비스에서 그대로 나오는 결과는 아닙니다. 가상 전산망 자체의 설정 실수로 AI가 내부 서버에 바로 닿을 수 있었던 점도 보고서에 적혀 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 영국 국가사이버보안센터(NCSC)는 이 수준의 공격 능력이 2027년에는 오픈소스 모델에도 나올 것으로 전망했습니다. 처방은 여전히 기본입니다. 인터넷에 바로 연결된 장비의 보안 업데이트는 며칠이 아니라 몇 시간 안에 하고, 로그인에는 패스키(지문이나 얼굴 인식으로 로그인하는 방식)나 2단계 인증을 쓰라는 것입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공격 한 번에 드는 AI 사용료가 중간값 168달러(약 22만 원)인 지금, 기본을 미루는 대가는 더 비싸질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보고서: "
+				},
+				{
+					"text": "UK AISI 블로그",
+					"href": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "기술 보고서 PDF",
+					"href": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b0f0232e65ca0fe164a66ee_Zero_Energy_Cyber_Report.pdf"
+				},
+				{
+					"text": ", 대응 권고: "
+				},
+				{
+					"text": "NCSC",
+					"href": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Zero Energy 시험 결과, 모델별 12번 시도 (UK AISI 보고서)",
+			"url": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "사용한 토큰에 따른 누적 성공률 (UK AISI)",
+			"url": "/blog/2026-12-02-aisi-astra-cyber-range/2d9a35524e0ecd07f9e83c8a.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-02-aisi-astra-cyber-range",
+		"bodySha256": "0eac2cbef42d6536e4f99a4bdc026892b932f6ab152601ea61d3d9cfe5c84287",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T00:50:40.606+00:00"
+	}
+}
