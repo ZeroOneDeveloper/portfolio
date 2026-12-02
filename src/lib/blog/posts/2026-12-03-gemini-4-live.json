@@ -1,0 +1,264 @@
+{
+	"slug": "2026-12-03-gemini-4-live",
+	"title": "Google Gemini 4 Live 출시, 0.39초 만에 대답하고 통역은 2초 안에 시작합니다",
+	"description": "Google이 Gemini 4 Live와 Gemini 4 Live Translate를 출시했습니다. 첫 대답까지 0.39초, 통역 시작까지 1.83초로 빨라졌지만, Artificial Analysis의 블라인드 선호도는 19위입니다.",
+	"publishedAt": "2026-12-02T17:29:31.309Z",
+	"updatedAt": "2026-12-02T17:27:24.814+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/e26be54c4074ea7133e197ad.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "떨어뜨린 천과 옷 색을 알려 주는 Aira 시제품 (Google)",
+			"caption": [
+				{
+					"text": "떨어뜨린 천과 옷 색을 알려 주는 Aira 시제품 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google의 새 음성 AI는 0.39초 만에 대답을 시작합니다. 이전 모델 Gemini 3.8 Live(1.18초)보다 3배 빠릅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 2일 Gemini 4 Live와 실시간 통역 모델 Gemini 4 Live Translate를 출시했습니다. 통역은 70개가 넘는 언어를 지원하고, 시작까지 걸리는 시간이 3.20초에서 1.83초로 줄었습니다(모두 Google 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 4 Live는 Gemini 앱에서 쓸 수 있고, 통역은 Google 번역 앱에 차례로 적용되고 있습니다. API 값은 이전 모델과 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 시각장애인을 돕는 서비스 Aira가 시험 중인 시제품입니다. 떨어뜨린 천이 카메라에 잡히자 AI가 위치를 말해 줍니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/560fa8d92737850b0f38d8e0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "스마트 안경 실시간 통역 (Google)",
+			"caption": [
+				{
+					"text": "스마트 안경 실시간 통역 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/961e95d442c6359b5444b93d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "통역은 Google 번역 앱(Android, iOS)에서 전 세계에 제공됩니다. 어떤 이어폰이든 연결하면 상대의 말을 통역된 음성으로 들을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 10일에는 Google이 삼성, 젠틀몬스터 등과 만든 스마트 안경에도 들어갑니다. 안경 통역은 미국과 한국에서 먼저 시작하고, 젠틀몬스터 제품은 449달러(약 60만 원)부터입니다. 영상이 그 안경입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "번역 품질 점수는 0.54에서 0.64로 올랐습니다. 다만 말이 이어지는 동안의 지연은 4.00초에서 4.81초로 조금 늘었습니다(Google 자체 테스트)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-gemini-4-live/fe37efa9eb6d8be93e02092b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini 4 Live 속도와 평가 (Google, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Gemini 4 Live 속도와 평가 (Google, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "전화 상담 과제를 푸는 Tau Voice v2에서는 79.6%를 기록했습니다. Gemini 3.8 Live Extended Thinking은 65.1%, GPT-Live-1 Astra는 80.4%, 가장 높은 Phonic 1.1은 87.1%입니다(Google 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 발표의 속도 그래프에서 Gemini 4 Live보다 빠른 모델은 한국 크래프톤의 Raon SpeechChat(0.04초) 하나입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis의 종합 지수는 83.4점으로 22개 중 4위입니다(12월 3일 확인). 그런데 어느 모델인지 모른 채 대화해 보고 고르는 선호도는 945점, 19위입니다. Gemini 3.8 Live(1081점, 4위)보다 낮습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/8f551d0876dc5ad2cbf48a9c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "그림을 보고 길을 안내하는 프로액티브 비디오 (Google)",
+			"caption": [
+				{
+					"text": "그림을 보고 길을 안내하는 프로액티브 비디오 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/836578711d2776899b2bcb78.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "카메라를 켜 두면 AI가 화면을 보다가 필요할 때 먼저 말하는 '프로액티브 비디오'도 추가됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 빅벤과 런던 아이를 종이에 그리면 무엇인지 알아보고, 다시 묻지 않아도 대중교통이나 걸어서 가는 길을 알려 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 개발자용 기능입니다. Google AI Studio에서 켜 볼 수 있고, API에서는 미리보기로 제공됩니다. Gemini 4 Live의 API 값은 음성 1분에 입력 0.005달러(약 7원), 출력 0.018달러(약 24원)입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/dcddc60b8e57d44c7978e3f4.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini 앱의 새 목소리 (Google)",
+			"caption": [
+				{
+					"text": "Gemini 앱의 새 목소리 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/9f9f156737272b55d2e12b8c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱에는 나라별 억양을 살린 새 목소리도 들어갔습니다. 미국, 영국, 인도, 인도네시아, 브라질과 함께 한국 목소리 '샘별'이 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대답을 기다리는 어색한 시간이 줄어든 만큼, 통역이나 전화 상담에 AI를 쓰기가 한결 수월해질 것 같습니다. 다만 선호도 순위를 보면 빠르다고 대화가 더 편해지는 것은 아닌 듯싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Gemini API",
+					"href": "https://ai.google.dev/gemini-api/docs/pricing"
+				},
+				{
+					"text": ", 독립 평가: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/speech-to-speech/arena"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "떨어뜨린 천과 옷 색을 알려 주는 Aira 시제품 (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "스마트 안경 실시간 통역 (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/961e95d442c6359b5444b93d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini 4 Live 속도와 평가 (Google, Artificial Analysis)",
+			"url": "/blog/2026-12-03-gemini-4-live/fe37efa9eb6d8be93e02092b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "그림을 보고 길을 안내하는 프로액티브 비디오 (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/836578711d2776899b2bcb78.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini 앱의 새 목소리 (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/9f9f156737272b55d2e12b8c.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-03-gemini-4-live",
+		"bodySha256": "311a68653b6bde55eb90bad641082f73fe4ba8152b261312c31b0c3790e778e7",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T17:27:24.814+00:00"
+	}
+}
