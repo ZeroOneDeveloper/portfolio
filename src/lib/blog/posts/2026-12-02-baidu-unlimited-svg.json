@@ -1,0 +1,121 @@
+{
+	"slug": "2026-12-02-baidu-unlimited-svg",
+	"title": "Baidu가 무료로 공개한 AI, 사진 한 장을 층별로 나뉜 SVG로 바꿉니다",
+	"description": "Baidu가 사진을 층별로 나뉜 SVG로 다시 그려 주는 AI 'Unlimited SVG'를 12월 1일 MIT 라이선스로 공개했습니다.",
+	"publishedAt": "2026-12-02T09:09:19.317Z",
+	"updatedAt": "2026-12-02T01:01:29.973+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-02-baidu-unlimited-svg/da8f1d4a00630234cb404422.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Unlimited SVG 예시 결과물, 층을 하나씩 끈 모습 (Baidu ERNIE)",
+			"caption": [
+				{
+					"text": "Unlimited SVG 예시 결과물, 층을 하나씩 끈 모습 (Baidu ERNIE)"
+				}
+			],
+			"poster": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "도시 사진 한 장을 넣었더니 빌딩, 도로, 자동차, 빛줄기가 12개 층으로 나뉜 SVG가 나왔습니다. 자동차 층을 끄면 차에 가려 있던 도로까지 그려져 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Baidu가 12월 1일 무료로 공개한 AI 'Unlimited SVG'입니다. 사진을 SVG로 다시 그려 줍니다. 영상은 Baidu의 공식 예시 결과물을 층별로 꺼 본 것입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "픽셀을 따라 윤곽을 따는 대신, 앞뒤를 나누고 가려진 부분까지 추론해 층층이 다시 그린다는 게 Baidu의 설명입니다. 양옆 건물 층을 끄면 그 뒤에 서 있던 고층 빌딩들이 따로 그려져 있는 것도 그래서입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Baidu는 지금까지 GPT-6.2 Astra, Claude Fable 5.2, Gemini 4 Argon 같은 최상위 모델에서나 되던 일을, 실제 계산에 쓰는 매개변수가 약 5억 개인 작은 모델로 해냈다고 밝혔습니다. 다만 비교 점수는 아직 공개하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MIT 라이선스라 회사 일에도 무료로 쓸 수 있고, 설치 없이 Hugging Face 데모 페이지에서 바로 써 볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본 파일 없이 이미지만 남은 로고나 일러스트를 고쳐 써야 할 때가 꽤 많습니다. 결과가 층별로 나뉜 SVG라 Figma나 Illustrator에서 필요한 부분만 고칠 수 있으니, 디자이너가 아닌 사람에게 더 쓸모 있는 도구일 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Unlimited SVG Works (Baidu ERNIE)",
+					"href": "https://unlimited-svg.github.io/"
+				},
+				{
+					"text": ", 코드: "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/baidu/Unlimited-SVG"
+				},
+				{
+					"text": ", 데모: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Unlimited SVG 예시 결과물, 층을 하나씩 끈 모습 (Baidu ERNIE)",
+			"url": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-02-baidu-unlimited-svg",
+		"bodySha256": "db719357eddfa578657029e14f102347307da43e4d8b91ebcbcb3458306aa5f0",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T01:01:29.973+00:00"
+	}
+}
