@@ -1,0 +1,140 @@
+{
+	"slug": "2026-12-01-oxford-slopaganda",
+	"title": "옥스퍼드 올해의 단어는 '슬로파간다', \"AI로 찍어낸 선동물\"입니다",
+	"description": "옥스퍼드 사전이 2026년 올해의 단어로 AI 저품질 선전물을 뜻하는 '슬로파간다'를 골랐습니다.",
+	"publishedAt": "2026-12-02T08:25:47.719Z",
+	"updatedAt": "2026-12-01T10:20:24.698+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+		"width": 900,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+			"width": 900,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+			"width": 900,
+			"height": 900,
+			"alt": "2026 올해의 단어 일러스트 (Oxford University Press)",
+			"caption": [
+				{
+					"text": "2026 올해의 단어 일러스트 (Oxford University Press)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "옥스퍼드 사전이 고른 2026년 올해의 단어는 '슬로파간다(slopaganda)'입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 대충 찍어낸 저품질 콘텐츠를 뜻하는 '슬롭(slop)'과 '프로파간다(선전)'를 합친 말입니다. 옥스퍼드는 생성형 AI로 만들어 온라인, 특히 소셜 미디어에 널리 퍼뜨리는 저품질 선전물이라고 정의했습니다. 사용량은 작년보다 1,300% 늘었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-oxford-slopaganda/6987ba8ce48fcc91d12a97f7.png",
+			"width": 1600,
+			"height": 1337,
+			"alt": "'slopaganda' 사용 빈도, 100만 단어당 (Oxford University Press)",
+			"caption": [
+				{
+					"text": "'slopaganda' 사용 빈도, 100만 단어당 (Oxford University Press)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "함께 후보에 오른 단어는 둠머리즘(AI나 기후 위기로 피할 수 없는 재앙이 온다는 극단적 비관), 마이크로드라마(스마트폰 세로 화면용 초단편 드라마), 포스트 리터럿(글 읽기의 중요성이 크게 줄어든 시대)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2024년 '브레인 롯', 2025년 '레이지 베이트'에 이어 3년 연속 온라인 콘텐츠를 꼬집는 단어가 뽑혔습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-oxford-slopaganda/1d5ce37520bbec9341e67c63.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "후보 단어별 사용 빈도 증가, 전년 대비 (Oxford University Press 발표 기준)",
+			"caption": [
+				{
+					"text": "후보 단어별 사용 빈도 증가, 전년 대비 (Oxford University Press 발표 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 글이든 이미지든 금방 만들 수 있게 되면서, 무엇을 만들었느냐보다 누가 얼마나 다듬었느냐가 더 중요해졌습니다. 같은 AI를 써도 고르고, 고치고, 확인한 결과물은 슬롭이 되지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "딸깍과 슬롭은 한 끗 차이인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Oxford University Press",
+					"href": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "2026 올해의 단어 일러스트 (Oxford University Press)",
+			"url": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "'slopaganda' 사용 빈도, 100만 단어당 (Oxford University Press)",
+			"url": "/blog/2026-12-01-oxford-slopaganda/6987ba8ce48fcc91d12a97f7.png"
+		},
+		{
+			"kind": "image",
+			"caption": "후보 단어별 사용 빈도 증가, 전년 대비 (Oxford University Press 발표 기준)",
+			"url": "/blog/2026-12-01-oxford-slopaganda/1d5ce37520bbec9341e67c63.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-01-oxford-slopaganda",
+		"bodySha256": "2fc9f86f0c2fe18db77d6f1ef3c0bb757ea50cc3399e23359eff16f4ed2f7988",
+		"source": "dashboard",
+		"savedAt": "2026-12-01T10:20:24.698+00:00"
+	}
+}
