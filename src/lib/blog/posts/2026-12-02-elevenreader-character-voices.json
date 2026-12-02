@@ -1,0 +1,114 @@
+{
+	"slug": "2026-12-02-elevenreader-character-voices",
+	"title": "ElevenLabs ElevenReader, 소설 속 등장인물마다 다른 목소리로 읽어 줍니다",
+	"description": "ElevenLabs가 ElevenReader에 캐릭터 보이스를 출시했습니다. 소설 속 인물마다 다른 목소리를 붙여 오디오 드라마처럼 읽어 줍니다.",
+	"publishedAt": "2026-12-02T14:05:08.098Z",
+	"updatedAt": "2026-12-02T14:04:51.864569+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-02-elevenreader-character-voices/9f2ffcfcb63b9d872d58555a.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "캐릭터 보이스 소개 영상 (ElevenReader)",
+			"caption": [
+				{
+					"text": "캐릭터 보이스 소개 영상 (ElevenReader)"
+				}
+			],
+			"poster": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소설 파일을 넣으면 등장인물마다 다른 목소리가 붙어 오디오 드라마처럼 들립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 음성 회사 ElevenLabs가 12월 1일 책 읽어 주는 앱 ElevenReader에 '캐릭터 보이스(Character Voices)' 기능을 출시했습니다. 앱이 이야기 속 인물을 스스로 찾아 각자 다른 목소리를 붙이고, 지문은 내레이터가 따로 읽습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 공식 영상에서는 판타지 소설 속 두 인물이 서로 다른 목소리로 말다툼을 하고, '크리스마스 캐럴'의 스크루지와 조카도 각자 목소리로 대사를 주고받습니다. 마음에 들지 않는 목소리는 '조금 더 나이 들게', '더 부드럽게' 같은 버튼으로 다듬거나 아예 다른 목소리로 바꿀 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "EPUB, PDF, 워드, 텍스트 파일을 올리거나 웹 링크를 붙이면 됩니다. 회사는 웹소설, 팬픽, 대본, 직접 쓴 이야기에도 쓸 수 있다고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "iOS, 안드로이드, 웹에서 무료로 먼저 들어 볼 수 있고, 전체 기능은 유료 요금제 ElevenReader Ultra에 들어 있습니다. 값은 월 11달러(약 1만 4,600원), 연 99달러(약 13만 1,000원)입니다. 앱은 90개 넘는 언어를 읽어 주지만, 캐릭터 보이스가 한국어 소설에서도 되는지는 공지에 작성되어 있진 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "성우 여러 명이 나오는 오디오 드라마는 만드는 데 돈이 많이 들어 일부 인기작에만 나왔습니다. 이제 내가 가진 파일 아무거나 그렇게 들을 수 있게 된 셈이라, 웹소설을 즐기는 방식이 꽤 달라질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "ElevenReader (X)",
+					"href": "https://x.com/elevenreader/status/2127772958441476558"
+				},
+				{
+					"text": ", 소개: "
+				},
+				{
+					"text": "Character Voices (elevenreader.io)",
+					"href": "https://elevenreader.io/character-voices"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "캐릭터 보이스 소개 영상 (ElevenReader)",
+			"url": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-02-elevenreader-character-voices",
+		"bodySha256": "fa2c68b8369bbd7db972ef238d0edcaee95f14ce388c66b2d5e07be9b0858af2",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T14:04:51.864569+00:00"
+	}
+}
