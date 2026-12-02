@@ -2,8 +2,8 @@
 	"slug": "2026-12-02-china-ai-license-korea",
 	"title": "Qwen, DeepSeek, GLM, Kimi 최신 오픈소스 모델, 라이선스에 한국 제한은 없습니다",
 	"description": "한국 개발자가 주로 쓰는 중국 오픈소스 모델 Qwen, DeepSeek, GLM, Kimi의 최신 라이선스를 원문으로 확인했습니다. 넷 모두 지역 조항이 없고 상업적으로 쓸 수 있습니다. 중국 정부의 10월 수출 규정 초안도 오픈소스 공개는 자동 허가로 처리한다고 했습니다.",
-	"publishedAt": "2026-12-02T14:52:41.676Z",
-	"updatedAt": "2026-12-02T14:52:11.175336+00:00",
+	"publishedAt": "2026-12-02",
+	"updatedAt": "2026-12-02T14:58:31.043895+00:00",
 	"readingMinutes": 6,
 	"tags": [],
 	"cover": {
@@ -145,7 +145,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "실제 움직임도 이 설명과 맞습니다. 중국 관영 매체 계정 위안위안탄톈은 10월 22일 DeepSeek과 MiniMax가 등록을 마치고 오픈소스 공개와 해외 사용 허가 절차를 끝냈다고 전했습니다(제일재경 인용). DeepSeek V4.1 Flash 1017은 초안 다음 날, Kimi K3.1 Pro는 11월 4일 지역 조항 없이 공개됐습니다. Kimi K3.1 Pro는 파라미터 2조 8,000억 개로, 로이터가 전한 기준을 넘는 모델입니다."
+					"text": "실제 움직임도 이 설명과 맞습니다. 중국 관영 매체 계정 위안위안탄톈은 10월 22일 DeepSeek과 MiniMax가 등록을 마치고 오픈소스 공개와 해외 사용 허가 절차를 끝냈다고 전했습니다(제일재경 인용). DeepSeek V4.1 Flash 1017은 규정 초안이 나온 다음 날인 10월 17일, Kimi K3.1 Pro는 11월 4일 지역 조항 없이 공개됐습니다. Kimi K3.1 Pro는 파라미터 2조 8,000억 개로, 로이터가 전한 기준을 넘는 모델입니다."
 				}
 			]
 		},
@@ -387,8 +387,8 @@
 	],
 	"provenance": {
 		"dashboardId": "2026-12-02-china-ai-license-korea",
-		"bodySha256": "a38e713574e27731a8f04bfd9696ce87b1ae8c0db3d057273b7e0d70eece79bc",
+		"bodySha256": "df083b78386e30cbe2cb83dd42ac065cca2c22de74b795ff61410e6c290efeaf",
 		"source": "dashboard",
-		"savedAt": "2026-12-02T14:52:11.175336+00:00"
+		"savedAt": "2026-12-02T14:58:31.043895+00:00"
 	}
 }
