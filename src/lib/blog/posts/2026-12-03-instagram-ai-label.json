@@ -1,0 +1,157 @@
+{
+	"slug": "2026-12-03-instagram-ai-label",
+	"title": "Instagram, 진짜처럼 보이는 AI 사진과 영상에 레이블이 없으면 추천에서 뺍니다",
+	"description": "Instagram이 12월 2일부터 레이블 없는 사실적인 AI 콘텐츠를 추천에서 빼기 시작했습니다. AI로 만든 사실적인 사진도 이제 레이블을 붙여야 합니다.",
+	"publishedAt": "2026-12-03T02:39:59.920Z",
+	"updatedAt": "2026-12-03T02:12:44.881+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png",
+		"width": 720,
+		"height": 720,
+		"thumb": {
+			"src": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png",
+			"width": 720,
+			"height": 720,
+			"alt": "릴스에 붙은 AI 콘텐츠 레이블 (Instagram)",
+			"caption": [
+				{
+					"text": "릴스에 붙은 AI 콘텐츠 레이블 (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instagram에 AI로 만든 진짜 같은 사진을 레이블 없이 올리면, 이제 팔로워가 아닌 사람에게는 추천되지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instagram이 12월 2일 크리에이터 블로그에 공지하고 같은 날부터 적용했습니다. 지금까지는 진짜처럼 보이는 AI 동영상과 오디오만 AI로 만들었다고 밝혀야 했는데, 이번에 사진까지 넓혔습니다. 기준은 간단합니다. 실제 사진이나 영상, 녹음으로 착각할 수 있으면 레이블을 붙여야 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/a295efe2578ea7a09d03efb0.png",
+			"width": 720,
+			"height": 720,
+			"alt": "게시 화면의 AI 레이블 추가 버튼 (Instagram)",
+			"caption": [
+				{
+					"text": "게시 화면의 AI 레이블 추가 버튼 (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/4e34e63f90990bd05ab5fc5b.png",
+			"width": 720,
+			"height": 395,
+			"alt": "추천 제외 알림과 검토 요청 화면 (Instagram)",
+			"caption": [
+				{
+					"text": "추천 제외 알림과 검토 요청 화면 (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 AI로 만든 인물 사진이나 제품 사진을 레이블 없이 올렸다가 Meta 시스템에 감지되면, 도달이 제한됐다는 알림이 옵니다. 레이블을 붙이면 다시 추천 대상이 되고, 잘못 걸렸다면 검토를 요청할 수 있습니다. 레이블 없는 AI 콘텐츠를 반복해서 올리면 프로필과 모든 게시물이 추천에서 빠질 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 살짝 손본 사진이나 만화, 애니메이션처럼 누가 봐도 그림인 콘텐츠는 레이블이 필요 없습니다. Instagram은 레이블을 붙였다는 이유로 불이익을 주지는 않는다고 적었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/d7b6a965cb2cc2f2712273a9.png",
+			"width": 720,
+			"height": 395,
+			"alt": "게시 전 AI 표시 알림과 카메라 촬영 레이블 (Instagram)",
+			"caption": [
+				{
+					"text": "게시 전 AI 표시 알림과 카메라 촬영 레이블 (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올리기 전에 미리 알려 주는 기능도 생겼습니다. Instagram과 영상 편집 앱 Edits는 파일 안에 AI 도구가 남긴 표시가 있으면 게시 전에 알림을 띄우고, 가능하면 어떤 도구가 남겼는지도 보여 줍니다. 반대로 Instagram 카메라로 직접 찍은 사진과 영상에는 '카메라로 촬영' 레이블이 붙습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI를 썼다고 밝히면 손해처럼 느껴졌는데, 이제는 숨기는 쪽이 손해입니다. AI 이미지로 브랜드 계정을 운영한다면 레이블 켜기가 업로드 체크리스트의 첫 줄이 될 듯싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공지: "
+				},
+				{
+					"text": "Instagram 크리에이터 블로그",
+					"href": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "릴스에 붙은 AI 콘텐츠 레이블 (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "게시 화면의 AI 레이블 추가 버튼 (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/a295efe2578ea7a09d03efb0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "추천 제외 알림과 검토 요청 화면 (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/4e34e63f90990bd05ab5fc5b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "게시 전 AI 표시 알림과 카메라 촬영 레이블 (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/d7b6a965cb2cc2f2712273a9.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-03-instagram-ai-label",
+		"bodySha256": "8d0d19232cad1db29b625c1c1aa0b063330172e1f4bfa983ce402f0f90cbdd5e",
+		"source": "dashboard",
+		"savedAt": "2026-12-03T02:12:44.881+00:00"
+	}
+}
