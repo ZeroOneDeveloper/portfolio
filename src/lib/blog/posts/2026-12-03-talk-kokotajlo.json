@@ -2,7 +2,7 @@
 	"slug": "2026-12-03-talk-kokotajlo",
 	"title": "AI 2027 저자 대니얼 코코타일로, AI 회사들이 초지능부터 만들고 일자리는 그다음이라고 말했습니다",
 	"description": "AI 2027 저자 대니얼 코코타일로가 12월 1일(미국 시간) 렉스 프리드먼 팟캐스트에서, AI 회사들이 초지능을 먼저 만들고 일자리 자동화는 그다음이라 보통 사람들은 돌이킬 수 없는 지점을 지난 뒤에야 변화를 체감할 거라고 말했습니다. 2028년 11월까지 그 지점을 지날 확률은 반반으로 봤습니다.",
-	"publishedAt": "2026-12-03T04:13:49.719Z",
+	"publishedAt": "2026-12-03",
 	"updatedAt": "2026-12-03T03:39:09.049+00:00",
 	"readingMinutes": 4,
 	"tags": [],
@@ -98,7 +98,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "AI를 매일 쓰는 사람들과 맞닿은 걱정도 있었습니다. 2028년 대선 때는 유권자 절반이 AI 제품과 매일 대화하고 뉴스도 어떤 식으로든 AI를 거쳐 접할 수 있어서, 회사가 아주 살짝만 방향을 틀어도 그 많은 사람에게 곱해져 선거를 흔들 수 있다는 겁니다. 그는 적어도 심각하게 걱정할 일이라고 했습니다."
+					"text": "AI를 매일 쓰는 사람들과 맞닿은 걱정도 있었습니다. 그는 2028년 대선 때 유권자 절반이 AI 제품과 매일 대화하고, 뉴스도 어떤 식으로든 AI를 거쳐 접하게 될 수 있다고 봤습니다. 그만큼 많은 사람이 AI에 기대면, 회사가 아주 살짝만 방향을 틀어도 그 영향이 모두에게 퍼져 선거 결과가 바뀔 수도 있다는 겁니다. 적어도 심각하게 우려할 일이라고 했습니다."
 				}
 			]
 		},
@@ -228,7 +228,7 @@
 			"id": "69lmLakvDdE",
 			"title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
 			"thumbnail": {
-				"src": "/blog/2026-12-03-talk-kokotajlo/db2cb606a4970361bddc9ff5.jpg",
+				"src": "/blog/2026-12-03-talk-kokotajlo/e6273eb3a8b32959b259d388.jpg",
 				"width": 480,
 				"height": 360
 			}
@@ -286,7 +286,7 @@
 	],
 	"provenance": {
 		"dashboardId": "2026-12-03-talk-kokotajlo",
-		"bodySha256": "a5a12885d5f9303b6f2f0913a8a538e7281fd3822929d4f7a5e0383fff02ddc6",
+		"bodySha256": "53f09ccce07b852bcb230dc1fc2f24ff250f20b4e09491cfc74db1a7e977270f",
 		"source": "dashboard",
 		"savedAt": "2026-12-03T03:39:09.049+00:00"
 	}
