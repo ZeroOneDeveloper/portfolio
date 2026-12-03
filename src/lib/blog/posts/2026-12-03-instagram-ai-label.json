@@ -2,7 +2,7 @@
 	"slug": "2026-12-03-instagram-ai-label",
 	"title": "Instagram, 진짜처럼 보이는 AI 사진과 영상에 레이블이 없으면 추천에서 뺍니다",
 	"description": "Instagram이 12월 2일부터 레이블 없는 사실적인 AI 콘텐츠를 추천에서 빼기 시작했습니다. AI로 만든 사실적인 사진도 이제 레이블을 붙여야 합니다.",
-	"publishedAt": "2026-12-03T02:39:59.920Z",
+	"publishedAt": "2026-12-03",
 	"updatedAt": "2026-12-03T02:12:44.881+00:00",
 	"readingMinutes": 2,
 	"tags": [],
@@ -81,7 +81,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "AI로 살짝 손본 사진이나 만화, 애니메이션처럼 누가 봐도 그림인 콘텐츠는 레이블이 필요 없습니다. Instagram은 레이블을 붙였다는 이유로 불이익을 주지는 않는다고 적었습니다."
+					"text": "AI로 살짝 손본 사진이나 만화, 애니메이션처럼 누가 봐도 그림인 콘텐츠는 레이블이 필요 없습니다. Instagram은 레이블을 붙였다는 이유로 불이익을 주지는 않는다고 설명했습니다."
 				}
 			]
 		},
@@ -150,7 +150,7 @@
 	],
 	"provenance": {
 		"dashboardId": "2026-12-03-instagram-ai-label",
-		"bodySha256": "8d0d19232cad1db29b625c1c1aa0b063330172e1f4bfa983ce402f0f90cbdd5e",
+		"bodySha256": "9a7626fa0e1ea0bae4f350de462b8d71c70bb4bec9896a85ae694c30db28ab38",
 		"source": "dashboard",
 		"savedAt": "2026-12-03T02:12:44.881+00:00"
 	}
