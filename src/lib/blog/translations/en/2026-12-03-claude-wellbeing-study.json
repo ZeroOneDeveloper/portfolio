@@ -1,0 +1,172 @@
+{
+	"slug": "2026-12-03-claude-wellbeing-study",
+	"title": "Anthropic surveyed 2,000 Claude users and found well-being was linked more to how they use it than how much",
+	"description": "On December 2, Anthropic published a study that followed about 2,000 Claude users over six months. Time spent had almost no relationship with well-being, while how intentionally people used it was more closely related. Sense of competence fell the most among 18- to 24-year-olds.",
+	"publishedAt": "2026-12-03T03:18:23.114Z",
+	"updatedAt": "2026-12-03T02:12:54.799+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png",
+		"width": 1600,
+		"height": 954,
+		"thumb": {
+			"src": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png",
+			"width": 1600,
+			"height": 954
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png",
+			"width": 1600,
+			"height": 954,
+			"alt": "Study overview and key findings (Anthropic)",
+			"caption": [
+				{
+					"text": "Study overview and key findings (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I came across an interesting study and wanted to share it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "How long people use AI had almost no relationship with their well-being. What was related was how they use it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic published the study on December 2. In March 2026, it asked 2,192 Claude users about their life satisfaction, how capable they feel (sense of competence), self-understanding and relationships, and interviewed them. In September, it surveyed 624 of them again and compared the answers with their actual usage records."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-claude-wellbeing-study/379db5be5a5518de9bc9370a.png",
+			"width": 1600,
+			"height": 667,
+			"alt": "Correlations between intentional use and four well-being scores (Anthropic)",
+			"caption": [
+				{
+					"text": "Correlations between intentional use and four well-being scores (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time spent on Claude.ai, number of days used and number of conversations had almost no relationship with any of the four scores."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By contrast, the \"intentional use\" score, which looks at whether people open AI out of habit or choose it for the tasks that need it, rose along with all four. The correlation coefficient (the closer to 1, the more two things move together) was highest for self-understanding at 0.36, followed by relationships at 0.29, sense of competence at 0.21 and life satisfaction at 0.17. Of the respondents, 38% said they sometimes open AI out of habit."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-claude-wellbeing-study/319d1ef8dbad874797ef8d5f.png",
+			"width": 1600,
+			"height": 907,
+			"alt": "Sense of competence scores by age group, March and September (Anthropic)",
+			"caption": [
+				{
+					"text": "Sense of competence scores by age group, March and September (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Over the six months, however, the average sense of competence score slipped from 4.21 to 4.12 out of 5. It was the only one of the four to change by a statistically significant amount, and 18- to 24-year-olds saw the largest drop, at 0.27 points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the interviews, too, 25% of 18- to 24-year-olds said some ability of theirs had gotten worse since they started using AI. Among those 45 and older, it was 7%. However, changes in usage did not explain the decline, and Anthropic also noted that September is when people start a new school year or a new job."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic itself makes clear that the study cannot establish cause and effect. It surveyed only Claude users who were paid to take part, it wrote the questions itself, and there is no comparison group of people who do not use AI. Instead, Anthropic says it is building and testing a feature that lets you settle in conversation how you want to work with Claude, and Claude then remembers those preferences."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When we use AI at work, too, I think what we handed over and what we did ourselves is a better question than how many hours we used it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Study: "
+				},
+				{
+					"text": "Wellbeing and AI use (Anthropic)",
+					"href": "https://www.anthropic.com/research/wellbeing-ai-use"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Study overview and key findings (Anthropic)",
+			"url": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Correlations between intentional use and four well-being scores (Anthropic)",
+			"url": "/blog/2026-12-03-claude-wellbeing-study/379db5be5a5518de9bc9370a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Sense of competence scores by age group, March and September (Anthropic)",
+			"url": "/blog/2026-12-03-claude-wellbeing-study/319d1ef8dbad874797ef8d5f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-claude-wellbeing-study",
+	"sourceSha256": "005686aa12e2782bcf71451f5c8d9080c544ce0bd088f78fd0b032eccae61f8b",
+	"sourceUpdatedAt": "2026-12-03T02:12:54.799+00:00",
+	"translationPublishedAt": "2026-12-03T03:21:21.670Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T03:21:21.670Z"
+	}
+}
