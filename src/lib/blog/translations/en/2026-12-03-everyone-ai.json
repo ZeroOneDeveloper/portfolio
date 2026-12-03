@@ -1,0 +1,213 @@
+{
+	"slug": "2026-12-03-everyone-ai",
+	"title": "SKT, Kakao and KT will launch Korea's free 'AI for All' services simultaneously on December 15",
+	"description": "'AI for All', a free AI service for everyone in Korea, arrives simultaneously from SKT, Kakao and KT on December 15. A KTX booking feature is also in the works.",
+	"publishedAt": "2026-12-03T09:25:39.827Z",
+	"updatedAt": "2026-12-03T06:11:00.532+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-everyone-ai/fc4297831ec49626fb7913d7.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-everyone-ai/fc4297831ec49626fb7913d7.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-everyone-ai/b173bfcb1a31ace68065893f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The three 'AI for All' services (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "The three 'AI for All' services (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From December 15, people in Korea will be able to use Korean-made AI for free through KakaoTalk and by phone. A feature for booking KTX trains by speaking is also in the works."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 2, the Ministry of Science and ICT confirmed 'AI for All' as the name of the AI service for everyone in Korea. SKT's 'Adot All', Kakao's 'TokTok Baksa' and KT's 'Ieum Cube' will come out on the same day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, you say \"Find me two seats on a KTX from Seoul to Busan tomorrow morning,\" the AI finds trains, and it books the one you choose. Korail has agreed to open up its booking system, and the goal is to introduce the feature in time for the December 15 launch."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-everyone-ai/43211753929f3208e85d558e.png",
+			"width": 1469,
+			"height": 1585,
+			"alt": "Press release on the KTX booking agreement (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Press release on the KTX booking agreement (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The three services work in different ways. The details below are based on a Saneop Ilbo report from the December 2 exhibition at COEX."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With Adot All, you call or text a dedicated number and the AI answers, with no app to install and no sign-up. The number will be announced on December 15."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "TokTok Baksa opens from the More tab in KakaoTalk. Kakao is preparing it so that users can get resident registration documents issued or send gifts through KakaoTalk Gift by chat."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ieum Cube works with Zigbang and Musinsa to find housing and shopping information for you, and there are plans to make it available by voice on Genie TV as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Deputy Prime Minister Bae Kyung-hoon said at a Cabinet meeting on December 1 that \"it has reached 90% of the performance of paid versions of overseas AI\" (Herald Business). It is a pity that the press release does not say which models were used for the comparison, or how it was done."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the same meeting, President Lee Jae-myung voiced opposition to offering it for free, but the ministry said on December 2 that it will launch on December 15 as planned. Bae also said there is no change to the policy of providing it at no cost to users (Kyunghyang Shinmun)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For parents who have never used AI, wouldn't a single phone number be an easier start than a new app?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "'AI for All' confirmed (Ministry of Science and ICT)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188032"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "KTX booking agreement",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188031"
+				},
+				{
+					"text": ", Reports: "
+				},
+				{
+					"text": "Saneop Ilbo",
+					"href": "https://kidd.co.kr/news/248354"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Herald Business",
+					"href": "https://biz.heraldcorp.com/article/10956239"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Kyunghyang Shinmun",
+					"href": "https://www.khan.co.kr/article/202612021635001/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The three 'AI for All' services (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-03-everyone-ai/fc4297831ec49626fb7913d7.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Press release on the KTX booking agreement (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-03-everyone-ai/43211753929f3208e85d558e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-everyone-ai",
+	"sourceSha256": "fa51e6debb1e1646d5105dd133987bf4b8a2ec57fb071605c766e62ebeda1a65",
+	"sourceUpdatedAt": "2026-12-03T06:11:00.532+00:00",
+	"translationPublishedAt": "2026-12-03T09:28:53.804Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T09:28:53.804Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T09:28:54.043Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-03-everyone-ai/fc4297831ec49626fb7913d7.png",
+				"translated": "/blog/2026-12-03-everyone-ai/b173bfcb1a31ace68065893f-en.png",
+				"sourceSha256": "fc4297831ec49626fb7913d740de76c59a8835cea7f2694920813062bea35bb6",
+				"translatedSha256": "b173bfcb1a31ace68065893fb87dfeab183f7a0cfab7308ea8292069e694f1cf"
+			},
+			{
+				"source": "/blog/2026-12-03-everyone-ai/43211753929f3208e85d558e.png",
+				"translated": "/blog/2026-12-03-everyone-ai/43211753929f3208e85d558e.png",
+				"sourceSha256": "43211753929f3208e85d558ef42ba9a549a5f5bd59991202fcefa68855f6ce3b",
+				"translatedSha256": "43211753929f3208e85d558ef42ba9a549a5f5bd59991202fcefa68855f6ce3b"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
