@@ -1,0 +1,250 @@
+{
+	"slug": "2026-12-03-pqc-joint-statement",
+	"title": "Eight companies including Apple, Google and OpenAI issue a joint statement urging a faster switch to new internet encryption",
+	"description": "Eight companies, including Amazon, Apple, Google and OpenAI, issued a joint statement on December 2 calling for a faster move to post-quantum cryptography. The same day, the U.S. government announced that AI companies had informed it of findings that affect the security of some cryptography.",
+	"publishedAt": "2026-12-03T13:29:05.599Z",
+	"updatedAt": "2026-12-03T10:11:54.049+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-pqc-joint-statement/6d578b20ae5dadd75e2cbf4a.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-pqc-joint-statement/6d578b20ae5dadd75e2cbf4a.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-pqc-joint-statement/c950d3ddfee134b06a27840f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The eight companies in the joint statement (OpenAI, CISA, Cloudflare)",
+			"caption": [
+				{
+					"text": "The eight companies in the joint statement (OpenAI, CISA, Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not common to see Apple, Google, Microsoft and Amazon side by side on one statement. On December 2 (local time), they were joined by OpenAI, Anthropic, Cloudflare and Oracle, and the eight companies issued a two-sentence joint statement."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It calls for moving internet encryption as quickly as possible to post-quantum cryptography (PQC), a new standard that is hard to break even with a quantum computer. Encryption is what locks messenger chats and card numbers so that others cannot see them as they travel across the internet, so it is also a technology all of us use every day."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-pqc-joint-statement/cb4e92c6991bfe80b19a974f.png",
+			"width": 1200,
+			"height": 1050,
+			"alt": "Full text of the joint statement (OpenAI)",
+			"caption": [
+				{
+					"text": "Full text of the joint statement (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same day, the U.S. Office of the National Cyber Director (ONCD), the NSA and CISA also made a joint announcement. It said U.S. AI companies had informed the government of findings that affect the security of some cryptography in use today."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The government's view was that this is not yet an immediate and widespread threat. Even so, the NSA recommended that operators of national security systems accelerate their transition right away. According to the U.S. business publication Fortune, the NSA says there are already attempts to collect encrypted information now and decrypt it later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement does not say which companies reported these findings to the government, or what they found in which cryptography. On November 30, two days before the announcement, Anthropic published a paper on lattice-based cryptography, which underlies the new standard, and some U.S. media covered the two together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Cloudflare explained that the paper is theoretical research and does not affect cryptography in actual use. It is not yet known whether it is the same matter as the findings the government described."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-pqc-joint-statement/105f096edc7e60863801f896.png",
+			"width": 1100,
+			"height": 520,
+			"alt": "Post by Cloudflare CEO Matthew Prince (X)",
+			"caption": [
+				{
+					"text": "Post by Cloudflare CEO Matthew Prince (X)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 3 (Korea time), Cloudflare CEO Matthew Prince wrote on X that he had been briefed, that it is a big deal, and that he could not go into detail yet. About three and a half hours later, he added that it is not game over and there is time, but that this is now the real thing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a December 1 blog post, Cloudflare said 73% of the human traffic it receives is already protected by post-quantum cryptography. Apple has also used it in iMessage since iOS 17.4 in 2024."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is no setting individuals need to change. Keeping your apps up to date is enough, according to the tech outlet Digital Trends."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If your company handles customer information, I think it is time to check when the services you use now will move to the new encryption."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Statement: "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Anthropic",
+					"href": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+				},
+				{
+					"text": ", U.S. government announcement: "
+				},
+				{
+					"text": "CISA",
+					"href": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+				},
+				{
+					"text": ", Reference: "
+				},
+				{
+					"text": "Cloudflare",
+					"href": "https://blog.cloudflare.com/pq-is-still-safe/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Fortune",
+					"href": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Digital Trends",
+					"href": "https://www.digitaltrends.com/computing/your-passwords-and-private-chats-are-why-the-us-wants-post-quantum-encryption-sooner/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Apple",
+					"href": "https://security.apple.com/blog/imessage-pq3/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The eight companies in the joint statement (OpenAI, CISA, Cloudflare)",
+			"url": "/blog/2026-12-03-pqc-joint-statement/6d578b20ae5dadd75e2cbf4a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Full text of the joint statement (OpenAI)",
+			"url": "/blog/2026-12-03-pqc-joint-statement/cb4e92c6991bfe80b19a974f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Post by Cloudflare CEO Matthew Prince (X)",
+			"url": "/blog/2026-12-03-pqc-joint-statement/105f096edc7e60863801f896.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-pqc-joint-statement",
+	"sourceSha256": "faa01078137ea4c177980e8c261680b7be309bfec3a8728705a324e6fe0ee6ad",
+	"sourceUpdatedAt": "2026-12-03T10:11:54.049+00:00",
+	"translationPublishedAt": "2026-12-03T13:32:35.314Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T13:32:35.314Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T13:32:35.634Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-03-pqc-joint-statement/6d578b20ae5dadd75e2cbf4a.png",
+				"translated": "/blog/2026-12-03-pqc-joint-statement/c950d3ddfee134b06a27840f-en.png",
+				"sourceSha256": "6d578b20ae5dadd75e2cbf4aa4443b8709eddf772e578a56dd6548def9892478",
+				"translatedSha256": "c950d3ddfee134b06a27840f6ac0c26234283acc3789d362279b1d3dc5712140"
+			},
+			{
+				"source": "/blog/2026-12-03-pqc-joint-statement/cb4e92c6991bfe80b19a974f.png",
+				"translated": "/blog/2026-12-03-pqc-joint-statement/cb4e92c6991bfe80b19a974f.png",
+				"sourceSha256": "cb4e92c6991bfe80b19a974f2cbcacf896879d91f597c98363a3cb386955fc04",
+				"translatedSha256": "cb4e92c6991bfe80b19a974f2cbcacf896879d91f597c98363a3cb386955fc04"
+			},
+			{
+				"source": "/blog/2026-12-03-pqc-joint-statement/105f096edc7e60863801f896.png",
+				"translated": "/blog/2026-12-03-pqc-joint-statement/105f096edc7e60863801f896.png",
+				"sourceSha256": "105f096edc7e60863801f8963fb06ef3fe2ca82b5d95360fce3ff3db0981dac3",
+				"translatedSha256": "105f096edc7e60863801f8963fb06ef3fe2ca82b5d95360fce3ff3db0981dac3"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
