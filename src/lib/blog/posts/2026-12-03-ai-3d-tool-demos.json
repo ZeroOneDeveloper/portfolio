@@ -2,7 +2,7 @@
 	"slug": "2026-12-03-ai-3d-tool-demos",
 	"title": "Claude, GPT, Gemini에 Blender를 맡긴 비교부터, AI가 3D 툴을 직접 다룬 데모 7개를 모았습니다",
 	"description": "Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 같은 한 줄 요청으로 Blender를 직접 움직여 비 오는 교토 골목을 만든 비교를 비롯해, AI가 Blender와 Unreal Engine을 직접 다룬 X 데모 7개를 정리하고, 내년에는 AI 모델이 아니라 3D 때문에 일반인도 GPU를 사게 될 것 같다는 ZerOne의 생각을 덧붙였습니다.",
-	"publishedAt": "2026-12-03T05:30:23.067Z",
+	"publishedAt": "2026-12-03",
 	"updatedAt": "2026-12-03T05:20:00.099+00:00",
 	"readingMinutes": 6,
 	"tags": [],
@@ -220,7 +220,7 @@
 			"type": "h2",
 			"spans": [
 				{
-					"text": "3. 모델링 중인 해 질 녘 전철 (なまなり あい)"
+					"text": "3. 모델링 중인 해 질 녘 전철 (Ai Namanari)"
 				}
 			]
 		},
@@ -241,7 +241,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "해 질 녘 전철을 AI에게 지시해 모델링하고 있는 작업입니다. なまなり あい는 11월 30일, MCP로 Blender와 연결한 Gemini 4 Neon으로 작업한 중간 결과를 올렸습니다."
+					"text": "해 질 녘 전철을 AI에게 지시해 모델링하고 있는 작업입니다. Ai Namanari는 11월 30일, MCP로 Blender와 연결한 Gemini 4 Neon으로 작업한 중간 결과를 올렸습니다."
 				}
 			]
 		},
@@ -268,7 +268,7 @@
 					"text": "원본: "
 				},
 				{
-					"text": "なまなり あい (X)",
+					"text": "Ai Namanari (X)",
 					"href": "https://x.com/AiNamanari33743/status/2127356821560250475"
 				}
 			]
@@ -403,7 +403,7 @@
 			"type": "h2",
 			"spans": [
 				{
-					"text": "6. 렌더링 11시간 40분을 7분으로 (ハヤシモン)"
+					"text": "6. 렌더링 11시간 40분을 7분으로 (Hayashimon)"
 				}
 			]
 		},
@@ -424,7 +424,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "렌더링 시간을 11시간 40분에서 7분으로 줄인 사례입니다. ハヤシモン은 11월 22일, Blender로 만든 기계 텐구 홀을 Unreal Engine 5.9로 옮긴 결과를 비교했습니다. 옮기는 작업도 Claude Fable 5.2에 지시해서 했습니다."
+					"text": "렌더링 시간을 11시간 40분에서 7분으로 줄인 사례입니다. Hayashimon은 11월 22일, Blender로 만든 기계 텐구 홀을 Unreal Engine 5.9로 옮긴 결과를 비교했습니다. 옮기는 작업도 Claude Fable 5.2에 지시해서 했습니다."
 				}
 			]
 		},
@@ -443,7 +443,7 @@
 					"text": "원본: "
 				},
 				{
-					"text": "ハヤシモン (X)",
+					"text": "Hayashimon (X)",
 					"href": "https://x.com/hayashimon1/status/2124647333329862986"
 				}
 			]
@@ -523,7 +523,7 @@
 	],
 	"provenance": {
 		"dashboardId": "2026-12-03-ai-3d-tool-demos",
-		"bodySha256": "d792c672a546847731e9991d663def9516bf54169298482abfb4a4799e26a1dc",
+		"bodySha256": "441094c5ddd61a11c3f0b141b5fe41f2e27b5537ac76ce367648b396fae2246e",
 		"source": "dashboard",
 		"savedAt": "2026-12-03T05:20:00.099+00:00"
 	}
