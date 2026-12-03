@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "image",
-			"src": "/blog/2026-12-02-china-ai-license-korea/7ad077c83ae8640e48f090f2.png",
+			"src": "/blog/2026-12-02-china-ai-license-korea/0193962175dbc7ab7f4f606f-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Licenses of Qwen, DeepSeek, GLM and Kimi, and of the models that exclude Korea (original license texts)",
@@ -398,5 +398,27 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:11:39.177Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.903Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-02-china-ai-license-korea/7ad077c83ae8640e48f090f2.png",
+				"translated": "/blog/2026-12-02-china-ai-license-korea/0193962175dbc7ab7f4f606f-en.png",
+				"sourceSha256": "7ad077c83ae8640e48f090f215d64f97ff640c80533a53aee6441e3717e12cc2",
+				"translatedSha256": "0193962175dbc7ab7f4f606f204e6d57f21abcbdd7e14d1e97290f1387e505e3"
+			},
+			{
+				"source": "/blog/2026-12-02-china-ai-license-korea/f691bf2cbf5582e7cea1a701.png",
+				"translated": "/blog/2026-12-02-china-ai-license-korea/f691bf2cbf5582e7cea1a701.png",
+				"sourceSha256": "f691bf2cbf5582e7cea1a7012a4ca61c4e83f9e91bed4c150a19861bcaa4d650",
+				"translatedSha256": "f691bf2cbf5582e7cea1a7012a4ca61c4e83f9e91bed4c150a19861bcaa4d650"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

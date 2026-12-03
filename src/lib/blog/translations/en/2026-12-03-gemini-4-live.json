@@ -101,7 +101,7 @@
 		},
 		{
 			"type": "image",
-			"src": "/blog/2026-12-03-gemini-4-live/fe37efa9eb6d8be93e02092b.png",
+			"src": "/blog/2026-12-03-gemini-4-live/9109593d30a3fb6d2cc018c7-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Gemini 4 Live speed and ratings (Google, Artificial Analysis)",
@@ -268,5 +268,20 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:11:28.033Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.998Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-03-gemini-4-live/fe37efa9eb6d8be93e02092b.png",
+				"translated": "/blog/2026-12-03-gemini-4-live/9109593d30a3fb6d2cc018c7-en.png",
+				"sourceSha256": "fe37efa9eb6d8be93e02092bd2ff2076154627dc39ad3d67705664fd567fe2a9",
+				"translatedSha256": "9109593d30a3fb6d2cc018c7b3fec9febb5e9dcc27e6a97f9570b2281c11d040"
+			}
+		]
 	}
 }

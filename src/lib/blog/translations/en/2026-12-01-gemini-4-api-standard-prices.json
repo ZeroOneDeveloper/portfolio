@@ -69,7 +69,7 @@
 		},
 		{
 			"type": "image",
-			"src": "/blog/2026-12-01-gemini-4-api-standard-prices/904cb72d47e28eb600c78535.png",
+			"src": "/blog/2026-12-01-gemini-4-api-standard-prices/9b7f876d2293cfd55cba6a32-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Standard Gemini API pricing, where output includes thinking tokens (Source)",
@@ -159,5 +159,26 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:10:43.640Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.587Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-01-gemini-4-api-standard-prices/cf8bf434206a2591cce98577.png",
+				"translated": "/blog/2026-12-01-gemini-4-api-standard-prices/cf8bf434206a2591cce98577.png",
+				"sourceSha256": "cf8bf434206a2591cce9857798c0e7c2aa9feb51e6d7734b668076b3ab74cabb",
+				"translatedSha256": "cf8bf434206a2591cce9857798c0e7c2aa9feb51e6d7734b668076b3ab74cabb"
+			},
+			{
+				"source": "/blog/2026-12-01-gemini-4-api-standard-prices/904cb72d47e28eb600c78535.png",
+				"translated": "/blog/2026-12-01-gemini-4-api-standard-prices/9b7f876d2293cfd55cba6a32-en.png",
+				"sourceSha256": "904cb72d47e28eb600c78535c268fa30b56f3cee829d0a0226b4e8180e3da0b4",
+				"translatedSha256": "9b7f876d2293cfd55cba6a32083da1a6a63b444228bb319f400b23a20233bfe4"
+			}
+		]
 	}
 }

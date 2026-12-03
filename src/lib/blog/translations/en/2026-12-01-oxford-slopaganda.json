@@ -75,7 +75,7 @@
 		},
 		{
 			"type": "image",
-			"src": "/blog/2026-12-01-oxford-slopaganda/1d5ce37520bbec9341e67c63.png",
+			"src": "/blog/2026-12-01-oxford-slopaganda/399c51f0725959d884d016e2-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Year-over-year growth in usage for each shortlisted word (as reported by Oxford University Press)",
@@ -144,5 +144,32 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:10:14.756Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.712Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+				"translated": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+				"sourceSha256": "7c793b42c0af42d12948205f0b48e5b0bc432d3221e93e47a650b366fcbd6578",
+				"translatedSha256": "7c793b42c0af42d12948205f0b48e5b0bc432d3221e93e47a650b366fcbd6578"
+			},
+			{
+				"source": "/blog/2026-12-01-oxford-slopaganda/6987ba8ce48fcc91d12a97f7.png",
+				"translated": "/blog/2026-12-01-oxford-slopaganda/6987ba8ce48fcc91d12a97f7.png",
+				"sourceSha256": "6987ba8ce48fcc91d12a97f7b456e72fe61aa53b8a5432105f3dd527520b58c0",
+				"translatedSha256": "6987ba8ce48fcc91d12a97f7b456e72fe61aa53b8a5432105f3dd527520b58c0"
+			},
+			{
+				"source": "/blog/2026-12-01-oxford-slopaganda/1d5ce37520bbec9341e67c63.png",
+				"translated": "/blog/2026-12-01-oxford-slopaganda/399c51f0725959d884d016e2-en.png",
+				"sourceSha256": "1d5ce37520bbec9341e67c63692160a603e16bfe879c7df3a7e06846d7b41f6b",
+				"translatedSha256": "399c51f0725959d884d016e21cfbc2a8aea7f348eebe2bdbbfad9578d981d116"
+			}
+		]
 	}
 }

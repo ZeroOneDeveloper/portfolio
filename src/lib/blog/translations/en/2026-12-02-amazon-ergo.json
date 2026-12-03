@@ -48,7 +48,7 @@
 		},
 		{
 			"type": "image",
-			"src": "/blog/2026-12-02-amazon-ergo/93a240b0b38d18ccf1222efd.png",
+			"src": "/blog/2026-12-02-amazon-ergo/2d66a0179f2b8cc99f23ab12-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Ergo's speed and price compared with Claude Opus 5.5 (Amazon, Anthropic)",
@@ -152,5 +152,26 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:10:49.799Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.837Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-02-amazon-ergo/93a240b0b38d18ccf1222efd.png",
+				"translated": "/blog/2026-12-02-amazon-ergo/2d66a0179f2b8cc99f23ab12-en.png",
+				"sourceSha256": "93a240b0b38d18ccf1222efd7ed473baba766841d265c29a3bce4cd54eb4a4a5",
+				"translatedSha256": "2d66a0179f2b8cc99f23ab12616544caf289458a6c09a88d60fd6f4332a4c377"
+			},
+			{
+				"source": "/blog/2026-12-02-amazon-ergo/4f8ba62d614b6d9d4e5f98f3.jpg",
+				"translated": "/blog/2026-12-02-amazon-ergo/4f8ba62d614b6d9d4e5f98f3.jpg",
+				"sourceSha256": "4f8ba62d614b6d9d4e5f98f381cc67dd0d6028b4fd277a4eabb174e643796432",
+				"translatedSha256": "4f8ba62d614b6d9d4e5f98f381cc67dd0d6028b4fd277a4eabb174e643796432"
+			}
+		]
 	}
 }

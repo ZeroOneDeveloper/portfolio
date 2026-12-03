@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "image",
-			"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/e8fe3e94ba38c9e43b69d293-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Zero Energy test results, 12 attempts per model (UK AISI report)",
@@ -141,5 +141,27 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:10:17.769Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.774Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+				"translated": "/blog/2026-12-02-aisi-astra-cyber-range/e8fe3e94ba38c9e43b69d293-en.png",
+				"sourceSha256": "e0c058baf284115651765a2fc5e661766a94559a4c9587408f14576e373cc423",
+				"translatedSha256": "e8fe3e94ba38c9e43b69d2939164739e21a657ace2ea0820b7cd5cda4c159a28"
+			},
+			{
+				"source": "/blog/2026-12-02-aisi-astra-cyber-range/2d9a35524e0ecd07f9e83c8a.png",
+				"translated": "/blog/2026-12-02-aisi-astra-cyber-range/2d9a35524e0ecd07f9e83c8a.png",
+				"sourceSha256": "2d9a35524e0ecd07f9e83c8a2b639b275d90f5fc0a73cacaf08ab88978f5f278",
+				"translatedSha256": "2d9a35524e0ecd07f9e83c8a2b639b275d90f5fc0a73cacaf08ab88978f5f278"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "image",
-			"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+			"src": "/blog/2026-12-02-claude-apple-watch/ac164157a526567dbd3b0200-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "Claude app screen on Apple Watch (Anthropic)",
@@ -124,5 +124,21 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:11:08.363Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.950Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+				"translated": "/blog/2026-12-02-claude-apple-watch/ac164157a526567dbd3b0200-en.png",
+				"sourceSha256": "b51bce630222536b4f63ace86aed35acc2e4d5009a83d2f74224502d2cd18dd5",
+				"translatedSha256": "ac164157a526567dbd3b020093bb230b3b335ea76d82c95b3a30a9bea275cefa"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "image",
-			"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+			"src": "/blog/2026-12-01-ai-song-inkigayo-no1/6cc6efe3bb3e8576e1f5e034-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "SBS Inkigayo scores for November 29 (as reported by Herald Economy and Metro Seoul)",
@@ -134,5 +134,21 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:12:38.758Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.523Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+				"translated": "/blog/2026-12-01-ai-song-inkigayo-no1/6cc6efe3bb3e8576e1f5e034-en.png",
+				"sourceSha256": "9ff60cddc7e7441f9f90782280c92634f39631c0191dcd65ab7b66440c44e765",
+				"translatedSha256": "6cc6efe3bb3e8576e1f5e0349acccecd1bccb3d52be3e2f8e29da00162350586"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

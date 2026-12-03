@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "image",
-			"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+			"src": "/blog/2026-12-01-openai-fundraising/0256fa43d2ec6300714bddf2-en.png",
 			"width": 1600,
 			"height": 900,
 			"alt": "How OpenAI's fundraising target changed (FT)",
@@ -116,5 +116,21 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:09:46.328Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-03T03:17:31.633Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+				"translated": "/blog/2026-12-01-openai-fundraising/0256fa43d2ec6300714bddf2-en.png",
+				"sourceSha256": "d2436ebe4d336b1a783a905a9098e898ff064850468310807e6255be6c537332",
+				"translatedSha256": "0256fa43d2ec6300714bddf2d4193c3f61de3bac0c321a2d6ed79b1be3fc0576"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }
