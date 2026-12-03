@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-03-ai-3d-tool-demos",
-	"title": "I collected 7 demos of AI working 3D tools directly, starting with Claude, GPT and Gemini each running Blender",
-	"description": "Seven demos from X of AI directly operating Blender and Unreal Engine, including a comparison in which Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each ran Blender to build a rainy Kyoto alley from the same one-line request. ZerOne adds a thought: next year, it may be 3D, not AI models, that gets ordinary people to buy GPUs.",
+	"title": "I collected 7 demos of AI working directly in 3D tools, starting with Claude, GPT and Gemini compared in Blender",
+	"description": "A roundup of 7 demos on X in which AI worked directly in Blender and Unreal Engine, including a comparison where Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each operated Blender to build a rainy Kyoto alley from the same one-line request. ZerOne adds his view that next year it will be 3D, not AI models, that leads ordinary people to buy GPUs.",
 	"publishedAt": "2026-12-03",
 	"updatedAt": "2026-12-03T05:20:00.099+00:00",
 	"readingMinutes": 6,
@@ -22,10 +22,10 @@
 			"src": "/blog/2026-12-03-ai-3d-tool-demos/6ade5fb07ea84f0d0fe8688c.mp4",
 			"width": 1080,
 			"height": 1920,
-			"alt": "Rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)",
+			"alt": "A rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)",
 			"caption": [
 				{
-					"text": "Rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)"
+					"text": "A rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)"
 				}
 			],
 			"poster": "/blog/2026-12-03-ai-3d-tool-demos/bbd8a60dfcfb92c5bd11631b.jpg"
@@ -34,7 +34,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "After recently making Blender videos and motion graphics videos myself, I came to think that 3D will set off a wave of GPU buying among ordinary people next year."
+					"text": "I have recently been making Blender videos and motion graphics videos myself, and it made me think that next year 3D will set off a wave of GPU buying among ordinary people."
 				}
 			]
 		},
@@ -42,7 +42,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "You no longer need to know the menus of a 3D tool. You say what you want, and AI directly operates Blender, a free 3D program, to build the scene. On November 20, MizuGame gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon the same single line: 'A Kyoto alley on a rainy night, realistic enough to be mistaken for a photo.' All three AIs operated Blender on their own, repeating a cycle of drawing, checking and fixing 37, 29 and 25 times, respectively. The video shows Fable 5.2, Astra and Neon, from top to bottom."
+					"text": "You no longer need to know the menus of a 3D tool. You tell the AI what you want, and it operates the free 3D program Blender directly to build the scene. On November 20, MizuGame gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon the same single line: \"A Kyoto alley on a rainy night, realistic enough to be mistaken for a photo.\" All three AIs operated Blender on their own, repeating a cycle of drawing, checking and fixing 37, 29 and 25 times respectively. From top to bottom, the video shows Fable 5.2, Astra and Neon."
 				}
 			]
 		},
@@ -50,7 +50,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The outside materials MizuGame brought in are free assets from Poly Haven, which can also be used commercially. MizuGame says the sound of rain was synthesized."
+					"text": "The outside materials MizuGame brought in are free assets from Poly Haven, which can also be used commercially. MizuGame says the rain sound was synthesized."
 				}
 			]
 		},
@@ -58,7 +58,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The demos used different models and conditions, so this is not material for ranking the models. Only the Kyoto alley was a comparison under the same conditions, and even there MizuGame did not say which was better, but asked which looked most like a photo."
+					"text": "The models and conditions differ from demo to demo, so this is not material for ranking the models. The Kyoto alley is the only comparison made under the same conditions, and even there MizuGame did not say which was better, but asked which one looks most like a photo."
 				}
 			]
 		},
@@ -78,7 +78,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Below are six other demos posted on X."
+					"text": "Below are the 6 other demos posted on X."
 				}
 			]
 		},
@@ -86,7 +86,7 @@
 			"type": "h2",
 			"spans": [
 				{
-					"text": "1. A Blade Runner street in Unreal (echtzeittokyo)"
+					"text": "1. The Blade Runner street in Unreal (echtzeittokyo)"
 				}
 			]
 		},
@@ -95,10 +95,10 @@
 			"src": "/blog/2026-12-03-ai-3d-tool-demos/1285b26e81cb9d5ecf43d374.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Blade Runner street rebuilt in Unreal Engine 5.8 (X @echtzeittokyo)",
+			"alt": "The Blade Runner street rebuilt in Unreal Engine 5.8 (X @echtzeittokyo)",
 			"caption": [
 				{
-					"text": "Blade Runner street rebuilt in Unreal Engine 5.8 (X @echtzeittokyo)"
+					"text": "The Blade Runner street rebuilt in Unreal Engine 5.8 (X @echtzeittokyo)"
 				}
 			],
 			"poster": "/blog/2026-12-03-ai-3d-tool-demos/e137b169141245e1d41af770.jpg"
@@ -107,7 +107,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "This scene recreates the Bradbury street from the film Blade Runner in the game engine Unreal Engine 5.8. echtzeittokyo released it on November 29."
+					"text": "This scene rebuilds the Bradbury street from the film Blade Runner in the game engine Unreal Engine 5.8. echtzeittokyo released it on November 29."
 				}
 			]
 		},
@@ -115,7 +115,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Claude handled the modeling by operating Blender through MCP. MCP is a connection method that lets AI directly operate other programs. The 3D props were made with Tripo, and the rain effects were made separately."
+					"text": "Claude handled the modeling by operating Blender through MCP. MCP is a connection method that lets AI control other programs directly. The 3D props were made with Tripo, and the rain effects were made separately."
 				}
 			]
 		},
@@ -131,7 +131,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The making-of video says that Claude wrote the Seedream prompts for the concept images and that the Unreal scene was put together with Python scripts. More than 100 pieces of street debris were made with Tripo, then scattered by script into the thousands. The manhole steam was tested 28 times."
+					"text": "The making-of video shows that Claude wrote the Seedream prompts for the concept images and that the Unreal scene was built with Python scripts. More than 100 pieces of street debris were made with Tripo, then scattered by script into the thousands. The manhole steam was tested 28 times."
 				}
 			]
 		},
@@ -139,7 +139,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Making-of: "
+					"text": "Making of: "
 				},
 				{
 					"text": "echtzeittokyo breakdown video (X)",
@@ -163,7 +163,7 @@
 			"type": "h2",
 			"spans": [
 				{
-					"text": "2. A hummingbird's view made with code alone (Daniel Zambrini)"
+					"text": "2. A hummingbird's eye view made with code alone (Daniel Zambrini)"
 				}
 			]
 		},
@@ -172,10 +172,10 @@
 			"src": "/blog/2026-12-03-ai-3d-tool-demos/47ad40208204c2355f055634.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Field seen through a hummingbird's eyes, made with code alone (X @DanielZambrini)",
+			"alt": "A field seen through a hummingbird's eyes, made with code alone (X @DanielZambrini)",
 			"caption": [
 				{
-					"text": "Field seen through a hummingbird's eyes, made with code alone (X @DanielZambrini)"
+					"text": "A field seen through a hummingbird's eyes, made with code alone (X @DanielZambrini)"
 				}
 			],
 			"poster": "/blog/2026-12-03-ai-3d-tool-demos/69fd85d6cc5cf4173903a548.jpg"
@@ -192,7 +192,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Claude Fable 5.2 ran Blender without a display using Python code, and not a single downloaded 3D model, texture or sound effect was used. Everything was made in code: about 300,000 plants, 47,000 trees, a spiderweb with 9,000 dewdrops, and a bee with 24,000 strands of hair. The sound was synthesized in code as well."
+					"text": "Claude Fable 5.2 ran Blender without a display through Python code, using no downloaded 3D models, textures or sound effects at all. Everything was made in code: about 300,000 plants, 47,000 trees, a spider web beaded with 9,000 dewdrops, and a bee with 24,000 strands of hair. The sound was also synthesized in code."
 				}
 			]
 		},
@@ -229,10 +229,10 @@
 			"src": "/blog/2026-12-03-ai-3d-tool-demos/94d737ae691a9bdbe6caa452.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Train at dusk being modeled by instructing AI (X @AiNamanari33743)",
+			"alt": "A train at dusk being modeled by instructing AI (X @AiNamanari33743)",
 			"caption": [
 				{
-					"text": "Train at dusk being modeled by instructing AI (X @AiNamanari33743)"
+					"text": "A train at dusk being modeled by instructing AI (X @AiNamanari33743)"
 				}
 			],
 			"poster": "/blog/2026-12-03-ai-3d-tool-demos/40f1890af77df3743f927484.jpg"
@@ -241,7 +241,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "This is a work in progress: a train at dusk, being modeled by instructing AI. On November 30, Ai Namanari posted interim results made with Gemini 4 Neon connected to Blender through MCP."
+					"text": "This is a work in progress, a train at dusk being modeled by instructing AI. On November 30, Ai Namanari posted interim results made with Gemini 4 Neon connected to Blender through MCP."
 				}
 			]
 		},
@@ -249,7 +249,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Ai Namanari says it is now about 60% complete, with the driver's cab, background, materials and lighting still to do. Ai Namanari started with Claude, then switched to Gemini 4 Neon, and rated its spatial understanding as quite excellent."
+					"text": "Ai Namanari says it is now about 60% complete, with the driver's cab, background, materials and lighting still to do. Ai Namanari started with Claude, then switched to Gemini 4 Neon, and rated its spatial understanding as considerably strong."
 				}
 			]
 		},
@@ -257,7 +257,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "On October 13, this creator had posted about trying modeling in Blender for the first time."
+					"text": "On October 13, this creator posted about trying modeling in Blender for the first time."
 				}
 			]
 		},
@@ -277,7 +277,7 @@
 			"type": "h2",
 			"spans": [
 				{
-					"text": "4. A burning house directed by phone (hectorVFX)"
+					"text": "4. A burning house directed from a phone (hectorVFX)"
 				}
 			]
 		},
@@ -286,10 +286,10 @@
 			"src": "/blog/2026-12-03-ai-3d-tool-demos/1fd18025e7e816c24bcb1923.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Burning house made by giving spoken instructions to a phone (X @hectorVFX)",
+			"alt": "A burning house made by giving spoken instructions on a phone (X @hectorVFX)",
 			"caption": [
 				{
-					"text": "Burning house made by giving spoken instructions to a phone (X @hectorVFX)"
+					"text": "A burning house made by giving spoken instructions on a phone (X @hectorVFX)"
 				}
 			],
 			"poster": "/blog/2026-12-03-ai-3d-tool-demos/87be5dffbdc207dd2c2ef514.jpg"
@@ -298,7 +298,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "This is a scene of a burning house. hectorVFX, who released it on November 24, says it was made only by giving spoken instructions to a phone, without touching the PC once. The model is Claude Fable 5.2."
+					"text": "This is a scene of a burning house. hectorVFX, who released it on November 24, says it was made only by giving spoken instructions on a phone, without touching the PC once. The model is Claude Fable 5.2."
 				}
 			]
 		},
@@ -355,7 +355,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "AI modeled a helicopter, a lifeboat and a 30-meter-tall walking robot in Blender, rigged them with bones, and even made them move. This is AnyMachine, which apek released on November 18."
+					"text": "AI modeled a helicopter, a lifeboat and a 30 m tall walking robot in Blender, rigged them, and even made them move. This is AnyMachine, which apek released on November 18."
 				}
 			]
 		},
@@ -363,7 +363,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "It first creates reference images for the whole machine and for each joint. It then models the parts one by one, renders them side by side with the reference images, and fixes what falls short one more time. The 30-meter robot has 160 parts and 104 bones."
+					"text": "It first creates reference images for the whole machine and for each joint. It then models the parts one by one, renders them side by side with the reference images, and goes back once more to fix what falls short. The 30 m robot has 160 parts and 104 bones."
 				}
 			]
 		},
@@ -412,10 +412,10 @@
 			"src": "/blog/2026-12-03-ai-3d-tool-demos/ffe41259b6bcf74c781f37ad.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Mechanical tengu hall rendered in Blender and in Unreal (X @hayashimon1)",
+			"alt": "A mechanical tengu hall rendered in both Blender and Unreal (X @hayashimon1)",
 			"caption": [
 				{
-					"text": "Mechanical tengu hall rendered in Blender and in Unreal (X @hayashimon1)"
+					"text": "A mechanical tengu hall rendered in both Blender and Unreal (X @hayashimon1)"
 				}
 			],
 			"poster": "/blog/2026-12-03-ai-3d-tool-demos/3301b519ad9b00e365514fe3.jpg"
@@ -424,7 +424,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "This is a case of cutting rendering time from 11 hours 40 minutes to 7 minutes. On November 22, Hayashimon compared a mechanical tengu hall made in Blender with the result of moving it to Unreal Engine 5.9. The move was also done by instructing Claude Fable 5.2."
+					"text": "This is a case where rendering time was cut from 11 hours 40 minutes to 7 minutes. On November 22, Hayashimon compared the results of moving a mechanical tengu hall made in Blender to Unreal Engine 5.9. The move itself was also done by instructing Claude Fable 5.2."
 				}
 			]
 		},
@@ -432,7 +432,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The figures are for 20 seconds, or 480 frames, on an RTX 2080 PC. Blender Cycles (1280×720), on the left of the video, averaged 88 seconds per frame, for a total of 11 hours 40 minutes. Unreal (1920×1080), on the right, took about 7 minutes in total. The resolution is higher, yet the time is about one-hundredth."
+					"text": "The test was 20 seconds, or 480 frames, on an RTX 2080 PC. Blender Cycles (1280×720), on the left of the video, averaged 88 seconds per frame, for a total of 11 hours 40 minutes. Unreal (1920×1080), on the right, took about 7 minutes in total. The resolution is higher, yet the time is about one-hundredth."
 				}
 			]
 		},
@@ -455,7 +455,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Finally, here is what I think."
+					"text": "When ordinary people buy an expensive GPU to run local models, they actually get weaker performance than the models available through an API, and they pay more."
 				}
 			]
 		},
@@ -463,7 +463,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "When ordinary people buy an expensive GPU to run local models, the performance actually falls short of models used through an API, and the cost is higher."
+					"text": "3D is different. AI in the cloud builds the scene, and your own GPU does the rendering. In the demos above, too, the Blade Runner street ran on an RTX 4090, the burning house on an RTX 5090, and the mechanical tengu hall on an RTX 2080 PC."
 				}
 			]
 		},
@@ -471,15 +471,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "3D is different. AI in the cloud puts the scene together, and your own GPU does the rendering. In the demos above, too, the Blade Runner street ran on an RTX 4090, the burning house on an RTX 5090, and the mechanical tengu hall on an RTX 2080 PC."
-				}
-			]
-		},
-		{
-			"type": "p",
-			"spans": [
-				{
-					"text": "So I think next year will be the era of 3D, not of AI models."
+					"text": "So I think next year will bring the era of 3D, not of AI models."
 				}
 			]
 		}
@@ -487,27 +479,27 @@
 	"media": [
 		{
 			"kind": "mp4",
-			"caption": "Rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)",
+			"caption": "A rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)",
 			"url": "/blog/2026-12-03-ai-3d-tool-demos/bbd8a60dfcfb92c5bd11631b.jpg"
 		},
 		{
 			"kind": "mp4",
-			"caption": "Blade Runner street rebuilt in Unreal Engine 5.8 (X @echtzeittokyo)",
+			"caption": "The Blade Runner street rebuilt in Unreal Engine 5.8 (X @echtzeittokyo)",
 			"url": "/blog/2026-12-03-ai-3d-tool-demos/e137b169141245e1d41af770.jpg"
 		},
 		{
 			"kind": "mp4",
-			"caption": "Field seen through a hummingbird's eyes, made with code alone (X @DanielZambrini)",
+			"caption": "A field seen through a hummingbird's eyes, made with code alone (X @DanielZambrini)",
 			"url": "/blog/2026-12-03-ai-3d-tool-demos/69fd85d6cc5cf4173903a548.jpg"
 		},
 		{
 			"kind": "mp4",
-			"caption": "Train at dusk being modeled by instructing AI (X @AiNamanari33743)",
+			"caption": "A train at dusk being modeled by instructing AI (X @AiNamanari33743)",
 			"url": "/blog/2026-12-03-ai-3d-tool-demos/40f1890af77df3743f927484.jpg"
 		},
 		{
 			"kind": "mp4",
-			"caption": "Burning house made by giving spoken instructions to a phone (X @hectorVFX)",
+			"caption": "A burning house made by giving spoken instructions on a phone (X @hectorVFX)",
 			"url": "/blog/2026-12-03-ai-3d-tool-demos/87be5dffbdc207dd2c2ef514.jpg"
 		},
 		{
@@ -517,7 +509,7 @@
 		},
 		{
 			"kind": "mp4",
-			"caption": "Mechanical tengu hall rendered in Blender and in Unreal (X @hayashimon1)",
+			"caption": "A mechanical tengu hall rendered in both Blender and Unreal (X @hayashimon1)",
 			"url": "/blog/2026-12-03-ai-3d-tool-demos/3301b519ad9b00e365514fe3.jpg"
 		}
 	],
@@ -527,12 +519,12 @@
 	},
 	"language": "en",
 	"translationOf": "2026-12-03-ai-3d-tool-demos",
-	"sourceSha256": "35b04bcc89a5f0391d64bc5833bc5c5d0e552dcbe073b84d491385561d396dc1",
+	"sourceSha256": "9149ef09500d59049cb8d041f70fedb7c9598570aa23669123303dbaf9bc4dbc",
 	"sourceUpdatedAt": "2026-12-03T05:20:00.099+00:00",
-	"translationPublishedAt": "2026-12-03T05:48:41.244Z",
+	"translationPublishedAt": "2026-12-03T06:01:31.816Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-03T05:48:41.244Z"
+		"approvedAt": "2026-12-03T06:01:31.816Z"
 	}
 }
