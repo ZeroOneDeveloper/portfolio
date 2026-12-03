@@ -455,14 +455,6 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "마지막으로 제 생각입니다."
-				}
-			]
-		},
-		{
-			"type": "p",
-			"spans": [
-				{
 					"text": "일반인이 로컬 모델을 돌리려고 비싼 GPU를 사면, 사실 API로 쓰는 모델보다 성능은 아쉽고 비용은 더 듭니다."
 				}
 			]
@@ -523,7 +515,7 @@
 	],
 	"provenance": {
 		"dashboardId": "2026-12-03-ai-3d-tool-demos",
-		"bodySha256": "441094c5ddd61a11c3f0b141b5fe41f2e27b5537ac76ce367648b396fae2246e",
+		"bodySha256": "be02604ebd813ba2bdf06e9f26949e744078199d4277cd28f6121b8208c75f08",
 		"source": "dashboard",
 		"savedAt": "2026-12-03T05:20:00.099+00:00"
 	}
