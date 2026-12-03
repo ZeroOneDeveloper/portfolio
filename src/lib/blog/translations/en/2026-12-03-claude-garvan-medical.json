@@ -1,0 +1,241 @@
+{
+	"slug": "2026-12-03-claude-garvan-medical",
+	"title": "Anthropic released a video on Australia's Garvan Institute using Claude for rare disease diagnosis and drug research",
+	"description": "On December 1, Anthropic released a video showing how the Garvan Institute of Medical Research in Australia uses Claude. The institute re-examines genetic data that has not led to a diagnosis, sets up a virtual lab with AI agents, and looks for drug candidates.",
+	"publishedAt": "2026-12-03T01:52:39.917Z",
+	"updatedAt": "2026-12-03T01:05:45.211+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/57c274a279dc6c80d24f127a.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "Charlie's family, waiting for a diagnosis, and Garvan researchers (Anthropic)",
+			"caption": [
+				{
+					"text": "Charlie's family, waiting for a diagnosis, and Garvan researchers (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some children have had two DNA tests and still have no name for their condition. The Garvan Institute of Medical Research in Australia keeps re-examining this kind of genetic data with Claude."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic released the video on December 1. Charlie, a child in the video, was slower to start talking than other children of the same age and had two DNA tests. Neither test found the cause."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Professor Sarah Kummerfeld, Garvan's chief scientific officer, says that data that does not lead to a diagnosis right away usually just sits on a shelf. Even as the science advances in the meantime, the patient goes without a diagnosis. The goal is for a diagnosis to reach the patient as soon as a new discovery is made."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/c51bf8bd818b0a8d210fb0c8.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "A virtual lab built with Claude Code (Anthropic)",
+			"caption": [
+				{
+					"text": "A virtual lab built with Claude Code (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/fe58e211d33f4749399be454.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The work is divided among several AI agents. An agent is an AI that handles an assigned task on its own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Professor Joseph Powell's team built a \"virtual lab\" with Claude Code, Anthropic's coding tool. Agents with different specialties search hundreds of terabytes of data for patterns. They then come together, as in a lab meeting, to compare results, and leave the interpretation to people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the rare disease side, Professor Daniel MacArthur's team is building a similar system. Agents divide up population databases, clinical records and research papers, and alert human experts when they find something relevant to a patient. The team says the goal is to cut the time it takes to give families an answer, ideally to a few hours."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/1aa80e47ad6d90ce24cc3aca.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "Garvan researchers looking for drug candidates (Anthropic)",
+			"caption": [
+				{
+					"text": "Garvan researchers looking for drug candidates (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/4538fbc123b4ad83daa5bb0f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Drug development has changed too. Dr. Rachel Galimidi, whose job is to turn research results into treatments, says that two years ago she would have said she does not use AI in drug development."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Now, she says, Claude finds sites to target within proteins that the human eye misses, and has cut work that would take years down to minutes or days. She adds, however, that candidates found this way still have to be tested and validated in the lab to see whether they actually work."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/dbaedce5a5735a98deeaf2d7.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "Garvan's principles for adopting AI (Anthropic)",
+			"caption": [
+				{
+					"text": "Garvan's principles for adopting AI (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/5bcb00ad346cccdf6ade2051.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stood out most to me personally was the adoption process. Garvan started with a pilot of about 100 people, and says it soon became clear that everyone needed it. Some scientists were skeptical, and the institute says it is also careful in deciding which data AI can access."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Professor Kummerfeld's analogy resonated with me. Researchers handle chemicals that could blow up the building, but they use them with standard operating procedures, training and checks in place. She says they think about AI in exactly the same way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a company brings in AI, too, I think the right order is to first decide what procedures people will use it under, rather than whether to let them use it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video and the case study were produced by Anthropic, and the claims about how much time was saved come from Garvan."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "WPWZ8tqrd3Y",
+			"title": "How AI is being used in medical research",
+			"thumbnail": {
+				"src": "/blog/2026-12-03-claude-garvan-medical/f299a5f4a651b66aa3ad258a.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "Claude YouTube",
+					"href": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y"
+				},
+				{
+					"text": ", Case study: "
+				},
+				{
+					"text": "Claude customer story",
+					"href": "https://claude.com/customers/garvan-institute-qa"
+				},
+				{
+					"text": ", Announcement: "
+				},
+				{
+					"text": "Garvan press release",
+					"href": "https://www.garvan.org.au/news-resources/news/anthropic-ai-support-to-accelerate-genomics-research-at-garvan"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Charlie's family, waiting for a diagnosis, and Garvan researchers (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A virtual lab built with Claude Code (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/fe58e211d33f4749399be454.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Garvan researchers looking for drug candidates (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/4538fbc123b4ad83daa5bb0f.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Garvan's principles for adopting AI (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/5bcb00ad346cccdf6ade2051.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-claude-garvan-medical",
+	"sourceSha256": "d32871cbcc9d740378931f580fbf96a3f1899ba0a61cba0371846b9ba7fa3852",
+	"sourceUpdatedAt": "2026-12-03T01:05:45.211+00:00",
+	"translationPublishedAt": "2026-12-03T01:56:35.677Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:56:35.677Z"
+	}
+}
