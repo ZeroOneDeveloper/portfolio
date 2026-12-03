@@ -1,0 +1,233 @@
+{
+	"slug": "2026-12-03-claude-garvan-medical",
+	"title": "Anthropic, Claude로 희귀질환 진단과 신약 연구를 하는 호주 Garvan 의학연구소 영상을 공개했습니다",
+	"description": "Anthropic이 12월 1일 호주 Garvan 의학연구소에서 Claude를 쓰는 모습을 담은 영상을 공개했습니다. 진단이 안 나온 유전 데이터를 다시 보고, AI 에이전트로 가상 연구실을 꾸리고, 신약 후보를 찾습니다.",
+	"publishedAt": "2026-12-03T01:52:39.917Z",
+	"updatedAt": "2026-12-03T01:05:45.211+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/57c274a279dc6c80d24f127a.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "진단을 기다리는 찰리 가족과 Garvan 연구진 (Anthropic)",
+			"caption": [
+				{
+					"text": "진단을 기다리는 찰리 가족과 Garvan 연구진 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DNA 검사를 두 번 받고도 병명을 찾지 못한 아이가 있습니다. 호주 Garvan 의학연구소는 이런 유전 데이터를 Claude로 계속 다시 들여다보고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 1일 공개한 영상입니다. 영상 속 찰리는 또래보다 말이 늦어 DNA 검사를 두 번 받았지만, 두 번 다 원인을 찾지 못했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Garvan의 최고과학책임자 Sarah Kummerfeld 교수는 바로 진단이 나오지 않은 데이터는 대개 선반에 그대로 놓인다고 말합니다. 그 사이 과학이 발전해도 환자는 진단을 받지 못합니다. 목표는 새로운 발견이 나오는 즉시 그 진단이 환자에게 닿는 것입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/c51bf8bd818b0a8d210fb0c8.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "Claude Code로 만든 가상 연구실 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude Code로 만든 가상 연구실 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/fe58e211d33f4749399be454.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일은 AI 에이전트 여러 개가 나눠 맡습니다. 에이전트는 정해진 일을 알아서 처리하는 AI입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Joseph Powell 교수 팀은 Anthropic의 코딩 도구 Claude Code로 '가상 연구실'을 만들었습니다. 전문 분야가 다른 에이전트들이 수백 테라바이트의 데이터를 뒤져 패턴을 찾고, 연구실 회의처럼 모여 결과를 맞춰 본 뒤 해석은 사람에게 넘깁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "희귀질환 쪽에서는 Daniel MacArthur 교수 팀이 비슷한 시스템을 만들고 있습니다. 에이전트들이 인구 데이터베이스, 임상 기록, 논문을 나눠 살피다가 환자와 관련된 내용이 나오면 사람 전문가에게 알립니다. 가족에게 답을 주기까지 걸리는 시간을 이상적으로는 몇 시간까지 줄이는 게 목표라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/1aa80e47ad6d90ce24cc3aca.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "신약 후보를 찾는 Garvan 연구진 (Anthropic)",
+			"caption": [
+				{
+					"text": "신약 후보를 찾는 Garvan 연구진 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/4538fbc123b4ad83daa5bb0f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "신약 개발도 달라졌습니다. 연구 성과를 치료제로 옮기는 일을 맡은 Rachel Galimidi 박사는 2년 전이었다면 신약 개발에 AI를 안 쓴다고 했을 거라고 말합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 Claude가 단백질 안에서 사람 눈이 놓치는 공략 지점을 찾고, 몇 년 걸릴 일을 몇 분이나 며칠로 줄였다고 합니다. 다만 그렇게 찾은 후보도 실험실에서 실제로 작동하는지 테스트하고 검증해야 한다고 덧붙입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-claude-garvan-medical/dbaedce5a5735a98deeaf2d7.mp4",
+			"width": 1440,
+			"height": 1080,
+			"alt": "Garvan의 AI 도입 원칙 (Anthropic)",
+			"caption": [
+				{
+					"text": "Garvan의 AI 도입 원칙 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-03-claude-garvan-medical/5bcb00ad346cccdf6ade2051.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개인적으로 가장 눈에 띈 건 도입 과정입니다. Garvan은 약 100명으로 시범 운영을 시작했고, 금세 모두에게 필요하다는 게 분명해졌다고 합니다. 회의적인 과학자도 있었고, AI가 어떤 데이터에 접근할 수 있는지도 신중하게 정한다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kummerfeld 교수의 비유가 와닿습니다. 연구자들은 건물을 날려 버릴 수도 있는 화학물질을 다루지만, 표준 작업 절차와 교육, 점검을 두고 씁니다. AI도 똑같이 생각한다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사에 AI를 들일 때도 쓰게 할지 말지보다, 어떤 절차로 쓰게 할지를 먼저 정하는 게 맞는 순서인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상과 사례 글은 Anthropic이 만든 것이라, 시간이 얼마나 줄었는지는 Garvan 측 설명입니다."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "WPWZ8tqrd3Y",
+			"title": "How AI is being used in medical research",
+			"thumbnail": {
+				"src": "/blog/2026-12-03-claude-garvan-medical/f299a5f4a651b66aa3ad258a.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상: "
+				},
+				{
+					"text": "Claude YouTube",
+					"href": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y"
+				},
+				{
+					"text": ", 사례: "
+				},
+				{
+					"text": "Claude 고객 사례",
+					"href": "https://claude.com/customers/garvan-institute-qa"
+				},
+				{
+					"text": ", 발표: "
+				},
+				{
+					"text": "Garvan 보도자료",
+					"href": "https://www.garvan.org.au/news-resources/news/anthropic-ai-support-to-accelerate-genomics-research-at-garvan"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "진단을 기다리는 찰리 가족과 Garvan 연구진 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Claude Code로 만든 가상 연구실 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/fe58e211d33f4749399be454.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "신약 후보를 찾는 Garvan 연구진 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/4538fbc123b4ad83daa5bb0f.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Garvan의 AI 도입 원칙 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-garvan-medical/5bcb00ad346cccdf6ade2051.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-03-claude-garvan-medical",
+		"bodySha256": "aa1ebdd2641fc94d2a8c1d4967689b66062fe522015f6b46c5665e1cc4cda814",
+		"source": "dashboard",
+		"savedAt": "2026-12-03T01:05:45.211+00:00"
+	}
+}
