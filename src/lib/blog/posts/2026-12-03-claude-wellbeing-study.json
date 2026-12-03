@@ -1,0 +1,164 @@
+{
+	"slug": "2026-12-03-claude-wellbeing-study",
+	"title": "Anthropic이 Claude 사용자 2,000명을 조사해 보니, 얼마나 쓰느냐보다 어떻게 쓰느냐가 웰빙과 관련 있었습니다",
+	"description": "Anthropic이 Claude 사용자 약 2,000명을 6개월 추적한 연구를 12월 2일 공개했습니다. 사용 시간은 웰빙과 거의 관련이 없었고, 의도적으로 쓰는 정도가 더 관련 있었습니다. 18~24세의 역량감이 가장 크게 떨어졌습니다.",
+	"publishedAt": "2026-12-03T03:18:23.114Z",
+	"updatedAt": "2026-12-03T02:12:54.799+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png",
+		"width": 1600,
+		"height": 954,
+		"thumb": {
+			"src": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png",
+			"width": 1600,
+			"height": 954
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png",
+			"width": 1600,
+			"height": 954,
+			"alt": "연구 개요와 주요 결과 (Anthropic)",
+			"caption": [
+				{
+					"text": "연구 개요와 주요 결과 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "재미있는 연구가 있어서 공유해 봅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI를 얼마나 오래 쓰는지는 웰빙과 거의 관련이 없었습니다. 관련이 있었던 건 어떻게 쓰느냐였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 2일 공개한 연구입니다. 2026년 3월 Claude 사용자 2,192명에게 삶의 만족도, 스스로 유능하다고 느끼는 정도(역량감), 자기 이해, 인간관계를 묻고 인터뷰했습니다. 9월에는 그중 624명을 다시 조사해 실제 사용 기록과 맞춰 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-claude-wellbeing-study/379db5be5a5518de9bc9370a.png",
+			"width": 1600,
+			"height": 667,
+			"alt": "의도적 사용과 네 가지 웰빙 점수의 상관계수 (Anthropic)",
+			"caption": [
+				{
+					"text": "의도적 사용과 네 가지 웰빙 점수의 상관계수 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude.ai 사용 시간, 사용한 날수, 대화 수는 네 가지 점수 어느 것과도 거의 관련이 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반면 습관처럼 AI를 켜는지, 필요한 일에 골라 쓰는지를 따진 '의도적 사용' 점수는 네 가지 모두와 함께 올라갔습니다. 상관계수(1에 가까울수록 함께 움직임)는 자기 이해가 0.36으로 가장 높았고, 인간관계 0.29, 역량감 0.21, 삶의 만족도 0.17 순이었습니다. 응답자의 38%는 가끔 습관적으로 AI를 켠다고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-claude-wellbeing-study/319d1ef8dbad874797ef8d5f.png",
+			"width": 1600,
+			"height": 907,
+			"alt": "연령대별 역량감 점수, 3월과 9월 (Anthropic)",
+			"caption": [
+				{
+					"text": "연령대별 역량감 점수, 3월과 9월 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그런데 6개월 사이 역량감 점수는 5점 만점에 평균 4.21점에서 4.12점으로 내려갔습니다. 네 가지 중 통계적으로 의미 있게 바뀐 건 이것 하나였고, 18~24세는 0.27점으로 가장 크게 떨어졌습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "인터뷰에서도 18~24세의 25%가 AI를 쓰고 나서 나빠진 능력이 있다고 말했습니다. 45세 이상은 7%였습니다. 다만 사용량 변화로는 이 하락이 설명되지 않았고, 9월은 학교나 직장을 새로 시작하는 시기라는 점도 Anthropic은 함께 적었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic도 원인과 결과는 알 수 없다고 선을 그었습니다. 사례비를 받고 참여한 Claude 사용자만 조사했고, 질문도 직접 만들었고, AI를 쓰지 않는 비교 집단이 없습니다. 대신 Claude와 어떻게 함께 일하고 싶은지 대화로 정해 두면 Claude가 그 선호를 기억하는 기능을 만들어 시험하고 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일하면서 AI를 쓸 때도, 몇 시간 썼는지보다 무엇을 맡기고 무엇을 직접 했는지가 더 나은 질문인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연구: "
+				},
+				{
+					"text": "Wellbeing and AI use (Anthropic)",
+					"href": "https://www.anthropic.com/research/wellbeing-ai-use"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "연구 개요와 주요 결과 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-wellbeing-study/a2c0d3a8f01ed3dcfa56d9c1.png"
+		},
+		{
+			"kind": "png",
+			"caption": "의도적 사용과 네 가지 웰빙 점수의 상관계수 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-wellbeing-study/379db5be5a5518de9bc9370a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "연령대별 역량감 점수, 3월과 9월 (Anthropic)",
+			"url": "/blog/2026-12-03-claude-wellbeing-study/319d1ef8dbad874797ef8d5f.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-03-claude-wellbeing-study",
+		"bodySha256": "402e75375880f9db58cc1d7024a47f3adcc43ea487ea9442f2c30183f2d5313c",
+		"source": "dashboard",
+		"savedAt": "2026-12-03T02:12:54.799+00:00"
+	}
+}
