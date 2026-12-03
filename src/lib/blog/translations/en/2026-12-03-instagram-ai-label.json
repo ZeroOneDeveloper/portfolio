@@ -1,0 +1,165 @@
+{
+	"slug": "2026-12-03-instagram-ai-label",
+	"title": "Instagram removes realistic AI photos and videos from recommendations if they have no label",
+	"description": "On December 2, Instagram began removing unlabeled realistic AI content from recommendations. Realistic photos made with AI now need a label too.",
+	"publishedAt": "2026-12-03T02:39:59.920Z",
+	"updatedAt": "2026-12-03T02:12:44.881+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png",
+		"width": 720,
+		"height": 720,
+		"thumb": {
+			"src": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png",
+			"width": 720,
+			"height": 720,
+			"alt": "AI content label on a reel (Instagram)",
+			"caption": [
+				{
+					"text": "AI content label on a reel (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you post a realistic AI-generated photo on Instagram without a label, it will no longer be recommended to people who don't follow you."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instagram announced the change on its creator blog on December 2 and applied it the same day. Until now, only realistic AI video and audio had to be disclosed as AI-generated. The rule now covers photos as well. The test is simple. If something could be mistaken for a real photo, video or recording, it needs a label."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/a295efe2578ea7a09d03efb0.png",
+			"width": 720,
+			"height": 720,
+			"alt": "Button for adding an AI label on the posting screen (Instagram)",
+			"caption": [
+				{
+					"text": "Button for adding an AI label on the posting screen (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/4e34e63f90990bd05ab5fc5b.png",
+			"width": 720,
+			"height": 395,
+			"alt": "Notice of removal from recommendations and the review request screen (Instagram)",
+			"caption": [
+				{
+					"text": "Notice of removal from recommendations and the review request screen (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, if you post an AI-generated portrait or product photo without a label and Meta's systems detect it, you get a notice that its reach has been limited. Once you add the label, the post becomes eligible for recommendations again. If it was flagged by mistake, you can request a review. If you repeatedly post unlabeled AI content, your profile and all of your posts can be removed from recommendations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Photos lightly retouched with AI do not need a label. Neither does content that anyone can see is drawn, such as cartoons or animation. Instagram wrote that it does not penalize content for carrying the label."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-instagram-ai-label/d7b6a965cb2cc2f2712273a9.png",
+			"width": 720,
+			"height": 395,
+			"alt": "AI marker alert before posting and the camera capture label (Instagram)",
+			"caption": [
+				{
+					"text": "AI marker alert before posting and the camera capture label (Instagram)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a new feature that warns you before you post. If a file contains markers left by an AI tool, Instagram and the video editing app Edits show an alert before posting and, where possible, tell you which tool left them. Conversely, photos and videos taken directly with the Instagram camera get a label saying they were captured with a camera."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Disclosing AI use used to feel like a disadvantage. Now hiding it is the disadvantage. If you run a brand account with AI images, I think turning on the label will become the first line of your upload checklist."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Instagram creator blog",
+					"href": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "AI content label on a reel (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/c5275d1abb1c2e1dc07bc4e0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Button for adding an AI label on the posting screen (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/a295efe2578ea7a09d03efb0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Notice of removal from recommendations and the review request screen (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/4e34e63f90990bd05ab5fc5b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI marker alert before posting and the camera capture label (Instagram)",
+			"url": "/blog/2026-12-03-instagram-ai-label/d7b6a965cb2cc2f2712273a9.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-instagram-ai-label",
+	"sourceSha256": "91012b08f8b693ef33414d6b30d23634231c01b6013e8276fc5bf5540ce8b97e",
+	"sourceUpdatedAt": "2026-12-03T02:12:44.881+00:00",
+	"translationPublishedAt": "2026-12-03T02:42:50.717Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T02:42:50.717Z"
+	}
+}
