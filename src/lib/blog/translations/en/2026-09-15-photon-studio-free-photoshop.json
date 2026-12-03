@@ -1,0 +1,387 @@
+{
+	"slug": "2026-09-15-photon-studio-free-photoshop",
+	"title": "A developer launches a 100% free Photoshop alternative",
+	"description": "On September 13, a post went up in the r/vibecoding subreddit on Reddit.",
+	"publishedAt": "2026-09-15T15:20:04+09:00",
+	"updatedAt": "2026-09-15T15:20:04+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"Photoshop",
+		"AI",
+		"Gpt 6 Astra"
+	],
+	"mediumId": "3f8f606c08f4",
+	"mediumUrl": "https://medium.com/@zeroone-dev/100-%EB%AC%B4%EB%A3%8C-%ED%8F%AC%ED%86%A0%EC%83%B5-%EC%B6%9C%EC%8B%9C-3f8f606c08f4",
+	"cover": {
+		"src": "/blog/2026-09-15-photon-studio-free-photoshop/1-zfEgBv4IIPpalTKwZrb1Jg.jpg",
+		"width": 1684,
+		"height": 1052,
+		"thumb": {
+			"src": "/blog/2026-09-15-photon-studio-free-photoshop/1-zfEgBv4IIPpalTKwZrb1Jg.thumb.jpg",
+			"width": 720,
+			"height": 450
+		}
+	},
+	"blocks": [
+		{
+			"type": "bookmark",
+			"href": "https://tenzen.studio/photon/",
+			"title": "Photon Studio - Edit photos. Create designs.",
+			"description": "A desktop image editor with layers, retouching, design tools and native PSD support. Everything runs on your computer…",
+			"site": "tenzen.studio",
+			"image": "/blog/2026-09-15-photon-studio-free-photoshop/0-8ezDql89m8XkAgdg.png"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 13, a post went up in the r/vibecoding subreddit on Reddit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its author said they had used GPT-6 Astra to build a program that can replace Photoshop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It launched under the name Proton Studio. The response has been close to frenzied."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-15-photon-studio-free-photoshop/1-zfEgBv4IIPpalTKwZrb1Jg.mp4",
+			"poster": "/blog/2026-09-15-photon-studio-free-photoshop/1-zfEgBv4IIPpalTKwZrb1Jg.jpg",
+			"width": 1684,
+			"height": 1052,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://tenzen.studio/photon/",
+					"href": "https://tenzen.studio/photon/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Start with what it can do. It has more of the essentials than you might expect. Layers and groups, masks, adjustment layers, smart objects, and layer effects are all there. "
+				},
+				{
+					"text": "It opens PSD files with their layers intact and saves them back out",
+					"bold": true
+				},
+				{
+					"text": ". You can warp images with Liquify, adjust brightness and contrast with Curves, and use many of the same Photoshop keyboard shortcuts."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And "
+				},
+				{
+					"text": "everything runs on your own computer.",
+					"bold": true
+				},
+				{
+					"text": " There is no upload step, no queue, and no account. Even features like subject selection and background removal are processed locally. It supports macOS, Windows 11, and Linux, and it is completely free. The developer says there is no paid tier and no locked features."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But what interested me more than the result was "
+				},
+				{
+					"text": "how it was built",
+					"bold": true
+				},
+				{
+					"text": ".\n"
+				},
+				{
+					"text": "(This part is worth a close look.)",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The developer laid it out in five steps."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, they ran deep research on every feature in Photoshop. They started with research, not code. They fed that report to gpt6-astra at its maximum compute setting and had it draw up a development plan. They read the plan, gave feedback, and revised it. That produced a first version that ran but was unstable. From there, they repeated a cycle of finding and fixing bugs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The key point here is that "
+				},
+				{
+					"text": "the human role shrank to using the editor hands-on and describing the problems",
+					"bold": true
+				},
+				{
+					"text": ". According to the developer, not a single line of code was written by hand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Token costs came to "
+				},
+				{
+					"text": "about $2,000",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The math looks off. That is several years of Photoshop subscription fees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But in the first 24 hours after launch, it picked up "
+				},
+				{
+					"text": "170 active users",
+					"bold": true
+				},
+				{
+					"text": ". The developer framed that as “170 licenses saved.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Money was never the point. The developer says they sold their previous company for a seven-figure sum and now draw a salary from the company that acquired it. They said the app will stay free, with no premium plan. But if they later take on bigger programs such as After Effects, they may charge a one-time fee at that point."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The stated goal is to build "
+				},
+				{
+					"text": "“an editor that advances at the speed of AI”",
+					"bold": true
+				},
+				{
+					"text": ". The developer also added that Adobe has been asleep lately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An incident on launch day captured this claim well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Users began complaining that they could not get the download link, and the cause turned out to be interesting. Every visitor was being "
+				},
+				{
+					"text": "counted under one and the same proxy address",
+					"bold": true
+				},
+				{
+					"text": " on the server. So the limit of 20 emails per hour applied to everyone at once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Going from spotting the problem to deploying the fix took "
+				},
+				{
+					"text": "about five minutes",
+					"bold": true
+				},
+				{
+					"text": ", and an AI agent handled that too. It rewrote the limit so that it applies to each visitor separately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI built it, and AI fixed it when it broke. In effect, it demonstrated “AI speed” in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, there is considerable skepticism."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The demo video shows little more than basic edits and text placed on top of an image",
+					"bold": true
+				},
+				{
+					"text": ". It does not show importing or exporting files. The developer also admits the app is less stable than Photoshop. Seen the other way around, that means "
+				},
+				{
+					"text": "the people testing it right now are its real users",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The market is not easy either. Free image editors are already a saturated field. Affinity merged into a single app and became completely free. Photopea was built by one person and runs on ads. GIMP, Krita, and Paint.NET are still going strong. And Apple bought Pixelmator Pro. "
+				},
+				{
+					"text": "A clone built in two weeks has to compete with tools that have developed over decades.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Skeptics raise one more point, and I found it the sharpest."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Photoshop is closed source, and GIMP is open source.",
+					"bold": true
+				},
+				{
+					"text": " What the models that produce editors like this learned from is, in the end, GIMP's code. So the criticism is that this is less “replacing Photoshop” than “"
+				},
+				{
+					"text": "reassembling GIMP",
+					"bold": true
+				},
+				{
+					"text": ".”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, this case stays with me."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Something built in two weeks for $2,000 has stepped into the same ring as a product decades in the making. That does not mean it won. But it is clear that "
+				},
+				{
+					"text": "the cost of getting into the ring has fallen this far",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For anyone who wants to try it, two notes. To download it, you pick your operating system and "
+				},
+				{
+					"text": "receive a link by email",
+					"bold": true
+				},
+				{
+					"text": ". And since the developer has admitted the stability issues, I do not recommend working directly on important original files. Open a copy first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://tenzen.studio/photon/",
+					"href": "https://tenzen.studio/photon/"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-15-photon-studio-free-photoshop",
+	"sourceSha256": "e74ba560892fe399614a98b2d9c75a7bbf6df33bb4dda6990c24b1709f4bed90",
+	"sourceUpdatedAt": "2026-09-15T15:20:04+09:00",
+	"translationPublishedAt": "2026-12-03T01:35:05.798Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:35:05.798Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

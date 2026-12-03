@@ -1,0 +1,324 @@
+{
+	"slug": "2026-11-19-openai-research-acceleration",
+	"title": "OpenAI's internal measurement shows agents finished 46% of assigned 2-to-4-hour research tasks without human intervention",
+	"description": "In OpenAI's internal estimates, the share of 2-to-4-hour research tasks that agents finished without human intervention rose from 23% in March to 46% in October. But results varied widely by task type, and an agent also did the judging.",
+	"publishedAt": "2026-11-24T09:02:43.591Z",
+	"updatedAt": "2026-11-19T03:20:30.01+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-19-openai-research-acceleration/9cd9b9403ec0b9416ffc974f.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-19-openai-research-acceleration/9cd9b9403ec0b9416ffc974f.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-openai-research-acceleration/9cd9b9403ec0b9416ffc974f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Featured image of OpenAI's research acceleration report (OpenAI)",
+			"caption": [
+				{
+					"text": "Featured image of OpenAI's research acceleration report (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 18 (US time), OpenAI published the "
+				},
+				{
+					"text": "Research acceleration: The jagged frontier",
+					"href": "https://openai.com/index/research-acceleration-jagged-frontier/"
+				},
+				{
+					"text": " report. OpenAI went back to the coding agent usage logs covered in its "
+				},
+				{
+					"text": "first report in September",
+					"href": "https://openai.com/index/research-acceleration-view-inside-openai/"
+				},
+				{
+					"text": " and this time looked at which research tasks the agents finished on their own. For tasks estimated to take a person 2 to 4 hours, the share that agents finished without human intervention rose from 23% in March to 46% in October. For 4-to-8-hour tasks, it went from 13% to 35%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On X, a post by New York Times reporter "
+				},
+				{
+					"text": "Kevin Roose",
+					"href": "https://x.com/kevinroose"
+				},
+				{
+					"text": " about one researcher's daily usage drew 258 likes and 26,000 views."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-openai-research-acceleration/7bf53f6ae398a86063f48c1b.png",
+			"width": 2400,
+			"height": 1262,
+			"alt": "Estimated success rate without human intervention, by how long the task would take a person (compiled from figures in OpenAI's report)",
+			"caption": [
+				{
+					"text": "Estimated success rate without human intervention, by how long the task would take a person (compiled from figures in OpenAI's report)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Catching problems during training scored 79%, model-serving code 25%",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Estimates for August 1 to October 18 show 79% for checking whether problems come up while a model is training, and 72% for answering technical questions. By contrast, starting training or evaluation runs was only 35%. Building evaluation, reinforcement learning and agent environments was 29%. Writing the code that lets trained models run in real services was just 25%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Grouped broadly, communication was at 69%, analysis at 58% and implementation at 43%. OpenAI noted that the tasks agents do not handle well could keep research as a whole from speeding up."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-openai-research-acceleration/71f38e1d525d4ec651d77d7a.png",
+			"width": 2400,
+			"height": 1238,
+			"alt": "Estimated success rate without human intervention, by task type (compiled from figures in OpenAI's report)",
+			"caption": [
+				{
+					"text": "Estimated success rate without human intervention, by task type (compiled from figures in OpenAI's report)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another agent judged whether tasks were finished",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI drew a sample from its researchers' coding agent usage logs. Codex, running on GPT-6 Astra, split each log into tasks. It then judged whether each task succeeded, how many times a person intervened and how long the task would take a person to do by hand. Logs identified as automated jobs were excluded."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some tasks had no human intervention, but their results could not be verified. The report's charts use the midpoint between counting all such tasks as failures and counting them all as successes. OpenAI also said the time a person would need is itself an estimate and needs further validation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The work researchers hand off may also have changed. As agents get better, people tend to pick tasks that are more likely to succeed, so OpenAI itself said not all of the gain can be attributed to model capability. So the 46% is not 46% of OpenAI's research work. It is the estimated share of 2-to-4-hour tasks given to agents that were finished without human intervention."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Median daily usage in October was $2,400 at API list prices",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At API list prices, the median daily usage per researcher in October was $2,400. That is up 62% from $1,500 in September. Usage at the top 10% mark was $23,000, more than double the $11,000 in September. These figures are based on list prices, not actual billed amounts, and OpenAI researchers have no usage limits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The combined running time of the agents one researcher ran in a day rose from an average of 4 hours to about 46 hours. Because researchers ran several agents at the same time, this can exceed 24 hours in a day. Pre-training and post-training teams averaged about 64 hours a day. In mid-October, more than two-thirds of researchers had an average daily peak of 4 or more agents running at once, and more than 10% had 16 or more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of September, API-equivalent spending was about twice the research organization's personnel costs. However, those costs exclude equity, which makes up 70-80% of researchers' target compensation. The compute used for internal use of Codex, ChatGPT and the API was 2% of all research compute."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI asked 101 research staff what working without agents would be like",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From late August to early September, OpenAI asked 101 research staff a question. If they could not use coding agents better than GPT-5.2 for three months, how much of their team's headcount or compute would they give up to get them back? The two questions were asked separately, and the median answers were 40% of headcount and 30% of compute. The median response was that matching last month's output without agents would take three months. The sample was not randomly selected, and the results are not based on observing actual staff cuts or working time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Core ideas still mostly come from people",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI also asked where the most important ideas behind GPT-6 Astra and GPT-6.2 Astra came from. Researchers working on post-training and safety monitoring said that for both models, people came up with the ideas and AI helped with implementation. For GPT-6.2 Astra pre-training, the answers were different. One researcher said Codex found the key idea while they were reviewing the work together. Another said their own idea worked thanks to a suggestion from Codex."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In interviews with 10 researchers, some complained that agents kept doing unnecessary work or produced code that was hard to merge as is. One approach described was to have the agent build just one piece first, have a person fix it, and then hand over the rest. One pre-training researcher said they are still better at choosing which ideas to test, but they are not sure that will stay true."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Experiments per researcher were 1.68 times the 2025 baseline",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the four weeks to October 18, the number of experiments run per experimenter was 1.68 times the 2025 baseline. OpenAI also said that more lines of code and more experiments do not by themselves show that research has sped up. The report also published an in-house metric for evaluating model capabilities (OpenAI ECI). Since August 2025, the top score among OpenAI models has risen by 16.4 points a year. The trend Epoch AI has observed since late 2024 is 14 points a year. However, the report also notes that this metric includes OpenAI's internal benchmarks, and that OpenAI models score higher on it than on Epoch's metric."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The area where researchers spent the most additional time was AI safety and alignment (research on getting models to behave as intended). Time spent there, as estimated by OpenAI from internal work logs, rose 77% from January to September, and the increase sped up after the Hugging Face incident in July."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before handing work to agents, decide how you will check the results",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When your team hands work to agents, I think it is better to first decide how you will review the results, rather than starting from the expected time. Problems during training can be checked against the logs. But model-serving code has to go through testing before you can tell whether it will cause problems later. My earlier post, "
+				},
+				{
+					"text": "How the Claude Code team verifies code when Claude writes 90% of it",
+					"href": "https://www.zero0ne.dev/blog/2026-11-18-claude-code-verification"
+				},
+				{
+					"text": ", also covered ways to check that code is correct."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the next report, I would like to see how much things have improved on tasks with low success rates, such as model-serving code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/research-acceleration-jagged-frontier/",
+					"href": "https://openai.com/index/research-acceleration-jagged-frontier/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Featured image of OpenAI's research acceleration report (OpenAI)",
+			"url": "/blog/2026-11-19-openai-research-acceleration/9cd9b9403ec0b9416ffc974f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Estimated success rate without human intervention, by how long the task would take a person (compiled from figures in OpenAI's report)",
+			"url": "/blog/2026-11-19-openai-research-acceleration/7bf53f6ae398a86063f48c1b.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Estimated success rate without human intervention, by task type (compiled from figures in OpenAI's report)",
+			"url": "/blog/2026-11-19-openai-research-acceleration/71f38e1d525d4ec651d77d7a.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-19-openai-research-acceleration",
+	"sourceSha256": "8adedfbf76be04b9e25183df314f99af65f3928f745ebe179551a9d0a6792454",
+	"sourceUpdatedAt": "2026-11-19T03:20:30.01+00:00",
+	"translationPublishedAt": "2026-12-03T01:54:45.670Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:54:45.670Z"
+	}
+}

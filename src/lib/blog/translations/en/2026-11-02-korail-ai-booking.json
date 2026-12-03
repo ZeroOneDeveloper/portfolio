@@ -1,0 +1,344 @@
+{
+	"slug": "2026-11-02-korail-ai-booking",
+	"title": "AI assistants now fail when asked to book Korail train seats",
+	"description": "On October 29, I asked an AI to check for seats on a Korail train. If a seat was free, it was to hold it but not pay. I was not asking it to buy several tickets or resell them. It failed. The site opened in an ordinary browser, but it seemed to be blocked on the automated path the AI was driving.",
+	"publishedAt": "2026-11-02T06:04:45.582Z",
+	"updatedAt": "2026-11-02T02:28:06.166+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-02-korail-ai-booking/e55f73b5b47a807809ca7a81.png",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-11-02-korail-ai-booking/e55f73b5b47a807809ca7a81.png",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 29, I asked an AI to check for seats on a Korail train. If a seat was free, it was to hold it but not pay. I was not asking it to buy several tickets or resell them. It failed. The site opened in an ordinary browser, but it seemed to be blocked on the automated path the AI was driving."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At first I guessed the site had detected developer tools or an attached debugger. But I did not compare the two side by side under the same conditions, so I do not know what caused the block. One thing did become clear, though. What I allowed the AI to do and what Korail allows its visitors to do were two separate questions."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-02-korail-ai-booking/e55f73b5b47a807809ca7a81.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Concept diagram of an AI assistant's seat-check request stopping at a service's access boundary",
+			"caption": [
+				{
+					"text": "Concept diagram of an AI assistant's seat-check request stopping at a service's access boundary"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korail's macro blocking dates back to July 2025",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I was blocked only recently, but Korail's macro blocking is not a new policy. In an "
+				},
+				{
+					"text": "October 1, 2025 press release",
+					"href": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25534"
+				},
+				{
+					"text": ", Korail said it had introduced a macro detection system in July of that year. The system analyzes access patterns and purchasing behavior in real time and blocks users suspected of using macros from the login and ticket look-up stages onward. In other words, you are not exempt from detection because you have not paid yet or have only looked up tickets. Korail also gave its reason: to stop no-shows and macros from keeping people who actually want to travel from getting tickets."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A January 13, 2026 release",
+					"href": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=26069"
+				},
+				{
+					"text": " also confirmed the July 2025 rollout and said the system catches repeated access patterns such as consecutive look-ups. And the "
+				},
+				{
+					"text": "August 5, 2026 announcement on integrated high-speed rail operations",
+					"href": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27135"
+				},
+				{
+					"text": " includes a passage saying Korail will keep monitoring new types of suspected bulk purchases that use AI. Here, AI comes up in the context of suspected bulk buying. There is no basis for reading it as a declaration that every personal AI assistant will be blocked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In September, there was also a "
+				},
+				{
+					"text": "report",
+					"href": "https://m.ohmynews.com/NWS_Web/Mobile/amp.aspx?CNTN_CD=A0003266508"
+				},
+				{
+					"text": " that Korail planned to apply a new patch around October. But I could not confirm whether that patch was actually deployed, or whether it had anything to do with the October 29 failure. What is new is not the blocking policy but this experience of mine."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-02-korail-ai-booking/defb742054e1e249c317b952.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Table listing, in date order, the detection system introduced in July 2025, the August 5, 2026 announcement on monitoring AI-assisted bulk purchases, and the failed attempt on October 29. Why the attempt failed is unconfirmed (Korail press releases, my own experience)",
+			"caption": [
+				{
+					"text": "Table listing, in date order, the detection system introduced in July 2025, the August 5, 2026 announcement on monitoring AI-assisted bulk purchases, and the failed attempt on October 29. Why the attempt failed is unconfirmed (Korail press releases, my own experience)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The site sees requests, not intentions",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I asked the AI for help, all I had in mind was having it look for one seat. But the site does not see that intention. All it sees are signals: which path the request came through, how often the same page was reloaded, and what happened after the look-up. The detection criteria Korail described are also about access patterns and purchasing behavior, not intent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So from the outside, an AI assistant helping one person and a macro sweeping up tickets in bulk can look alike. In both cases no person is clicking directly, and both keep checking until a seat opens up. I do not know whether I actually hit the same rule this time. But it is hard to expect a service to tell the two apart just because there was no bad intent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the other hand, calling every personal script illegal goes too far. This post is not trying to make a legal judgment. The point is that a tool that is convenient for one person can affect other users of a service where tickets are scarce, and that it is the service that has the authority to judge that effect."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The user's permission is not the service's permission",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you hand a task to an AI, three layers of permission overlap. The first is the permission the user gives the AI. The second is the scope the service allows its visitors. The third is the effect on other users when scarce seats are shared out. A user's consent covers only the first of these."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The weight also depends on the kind of task you delegate."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Checking means viewing information, but repeated at short intervals it can add to server load or give you an edge by spotting open seats before others do."
+					}
+				],
+				[
+					{
+						"text": "An alert stops at telling a person that a seat has opened."
+					}
+				],
+				[
+					{
+						"text": "Holding a seat without paying costs no money, but in the meantime no one else can take that seat."
+					}
+				],
+				[
+					{
+						"text": "Payment involves money and cancellation fees, so it is natural for a person to confirm it directly."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What I delegated this time sat between checking and holding. There is no evidence that my attempt actually harmed anyone, and it did not even succeed in holding a seat. Still, it fits Korail's explanation that, from the service's point of view, the stages before payment are already something it has to manage."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What is needed is a delegation channel, not a workaround",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Finding ways around detection is not the answer. Automation that slips past blocking takes the same path that bulk-buying tools take. As AI assistants become more common, what is needed is a delegation channel that the service opens itself. What follows is not a feature Korail offers now or has announced plans for. It is a design I am proposing in this post."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Split permissions into checking, alerts, holding and payment, and let users choose how much of that to give the AI."
+					}
+				],
+				[
+					{
+						"text": "Replace the AI's repeated checking with a queue and open-seat alerts managed by the service. The service also sets request limits."
+					}
+				],
+				[
+					{
+						"text": "At steps that affect other people, such as holding a seat or paying, have a person give the final confirmation."
+					}
+				],
+				[
+					{
+						"text": "When blocking someone, explain why, and give legitimate users a way to appeal."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The idea of an outside channel is not new either. In February 2021, Korail "
+				},
+				{
+					"text": "made KTX tickets bookable directly in the Naver and Kakao T apps",
+					"href": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=7689"
+				},
+				{
+					"text": " to widen its sales channels. This shows that a contracted partner channel and unauthorized automated access are separate matters. But that announcement does not mean there is a booking API anyone can use today, or a channel for personal AI assistants."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-02-korail-ai-booking/a3764b313d96763ca0e777fe.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Proposed delegation flow that splits permissions into checking, alerts, holding and payment, with the service managing request volume and the queue. This is not Korail's current setup",
+			"caption": [
+				{
+					"text": "Proposed delegation flow that splits permissions into checking, alerts, holding and payment, with the service managing request volume and the queue. This is not Korail's current setup"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some things remain unconfirmed",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I could not confirm the cause of this failure. I did not repeat the attempt under the same conditions for comparison, and the sources I reviewed did not show which detection method triggered the block. I also do not know whether the October patch reported in September was actually applied. The blocking figures Korail has published are its own internal counts, so they cannot be read as how many people were blocked or how much ticket scalping fell. I also found no figures in the sources I reviewed on how often legitimate users are wrongly caught. This post does not cover the current terms of service, sanction criteria or legal questions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI assistants can do more and more on our behalf, and quickly. But with a scarce resource like train tickets, saying you gave permission is not enough on its own. I think the challenge for booking services ahead will be how to design the channel where a user's permission meets a service's rules."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25534",
+					"href": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=25534"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Concept diagram of an AI assistant's seat-check request stopping at a service's access boundary",
+			"url": "/blog/2026-11-02-korail-ai-booking/e55f73b5b47a807809ca7a81.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Table listing, in date order, the detection system introduced in July 2025, the August 5, 2026 announcement on monitoring AI-assisted bulk purchases, and the failed attempt on October 29. Why the attempt failed is unconfirmed (Korail press releases, my own experience)",
+			"url": "/blog/2026-11-02-korail-ai-booking/defb742054e1e249c317b952.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Proposed delegation flow that splits permissions into checking, alerts, holding and payment, with the service managing request volume and the queue. This is not Korail's current setup",
+			"url": "/blog/2026-11-02-korail-ai-booking/a3764b313d96763ca0e777fe.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-02-korail-ai-booking",
+	"sourceSha256": "1eb49a543c00f6a63340fd8fe8022271ce9d115ccd10a93e5aeaaf30b4b95364",
+	"sourceUpdatedAt": "2026-11-02T02:28:06.166+00:00",
+	"translationPublishedAt": "2026-12-03T01:50:20.976Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:50:20.976Z"
+	}
+}

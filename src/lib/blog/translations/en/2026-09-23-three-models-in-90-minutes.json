@@ -1,0 +1,638 @@
+{
+	"slug": "2026-09-23-three-models-in-90-minutes",
+	"title": "Anthropic and OpenAI release three models in 90 minutes",
+	"description": "Early this morning, at around 1:30 a.m. Korea time, Anthropic released Claude Opus 5.5. About 90 minutes later, OpenAI released GPT-6 Sol and Luna.",
+	"publishedAt": "2026-09-23T12:57:30+09:00",
+	"updatedAt": "2026-09-23T13:21:22+09:00",
+	"readingMinutes": 6,
+	"tags": [
+		"AI",
+		"LLM",
+		"Claude",
+		"ChatGPT"
+	],
+	"mediumId": "a9ca3109eb10",
+	"mediumUrl": "https://medium.com/@zeroone-dev/90%EB%B6%84%EB%8F%99%EC%95%88-%EC%84%B8-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-a9ca3109eb10",
+	"cover": {
+		"src": "/blog/2026-09-23-three-models-in-90-minutes/1-6rU8baH9Xjerzv3U3e8TYA.png",
+		"width": 1188,
+		"height": 653,
+		"thumb": {
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-6rU8baH9Xjerzv3U3e8TYA.thumb.jpg",
+			"width": 720,
+			"height": 396
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Early this morning, at around 1:30 a.m. Korea time, Anthropic released "
+				},
+				{
+					"text": "Claude Opus 5.5",
+					"bold": true
+				},
+				{
+					"text": ". About 90 minutes later, OpenAI released "
+				},
+				{
+					"text": "GPT-6 Sol and Luna",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Three models came out in a single night. Reading the announcements, I noticed one thing they have in common: "
+				},
+				{
+					"text": "all three talk about price before performance",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There were gifts, too. Both companies gave each subscriber one "
+				},
+				{
+					"text": "usage-limit reset that can be used at any time",
+					"bold": true
+				},
+				{
+					"text": ". I hope none of you hold back, and that you all make the most of it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, sorting out the names",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two companies' model names can be confusing, so here they are matched by tier."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The largest models are Anthropic's "
+				},
+				{
+					"text": "Fable",
+					"bold": true
+				},
+				{
+					"text": " and OpenAI's "
+				},
+				{
+					"text": "Astra",
+					"bold": true
+				},
+				{
+					"text": " One step down, the main models are "
+				},
+				{
+					"text": "Opus",
+					"bold": true
+				},
+				{
+					"text": " and "
+				},
+				{
+					"text": "Sol",
+					"bold": true
+				},
+				{
+					"text": " The mid-tier models are "
+				},
+				{
+					"text": "Sonnet",
+					"bold": true
+				},
+				{
+					"text": " and "
+				},
+				{
+					"text": "Terra",
+					"bold": true
+				},
+				{
+					"text": " The lightest and cheapest models are "
+				},
+				{
+					"text": "Haiku",
+					"bold": true
+				},
+				{
+					"text": " and "
+				},
+				{
+					"text": "Luna.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the new releases are both companies' "
+				},
+				{
+					"text": "main-tier models (Opus 5.5 and Sol)",
+					"bold": true
+				},
+				{
+					"text": " and OpenAI's "
+				},
+				{
+					"text": "lightweight model (Luna)",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.5",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic describes it as "
+				},
+				{
+					"text": "“performing at or above the level of Fable 5.1 on most tasks, while running 40% cheaper per task than Opus 5”",
+					"bold": true
+				},
+				{
+					"text": ". In other words, it offers the performance of the next tier up at the price of a main-tier model. Anthropic also says it is about 30% faster."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-6rU8baH9Xjerzv3U3e8TYA.png",
+			"width": 1188,
+			"height": 653,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On top of that, the price is 20% lower than the previous Opus 5: $4 per million input tokens and $20 per million output tokens. Tokens are the units of text the AI reads and writes."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-recbSklr_JzY6PQQ2aH2Fw.png",
+			"width": 800,
+			"height": 508,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its writing style was updated too. The previous version seems to have drawn a lot of feedback that it was “hard to understand.” Anthropic says it has changed the model to "
+				},
+				{
+					"text": "use less jargon and put the important points first",
+					"bold": true
+				},
+				{
+					"text": " in its answers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was also one notable outside evaluation. According to the evaluation firm Vals AI, on "
+				},
+				{
+					"text": "a task where an AI trains a small model by itself within a day",
+					"bold": true
+				},
+				{
+					"text": ", Opus 5.5 is the first model to exceed the published baseline. The “AI building AI” trend I covered earlier continues here as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The order is also unusual this time. Anthropic usually started with the mid-tier model, but this time "
+				},
+				{
+					"text": "Opus came first",
+					"bold": true
+				},
+				{
+					"text": " and Sonnet 5.5 and Haiku 5.5 are said to follow within a few weeks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6 Sol and Luna",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI is more direct. It brought "
+				},
+				{
+					"text": "per-token prices down to half or less",
+					"bold": true
+				},
+				{
+					"text": " of what they were."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-shKYuz2QPJJ7FpSDVnWaJg.png",
+			"width": 1098,
+			"height": 504,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sol is $2 per million input tokens and $10 per million output tokens, half the price of the previous GPT-5.6 Sol. Luna is $0.10 for input and $0.50 for output. The 5.6 prices were a “promotional” rate, but this time OpenAI stated firmly that the prices are "
+				},
+				{
+					"text": "regular prices",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Throughout the announcement, OpenAI frames its comparisons around "
+				},
+				{
+					"text": "“how much it costs to do the same work”",
+					"bold": true
+				},
+				{
+					"text": ". On a coding test, for example, Sol scored almost the same as Anthropic's Fable 5 at "
+				},
+				{
+					"text": "one-fifth of the cost",
+					"bold": true
+				},
+				{
+					"text": ". On a test of operating a computer directly, it got a similar score to Claude Opus 5 while costing "
+				},
+				{
+					"text": "80% less",
+					"bold": true
+				},
+				{
+					"text": " to run."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are accuracy claims as well. In an evaluation using real conversations that users had marked as “wrong,” "
+				},
+				{
+					"text": "Sol made half as many mistakes as the previous model",
+					"bold": true
+				},
+				{
+					"text": ", and the rate at which it misrepresented its results while coding fell from 10.4% to "
+				},
+				{
+					"text": "1.3%",
+					"bold": true
+				},
+				{
+					"text": ", according to OpenAI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Luna is opening up so that "
+				},
+				{
+					"text": "even free users",
+					"bold": true
+				},
+				{
+					"text": " can use it."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But before taking “cheaper” at face value",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, the per-token price is not the same as the actual cost.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A price list gives the cost per token, a small piece of text. But "
+				},
+				{
+					"text": "the number of tokens used to do the same job",
+					"bold": true
+				},
+				{
+					"text": " varies widely from model to model. According to the analytics firm Artificial Analysis, Opus 5.5 used an average of "
+				},
+				{
+					"text": "119,000 tokens",
+					"bold": true
+				},
+				{
+					"text": " to solve the same tasks, while GPT-6 Astra used "
+				},
+				{
+					"text": "17,000",
+					"bold": true
+				},
+				{
+					"text": ". That is a sevenfold difference."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even with a low unit price, a model that talks too much ends up expensive. When I covered DeepSeek's models before, their weak point was also that they were “cheap but wordy.” That is why both companies stress "
+				},
+				{
+					"text": "“cost per task”",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, a lower per-token price is not much of a gain if the model talks too much or does a lot of unnecessary work. And even if the per-token price goes up, a model that works very efficiently can be the better choice for the same instructions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, they have not yet been properly compared with each other.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's point of comparison is "
+				},
+				{
+					"text": "Opus 5",
+					"bold": true
+				},
+				{
+					"text": ". Opus 5.5 came out only 90 minutes earlier, so there was no time to compare. Anthropic, for its part, compares against its own Fable 5.1. "
+				},
+				{
+					"text": "There are no results yet that put Opus 5.5 and GPT-6 Sol through the same tests.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, most of the performance and safety figures are self-reported.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Opus 5.5 is the first model Anthropic has released since it said publicly that "
+				},
+				{
+					"text": "“the speed of AI progress should be adjusted to match the speed of safety research”",
+					"bold": true
+				},
+				{
+					"text": ". Before launch, it was evaluated by outside organizations such as METR, and Anthropic says it got the highest score yet on its own behavioral audit. On the other hand, it comes just "
+				},
+				{
+					"text": "two months",
+					"bold": true
+				},
+				{
+					"text": " after Opus 5 and "
+				},
+				{
+					"text": "three weeks",
+					"bold": true
+				},
+				{
+					"text": " after Fable 5.1, and some have questioned whether that fits with slowing the pace."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's numbers, half the mistakes and 1.3% misrepresented results, also come from its own evaluations."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the direction looks clear."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only a month ago, the first line of these announcements was “the smartest model.” In this morning's announcements, the first line was "
+				},
+				{
+					"text": "“cheaper, faster”",
+					"bold": true
+				},
+				{
+					"text": ". The competition is moving from performance to cost."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I introduced Jev earlier, I talked about the Jevons paradox: when efficiency improves, total consumption goes up instead of down. With all three overnight releases cheaper, the amount of work we give AI will probably grow."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-y11ZJfErudYbBTrR4-aEBQ.mp4",
+			"poster": "/blog/2026-09-23-three-models-in-90-minutes/1-y11ZJfErudYbBTrR4-aEBQ.jpg",
+			"width": 1280,
+			"height": 720,
+			"alt": "x@BreejeAnadkat Opus 5.5",
+			"caption": [
+				{
+					"text": "x@BreejeAnadkat Opus 5.5"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-X25LlCT-dckG3g92vUZ7zg.mp4",
+			"poster": "/blog/2026-09-23-three-models-in-90-minutes/1-X25LlCT-dckG3g92vUZ7zg.jpg",
+			"width": 370,
+			"height": 370,
+			"alt": "x@higgsfield_ai Opus 5.5 vs GPT-6 Sol",
+			"caption": [
+				{
+					"text": "x@higgsfield_ai Opus 5.5 vs GPT-6 Sol"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-ysVorb-n3yIoTsL9PBCL3Q.mp4",
+			"poster": "/blog/2026-09-23-three-models-in-90-minutes/1-ysVorb-n3yIoTsL9PBCL3Q.jpg",
+			"width": 640,
+			"height": 360,
+			"alt": "Opus 5.5, the world as Claude sees it (@satori_sz9 on X)",
+			"caption": [
+				{
+					"text": "Opus 5.5, the world as Claude sees it (@satori_sz9 on X)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-23-three-models-in-90-minutes/1-2-Q2gO2kBEAiEW1gr7R5VA.mp4",
+			"poster": "/blog/2026-09-23-three-models-in-90-minutes/1-2-Q2gO2kBEAiEW1gr7R5VA.jpg",
+			"width": 350,
+			"height": 394,
+			"alt": "x@higgsfield_ai Opus 5.5 vs GPT-6 Sol",
+			"caption": [
+				{
+					"text": "x@higgsfield_ai Opus 5.5 vs GPT-6 Sol"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Claude #Opus5.5 #GPT6 #OpenAI #Anthropic"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-23-three-models-in-90-minutes",
+	"sourceSha256": "0bd064eef622dd5b41a65af49a64eafdc5778a8abad9998edae34a64ca646f4e",
+	"sourceUpdatedAt": "2026-09-23T13:21:22+09:00",
+	"translationPublishedAt": "2026-12-03T01:40:00.282Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:40:00.282Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

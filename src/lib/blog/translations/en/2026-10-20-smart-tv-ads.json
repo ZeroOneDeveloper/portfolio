@@ -1,0 +1,397 @@
+{
+	"slug": "2026-10-20-smart-tv-ads",
+	"title": "People are removing TV ads with Claude Code, but does it work on Samsung and LG TVs?",
+	"description": "A method for using Claude Code to switch off ads and viewing-tracking apps on Android TVs has spread widely. On Samsung Tizen and LG webOS TVs, developer mode is locked down, so it barely works. Turning features off in settings or connecting a Google TV device is the realistic answer.",
+	"publishedAt": "2026-10-24",
+	"updatedAt": "2026-10-20T04:18:33.336+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-20-smart-tv-ads/03a6be76957b208f2d3103f5.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-20-smart-tv-ads/03a6be76957b208f2d3103f5.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-smart-tv-ads/03a6be76957b208f2d3103f5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Photo: Shixart1985, Wikimedia Commons (CC BY 2.0), with the photo cropped and placed on the right, the left side darkened, and the logo and text laid over it.",
+			"caption": [
+				{
+					"text": "Photo: "
+				},
+				{
+					"text": "Shixart1985, Wikimedia Commons",
+					"href": "https://commons.wikimedia.org/wiki/File:Person_uses_remote_control_to_watch_TV_at_home.jpg"
+				},
+				{
+					"text": " ("
+				},
+				{
+					"text": "CC BY 2.0",
+					"href": "https://creativecommons.org/licenses/by/2.0"
+				},
+				{
+					"text": "), with the photo cropped and placed on the right, the left side darkened, and the logo and text laid over it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 17, developer Gathin posted a short message on X. Whenever Gathin's parents turned on their TV, sponsored ads appeared before they could even get to Netflix. So Gathin gave Claude Code the TV's model name. Claude Code found the TV on the Wi-Fi network, turned off 25 packages Xiaomi had preinstalled, and built and installed a new home screen modeled on Apple TV."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of October 20, the post had passed 6.16 million views and about 30,000 likes. Gathin put the prompt on GitHub and said thousands of people had done the same to their own TVs within two days. The repository, now renamed cleanyourtv, has 6,177 stars, and 66 lists for specific TV models have been contributed by users. On October 19, TechCrunch published a story on how people are using AI to make their smart TVs dumb again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But what if the TV at home is a Samsung or an LG?"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-smart-tv-ads/44a552ba9236aef4d9e36339.png",
+			"width": 598,
+			"height": 745,
+			"alt": "Gathin's October 17 post on X. On the left is the original Xiaomi TV home screen, and on the right is the new home screen Claude Code built (X @gathint).",
+			"caption": [
+				{
+					"text": "Gathin's October 17 post on X. On the left is the original Xiaomi TV home screen, and on the right is the new home screen Claude Code built (X "
+				},
+				{
+					"text": "@gathint",
+					"href": "http://twitter.com/gathint"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: on Samsung and LG TVs, it mostly does not work.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This method works on Android TV and Google TV. The cleanyourtv prompt document states at the very top that it does not work on Samsung Tizen, LG webOS or Amazon Fire TV. On Fire TV, it can only turn off apps. It cannot change the home screen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What decides it is whether there is a way into the TV. Android TV has ADB, the same developer connection that Android phones have. If you open developer options in settings and turn on USB debugging, a computer on the same Wi-Fi network can send commands to the TV. Claude Code uses this connection to read the list of apps installed on the TV and turn off the unneeded ones one by one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Samsung TVs also have a developer mode. But according to dumbtv, a similar TV cleanup project, Samsung's developer mode only lets you view the app list, delete apps downloaded from the store, and upload files. You cannot touch Samsung's built-in apps, which contain the ads and viewing-data collection, and there is no way to change the home screen. LG webOS's developer mode is also limited to installing apps you build yourself. There used to be ways to root LG TVs, but according to dumbtv's documentation, all of them were blocked on the latest firmware as of August 2025."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-smart-tv-ads/8535adaf2b0b4434fb6f8361.png",
+			"width": 1012,
+			"height": 686,
+			"alt": "dumbtv's chart of what works on each TV operating system. Cells that work are highlighted in yellow. The Samsung Tizen and LG webOS rows are almost all “no” (dumbtv GitHub).",
+			"caption": [
+				{
+					"text": "dumbtv's chart of what works on each TV operating system. Cells that work are highlighted in yellow. The Samsung Tizen and LG webOS rows are almost all “no” (dumbtv GitHub)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An Android TV can be cleaned up in 15 minutes.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The process is simple. On the About screen in the TV's settings, press the build number seven times to unlock developer options, then turn on USB debugging there. Next, on a computer on the same Wi-Fi network, paste the cleanyourtv prompt into a coding agent such as Claude Code and enter the TV's model name. Gathin wrote that if you also give the agent the repository, it takes about 15 minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The prompt carefully prevents the agent from removing things on its own."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "It first backs up the full list of installed apps and all settings, and creates a restore script that turns the disabled apps back on."
+					}
+				],
+				[
+					{
+						"text": "It sorts apps into manufacturer tracking, ads and recommended content, unnecessary background services, preinstalled apps, and streaming apps."
+					}
+				],
+				[
+					{
+						"text": "It only disables apps and never deletes them. It leaves HDMI inputs, the remote, Bluetooth connections, the on-screen keyboard and the Play Store alone."
+					}
+				],
+				[
+					{
+						"text": "Streaming apps such as Netflix, voice assistants and updates are turned off only after the user confirms them on a checklist."
+					}
+				],
+				[
+					{
+						"text": "It disables a few apps at a time and takes a screenshot of the TV after each batch to check."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Finally, it installs a new home screen app and sets it as the default home. With TVs that have only 1GB of memory in mind, the app's install size was cut to about 300KB. If you change your mind, one line of the restore script brings back the original home screen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last week, in "
+				},
+				{
+					"text": "“Software that cost a fortune to build, AI now makes in an instant”",
+					"href": "https://zeroone-dev.medium.com/%EB%B9%84%EC%8B%BC-%EB%8F%88-%EB%93%A4%EC%97%AC-%EB%A7%8C%EB%93%A0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%B4%EC%A0%9C-ai%EA%B0%80-%EC%88%9C%EC%8B%9D%EA%B0%84%EC%97%90-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B2%84%EB%A6%BD%EB%8B%88%EB%8B%A4-872e8be9963e"
+				},
+				{
+					"text": ", I wrote about REA, which had a coding agent take apart other people's apps. This time, the same kind of agent has gone all the way into the living-room TV."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What people want gone is the ads and the viewing tracking.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "TechCrunch pointed to automatic content recognition (ACR) as the driver behind this trend. Today's smart TVs use screen captures or snippets of audio to work out what is playing. They then sell this viewing data to advertisers or use it for targeted ads on the home screen. The roughly 65 packages dumbtv disables on Fire TV also include ACR, an advertising ID service, sponsored content rows, watch-time analytics and an A/B testing engine."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Speed is another reason. Ryan Doyle wrote that on October 17 they sent Claude Code the product page for their TV and asked, “Can you hack this?” Claude Code then walked through the process step by step. The post said the ads, preinstalled apps, surveillance apps and sluggish interface were gone, and it reached 4.36 million views. A follow-up video showed how fast apps now open."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-smart-tv-ads/23d80d7081022afbee41eca9.gif",
+			"width": 520,
+			"height": 520,
+			"alt": "Video of how fast the home screen and apps open on the TV Ryan Doyle cleaned up with Claude Code (X @doooyle).",
+			"caption": [
+				{
+					"text": "Video of how fast the home screen and apps open on the TV Ryan Doyle cleaned up with Claude Code (X "
+				},
+				{
+					"text": "@doooyle",
+					"href": "http://twitter.com/doooyle"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mihir Gupta posted on X about turning off 25 apps in a single afternoon and replacing the 192MB default home screen with an 83MB one. Muzzammil Yasin Sabuwala, who built dumbtv, told TechCrunch that it was built with a mix of DeepSeek V4.1 Flash, Claude Opus 5.5 and Claude Sonnet 5.5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some TVs sold in Korea do work.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If it is an Android TV or a Google TV, the same approach works on TVs bought in Korea. In November 2023, Xiaomi officially launched the Xiaomi TV A Pro, which runs Google TV, in Korea. Gathin's parents' TV was also a Xiaomi. Google TV sets such as Sony Bravia and TCL also have model-specific lists on cleanyourtv. Of the 66 lists, TCL and Xiaomi have 14 each, and Sony has 9. If the About screen in settings has a build number entry and developer options can be unlocked, the TV can use the same approach."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For Samsung and LG TVs, the realistic option is to cut back as much as you can in settings, without AI. According to Samsung Electronics Service's guide, on 2025 Samsung TVs you can go to Settings, All Settings, Useful Features, Start Screen Settings and turn off ‘Start with Smart Hub Home’. The TV will then show the last channel you watched or the external device screen first, instead of Smart Hub. On LG TVs, you can turn off promotions and recommended content in the home screen settings, and withdraw consent to viewing information in the user agreements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Someone has even put an Apple TV-style home screen on an LG TV. A developer ported the cleanyourtv home screen to a web app and installed it on an LG OLED C6 through LG's developer mode. But webOS always opens the LG home first when you press the Home button. So another computer, left running on the same network, watches for this and switches back to the new home screen in about 0.1 seconds. There is no step for turning off ad apps."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why dumbtv names two methods that work on any TV. One is blocking ad and tracking server addresses on your router. The other is using the TV only as an HDMI display and connecting a device you can control. If you plug a Chromecast with Google TV into a Samsung or LG TV, that Chromecast can be cleaned up with cleanyourtv."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some TVs have been bricked.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not everything went well. Among the cases TechCrunch collected, some people just said “Hack my TV,” Claude did not go along, and they had to explain in more detail. One person said they bricked an Android TV with Claude, and another had a Fire TV job stall partway through. Disabling an essential app by mistake can leave a TV with no picture and a remote that does not respond. So dumbtv builds a list of apps that must never be disabled directly into its code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Security also needs attention. ADB over the network uses port 5555, which is unencrypted, and on some firmware any device on the same Wi-Fi network can control the TV. So cleanyourtv tells you to turn off debugging when you are done, clear the list of authorized computers, and check that the port is closed. Most lists also disable the firmware update service, so you need to turn that service back on to get updates."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a cost. Claude Code is not included in the free plan, so the cheapest option is the Pro plan at $20 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the past, turning off TV ads meant digging through overseas forums and typing commands one by one. Now, with just the model name, a coding agent finds the right list for that TV and switches things off. That list then goes back onto GitHub and saves the next person time. Consumers have started using AI to strip out the ads and viewing data that manufacturers make money from. I think it is worth watching whether TV makers close the door further."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://github.com/Gathin23/cleanyourtv",
+					"href": "https://github.com/Gathin23/cleanyourtv"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Photo: Shixart1985, Wikimedia Commons (CC BY 2.0), with the photo cropped and placed on the right, the left side darkened, and the logo and text laid over it. (Cover, first Facebook photo, Threads post 1)",
+			"url": "/blog/2026-10-20-smart-tv-ads/03a6be76957b208f2d3103f5.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Gathin's October 17 post on X. On the left is the original Xiaomi TV home screen, and on the right is the new home screen Claude Code built (X @gathint). Second Facebook photo, Threads post 1",
+			"url": "/blog/2026-10-20-smart-tv-ads/44a552ba9236aef4d9e36339.png"
+		},
+		{
+			"kind": "image",
+			"caption": "dumbtv's chart of what works on each TV operating system. Cells that work are highlighted in yellow. The Samsung Tizen and LG webOS rows are almost all “no” (dumbtv GitHub). Third Facebook photo, Threads post 3",
+			"url": "/blog/2026-10-20-smart-tv-ads/8535adaf2b0b4434fb6f8361.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "Video of how fast the home screen and apps open on the TV Ryan Doyle cleaned up with Claude Code (X @doooyle). Fourth Facebook item (video)",
+			"url": "/blog/2026-10-20-smart-tv-ads/23d80d7081022afbee41eca9.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "MP4 of the same video, Threads post 2",
+			"url": "/blog/2026-10-20-smart-tv-ads/b56a2c224a03b5ae34a0ca50.mp4"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-20-smart-tv-ads",
+	"sourceSha256": "002d6d4ae956de41964d57f404934bcd3de97a5cfb4712d43ce0e5aa8a11c0a2",
+	"sourceUpdatedAt": "2026-10-20T04:18:33.336+00:00",
+	"translationPublishedAt": "2026-12-03T01:45:06.395Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:45:06.395Z"
+	}
+}

@@ -1,0 +1,363 @@
+{
+	"slug": "2026-10-25-ai-language-paper",
+	"title": "Linguists link hard-to-read AI writing to training that rewards only correct answers",
+	"description": "A summary of a paper that analyzed sentences from nine models, including Claude Opus 5.5 and GPT-5.6 Sol, and found that training graded only on correct answers has made hard-to-read sentences more common.",
+	"publishedAt": "2026-10-26",
+	"updatedAt": "2026-10-25T04:14:02.072+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-25-ai-language-paper/718259c58a0a5a6e04518c68.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-25-ai-language-paper/718259c58a0a5a6e04518c68.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-ai-language-paper/718259c58a0a5a6e04518c68.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover with “Sentences written by AI” under the arXiv logo, alongside Claude Opus 5.5 and OpenAI GPT-5.6 Sol, two of the models the paper analyzed (arXiv, Anthropic, OpenAI)",
+			"caption": [
+				{
+					"text": "Cover with “Sentences written by AI” under the arXiv logo, alongside Claude Opus 5.5 and OpenAI GPT-5.6 Sol, two of the models the paper analyzed (arXiv, Anthropic, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 21 (US time), three linguists from New York University and the University of Texas at Austin posted a paper on arXiv titled “Why is AI-generated language so hard to understand?” As the title says, the study asks why text written by AI is hard to read. It examines writing by recent models such as Claude Opus 5.5, Fable 5 and GPT-5.6 Sol using psycholinguistic measures. On Hacker News it drew 168 points and 152 comments, and it was also posted on Korea's GeekNews."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Having to read a sentence twice in an AI answer is a common experience. Nothing in it is wrong, yet it is hard to take in. So why is text written by AI hard to read?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: training models only to get the right answer may be the cause.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers' hypothesis goes like this. Human language has long been shaped so that the listener can understand it. But today's models go through long training in which they are rewarded for getting the right answer on math, coding and reasoning problems. In this training, ease of understanding is not part of the score. The context window is also limited, so packing more information into fewer tokens pays off. The result, they argue, is more compressed sentences that are hard for people to read."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper's very first sentence is an example: “Your instinct is right; the convoluted sentence you are currently reading is quietly eating its own reader-patience budget — footnote it.” The researchers say readers would suspect a recent LLM wrote this sentence. They explain that it packs all four features that make text hard to read into one sentence: a relative clause with “that” dropped, “footnote” used as a verb straight from the noun, a sentence rather than a person “eating” something, and “reader-patience budget,” three nouns stacked together."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-ai-language-paper/c2134e3cd9a66f64cbcdac0a.png",
+			"width": 1500,
+			"height": 1040,
+			"alt": "Six features of AI-written sentences that the paper identifies, with sentences the models actually wrote; examples are from the paper's Figure 1 and Table 2, with my Korean explanations added on the right (arXiv 2610.29162)",
+			"caption": [
+				{
+					"text": "Six features of AI-written sentences that the paper identifies, with sentences the models actually wrote; examples are from the paper's Figure 1 and Table 2, with my Korean explanations added on the right (arXiv 2610.29162)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All nine models wrote such sentences more often than people did.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers collected text from 14 models. The nine frontier models are Claude Sonnet 5, Opus 5, Opus 5.5, Fable 5, GPT-5.6 Luna, Terra, Sol, GLM-5 and Kimi K2.5. The five smaller open models used for comparison are Llama 3.1 8B (base, Instruct) and Olmo 3 7B (base, Instruct, Think). The text was gathered in three settings."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Conversation: 120 conversations of 12 turns each on 10 topics, with 1,428 responses. Claude Sonnet 4.6 played the human."
+					}
+				],
+				[
+					{
+						"text": "Coding: 45 agent sessions finding and fixing bugs in five real GitHub repositories."
+					}
+				],
+				[
+					{
+						"text": "Essays: 70 essays per model on seven US middle and high school writing prompts, 980 in total."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The human baselines were movie subtitles (conversation), StackExchange (coding) and 2,934 high-scoring student essays on the same prompts. All models ran in the same agent tool, Pi, under the same prompts, so that each company's own app settings would not get in the way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The results were clear. All nine frontier models used more sentences that pair an inanimate subject with a human verb than human writing did, and more word combinations that are rare in human writing. In conversation, most models put more distance between subject and verb, stacked more nouns, and used relative clauses without “that” more often."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running the text through a translator once makes the sentences easier.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One could object that the sentences are hard because the content itself is hard. The researchers tested this with round-trip translation. When each model-written sentence is translated into Japanese with Meta's translation model NLLB-200 and then back into English, the meaning stays the same and only the wording shifts to more common forms. If the features shrink in these rewritten sentences, it means the model chose those expressions by choice, not because of the content."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In fact, for almost all frontier models, rare word combinations, nouns used as verbs, inanimate subjects and relative clauses without “that” all decreased. By contrast, the Llama models and Olmo base barely changed. For rare word combinations, the gap grew even within Olmo, in the order of base, Instruct and the reasoning-focused Think, and Olmo Think's gap was as large as the frontier models'. In other words, a model with only pretraining writes like a person, and its sentences change the more post-training, especially reasoning training, it goes through."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By setting, the gap was larger in long back-and-forth conversation and coding than in one-off essays. The researchers suggest that models seem to compress information more as a conversation gets longer."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-ai-language-paper/00a9e11cd616cb76d4f63e1d.png",
+			"width": 1400,
+			"height": 1139,
+			"alt": "How much each feature decreased after round-trip translation through Japanese, by model; a longer bar means the model chose a harder expression over an easier one (arXiv 2610.29162, CC BY 4.0)",
+			"caption": [
+				{
+					"text": "How much each feature decreased after round-trip translation through Japanese, by model; a longer bar means the model chose a harder expression over an easier one (arXiv 2610.29162, CC BY 4.0)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By model, Claude Opus 5 showed the largest change. The interesting one is its successor, Claude Opus 5.5. In 19 of 21 comparisons on measures linked to reading difficulty, it scored lower than Opus 5. In 8 of those, the difference was clear enough that the confidence intervals did not overlap. The researchers cite this as evidence that rewarding models for communicating well is entirely possible."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Penalizing length changed the grammar.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The second experiment tested the cause directly. The researchers gave a small open model, Qwen2.5-1.5B-Instruct, the task of turning event information in JSON into a single English sentence. They trained it with reinforcement learning (GRPO) and penalized long answers. In this task, two phrasings with the same meaning that differ in length by only one token, such as “He sent us a photo” and “He sent a photo to us,” are both correct."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even a small penalty pushed the model toward the shorter option. With KL regularization (a constraint that keeps the model from drifting far from the original) turned off, the model chose the shorter form more than 98% of the time in both trained “that”-omission constructions, at every penalty level. People put “that” in or leave it out depending on context. The model learned to drop it every time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "More striking is that the effect spreads. The model began dropping “that” in constructions that were not in the training, such as “sure (that)” and “so (that).” The only case where it spread to an entirely different kind of construction was the possessive (“X’s Y” versus “Y of X”), and that appeared only with KL regularization turned off."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-ai-language-paper/6e48579599c4bad61efd6a8d.png",
+			"width": 1600,
+			"height": 944,
+			"alt": "Rate at which Qwen2.5-1.5B-Instruct picks the shorter expression (vertical axis) as the length penalty (horizontal axis) increases; the orange line has KL regularization off, the blue line has it on (arXiv 2610.29162, CC BY 4.0)",
+			"caption": [
+				{
+					"text": "Rate at which Qwen2.5-1.5B-Instruct picks the shorter expression (vertical axis) as the length penalty (horizontal axis) increases; the orange line has KL regularization off, the blue line has it on (arXiv 2610.29162, CC BY 4.0)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers point to earlier studies showing that, when models were trained on human feedback (RLHF), longer answers were actually rewarded. So they conclude that the pressure to compress most likely comes from training that grades answers automatically (RLVR). When people were taken out of the grading, the pressure to write in a way people can understand went with them. Last month, in "
+				},
+				{
+					"text": "“Why do my designs look AI-made?”",
+					"href": "https://zeroone-dev.medium.com/56e0eab0171f"
+				},
+				{
+					"text": ", I looked at why work made by AI feels like AI. This paper, in effect, finds the reason in writing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the end, the reader is a person.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This result matters most for teams putting agents to work. Coding was the setting with the largest gap. The PR descriptions, commit messages and work summaries that coding agents write are text that developers and client contacts read every day. If an agent does the job right but its report is hard to read, people spend more time reviewing it, and things get missed. In their conclusion, the researchers also cite user experience and monitorability, meaning whether people can read and check what an AI has done, as reasons this matters."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hacker News commenters said similar things. One user wrote that when Opus 5.5 explains things in terms only it understands, asking it to “rewrite it as if explaining to a five-year-old” usually fixes it. Another said the problem is that the model writes with only the preceding conversation and instructions in view, without picturing who will read it. On the other hand, some commenters said AI writing is actually easier to read."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So for agents that write reports, a practical step for now is to state in the instructions who will read the output. A summary for a client contact and a work note for the next agent to pick up should be written differently. Given that Opus 5.5 improved on Opus 5, model makers seem to know this problem can be fixed through training."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the study covers only English, with a small sample.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers note limitations themselves. The analysis was in English only, and the sample is small, with 10 conversation topics and five repositories. They could not look inside the model companies' actual post-training, so the cause was checked only indirectly, through the small-model experiment. The API cost of collecting the data came to $251.19 in total. Nouns used as verbs and inanimate subjects were not picked out by hand; they were judged by Jev 1.13 used as a classifier."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This paper cannot tell us whether the same thing happens in AI writing in Korean. English and Korean have different sentence structures, so the pressure to compress may show up differently in Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper's message is that as models get smarter, the ability to explain things to people does not automatically follow. After the race for accuracy, I think readability will also become a criterion for choosing a model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://arxiv.org/abs/2610.29162",
+					"href": "https://arxiv.org/abs/2610.29162"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover with “Sentences written by AI” under the arXiv logo, alongside Claude Opus 5.5 and OpenAI GPT-5.6 Sol, two of the models the paper analyzed (arXiv, Anthropic, OpenAI)",
+			"url": "/blog/2026-10-25-ai-language-paper/718259c58a0a5a6e04518c68.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Six features of AI-written sentences that the paper identifies, with sentences the models actually wrote; examples are from the paper's Figure 1 and Table 2, with my Korean explanations added on the right (arXiv 2610.29162)",
+			"url": "/blog/2026-10-25-ai-language-paper/c2134e3cd9a66f64cbcdac0a.png"
+		},
+		{
+			"kind": "image",
+			"caption": "How much each feature decreased after round-trip translation through Japanese, by model; a longer bar means the model chose a harder expression over an easier one (arXiv 2610.29162, CC BY 4.0)",
+			"url": "/blog/2026-10-25-ai-language-paper/00a9e11cd616cb76d4f63e1d.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Rate at which Qwen2.5-1.5B-Instruct picks the shorter expression (vertical axis) as the length penalty (horizontal axis) increases; the orange line has KL regularization off, the blue line has it on (arXiv 2610.29162, CC BY 4.0)",
+			"url": "/blog/2026-10-25-ai-language-paper/6e48579599c4bad61efd6a8d.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-25-ai-language-paper",
+	"sourceSha256": "bbcb1c048e9be7ab0ee2b1fbd358e85c566c16804c99321e133689fb14539bbf",
+	"sourceUpdatedAt": "2026-10-25T04:14:02.072+00:00",
+	"translationPublishedAt": "2026-12-03T01:48:33.425Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:48:33.425Z"
+	}
+}

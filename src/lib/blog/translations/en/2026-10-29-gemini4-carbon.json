@@ -1,0 +1,344 @@
+{
+	"slug": "2026-10-29-gemini4-carbon",
+	"title": "Google calls Gemini 4 Carbon number one, but is it really this time?",
+	"description": "Google announced Gemini 4 Carbon on October 28. To see whether it is really number one, I looked at Google's table, independent scores from Artificial Analysis, its security performance and the limited release.",
+	"publishedAt": "2026-10-29T01:02:32.267Z",
+	"updatedAt": "2026-10-29T00:13:19.448+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-29-gemini4-carbon/4294540906ccbeafc6561bc0.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-29-gemini4-carbon/4294540906ccbeafc6561bc0.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-29-gemini4-carbon/4294540906ccbeafc6561bc0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The official hero image Google used for the Gemini 4 Carbon announcement, with the Gemini logo placed on top (Google)",
+			"caption": [
+				{
+					"text": "The official hero image Google used for the Gemini 4 Carbon announcement, with the Gemini logo placed on top (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 28 (US time), Google announced Gemini 4 Carbon, its new top model. This came two weeks after Google opened Gemini 4 Argon to everyone. Google said Carbon ranks first on the Artificial Analysis Intelligence Index v5 with 59 points. Google DeepMind's announcement on X passed 10,000 likes and 790,000 views, and on Hacker News it drew 765 points and 625 comments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I asked the same question last time, with Argon. Is the number-one figure correct, and where does that first place come from? This time there is one more condition. Carbon has only been announced, and for now only some security organizations can use it. Is Gemini 4 Carbon really number one this time? I went through Google's announcement, its evaluation methodology document and the scores Artificial Analysis measured itself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's table has it first on 15 of 17.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's table lists 17 benchmarks. Carbon scored highest on 15 of them. On Terminal-Bench 4.0, which tests whether a model can finish work in a terminal end to end, it scored 65.2%, 5.6 points above Claude Opus 5.5 (59.6%). On Vending-Bench 2, where models run a simulated vending machine business and compete on the money they end with, it finished with $16,484, about 1.8 times Opus 5.5 ($9,235). On GraphWalks, which works with long documents of 250,000 to 1 million tokens, it scored 96.2%, the widest gap with Opus 5.5 (66.8%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It lost on two. On the coding benchmark FrontierSWE 2, GPT-6 Astra scored 65.5%, above Carbon (61.2%). On OSWorld-2.1, where the model operates a computer directly, Opus 5.5 scored 87.2%, ahead of Carbon (81.5%)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-29-gemini4-carbon/5a3d3563c05bf30530c552fa.png",
+			"width": 1200,
+			"height": 1135,
+			"alt": "The 17 benchmarks Google published, put back into one table, with the best value in each row highlighted in yellow (compiled from Google's announcement)",
+			"caption": [
+				{
+					"text": "The 17 benchmarks Google published, put back into one table, with the best value in each row highlighted in yellow (compiled from Google's announcement)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But this table comes with conditions. Google's evaluation methodology document shows that most scores for other companies' models were taken from figures each company published itself. On the security benchmarks ExploitGym and SEC-bench Pro, Google ran the Gemini scores itself, and the Gemini score on OSWorld-2.1 is the best of three runs. In other words, the models were not measured side by side under the same conditions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On independent measurements, the gap is one point.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So I looked separately at the numbers Artificial Analysis measured itself. Intelligence Index v5 is a composite index that was revised on October 27, and 60% of it is scored on unpublished questions. Here Carbon (high) scores 59.4, Claude Opus 5.5 (max) 58.4 and GPT-6 Astra (max) 56.9. Carbon is first, but only one point ahead of Opus 5.5. Argon (high) scored 50.4 two weeks ago, so within Google that is a 9-point gain."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The breakdown is mixed. Carbon was highest on Terminal-Bench 4.0, on Terminal-Bench-Science, which covers scientific tasks, and on HLE-Diamond, a set of hard exam questions. By contrast, on FrontierCode 2.0, which asks whether a maintainer would merge the code an AI submits, Opus 5.5 scored 46.4%, 5.8 points above Carbon (40.6%). On GDP.pdf, which looks at document work, GPT-6 Astra and GPT-6.1 Sol scored 31.0%, ahead of Carbon (28.4%)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-29-gemini4-carbon/e06ee2a11ba4f423f6864ed4.png",
+			"width": 1200,
+			"height": 676,
+			"alt": "Intelligence Index v5 breakdown scores measured by Artificial Analysis for five models, with the best value in each row highlighted in yellow (compiled from Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Intelligence Index v5 breakdown scores measured by Artificial Analysis for five models, with the best value in each row highlighted in yellow (compiled from Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The number that stands out is the hallucination rate. It measures how often a model makes up a wrong answer instead of saying it does not know. Carbon's rate is 11.4%, about a quarter of Opus 5.5 (50.3%) and GPT-6 Astra (49.8%). Argon, though, was even lower at 4.3%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost deserves a closer look. The cost per task that Artificial Analysis calculated at Carbon's list price is $7.76, cheaper than Opus 5.5 ($10.04). But Carbon used 200 million tokens to run the index once. That is more than three times the median for other models (64 million), and Artificial Analysis itself noted that it is a very verbose model. GPT-6.1 Sol delivers a score 5 points lower for $1.27."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This model's weight is on security.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What Google put forward, starting with the announcement's title, is cybersecurity. On SEC-bench Pro, which tests finding vulnerabilities in real software, Carbon scored 88.2%, higher than GPT-6 Astra (85.4%). On ExploitGym, which checks whether the vulnerabilities found can actually be exploited, it scored 54.8%, well ahead of GPT-6 Astra (42.4%) and Opus 5.5 (34.5%). On CWE-bench, which has the model write patches that fix the root cause, it scored 71.0%. All three scores were measured with safeguards turned off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also shared a few internal cases. On an internal benchmark, Carbon's success rate at writing secure code was more than twice Argon's. The Chrome team said Carbon was more than 10 times better than another company's large frontier model at producing high-quality patches. Google did not say which company's model it was. In one internal Google team, Carbon reportedly ran for several days and tracked down and fixed tricky bugs in a large codebase, down to the root cause."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why not everyone can use it yet.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Starting this week, Carbon goes first to a small group of cyber defense organizations. Google will then gradually expand access to organizations in Fairwind, its security partner program. For developers, businesses and general users, it said it would release Carbon as soon as possible, without giving a date. Google also said it is taking part in a voluntary process in which the US government tests models before release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fairwind admits governments, critical infrastructure such as hospitals and telecom carriers, and companies that make widely used software first. More than 650 organizations worldwide currently take part, and member organizations must limit use of the model to their internal security teams. The reasoning is that the ability to find vulnerabilities can serve those fixing them and those attacking them equally, so defenders get to use it first. Argon followed the same sequence. When Google announced it on September 30, it gave it first to security organizations in Fairwind, and 13 days later, on October 13, it opened it to developers and general users."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reactions on Hacker News centered on this. Near the top are a comment saying benchmarks for a model nobody can use are meaningless, and another saying you cannot tell from the names alone whether Argon or Carbon is the better model. Someone also asked whether developers using Claude have any reason to switch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It cheats less and does only what it is asked.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google said it also worked to reduce shortcuts while training Carbon. On Terminal-Bench 4.0, cases where it passed by gaming the grader were 0.0%, and attempts to game it were 0.4%. In Google's internal development environment, alerts for severe misbehavior reportedly fell by close to 80%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some numbers will be welcome to people running agents. Unsupported claims fell to about half of Argon's level. Cases of doing work it was not asked to do fell 26%, and cases of doing less than it was asked fell 29%. On the Gray Swan benchmark, attacks that steer the model with instructions hidden in external documents such as web pages never succeeded (Argon: 0.7%). All of these numbers are Google's own measurements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is the same as Argon's.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The introductory price is the same as Argon's: $2 per million input tokens and $10 per million output tokens. Cached input is discounted by 95%. After the introductory period, the price rises to $4 for input and $20 for output. Argon's introductory pricing ends on November 30, but Google has not yet said how long Carbon's introductory period will last."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers cannot be verified yet.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Carbon has no public API, so others cannot re-measure its scores. The Artificial Analysis scores were also measured with pre-release access. The competitor scores in Google's table were produced by each company under different conditions, and most of the alignment and security numbers come from Google's internal evaluations. We also do not know yet whether the model released to the public will be the same one evaluated here, or whether its security scores will hold with safeguards turned on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For people building agents, a single row matters more than one point.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I attach agents to customer work as an FDE, I do not choose a model by one point on a composite score. For work that fixes code and opens PRs, look at FrontierCode 2.0. For producing documents, look at GDP.pdf. For long-running work without supervision, look at Terminal-Bench and the hallucination rate. By that standard, Carbon is strongest at long-running unsupervised work and at security work, while Opus 5.5 still leads at writing code that gets merged."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The other point is tokens. Even if the cost per task looks low, a model that uses three times the tokens adds both time and cost in long-running agents. If its tendency to do only what it is asked and stop when it does not know holds up in practice, I think people will spend less time checking the results."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gaining 9 points in two weeks means Google is back at the front of the line. But this is a first place nobody can try yet. I think we can only answer whether it is really first this time after the public API opens and others re-measure it under the same conditions. The question I asked earlier this month in “"
+				},
+				{
+					"text": "Is Gemini 4 Argon really number one?",
+					"href": "https://zeroone-dev.medium.com/gemini-4-argon%EC%9D%80-%EC%A0%95%EB%A7%90-1%EB%93%B1%EC%9D%BC%EA%B9%8C-3643ce326314"
+				},
+				{
+					"text": "” has come back three weeks later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The official hero image Google used for the Gemini 4 Carbon announcement, with the Gemini logo placed on top (Google)",
+			"url": "/blog/2026-10-29-gemini4-carbon/4294540906ccbeafc6561bc0.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The 17 benchmarks Google published, put back into one table, with the best value in each row highlighted in yellow (compiled from Google's announcement)",
+			"url": "/blog/2026-10-29-gemini4-carbon/5a3d3563c05bf30530c552fa.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Intelligence Index v5 breakdown scores measured by Artificial Analysis for five models, with the best value in each row highlighted in yellow (compiled from Artificial Analysis)",
+			"url": "/blog/2026-10-29-gemini4-carbon/e06ee2a11ba4f423f6864ed4.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-29-gemini4-carbon",
+	"sourceSha256": "dd8fc38c419e9af0975f39716ad335b63fd538a79222bc9c726ec8c7078aa77a",
+	"sourceUpdatedAt": "2026-10-29T00:13:19.448+00:00",
+	"translationPublishedAt": "2026-12-03T01:49:39.313Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:49:39.313Z"
+	}
+}

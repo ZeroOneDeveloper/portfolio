@@ -1,0 +1,347 @@
+{
+	"slug": "2026-11-13-gemini-4-hydrogen",
+	"title": "Gemini 4 Hydrogen scores higher than Gemini 4 Argon at less than half the cost",
+	"description": "Google's Gemini 4 Hydrogen scored 51 on the AA index, one point above Argon, at less than half the cost and in about a quarter of the time. With Orchestrator, it splits the work with Carbon.",
+	"publishedAt": "2026-11-14T10:03:24.258Z",
+	"updatedAt": "2026-11-13T08:52:55.020103+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-13-gemini-4-hydrogen/80857789b96a863e751fdf0c.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-13-gemini-4-hydrogen/80857789b96a863e751fdf0c.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-gemini-4-hydrogen/80857789b96a863e751fdf0c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Official hero image Google used for the Gemini 4 Hydrogen announcement (Google)",
+			"caption": [
+				{
+					"text": "Official hero image Google used for the Gemini 4 Hydrogen announcement (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 12 (US time), Google released "
+				},
+				{
+					"text": "Gemini 4 Hydrogen",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+				},
+				{
+					"text": ". It is the third model in the Gemini 4 series, after Gemini 4 Argon on September 30 and Gemini 4 Carbon on October 28. Google said Argon and Carbon are models that stay with hard problems for a long time, while Hydrogen was built to execute quickly. Hydrogen is also the first Gemini 4 model available on the Gemini API free tier, and it came to the Gemini app and Google Search the same day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement post got 438 points and 283 comments on Hacker News, and "
+				},
+				{
+					"text": "the Antigravity announcement",
+					"href": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/"
+				},
+				{
+					"text": " got 253 points. Last month, with Carbon, I checked whether its first-place number held up. This time, Hydrogen costs less per task than Argon and takes less time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One point above Argon, at less than half the cost.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google said Hydrogen scored 51 on the Artificial Analysis Intelligence Index at high, the default setting, and 54 at xhigh, the highest setting. Both are above Argon (50). "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+				},
+				{
+					"text": "'s own measurements show the same scores."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The difference is in cost and time. To solve one index task, Hydrogen (high) used $1.87 and 8.3 minutes on average. Argon (high) took $4.97 and 30.1 minutes. Hydrogen scores one point higher at about 38% of the cost and about a quarter of the time. Claude Sonnet 5.5 (max) scored 55 for $10.02, so Hydrogen, which scored 54 at xhigh for $3.16, costs about a third as much."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not the cheapest option, though. GPT-6.1 Sol (max) scored 55 for $1.27, and GPT-6.1 Terra (max) scored 51, the same as Hydrogen (high), for $0.96. Terra's token prices are also lower, at $1 per million input tokens and $5 for output. And at xhigh, Hydrogen uses 304 million tokens to run the index once, so Artificial Analysis classified it as a very verbose model. The median for other models is 72.8 million."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-gemini-4-hydrogen/259187c0718906ac8e98c647.png",
+			"width": 2400,
+			"height": 1010,
+			"alt": "Table of index scores, cost per task and time per task as measured by Artificial Analysis. The best value in each row is highlighted in yellow (compiled from Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Table of index scores, cost per task and time per task as measured by Artificial Analysis. The best value in each row is highlighted in yellow (compiled from Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It scored lower than Sonnet 5.5 on three of Google's benchmarks.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Across the 10 benchmarks Google published, Hydrogen scored highest on seven when compared with Claude Sonnet 5.5 and GPT-6.1 Terra. On SWE-sweep, which asks a model to find and fix bugs without breaking existing code, it scored 13.5%, more than four times Sonnet 5.5 (3.1%). On Vending-Bench 2, where a model runs a simulated vending machine business, it ended with $14,549, more than Sonnet 5.5 ($11,165)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It lost on terminal and computer-use tasks. On Terminal-Bench 4.1, which filters out cheating, it scored 57.0%, below Sonnet 5.5 (63.9%). Sonnet 5.5 also led on OSWorld-2.1, where the model operates a computer directly (77.6% vs. 83.9%), and on Terminal-Bench-Science 0.1, which covers science tasks (51.4% vs. 59.9%). All the numbers in the table are figures reported by Google."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compared with the previous model, the gap is large. Google said Hydrogen finishes work 2.5 times faster than Gemini 3.8 Flash, and its Terminal-Bench 4.1 score more than tripled, from 18.2% to 57%. It also said claims made up without any basis fell to less than a fifth. Aaron Levie of Box, who tried it early, wrote on X that in an internal evaluation it was 5 points more accurate than 3.8 Flash and finished the work in less than half the time."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-gemini-4-hydrogen/35b137ade17718ff011a21b5.png",
+			"width": 2400,
+			"height": 1518,
+			"alt": "Table re-compiling the 10 benchmarks Google published. The best value in each row is highlighted in yellow (compiled from Google's announcement)",
+			"caption": [
+				{
+					"text": "Table re-compiling the 10 benchmarks Google published. The best value in each row is highlighted in yellow (compiled from Google's announcement)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 3.8 Flash will cost the same as Hydrogen from January.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hydrogen costs $1.50 per million input tokens and $7.50 per million output tokens. The same price applies across the full 1 million-token context. That is double the current price of Gemini 3.8 Flash ($0.75 input / $3.75 output)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, according to "
+				},
+				{
+					"text": "the pricing page",
+					"href": "https://ai.google.dev/gemini-api/docs/pricing"
+				},
+				{
+					"text": ", 3.8 Flash will rise to $1.50 for input and $7.50 for output on January 1, 2027. That is exactly Hydrogen's price. Argon and Carbon will also go up when their introductory pricing ends on December 1: from $2 to $4 for input, and from $10 to $20 for output. From then on, Hydrogen will be a model that scores higher than Argon at 37.5% of Argon's token price. On Hacker News, a comment near the top said that for people now using 3.8 Flash at its discounted price, Hydrogen actually costs more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The free tier is also Hydrogen-only. Argon and Carbon have no Gemini API free tier. However, the pricing page notes that content sent on the free tier may be used to improve Google products. Free users of the Gemini app get Hydrogen through automatic model selection, and only for questions that suit it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Carbon handles planning, and Hydrogen handles execution.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, Google added a model option called Orchestrator to Antigravity, its coding agent app. It switches between Carbon and Hydrogen within a single task. Carbon first reads the code without changing it, checks dependencies and makes a plan. Hydrogen then edits the code, upgrades packages and runs tests. If Hydrogen gets stuck, the task goes back to Carbon, which reviews the state and revises the plan before the work continues."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google said that on Terminal-Bench, Orchestrator came close to Carbon's success rate while using 24% less quota on average and finishing 19% faster. According to Google, routers that look only at the first request and send the whole task to a cheaper model fit poorly as tasks get longer. That is because a task's difficulty only shows up while working on it. However, Google's blog lists the same experiment as Terminal-Bench 4.0, while the Antigravity blog lists it as 4.1, and Google did not disclose Orchestrator's exact success rate."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-gemini-4-hydrogen/f415aceb8a0fde91282901b4.gif",
+			"width": 1000,
+			"height": 440,
+			"alt": "Choosing Orchestrator (Carbon) in the Antigravity model picker and handing it a task. It is described as passing routine steps to Hydrogen for Carbon-level quality with fewer tokens (Google)",
+			"caption": [
+				{
+					"text": "Choosing Orchestrator (Carbon) in the Antigravity model picker and handing it a task. It is described as passing routine steps to Hydrogen for Carbon-level quality with fewer tokens (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is exactly the setup I covered in my earlier post "
+				},
+				{
+					"text": "“How do Claude and Codex split one task in AXIT?”",
+					"href": "https://www.zero0ne.dev/blog/2026-10-29-axit-multi-agent-part-2"
+				},
+				{
+					"text": ": one engine plans, another runs the commands, and only one side edits the code at a time. On Hacker News, one commenter was uneasy about letting a model decide which model to hand the work to. The reason given was that models tend to be optimistic about their own abilities."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Orchestrator is rolling out to Google AI Ultra subscribers as Orchestrator (Carbon) and Orchestrator (Argon), and to Pro subscribers as Orchestrator (Argon)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It refuses more harmless questions.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model card",
+					"href": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf"
+				},
+				{
+					"text": " shows that Hydrogen is built on Carbon and that its knowledge runs through March 2026. Most safety evaluations improved over 3.8 Flash, but the rate of refusing harmless questions rose by 5.57 points. This was especially true for multimodal inputs such as images. Its biological threat and cyberattack capabilities did not reach Google's risk thresholds, but the card says they did reach the alert thresholds just below them. Google said it would publish the full safety report within a few days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, the naming drew the most comments. In order of performance it goes Hydrogen, Argon, Carbon, which is neither alphabetical order nor atomic-weight order. The top comment came from someone who had come to find out what this was after 3.8 Flash suddenly turned into 4 Hydrogen in the Gemini app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Gemini 4 series has produced three models in about six weeks. Carbon holds the top score, and Hydrogen takes the spot that will actually be called most often. Going forward, I think deciding which steps to give to which model will matter more for cost than choosing a single model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Official hero image Google used for the Gemini 4 Hydrogen announcement (Google)",
+			"url": "/blog/2026-11-13-gemini-4-hydrogen/80857789b96a863e751fdf0c.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Table of index scores, cost per task and time per task as measured by Artificial Analysis. The best value in each row is highlighted in yellow (compiled from Artificial Analysis)",
+			"url": "/blog/2026-11-13-gemini-4-hydrogen/259187c0718906ac8e98c647.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Table re-compiling the 10 benchmarks Google published. The best value in each row is highlighted in yellow (compiled from Google's announcement)",
+			"url": "/blog/2026-11-13-gemini-4-hydrogen/35b137ade17718ff011a21b5.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "Choosing Orchestrator (Carbon) in the Antigravity model picker and handing it a task. It is described as passing routine steps to Hydrogen for Carbon-level quality with fewer tokens (Google)",
+			"url": "/blog/2026-11-13-gemini-4-hydrogen/f415aceb8a0fde91282901b4.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Choosing Orchestrator (Carbon) in the Antigravity model picker and handing it a task. It is described as passing routine steps to Hydrogen for Carbon-level quality with fewer tokens (Google)",
+			"url": "/blog/2026-11-13-gemini-4-hydrogen/b984454e7ea30b2857ac1b20.mp4"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-13-gemini-4-hydrogen",
+	"sourceSha256": "d60537eef95832de036382b87e58d2461649c9f6f33b1f7b7e5652475b183147",
+	"sourceUpdatedAt": "2026-11-13T08:52:55.020103+00:00",
+	"translationPublishedAt": "2026-12-03T01:53:02.243Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:53:02.243Z"
+	}
+}

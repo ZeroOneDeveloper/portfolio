@@ -1,0 +1,313 @@
+{
+	"slug": "2026-09-30-openai-devday-2026",
+	"title": "OpenAI unveils dots, GPT-6.1 Sol and more at DevDay 2026",
+	"description": "OpenAI DevDay 2026 took place in San Francisco on September 29 local time (early morning of September 30 in Korea). It was the largest DevDay yet, with more than 20 announcements. I picked out the ones worth knowing even if you are not a developer.",
+	"publishedAt": "2026-09-30T10:53:08+09:00",
+	"updatedAt": "2026-09-30T11:13:54+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"ChatGPT",
+		"Gpt Sol",
+		"LLM",
+		"AI"
+	],
+	"mediumId": "0ccf5b31921c",
+	"mediumUrl": "https://medium.com/@zeroone-dev/openai-devday-2026-%EC%A0%95%EB%A6%AC-0ccf5b31921c",
+	"cover": {
+		"src": "/blog/2026-09-30-openai-devday-2026/1-xSyye8RMtt5PyDU8rVDJKA.jpeg",
+		"width": 1080,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-09-30-openai-devday-2026/1-xSyye8RMtt5PyDU8rVDJKA.thumb.jpg",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI DevDay 2026 took place in San Francisco on September 29 local time (early morning of September 30 in Korea). It was the largest DevDay yet, with more than 20 announcements. I picked out the ones worth knowing even if you are not a developer."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "1. dots, an AI assistant that works around the clock"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-30-openai-devday-2026/1-xSyye8RMtt5PyDU8rVDJKA.jpeg",
+			"width": 1080,
+			"height": 1080,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/introducing-dots/",
+					"href": "https://openai.com/index/introducing-dots/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This was the centerpiece of the event. You give it a goal and set the scope of what it can do on its own. It then starts working by itself, even while you are away. Each dot has its own dedicated computer and browser, and it connects to more than 4,000 apps to get work done. You can talk to it in ChatGPT, and also through Slack, Teams or a phone call."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, for a developer it can have a bug fix ready along with a demo video. For a content creator, it can pull out usable scenes from a video and draft social media posts."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "uXspbC2srEQ",
+			"title": "Video introducing dots (OpenAI)",
+			"thumbnail": {
+				"src": "/blog/2026-09-30-openai-devday-2026/youtube-uXspbC2srEQ.jpg",
+				"width": 1280,
+				"height": 720
+			},
+			"caption": [
+				{
+					"text": "Video introducing dots (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, you set the rules: what it may do on its own, what it must ask about first, and what it must not do. Sensitive tasks such as changing a password can only be done by a person. The Pro and Business Premium plans include your first dot, and it will be available first in some supported countries."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "2. GPT-6.1 Sol, top-tier performance at one-fifth the price"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-30-openai-devday-2026/1-7eU26xJC4pPiKK2DT1zdhA.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/introducing-gpt-6-1-sol/",
+					"href": "https://openai.com/index/introducing-gpt-6-1-sol/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This model offers performance close to OpenAI's top model (GPT-6 Astra) at one-fifth the price. OpenAI says it improved most in practical work such as coding, operating a computer and working with documents. It is available now to paid users on Plus and higher plans, and to developers through the API."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is not just OpenAI's claim. Artificial Analysis (AA), which measures AI model performance independently, gave it 52 points at its highest setting. That is one point behind GPT-6 Astra (53). Its cost per task was less than a quarter of Astra's."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-30-openai-devday-2026/1-6NIQs3svVaYBXe8y3cf3BQ.jpeg",
+			"width": 1560,
+			"height": 1194,
+			"alt": "AA Intelligence Index (top) and score versus cost per task (bottom), with GPT-6.1 Sol as the purple circle (Artificial Analysis) https://artificialanalysis.ai/articles/gpt-6-1-sol-replaces-gpt-6-sol-after-just-7-days-with-near-astra-intelligence",
+			"caption": [
+				{
+					"text": "AA Intelligence Index (top) and score versus cost per task (bottom), with GPT-6.1 Sol as the purple circle (Artificial Analysis) "
+				},
+				{
+					"text": "https://artificialanalysis.ai/articles/gpt-6-1-sol-replaces-gpt-6-sol-after-just-7-days-with-near-astra-intelligence",
+					"href": "https://artificialanalysis.ai/articles/gpt-6-1-sol-replaces-gpt-6-sol-after-just-7-days-with-near-astra-intelligence"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AA tested it at five levels of reasoning depth. Even at the middle level (medium), it scored 48, the same as the previous GPT-6 Sol's best score. The cost was $0.21 per task, one-fifth of running GPT-6 Sol at its highest setting ($1.05)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-30-openai-devday-2026/1-v2ca2EsIxpVffBHWszcr8A.jpeg",
+			"width": 732,
+			"height": 873,
+			"alt": "Score at each level (top) and cost per task (bottom) (Artificial Analysis) https://artificialanalysis.ai/models/releases/gpt-6-1-sol",
+			"caption": [
+				{
+					"text": "Score at each level (top) and cost per task (bottom) (Artificial Analysis) "
+				},
+				{
+					"text": "https://artificialanalysis.ai/models/releases/gpt-6-1-sol",
+					"href": "https://artificialanalysis.ai/models/releases/gpt-6-1-sol"
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "3. Ultrafast, answers up to 8 times faster"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-30-openai-devday-2026/1-nY9GFDKJuNSxM3xx1KwXpQ.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/devday-2026-recap/",
+					"href": "https://openai.com/index/devday-2026-recap/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a speed option that lets the same model answer up to 8 times faster. It costs 6 times the standard price, so it is a premium option for work where speed really matters. There is also a new $500-a-month Pro plan that includes Ultrafast, with 25 times the usage of Plus."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the other hand, usage on the existing $200-a-month plan has been cut from 20 times Plus to 10 times. The change applies immediately to new subscribers, "
+				},
+				{
+					"text": "while existing subscribers keep their current usage only until October 29.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "4. ChatGPT Space, a shared workspace for teams and AI"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-30-openai-devday-2026/1-qGhaU1zlw7OaUlJlfb5lVA.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Team members and ChatGPT editing a document together",
+			"caption": [
+				{
+					"text": "Team members and ChatGPT editing a document together"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This feature lets team members, ChatGPT and a dot work together in one space. You can turn a conversation straight into a document or slides, and several people can edit and comment at the same time. Slides can also be exported to PowerPoint or Google Slides. OpenAI also released features to call ChatGPT with @ChatGPT in Slack and Teams, and to record meetings and summarize the key points and action items."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "5. Sign in with ChatGPT"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You will be able to sign in to other services such as Notion and Vercel with your ChatGPT account, without creating a new password. According to OpenAI, only your name, email address and profile picture are passed to the other service. Your conversations and memory are not shared."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Beyond these, Codex, OpenAI's coding AI for developers, can now also run on phones and in the cloud. New features let you give it instructions by voice and have it find and fix security holes in code on its own. OpenAI also said ChatGPT now has 1.2 billion weekly users."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Overall, I think the keyword of this DevDay was “delegation.” The shift is from AI that answers when you ask to AI that works on its own when you give it a goal. I think it is now time to think less about “What should I ask AI?” and more about “What should I hand off to AI?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can see all the announcements here."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/devday-2026-recap/",
+					"href": "https://openai.com/index/devday-2026-recap/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#OpenAI #DevDay #ChatGPT #AIAgents"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-30-openai-devday-2026",
+	"sourceSha256": "1fe024532faba6b3e8289e272c2ef9503226386077aacfd07158041de6787854",
+	"sourceUpdatedAt": "2026-09-30T11:13:54+09:00",
+	"translationPublishedAt": "2026-12-03T01:38:47.281Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:38:47.281Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

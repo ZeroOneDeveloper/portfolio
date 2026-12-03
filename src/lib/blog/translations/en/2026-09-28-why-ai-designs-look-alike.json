@@ -1,0 +1,940 @@
+{
+	"slug": "2026-09-28-why-ai-designs-look-alike",
+	"title": "Why the designs I make with AI look AI-made",
+	"description": "If you’ve built a landing page or two with Claude Code or Codex, you’ll know this. At first you think, “Wait, this works?” But after a few, they all oddly look like something you’ve seen before, and at some point you catch yourself thinking, “Isn’t this a bit Codex-ish?”",
+	"publishedAt": "2026-09-28T17:21:19+09:00",
+	"updatedAt": "2026-09-28T17:21:19+09:00",
+	"readingMinutes": 12,
+	"tags": [
+		"AI",
+		"LLM",
+		"Design Md"
+	],
+	"mediumId": "56e0eab0171f",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EC%99%9C-%EB%82%B4%EA%B0%80-%EB%A7%8C%EB%93%A0-%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%80-ai%EC%8A%A4%EB%9F%AC%EC%9A%B8%EA%B9%8C-56e0eab0171f",
+	"cover": {
+		"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-3JMXd0lNaaZvDVNpDUMyYg.jpeg",
+		"width": 1597,
+		"height": 725,
+		"thumb": {
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-3JMXd0lNaaZvDVNpDUMyYg.thumb.jpg",
+			"width": 720,
+			"height": 326
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you’ve built a landing page or two with Claude Code or Codex, you’ll know this. At first you think, “Wait, this works?” But after a few, they all oddly look like something you’ve seen before, and at some point you catch yourself thinking, “Isn’t this a bit Codex-ish?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A purple gradient, a big centered headline, three rounded cards, emoji icons, and a “Get started” button."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-7h1Q8_rpqQlxPtIkGgp2nA.jpeg",
+			"width": 1184,
+			"height": 1188,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://x.com/adamwathan/status/1953510802159219096",
+					"href": "https://x.com/adamwathan/status/1953510802159219096"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It isn’t your imagination. Last August, Adam Wathan, who created Tailwind, a tool widely used to style websites, posted this."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "“I’d like to formally apologize for making every button in Tailwind UI bg-indigo-500 five years ago, which led to every AI-generated UI on earth also being indigo.”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He was quoting a post that said “even GPT-5 couldn’t solve ‘the purple problem.’” It passed 1.5 million views. Everyone had been noticing the same thing."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Why they all end up looking alike"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic laid out the reason fairly candidly in a blog post last November."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI looks at the data it learned from, picks "
+				},
+				{
+					"text": "the most common option",
+					"bold": true
+				},
+				{
+					"text": ", and builds its answer from that. And the most common design on the web is the kind that is ‘fine anywhere and bothers no one.’ So if you give it no direction, AI goes for the dead center. The results Anthropic named were the Inter font, purple gradients on white backgrounds, and minimal animations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ask 100 people to “draw a house,” and most will draw a triangle roof, square windows and a single chimney. It’s not a wrong drawing. But "
+				},
+				{
+					"text": "it’s nobody’s house.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On top of that, the next AI learns from the purple sites the last AI made, so it goes round and round. That’s why someone replied to the tweet above with the joke, “So this is the singularity everyone was talking about?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But I think there’s one more reason. "
+				},
+				{
+					"text": "We didn’t give it a standard.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "“Make it clean and modern.” Most of us have typed that request at least once. To an AI, it means the same as "
+				},
+				{
+					"text": "“make it average”",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With a designer, one line does it: “You know how Linear feels? That kind of tone.” The designer already has that site in their head. AI, though, has to produce a design with minimal resources and without leaning any one way, so it doesn’t have that kind of information."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But you can’t write dozens of lines like “links #0070f3, heading letter-spacing -0.02em, corners 8px…” every time. And if you paste a screenshot and say “make it like this,” the AI copies only the surface. It can’t carry over the rules behind it."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "That’s where DESIGN.md comes in"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The fix is simpler than you might think. "
+				},
+				{
+					"text": "You write a design guide as one text file and keep it in your project.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It’s an approach Google used in Stitch, its AI design tool, and on April 21 this year Google released the format as open source, so any tool can use it. If AGENTS.md is the file that tells AI “how this project is built,” DESIGN.md is the file that tells it "
+				},
+				{
+					"text": "“how this project should look”",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It reminded me of my earlier post on OKF, where Google said “what’s missing isn’t another service, it’s a format.” This, too, isn’t a program you install. It’s just a text file."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It holds two things."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The top holds "
+				},
+				{
+					"text": "values",
+					"bold": true
+				},
+				{
+					"text": ": what the main color is, how large and bold the headings are, how rounded the corners are."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The bottom holds "
+				},
+				{
+					"text": "reasons",
+					"bold": true
+				},
+				{
+					"text": ". This is the key part. It explains in plain language why a color is used, and where it should and shouldn’t be used. A file can’t cover every situation, so the AI needs the reasons. Then it can make calls in the same direction even in situations it hasn’t seen before."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "getdesign.md, a library of guides for well-known sites"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-3JMXd0lNaaZvDVNpDUMyYg.jpeg",
+			"width": 1597,
+			"height": 725,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://getdesign.md",
+					"href": "https://getdesign.md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "getdesign.md gathers these guides, one per well-known site. It’s the web version of awesome-design-md, a collection that VoltAgent, a team that builds tools for developing AI agents, posted on GitHub. As of this writing, that repository has passed "
+				},
+				{
+					"text": "118,000 stars",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Apple, Airbnb, Notion, Linear, Stripe, Tesla, Claude… DESIGN.md files for more than 70 sites are free to download, and with the paid catalog the total passes 550."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-IDfqaxNoy4g_wABTYKNoSg.jpeg",
+			"width": 1597,
+			"height": 930,
+			"alt": "Sorted by installs, Apple (70,000) comes first, followed by Vercel, Claude and Notion.",
+			"caption": [
+				{
+					"text": "Sorted by installs, Apple (70,000) comes first, followed by Vercel, Claude and Notion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here’s what one looks like when you open it. This file analyzes the Claude site."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-eNkwdgFqJ5rUYwQ-mapYuw.jpeg",
+			"width": 1196,
+			"height": 892,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://getdesign.md/claude/design-md",
+					"href": "https://getdesign.md/claude/design-md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the top is a run of values such as the main color, coral (#cc785c), and the cream background (#faf9f5). In the preview, each color comes with a "
+				},
+				{
+					"text": "name and a role",
+					"bold": true
+				},
+				{
+					"text": ", such as “this coral is used only for primary buttons and highlight cards.”"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-QZueTJqauTU__i3nj5OLmw.jpeg",
+			"width": 1560,
+			"height": 1112,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And the ‘Do / Don’t’ section further down is a fun read."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "A pure white background reads as ‘just another AI tool.’ The warm cream is what sets it apart.",
+						"italic": true
+					}
+				],
+				[
+					{
+						"text": "Don’t use Inter for large headings.",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In other words, a guide built from an AI company’s site spells out "
+				},
+				{
+					"text": "how not to look AI-made",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "How to use it"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are two ways."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, if you work in a project folder on your own computer, as with Claude Code or Cursor, a single command does it. Just change the name at the end to the site you want."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "npx getdesign@latest add apple",
+			"lang": "bash"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Run it and the DESIGN.md file lands in your project. Then tell the AI, “Refer to DESIGN.md before building the UI,” and that’s it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, if commands feel unfamiliar, or you build in a chat window like ChatGPT, Claude or Lovable, just copy and paste. Next to the preview on a design page, there’s a "
+				},
+				{
+					"text": "DESIGN.md button",
+					"bold": true
+				},
+				{
+					"text": ". Click it to see the full guide, then click the button next to it "
+				},
+				{
+					"text": "Copy",
+					"bold": true
+				},
+				{
+					"text": "to copy the whole text."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-P7KV0rcVdaJ0__Ud-gAprQ.jpeg",
+			"width": 1248,
+			"height": 590,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://getdesign.md/apple/design-md",
+					"href": "https://getdesign.md/apple/design-md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For Apple, it’s a long text of about 29,000 characters, and the whole thing becomes your "
+				},
+				{
+					"text": "prompt",
+					"bold": true
+				},
+				{
+					"text": ". Paste it into the chat and add one line below it: “Build [X] with this design.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I tried it. I copied the Apple guide, the most installed one, and asked for a landing page for a made-up service called ‘회의끝’ (roughly “Meeting Done”). I set it up as a service where you upload a meeting recording and AI organizes the minutes and to-dos."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-no9AeXXyjoFqK1akbh8V8A.png",
+			"width": 1600,
+			"height": 1513,
+			"alt": "First screen of ‘회의끝’ built with the Apple DESIGN.md",
+			"caption": [
+				{
+					"text": "First screen of ‘회의끝’ built with the Apple DESIGN.md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A black menu bar with a thin second menu bar below it, a large centered headline, two blue pill buttons, and a laptop screen underneath. Anyone can tell it’s Apple."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-glbUJT-BhSWTO9b6zsHsaw.png",
+			"width": 1600,
+			"height": 1000,
+			"alt": "The dark panel and iPhone screen you reach as you scroll down",
+			"caption": [
+				{
+					"text": "The dark panel and iPhone screen you reach as you scroll down"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As you scroll, light and dark panels alternate, and there are even small footnote numbers at the ends of sentences. The opening of the guide says, “Every page is product tiles stacked in alternating light and dark panels, with a centered headline, a single line of copy beneath it, and two small blue pill buttons.” That is exactly what came out. (This impressed me the most.) It didn’t trace a screenshot. It read the guide and made its own calls."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "What happens without DESIGN.md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what comes out if you build without DESIGN.md? I asked for the same ‘회의끝’ page four more times, with "
+				},
+				{
+					"text": "the same content and the same conditions",
+					"bold": true
+				},
+				{
+					"text": ". Once with nothing, and three times with one DESIGN.md each, from Claude, Linear and WIRED. As with Apple, every run was in a new conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, the version built without DESIGN.md."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-S3YExq7Cc0XJTYahlpHZvg.png",
+			"width": 1600,
+			"height": 1000,
+			"alt": "① Without DESIGN.md",
+			"caption": [
+				{
+					"text": "① Without DESIGN.md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To be honest, "
+				},
+				{
+					"text": "it came out better than I expected.",
+					"bold": true
+				},
+				{
+					"text": " There’s no purple gradient, and it even had the wit to pull a ‘끝’ (“done”) stamp out of the service name. Today’s models really have gotten better."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But this is "
+				},
+				{
+					"text": "a taste the AI chose",
+					"bold": true
+				},
+				{
+					"text": ". It isn’t mine. Ask again in a new conversation, and it might pick a different one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Now, the versions built with DESIGN.md."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-VE7ndePR-mTYnuICk8crIg.png",
+			"width": 1600,
+			"height": 1000,
+			"alt": "② Claude DESIGN.md — cream background, serif headings, coral buttons",
+			"caption": [
+				{
+					"text": "② Claude DESIGN.md — cream background, serif headings, coral buttons"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-KLm_xgPmFRpmTERux75lxQ.png",
+			"width": 1600,
+			"height": 1000,
+			"alt": "③ Linear DESIGN.md — near-black background, violet-blue only on buttons",
+			"caption": [
+				{
+					"text": "③ Linear DESIGN.md — near-black background, violet-blue only on buttons"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-YTR9O-_wUO6JCerIjEPstg.png",
+			"width": 1600,
+			"height": 1000,
+			"alt": "④ WIRED DESIGN.md — like a black-and-white magazine, with serif headings and square black buttons",
+			"caption": [
+				{
+					"text": "④ WIRED DESIGN.md — like a black-and-white magazine, with serif headings and square black buttons"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same copy and the same feature descriptions, yet they look like entirely different companies."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here too, "
+				},
+				{
+					"text": "it followed the rules.",
+					"bold": true
+				},
+				{
+					"text": " The Claude guide has a rule: “Don’t use the same background twice in a row. Alternate in this order: cream → cream card → dark product screen → cream → coral → dark footer.” Scroll page ② to the bottom, and that is exactly the order."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But when I lined up all five, including the Apple one from earlier, I noticed something more interesting."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-Zb4ML0LF8ZSq7Y6gEQylSA.png",
+			"width": 1600,
+			"height": 1386,
+			"alt": "All five full pages side by side",
+			"caption": [
+				{
+					"text": "All five full pages side by side"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The clothes are all different, but the skeleton is the same.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A small label above the headline, a product screen shaped like a meeting-notes card, a small screen illustration for each feature, two pricing cards, and a sign-up button that appears once more at the end. All five are alike, right down to the recording card that shows how long the summary took to the second, like ‘4 min 12 sec.’"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the guide spells out layout as well, as Apple’s does, the layout changes a lot, with centered alignment and alternating panels. But what to show, and in what order, was nearly the same across all five. That’s partly expected, since they all got the same content. Still, it suggests that part is still coming from the AI’s ‘average.’ getdesign.md doesn’t hide this either. It describes DESIGN.md as “a dictionary, not a finished theme,” and says “it tells you what a button should look like, but building the button is still up to you and your agent.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DESIGN.md changes the clothes, not the skeleton.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And of the five, the thing that stayed with me longest was actually the ‘끝’ stamp on the first page, the one built without DESIGN.md. That idea came not from someone else’s guide but from the service name, in other words from "
+				},
+				{
+					"text": "my own story",
+					"bold": true
+				},
+				{
+					"text": ". Match the clothes with DESIGN.md, and fill in the skeleton and the story yourself. For now, that seems like the most realistic combination."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "The numbers show everyone is wrestling with the same problem"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-28-why-ai-designs-look-alike/1-BIx_8AWBy4yJzKVddt7R1g.jpeg",
+			"width": 1461,
+			"height": 818,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://getdesign.md/state-of-design-md",
+					"href": "https://getdesign.md/state-of-design-md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "getdesign.md published a report, ‘State of DESIGN.md 2026,’ based on responses collected over 11 weeks from more than 64,000 people who signed up. "
+				},
+				{
+					"text": "83% said “I want to change how AI-made screens look”",
+					"bold": true
+				},
+				{
+					"text": ". “I want my current site to look better” got 59.4%, and “I want it to look like a design I like” got 23.6%. People don’t want new sites. They want what they’ve already built to look less AI-made."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One line in the report sums it up well. "
+				},
+				{
+					"text": "“Building is no longer the problem. Looking good is.”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Among respondents, "
+				},
+				{
+					"text": "Korea accounted for 9.8%",
+					"bold": true
+				},
+				{
+					"text": ", which also stood out to me. As a single country, that’s third, after the US (16%) and the UK (11%)."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "A few things to keep in mind"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, "
+				},
+				{
+					"text": "these are not official design systems.",
+					"bold": true
+				},
+				{
+					"text": " They weren’t made by the companies themselves. They are ‘reference interpretations’ based on analyzing public pages, and the site says so. Don’t take the logos, brand names or proprietary fonts for your own use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, there’s a debate over "
+				},
+				{
+					"text": "whether it’s OK to use someone else’s design",
+					"bold": true
+				},
+				{
+					"text": ". There’s even a YouTube video from outside Korea titled “Is copying another site’s DESIGN.md stealing?” getdesign.md’s position is that “the point isn’t to copy Vercel, but to give your agent a language to start from.” Use it as a starting point, and make it your own bit by bit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, "
+				},
+				{
+					"text": "the report’s figures are getdesign.md’s own tally.",
+					"bold": true
+				},
+				{
+					"text": " The 83% comes from people who signed up for getdesign.md because they wanted to change their designs in the first place. Don’t read it as a general rate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fourth, "
+				},
+				{
+					"text": "it’s a mix of free and paid.",
+					"bold": true
+				},
+				{
+					"text": " About 70 are free, but the rest of the catalog is paid and provided on request. There’s also a $99-a-month subscription, and a personal DESIGN.md that analyzes your own site (currently a one-off $39). The free ones are enough to start with."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Still, the direction looks clear"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I wrote earlier about a Photoshop alternative built in two weeks for $2,000. The cost of building has fallen that far, yet what hadn’t changed was "
+				},
+				{
+					"text": "the cost of getting your taste across to AI",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DESIGN.md is an attempt to cut that cost down to one file. In getdesign.md’s words, the idea is to get an agent onto the same shared references in two minutes that you would spend years building up with a designer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instead of “clean and modern,” say “follow this guide.” Try it on the next page you build. The difference is bigger than you might expect."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://getdesign.md",
+					"href": "https://getdesign.md"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Design #DESIGNmd #getdesign #VibeCoding #ClaudeCode"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-28-why-ai-designs-look-alike",
+	"sourceSha256": "30245652ebc2b6690cdfe2bfafe1e8cb9edc30357dc650f9fdbd398b964e7c77",
+	"sourceUpdatedAt": "2026-09-28T17:21:19+09:00",
+	"translationPublishedAt": "2026-12-03T01:40:51.400Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:40:51.400Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

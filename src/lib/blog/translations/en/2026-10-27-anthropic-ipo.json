@@ -1,0 +1,293 @@
+{
+	"slug": "2026-10-27-anthropic-ipo",
+	"title": "Anthropic files its registration statement for a Nasdaq listing",
+	"description": "Anthropic made its S-1 public on October 26 (US time). This post explains what lies behind its first-half recognized revenue of $16.286 billion and its net loss of $80.748 billion. It also covers the operating loss, cash flow, the Amazon compute commitment, and the governance held by the founders and the LTBT. It is written from the perspective of developers and enterprise customers.",
+	"publishedAt": "2026-10-26T23:36:25.735Z",
+	"updatedAt": "2026-10-26T15:35:54.708+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-27-anthropic-ipo/008ac6d589df4c389c334b16.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-27-anthropic-ipo/008ac6d589df4c389c334b16.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-anthropic-ipo/008ac6d589df4c389c334b16.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover made from Anthropic's official logo, for a post on the S-1 listing application published on October 26, US time (Anthropic)",
+			"caption": [
+				{
+					"text": "Cover made from Anthropic's official logo, for a post on the S-1 listing application published on October 26, US time (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 26 (US time), Anthropic submitted its S-1, the registration statement for a stock listing, to the US Securities and Exchange Commission (SEC) "
+				},
+				{
+					"text": "as a public filing",
+					"href": "https://www.anthropic.com/news/s1-sec"
+				},
+				{
+					"text": ". It is the first time Anthropic, until now a private company, has made its results under accounting standards public. Revenue for the first half of 2026 (the six months ended June 30) was $16.286 billion. That is about 14 times the $1.163 billion from the same period a year earlier, or growth of about 1,300%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Yet its net loss for the same period was $80.748 billion. A loss about five times revenue looks strange if you only look at the numbers. This post picks out the figures in the S-1 that are actually worth reading for AI developers, FDEs, and enterprise customers planning to bring Claude into their work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It has not gone public yet.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An S-1 is the registration statement a company files to apply for a listing. Anthropic said it plans to list its Class A common stock on the Nasdaq Global Select Market under the ticker ANT. But the offering price, the number of shares, and the listing date have not been set. The registration has not taken effect yet either. So Anthropic has not completed a listing. It has publicly started the listing process. The filing also gives no final valuation, so this post does not discuss what the company is worth."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The revenue figure is recognized revenue, not an annualized one.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Run-rate revenue, which comes up often when people talk about Anthropic's revenue, is a metric the S-1 defines separately. It takes usage-based revenue from the 28 days before the measurement date and multiplies it by 13. It then adds total monthly subscription fees as of that date, multiplied by 12. It is an operating metric that stretches the pace at one point in time over a full year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The $16.286 billion, by contrast, is six months of revenue actually recognized under accounting standards (GAAP). Usage fees are booked as revenue as customers use tokens, and subscription fees are spread over the subscription period. So it is not right to set this figure beside run-rate revenue and compare them, or to double the first-half figure to estimate this year's revenue. Keep in mind too that the half-year figures come from unaudited interim financial statements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "About 90% of the net loss is not cash spent.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The $80.748 billion net loss includes $72.388 billion in expenses from changes in the fair value of convertible notes, derivative liabilities, and SAFEs. That is about 90% of the net loss. A SAFE is investment money received on the condition that it converts into equity later. Instruments like these are remeasured at fair value at the end of each reporting period. When the company's value rises, the stake owed to investors is worth more, so the change is booked as an expense. The S-1 also explains that these expenses arose mainly from the rise in the company's valuation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So this figure should not be read as cash burn. Most of this loss is a book expense that came from the company's value going up, not from the company spending money. The S-1 does state, however, that it will keep recognizing fair value changes until the convertible notes convert into equity or are repaid. So if the valuation moves sharply, next quarter's net loss could swing sharply too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The loss from core operations actually shrank.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The operating loss, which looks at the company's operations alone, was $693 million. That is about a third of the $2.135 billion from the first half a year earlier. While revenue grew 14-fold, the operating loss went down."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Operating cash flow was a positive $3.929 billion. But the S-1 explains that this improvement came from a smaller loss after excluding non-cash items. Added to that were changes in working capital tied to when the company pays suppliers and when it collects from customers. This figure moves with billing, collection, and payment terms. It is too early to conclude from one half-year of positive cash flow that the company is now consistently profitable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compute costs should not be read as cost of revenue.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The largest expense item in the first half was compute and infrastructure, at $8.945 billion. That is a little over half of revenue. It is tempting to treat this figure as the cost of the API and calculate a margin, but that reading is wrong. According to the S-1, this item covers compute for all work. That includes not only serving, which handles customer requests, but also research, model development, and internal use of Claude. Since training and serving are mixed in one line item, this figure alone cannot tell you what it costs to process a single token."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic has a 10-year minimum spending commitment with Amazon.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In April 2026, Anthropic signed a contract with Amazon. Under it, Anthropic will spend at least $110 billion from May 2026 through April 2036, regardless of actual usage. If it spends less, it must pay Amazon the difference, subject to certain adjustments and exceptions. The contract also cannot be canceled, except when Amazon fails to cure a material breach."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This amount is neither a first-half expense nor debt due within a year. It is a minimum spending commitment spread over 10 years. For customers, it means Anthropic has locked in its future compute under a long-term contract. For the company, it means a fixed commitment it must honor regardless of demand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Decision-making is split between the founders and the Long-Term Benefit Trust.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic, a public benefit corporation (PBC), plans to issue a single share of Class F stock to an LLC formed by its co-founders just before the listing. The LLC's initial members are the seven co-founders, including Dario Amodei and Daniela Amodei. This one share carries 50.1% of the total voting power on general matters at shareholder meetings. That includes electing the directors other than the Class T directors. In exchange, it carries no economic rights, such as dividends."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The board majority is decided separately. The Long-Term Benefit Trust (LTBT) can elect and remove Class T directors through its Class T stock, and those directors make up a majority of the board seats. The Class A shares to be sold in the offering carry one vote per share. So even after the listing, the founders' LLC holds the majority on general shareholder matters, and the LTBT holds the board majority."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are things customers can and cannot learn from this filing.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For companies connecting Claude to their business systems, the S-1 is useful material for evaluating a vendor. The scale and growth of recognized revenue, the direction of the operating loss, the long-term compute commitment, and who makes final decisions are all now in a public disclosure. The filing also states that the service is not offered for customers to download or run on their own servers. It adds that customers using it through a cloud marketplace get the same service as on the web and the API. FDEs talking with customers who require on-premises deployment should check these points first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are also clear limits to what this filing tells you. Whether API prices will rise, whether usage limits will change, or whether outages will decrease cannot be read directly from the financials. A large compute commitment does not make capacity concerns go away, and a smaller loss does not guarantee lower prices. Those terms need to be checked against your own contract and Anthropic's announcements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Won conversions are reference values calculated using the "
+				},
+				{
+					"text": "public reference exchange rate",
+					"href": "https://open.er-api.com/v6/latest/USD"
+				},
+				{
+					"text": " of ₩1,323.90 per dollar, as updated at 9:02 a.m. on October 26 (Korea time)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With this S-1, Anthropic has become a company that speaks through its books rather than through estimates. I expect the filing to be amended a few more times before the offering price and share count are set and the registration takes effect. I think following how revenue, the operating loss, and the compute commitment change each time will make the business structure of an AI company a little clearer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+					"href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover made from Anthropic's official logo, for a post on the S-1 listing application published on October 26, US time (Anthropic)",
+			"url": "/blog/2026-10-27-anthropic-ipo/008ac6d589df4c389c334b16.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-27-anthropic-ipo",
+	"sourceSha256": "1b5578e2a38c396348bebd5fee4c451591ce93d886b97dfd3a93ca465816f1f0",
+	"sourceUpdatedAt": "2026-10-26T15:35:54.708+00:00",
+	"translationPublishedAt": "2026-12-03T01:48:47.804Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:48:47.804Z"
+	}
+}

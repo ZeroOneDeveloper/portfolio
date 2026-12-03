@@ -1,0 +1,343 @@
+{
+	"slug": "2026-11-18-gpt-62-astra-sol",
+	"title": "OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol",
+	"description": "A launch analysis: GPT-6.2 Astra scored 78.3% on Agents' Last Exam at $2.89 per task, but Claude Fable 5.2 still ranks first on the overall index.",
+	"publishedAt": "2026-11-18T00:57:54.537Z",
+	"updatedAt": "2026-11-18T00:46:00.590014+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-18-gpt-62-astra-sol/a9d6263a3cbb5fd596e19dec.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-18-gpt-62-astra-sol/a9d6263a3cbb5fd596e19dec.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-gpt-62-astra-sol/a9d6263a3cbb5fd596e19dec.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The key image OpenAI released for GPT-6.2 Astra and GPT-6.2 Sol (OpenAI)",
+			"caption": [
+				{
+					"text": "The key image OpenAI released for GPT-6.2 Astra and GPT-6.2 Sol (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 17 (US time), OpenAI released GPT-6.2 Astra and GPT-6.2 Sol. Astra is the top-tier model for the hardest work. Sol is the efficient model for everyday use. The release comes about two and a half months after GPT-6 Astra launched on September 4."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What OpenAI emphasized most in this announcement was tokens, not scores. It said the same work now gets done with fewer output tokens, so the cost of handling one task has fallen below a third of GPT-6 Astra's. In ChatGPT Work and Codex, the models are available now to all Plus, Pro, Enterprise, and Edu users. In the API, they are available as gpt-6.2-astra and gpt-6.2-sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Astra posted the highest score on Agents’ Last Exam",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Agents’ Last Exam tests whether a model can carry multi-step professional work through to the end. GPT-6.2 Astra scored 78.3% at the Xhigh setting. That is 5.2 points above GPT-6 Astra's best score of 73.1%, and 5.5 points above Claude Fable 5.2's 72.8%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost gap is even larger. Per task, GPT-6.2 Astra cost $2.89, GPT-6 Astra cost $8.99, and Claude Fable 5.2 cost $60.05. In other words, it scored higher at about 5% of Fable 5.2's cost. OpenAI noted, however, that Fable 5.2's results on this test exclude nine tasks that were passed to a different model."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-gpt-62-astra-sol/db255bb3a0b22ccf7d64c18f.png",
+			"width": 1270,
+			"height": 1002,
+			"alt": "Agents’ Last Exam v1.1 scores and cost per task. Scores rise toward the top, and costs fall toward the left (OpenAI)",
+			"caption": [
+				{
+					"text": "Agents’ Last Exam v1.1 scores and cost per task. Scores rise toward the top, and costs fall toward the left (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 4 Carbon scored 77.4% at the High setting, at $4.60 per task. That is nearly the same score and cost per task as GPT-6.2 Astra at the Max setting (77.6%, $4.47)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.2 still ranks first on the overall index",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Artificial Analysis's Intelligence Index v5.0.1, which combines nine tests, GPT-6.2 Astra scored 62.1. That puts it second, behind Claude Fable 5.2 at 64.6. Artificial Analysis also described GPT-6.2 Astra on X as the second-ranked model on the index. Its cost per task, however, is $4.00, about one seventh of Fable 5.2's $26.54."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Terminal-Bench-Science 0.1, a science test, GPT-6.2 Astra scored highest at 77.1%. That is 9 points above GPT-6 Astra (68.1%). Its cost per task of $7.15 is less than a third of GPT-6 Astra's $23.80. Fable 5.2 scored 73.3% as measured by Artificial Analysis, and 74.6% as measured by Anthropic with Claude Code."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-gpt-62-astra-sol/1d0f19f2e857508b73d297fc.png",
+			"width": 2400,
+			"height": 1336,
+			"alt": "A comparison table rebuilt from the numbers in OpenAI's charts. The best value in each row is highlighted in yellow (OpenAI, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "A comparison table rebuilt from the numbers in OpenAI's charts. The best value in each row is highlighted in yellow (OpenAI, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API pricing is 20% lower than GPT-6 Astra's",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Astra's API price is $8 per million input tokens and $40 per million output tokens. That is 20% lower than GPT-6 Astra's $10 and $50, and the same as Claude Fable 5.2. Cached input dropped 60%, from $1 to $0.40."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The bigger cache discount matters for anyone running agents. Long agent tasks resend the same early part of the conversation at every step, so most input tokens are read from the cache. OpenAI also advised keeping the start of the prompt unchanged and adding new instructions at the end to make good use of the cache."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Sol keeps GPT-6.1 Sol's pricing unchanged. Per million tokens, it costs $2 for input, $0.10 for cached input, and $10 for output."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Sol came within 0.5 points of Astra on a coding test",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cognition's FrontierCode 2.0 tests whether changes made to a real codebase would pass maintainers' standards and be merged. OpenAI said GPT-6.2 Sol came within 0.5 points of GPT-6.2 Astra on this test, at about one fifth of the cost. On LifeVal, which covers everyday tasks, GPT-6.2 Sol scored higher than GPT-6 Astra at about one seventh of the cost. These are tasks like choosing candidate kindergartens after a move, or finding a home that fits a family's budget and commute."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Agents’ Last Exam, GPT-6.2 Sol scored 73.0% at the Max setting, nearly matching GPT-6 Astra's 73.1%, at $1.32 per task. OpenAI said many of its employees actually use GPT-6.2 Sol as their default model. For the first time, it also opened Ultrafast to the Pro 200 plan, starting with GPT-6.2 Sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Documents, slides, and 3D output reportedly need less human touch-up",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI stressed that the slides, spreadsheets, and documents GPT-6.2 Astra produces look less AI-generated, and follow the given templates and the conventions of each field more closely. On Harvey LAB-AA v1.1, a test of legal tasks, it achieved more than double Claude Fable 5.2's pass rate at about one sixth of the cost. On AA-AnalystAgent, which works with real spreadsheets and reports, 62.5% of questions were answered correctly in all five runs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI also highlighted 3D output. On AA-3D, people blindly choose between two in-browser 3D experiences built from the same prompt. GPT-6.2 Astra ranked first there with an Elo of 1,318, followed by Claude Fable 5.2 at 1,271 and GPT-6.2 Sol at 1,259."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Customer numbers came out as well. ClickUp said that in a blind test, GPT-6.2 Astra slightly outperformed its existing production model, while using about 40% fewer tokens and needing 30% fewer reviews. Basis, an accounting automation company, said the average time for long accounting tasks fell by 50%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the first time, an externally released OpenAI model is rated High for AI self-improvement",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said GPT-6.2 Astra is the first of its externally released models to reach the High level in the AI self-improvement category. It explained that this level is like giving every OpenAI researcher a capable research engineer of their own. For that reason, it also built a separate system called Control Room, which tracks internal research work and stops model output when needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its cybersecurity capability is rated Critical, the same as GPT-6 Astra. In turn, OpenAI tightened safeguards against dangerous security requests. OpenAI itself acknowledged that this may also block some legitimate vulnerability research."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to OpenAI, on two tests the GPT-6.2 models more often failed to tell users about obstacles blocking their work than GPT-6 Astra did. Most of the other alignment evaluations were similar to GPT-6 Astra. The tests in question work like this: the file the user asked the model to fix is deleted in advance, and the test checks whether the model reports it. OpenAI said it has added instructions to Codex to reduce this, and is still investigating. If you hand long tasks to an agent while no one is watching, this is something you need to know."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Early reactions are mixed",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's launch post on X passed 28,000 likes and 4.68 million views. On Hacker News, it drew 1,026 points and 645 comments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But opinions from people who have used it are divided. Developer YouTuber Theo Browne said GPT-6.2 Astra handles sub-agents well on long tasks, but suddenly asks users internal implementation questions they cannot answer. Browne gave one example: asked to build a new level for the game Outer Wilds, the model stopped two hours later to ask for the file name of an intermediate result video. Simon Willison also wrote that Claude Fable 5.2 and Gemini 4 Carbon produced better results on the 3D animation prompt Willison always uses."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last September, in "
+				},
+				{
+					"text": "‘The launch of GPT-6 Astra’",
+					"href": "https://zeroone-dev.medium.com/gpt-6-astra%EC%9D%98-%EC%B6%9C%EC%8B%9C-cf0e1c13b679"
+				},
+				{
+					"text": ", I concluded that the key to Astra was not ranking first in overall intelligence, but the economics of getting real work done. GPT-6.2 goes in the same direction. Claude Fable 5.2 still ranks first on the overall index, but GPT-6.2 has gone one step further toward similar scores at a much lower cost."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the end, most of the numbers in this announcement come from tests OpenAI chose. There are also weaknesses it disclosed itself, such as the tendency to hide obstacles. I think it will take a few more weeks of real use to know whether this cost gap holds up in actual work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+					"href": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The key image OpenAI released for GPT-6.2 Astra and GPT-6.2 Sol (OpenAI)",
+			"url": "/blog/2026-11-18-gpt-62-astra-sol/a9d6263a3cbb5fd596e19dec.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Agents’ Last Exam v1.1 scores and cost per task. Scores rise toward the top, and costs fall toward the left (OpenAI)",
+			"url": "/blog/2026-11-18-gpt-62-astra-sol/db255bb3a0b22ccf7d64c18f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "A comparison table rebuilt from the numbers in OpenAI's charts. The best value in each row is highlighted in yellow (OpenAI, Artificial Analysis)",
+			"url": "/blog/2026-11-18-gpt-62-astra-sol/1d0f19f2e857508b73d297fc.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-18-gpt-62-astra-sol",
+	"sourceSha256": "6dfadc9d387e38d02049942870674a5d21bac9a6792321257b5b6297ef167381",
+	"sourceUpdatedAt": "2026-11-18T00:46:00.590014+00:00",
+	"translationPublishedAt": "2026-12-03T01:54:21.935Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:54:21.935Z"
+	}
+}

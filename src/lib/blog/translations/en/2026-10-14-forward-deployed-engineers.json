@@ -1,0 +1,504 @@
+{
+	"slug": "2026-10-14-forward-deployed-engineers",
+	"title": "Far from replacing developers, AI companies are paying ₩500 million a year to hire them",
+	"description": "You have probably heard the term FDE a lot lately. It is the job AI companies are said to be paying hundreds of millions of won to fill. But what the job actually involves is a little confusing. FDEs go into client companies to help them adopt AI, which makes them sound like consultants. They also write code themselves, which makes them sound like developers…",
+	"publishedAt": "2026-10-14T15:52:18+09:00",
+	"updatedAt": "2026-10-14T15:52:18+09:00",
+	"readingMinutes": 10,
+	"tags": [
+		"AI",
+		"Forward Deployed Engineer",
+		"Careers",
+		"Software Engineering",
+		"OpenAI"
+	],
+	"mediumId": "a999ffb6738a",
+	"mediumUrl": "https://medium.com/@zeroone-dev/ai%EA%B0%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EB%8C%80%EC%B2%B4%ED%95%98%EA%B8%B0%EB%8A%94%EC%BB%A4%EB%85%95-%EC%97%B0%EB%B4%89-5%EC%96%B5-%EC%A3%BC%EA%B3%A0-%EB%AA%A8%EC%85%94%EA%B0%91%EB%8B%88%EB%8B%A4-a999ffb6738a",
+	"cover": {
+		"src": "/blog/2026-10-14-forward-deployed-engineers/1-LORHaJ_3pmA8uaR5Gyf6tg.jpeg",
+		"width": 1600,
+		"height": 1374,
+		"thumb": {
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-LORHaJ_3pmA8uaR5Gyf6tg.thumb.jpg",
+			"width": 720,
+			"height": 618
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You have probably heard the term FDE a lot lately. It is the job AI companies are said to be paying hundreds of millions of won to fill. But what the job actually involves is a little confusing. FDEs go into client companies to help them adopt AI, which makes them sound like consultants. They also write code themselves, which makes them sound like developers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The pay alone is enormous. At a time when people say AI will take over developers' work, the very companies building AI are scrambling to find these people. OpenAI is recruiting with base salaries of up to ₩600 million, and Anthropic with up to ₩550 million. Google is hiring under the same title too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "FDE is short for "
+				},
+				{
+					"text": "Forward Deployed Engineer",
+					"bold": true
+				},
+				{
+					"text": ". On October 12, I searched OpenAI's careers page for “forward deployed” and got 32 results out of 811 postings."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-LORHaJ_3pmA8uaR5Gyf6tg.jpeg",
+			"width": 1600,
+			"height": 1374,
+			"alt": "A search for “forward deployed” on OpenAI's careers page (as of October 12). Of 811 postings in total, 32 are FDE-related.",
+			"caption": [
+				{
+					"text": "A search for “forward deployed” on OpenAI's careers page (as of October 12). Of 811 postings in total, 32 are FDE-related."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, an FDE is a developer who works inside client companies.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Literally, it means “an engineer deployed to the front line.” Instead of building products inside their own company, an FDE goes directly into a client company and fits AI to the way that company works."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Work at a company never runs purely by the manual. How work really gets done is often not written down anywhere. It lives in the heads of the people doing it. An FDE sees this firsthand on-site and works it out. Then they decide with the client where to use AI, write the code, and take responsibility all the way to making it run in day-to-day work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is easy to confuse this with consulting. Both start by understanding how the client works. On FDE Pulse, a site that collects FDE job postings, look at the companies with the most postings: right after Google comes the consulting firm Deloitte. The difference shows up at the end. A consultant's deliverable is usually a report on what to change. An FDE leaves behind a system that actually runs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because the work happens at clients, there is a lot of travel. OpenAI's Seoul posting lists 50% travel, and Anthropic's posting lists 25–50% travel to client sites. It is a job where you spend more time at the client than in your own office."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It started with Palantir.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The company that first built up this approach is Palantir, the data analytics company. It served clients such as governments and militaries, whose work you can only understand by going on-site, so it sent engineers to work alongside them. Palantir still hires for this role under the title “Forward Deployed Software Engineer.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What makes Palantir remarkable is how it makes money through these engineers. Byun Woo-chul, a division head at KT who led the first Palantir implementation in Korea, said in an interview last year that Palantir sends on-site engineers to every project without exception. But what Palantir really sells is not engineers. It is software subscriptions. Its filing to go public even stated that it often runs pilots for free or at a low price. Once the engineers have built a system on Palantir's software, the client ends up signing a multi-year subscription to keep using it. Pricing is a fixed fee rather than pay-as-you-go. So Byun advised using it as much as possible, “like a phone plan.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The contracts also run well beyond hundreds of millions of won. In the second quarter of this year alone, Palantir won 220 contracts worth more than $1 million and 73 worth more than $10 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once it is in, it is also hard to remove. In 2017, the New York Police Department tried to switch to a new system it had built with IBM. A dispute broke out because Palantir would not hand over its past analysis in a format other systems could read. Palantir's position was that the analysis was its intellectual property."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The better AI gets, the more these people are needed.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI models have improved quickly, but companies often get stuck when they try to put them into real work. Data is scattered, security rules are strict, and every company works differently. So AI companies send their own people to see the integration through to the end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The demand shows up in the numbers. According to the Financial Times, FDE job postings grew more than 800% between January and September 2025."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI went as far as setting up an FDE company.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In May, OpenAI set up a separate company called OpenAI Deployment Company. It helps businesses bring AI into their actual work. It raised more than $4 billion from 19 investors and consulting firms, including TPG. It also agreed to acquire Tomoro, a consulting firm with about 150 FDEs and deployment specialists. In effect, it is buying a whole company to bring in experienced FDEs all at once."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-pbNF9iRStojPrdDKXLgvAw.jpeg",
+			"width": 1600,
+			"height": 685,
+			"alt": "OpenAI's May 11 announcement of OpenAI Deployment Company. It says that acquiring Tomoro gives the company experienced FDEs from the start.",
+			"caption": [
+				{
+					"text": "OpenAI's May 11 announcement of OpenAI Deployment Company. It says that acquiring Tomoro gives the company experienced FDEs from the start."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The pay is listed in the postings too. At ₩1,350 to the dollar, base pay for OpenAI's FDE roles in the US is $185,000 to $300,000, or "
+				},
+				{
+					"text": "about ₩250 million to ₩400 million",
+					"bold": true
+				},
+				{
+					"text": ". For security-focused FDEs, the posting goes up to $445,000, or "
+				},
+				{
+					"text": "about ₩600 million",
+					"bold": true
+				},
+				{
+					"text": ". Equity is granted separately on top of that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic is looking for “founding member” FDEs.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic's FDE posting includes a line saying it wants people who, as founding members, will help shape how FDEs work. In other words, the team is still being built. Anthropic's FDEs are already working inside FIS, a US financial technology company. Together they are designing an AI agent that cuts banks' money-laundering investigations from hours to minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Base pay for FDEs in London is £225,000 to £255,000. At ₩1,780 to the pound, that is "
+				},
+				{
+					"text": "about ₩400 million to ₩450 million",
+					"bold": true
+				},
+				{
+					"text": ". The FDE team lead role in New York pays $320,000 to $405,000, or "
+				},
+				{
+					"text": "about ₩430 million to ₩550 million",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-YKzsguI9k8IXLAY3MmX2qw.jpeg",
+			"width": 1600,
+			"height": 618,
+			"alt": "The title and salary section of Anthropic's London FDE posting.",
+			"caption": [
+				{
+					"text": "The title and salary section of Anthropic's London FDE posting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google has joined in too.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google is hiring FDEs at both Google Cloud and DeepMind. A DeepMind FDE in the US has a base salary of $174,000 to $232,000, plus a 15% bonus target. Google Cloud is hiring Korean-speaking FDEs to be based in Singapore."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-8F3X3uR5JshFG-DmA24Mbg.jpeg",
+			"width": 1300,
+			"height": 472,
+			"alt": "Google DeepMind's FDE posting. Below is the US salary range listed in the same posting.",
+			"caption": [
+				{
+					"text": "Google DeepMind's FDE posting. Below is the US salary range listed in the same posting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of course, not every FDE makes ₩500 million. Looking only at FDE Pulse postings that disclose pay, the median base salary is $190,000, or "
+				},
+				{
+					"text": "about ₩260 million",
+					"bold": true
+				},
+				{
+					"text": " a year. Still, that is no small sum."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are openings in Seoul too.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In June, OpenAI posted an FDE opening based in Seoul. The role is in the office three days a week. No salary is listed. Anthropic is also hiring in Seoul for an “Applied AI Architect,” who leads the technical side of a client's AI adoption from start to finish."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-3sTrwRd0QaUgJAuj_EM42Q.jpeg",
+			"width": 1600,
+			"height": 877,
+			"alt": "OpenAI's Seoul FDE posting. It lists three days a week in the office and 50% travel.",
+			"caption": [
+				{
+					"text": "OpenAI's Seoul FDE posting. It lists three days a week in the office and 50% travel."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, FDE is suddenly everywhere.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean companies are also racing to find FDEs. MakinaRocks has run an FDE team since 2024. This year, Naver Cloud formed an FDE task force, and Krafton began hiring FDEs in the double digits. LG CNS and KT set up FDE teams alongside their Palantir businesses. SK AX (formerly SK C&C) went further and said it would turn all of its developers into FDEs. As of April this year, 70% of its developers were already working in FDE roles, and it plans to reach 100% by the end of the year. There are even FDE training courses now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At this point, it is understandable that some say the FDE title is being overused. Going into a client company to do development has long been common in Korea's IT industry. Developers at system integration (SI) companies have spent years dispatched to or stationed at client sites. ZDNet Korea also noted that quite a few people see FDE work as overlapping heavily with existing SI dispatch and on-site work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the end, the difference lies in the work, not the name. If you build to a fixed set of requirements and you are done, that is SI. If you decide with the client what to build in the first place, then take responsibility for putting it into real work and getting results, that is FDE. Changing the title on your business card does not make you an FDE."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not just about writing good prompts.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When people hear “AI job,” they tend to think first of knowing how to ask AI good questions. But an FDE is a developer who writes code that goes into real services. Anthropic's posting treats prompting skill as a given. It also asks for experience building AI agents, which let AI handle multistep work on its own, and experience working with evaluation systems that check whether the AI is doing the job properly. What FDEs hand over to clients is also hands-on work: agents they built themselves, and tools that connect AI to company systems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's Seoul posting is also clear about how performance is measured. It says FDEs are evaluated on how much the systems they build are used in real work, and how much they change the way people work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In fact, FDE-style work exists at every company.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You do not have to join an AI company to do this kind of work. Take building a chatbot that answers questions about internal policies, or connecting AI to the sales team's CRM so it drafts follow-up messages. Any company trying to adopt AI today needs someone to do this work. It means understanding how work gets done on the ground, adding AI, and making it actually run. Many people are probably already working like FDEs inside their companies, just without the title."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Far from AI replacing developers, people are becoming more valuable at the last step of putting AI to work in real workplaces. Being good at coding is not enough. Neither is knowing AI well. You need to understand another company's work and know how to make things run all the way to the end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Does this sound familiar? In England in the 1810s, textile workers went around smashing machines, saying the machines were taking their jobs. This was the Luddite movement. Yet over the 19th century, even as machines came to do 98% of the labor needed to weave a yard of cloth, factory weaving jobs actually increased. As cloth got cheaper, far more people wanted it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When ATMs arrived, people also said bank tellers would disappear. But as ATMs spread in the US, teller jobs did not shrink. Running a branch became cheaper, so banks opened more branches. And for tellers, dealing with customers became more important than counting cash."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI is following a similar path. According to Lightcast, a labor market analytics firm, FDE job postings from January to August this year were up more than tenfold from a year earlier. Compared with 2023, they were up more than 47 times. The median salary listed in the postings is $188,000, nearly 30% higher than for general software engineers (about $145,000)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same holds when you widen the view to everyone who can work with AI. When the consulting firm PwC analyzed more than 1 billion job postings across 27 countries, jobs requiring AI skills offered 62% higher pay on average than similar jobs. The gap has widened from 57% in its analysis a year earlier."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-14-forward-deployed-engineers/1-pM3JsOCLble9AivsAfyVsQ.png",
+			"width": 764,
+			"height": 472,
+			"alt": "Monthly count of new FDE job postings, based on postings collected by Bloomberry. Look at the steep rise from 2025 onward rather than the exact numbers.",
+			"caption": [
+				{
+					"text": "Monthly count of new FDE job postings, based on postings collected by Bloomberry. Look at the steep rise from 2025 onward rather than the exact numbers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/openai-launches-the-deployment-company/",
+					"href": "https://openai.com/index/openai-launches-the-deployment-company/"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-14-forward-deployed-engineers",
+	"sourceSha256": "c533217d2e9e5d5dfbdc09587af994647ed928805fad26b5d9c8cccaab9e8487",
+	"sourceUpdatedAt": "2026-10-14T15:52:18+09:00",
+	"translationPublishedAt": "2026-12-03T01:43:52.897Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:43:52.897Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

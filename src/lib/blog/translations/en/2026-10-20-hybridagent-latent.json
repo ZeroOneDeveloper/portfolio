@@ -1,0 +1,305 @@
+{
+	"slug": "2026-10-20-hybridagent-latent",
+	"title": "Stanford, Together AI, UIUC and Meta researchers build HybridAgent, an AI agent that thinks in numbers instead of words",
+	"description": "On October 13 (US time), researchers from Stanford, Together AI, UIUC and Meta posted a 45-page paper on arXiv titled “Hybrid Reasoning Agents.” The system is called HybridAgent. The AI agent thinks internally without words…",
+	"publishedAt": "2026-10-20T21:32:37+09:00",
+	"updatedAt": "2026-10-20T21:32:37+09:00",
+	"readingMinutes": 8,
+	"tags": [
+		"AI",
+		"AI Agent",
+		"LLM",
+		"Machine Learning",
+		"Open Source"
+	],
+	"mediumId": "b19758852217",
+	"mediumUrl": "https://medium.com/@zeroone-dev/hybridagent%EB%8A%94-%EC%99%9C-%EB%A7%90-%EB%8C%80%EC%8B%A0-%EC%88%AB%EC%9E%90%EB%A1%9C-%EC%83%9D%EA%B0%81%ED%95%A0%EA%B9%8C-b19758852217",
+	"cover": {
+		"src": "/blog/2026-10-20-hybridagent-latent/1-nEPWG564PKBuLOI4dfL5JQ.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-20-hybridagent-latent/1-nEPWG564PKBuLOI4dfL5JQ.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-hybridagent-latent/1-nEPWG564PKBuLOI4dfL5JQ.png",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 13 (US time), researchers from Stanford, Together AI, UIUC and Meta posted a 45-page paper on arXiv titled “Hybrid Reasoning Agents.” The system is called HybridAgent. The AI agent thinks internally in numbers, without words, and switches to text only when it uses a tool or gives an answer. After it reached the front page of Hacker News on October 19, it had 502 points and 236 comments by the morning of October 20."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AI we use today also thinks in text. Watch Claude Code or Codex at work, and before answering they write long passages like “First, let me check the file structure…”. Every one of those sentences is tokens, and tokens are money and time. So if an AI does not think in words, does it become cheaper and faster? And if an AI does not think in words, how can people keep watch over it?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer is that it did become cheaper and faster.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper reports three numbers. Tokens used to solve the same problem fell by 35.5–54.7%, inference was 1.8–2.6 times faster, and costs were 2.7–3.7 times lower."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost figures assume solving 1 million problems. For the 8B model, an agent that thinks in text costs $439, while HybridAgent costs $121. For 4B, the cost fell from $359 to $98, and for 14B, from $470 to $176. These figures assume renting one H100 at $2.50 an hour and using 10% of its capacity, and they count only the compute used to generate answers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It thinks in numbers and acts in text.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At each step, an AI model produces a block of numbers (a vector) internally, and at the end it turns those numbers into a single word and outputs it. It then reads that word back in to continue to the next step. Thinking in text means that, every time, the model squeezes rich numbers down to a single word and then reads it back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "HybridAgent skips this process. A small connector called HybridLink sends the numbers from the last layer straight back to the input side, so the model continues to its next thought without turning them into words. This is called latent mode. When it runs Python, searches, or writes an answer, it returns to text mode. Thoughts in numbers, text and tool results all stay in working memory as they are and carry over across multiple rounds."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-hybridagent-latent/1-XdGRZyOyMg1uv7JPgPx7Ug.png",
+			"width": 1420,
+			"height": 711,
+			"alt": "HybridAgent's architecture: HybridLink sends the last layer's numbers back to the input side so the model thinks in numbers, and it returns to text when it uses tools (HybridAgent GitHub)",
+			"caption": [
+				{
+					"text": "HybridAgent's architecture: HybridLink sends the last layer's numbers back to the input side so the model thinks in numbers, and it returns to text when it uses tools (HybridAgent GitHub)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The base models are Alibaba's Qwen3–8B-Base and Qwen3–14B-Base. The team also ran experiments at 4B. On top of these, they added two stages of training. HybridSFT teaches the model to move between text and numbers, and HybridRL lets it decide for itself when to think in numbers and when to act in text."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Writing every thought out in text also makes the context that much longer. It is the same problem I covered in September in "
+				},
+				{
+					"text": "“Why does AI get dumber the longer it works?”",
+					"href": "/blog/2026-09-08-why-ai-degrades-on-long-tasks"
+				},
+				{
+					"text": ": the longer the context grows, the hazier the model gets."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The small model beat larger ones in some places and lost in others.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers tested it on 11 benchmarks spanning math, science, medicine, search and agent tasks. On the agent benchmarks, HybridAgent (14B) averaged 52.4 on GAIA, ahead of GPT-5.6 Luna (37.9), Kimi-K3 (41.7) and DeepSeek V4.1 Flash (39.8). On WebWalker, where the model navigates websites to find answers, the gap was wider: 49.5 versus 11.0, 10.0 and 16.5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the other hand, on HLE, a collection of hard knowledge questions, it scored 16.0, about half of Kimi-K3's 31.4, and on DeepSearchQA it also trailed GPT-5.6 Luna slightly. The comparison was also with GPT-5.6 Luna, a generation behind, not today's GPT-6 Luna."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-hybridagent-latent/1-fXTi_mv8O9mDXWGHl0Dgcg.png",
+			"width": 1400,
+			"height": 732,
+			"alt": "Scores on five agent benchmarks, with the highest score in each row highlighted in yellow (arXiv 2610.18861, Table 1)",
+			"caption": [
+				{
+					"text": "Scores on five agent benchmarks, with the highest score in each row highlighted in yellow (arXiv 2610.18861, Table 1)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So it matters how you read the “10.4% average improvement” in the abstract. According to the body of the paper, this figure is measured against text-based agents and latent-reasoning agents built at the same size and with the same training budget. It does not mean the model is 10.4% better than frontier models. The paper also reports that the 14B model scored 17.4% higher on average than the strongest agent baseline."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its thoughts in numbers can still be read.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If a model does not think in words, people cannot see its thinking. So the researchers also released a method that reads the numeric thoughts by converting each step into the nearest word. In an example on GitHub, HybridAgent-14B was asked how many seconds sound takes to travel 10 km, and it thought internally: “Wait, I me the the speed of speed in air at 20° is about 343 meters per second. But I should verify that.” The meaning comes through, but the sentence is rough. It then confirmed 343 m per second with a search, calculated with Python, and answered 29 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They also measured whether the model becomes harder for people to monitor. The visible text HybridAgent writes was 43–49% shorter than that of text-based agents of the same size (302 tokens vs. 596 for 8B, 284 vs. 497 for 14B). Yet when another AI (GPT-4o-mini) was shown only the visible text and asked to judge whether the answer was correct, its accuracy (AUROC, where closer to 1 is better) was actually higher: 0.840 vs. 0.772 for 8B, and 0.860 vs. 0.818 for 14B. The text also held more key steps per 100 tokens: 0.72 vs. 0.57. The rate of pinpointing the first wrong step was higher for 8B, at 99.2% vs. 94.2%, and slightly lower for 14B, at 98.1% vs. 100.0%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, someone called it “the most forbidden technique.”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The longest comment thread on Hacker News (76 replies) started from a single line: “Most Forbidden Technique.” The term comes from AI safety and refers to using training in a way that breaks the means of looking into an AI's thinking. Warning signs can only be caught if the thinking stays in text, and the worry is that this approach closes that window on its own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers' answer is in Section 8 of the paper. Numeric thoughts can only be read with the HybridLink held by the provider, so they cannot leak out as text, and the provider can read everything, including the parts users do not see, to check safety. Users see only the text they need, such as tool calls, important decisions and the final answer. The paper notes that OpenAI and Anthropic already hide the reasoning process from API customers. In the end, the ability to read the model's thinking narrows to a single party: the provider."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running it yourself takes a single 24GB GPU.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The models are on Hugging Face under the MIT license. HybridAgent-8B-Agentic has 8.2 billion parameters and its BF16 files are about 16.4GB, so it fits on a single GPU with 24GB of memory. On AWS, a single-GPU server like this (g5.xlarge) costs $1.006 an hour, or about $724 if left running for a full month. HybridAgent-14B-Agentic has 14.8 billion parameters and is about 29.5GB, so it needs a 48GB GPU. An AWS g6e.xlarge costs $1.861 an hour, or about $1,340 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, it will not run on just any runtime. Latent mode, where it thinks in numbers, requires the dedicated generation engine published on GitHub and an NVIDIA GPU (CUDA). Quantized files (GGUF) for llama.cpp, which many people use on Macs and ordinary PCs, are also available, but they do not support latent mode, and people on Hacker News who tried them said the same paragraph kept repeating. To train it yourself, the recommendation is 8–16 GPUs for HybridSFT and 32 GPUs (four 8-GPU servers) for HybridRL."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is still at the research stage.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The limits are clear too. The frontier models it was compared with are a generation old, and on knowledge-heavy problems like HLE it falls well behind larger models. The cost figures rest on assumptions and count only the compute used to generate answers, so they may differ from real service costs. Existing serving engines cannot run it, so the researchers built their own inference setup, and anyone who wants to put it into a service has to start there. How it performs in general conversation outside benchmarks is also still unknown."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, the way to make AI smarter has been to have it think longer, in other words, write more. HybridAgent points in the opposite direction: write less and think more. Given the cost and speed, I think more teams will move this way, and the more they do, the more important the question of who can read an AI's thinking is likely to become."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://arxiv.org/abs/2610.18861",
+					"href": "https://arxiv.org/abs/2610.18861"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-20-hybridagent-latent",
+	"sourceSha256": "130e97c3d9f75e8619dbd6d1fc56d15d9416be2390edf31b78c2bec02c75759b",
+	"sourceUpdatedAt": "2026-10-20T21:32:37+09:00",
+	"translationPublishedAt": "2026-12-03T01:44:14.514Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:44:14.514Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

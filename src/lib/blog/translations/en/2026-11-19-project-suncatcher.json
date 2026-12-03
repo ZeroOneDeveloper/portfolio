@@ -1,0 +1,215 @@
+{
+	"slug": "2026-11-19-project-suncatcher",
+	"title": "Google plans to launch a rack-scale TPU satellite in 2029",
+	"description": "Google's orbital TPU experiment confirmed inference on a single satellite. Next, it will test a link between two satellites and then the launch of a rack-scale satellite, in that order.",
+	"publishedAt": "2026-11-20T11:03:35.385Z",
+	"updatedAt": "2026-11-19T14:26:14.427+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-19-project-suncatcher/420e9bb6024b320551f076e7.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-19-project-suncatcher/420e9bb6024b320551f076e7.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-project-suncatcher/420e9bb6024b320551f076e7.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Suncatcher, Google's research project on AI infrastructure in space",
+			"caption": [
+				{
+					"text": "Project Suncatcher, Google's research on AI infrastructure in orbit (Blue Origin official announcement)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google is preparing an experiment that puts the computing capacity of one data center rack on a single satellite. On November 19 (US time; announced on Blue Origin's official X account at 10 p.m. on November 19, Korea time), Blue Origin "
+				},
+				{
+					"text": "announced that it had signed a New Glenn launch contract with Google",
+					"href": "https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher"
+				},
+				{
+					"text": ". The launch is targeted for the first quarter of 2029. It will be Project Suncatcher's first dedicated heavy-lift launch, a mission to place multiple satellites in sun-synchronous orbit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here, a rack is the unit used to describe the computing capacity of one satellite. It does not mean putting a whole data center building from the ground into space. Nor does it mean that several satellites already work together as one computer. The announcement did not say how many satellites will be on board, when users will be able to send requests, or what operating costs will be compared with data centers on the ground."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "What October confirmed is that one satellite can send back an answer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google built a prototype satellite with Planet and, on October 1 (US time; officially announced at 8:30 a.m. on October 2, Korea time), "
+				},
+				{
+					"text": "launched it aboard SpaceX's Transporter-18",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/"
+				},
+				{
+					"text": ". The satellite was then powered on and went through initial tests. On October 30 (US time; 2 a.m. on October 31, Korea time), Google "
+				},
+				{
+					"text": "said it had received its first AI response from orbit",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/"
+				},
+				{
+					"text": ". A ground station sent a request to write a haiku about space. The answer, generated on the satellite's TPU, came back to the ground as the satellite passed near Svalbard, Norway. "
+				},
+				{
+					"text": "Google's demo video",
+					"href": "https://www.youtube.com/watch?v=epqzfAi16us"
+				},
+				{
+					"text": " shows this process."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The experiment confirmed that a satellite can receive a request sent from the ground, run a model, and send the result back. Getting a response once as a satellite passes a ground station is different from steadily handling requests from many users. The announcement does not include results from long, continuous operation, or how reliably requests were handled in repeated tests. Google said it will keep testing how heat and radiation in orbit affect the TPU."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-project-suncatcher/cde56d0d26ce82417ffc3af3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Timeline placing side by side the first response from one satellite in 2026, the target of linking two satellites in 2027, and the target of a dedicated launch in the first quarter of 2029",
+			"caption": [
+				{
+					"text": "In 2026, a response came back from a single satellite. The 2027 link between satellites and the dedicated launch in the first quarter of 2029 are still targets (Google and Blue Origin announcements)."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Adding satellites does not make computation proportionally faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What Google wants to do in 2027 is link two satellites. In work like model training, where many chips exchange data in the middle of a computation, communication matters as much as chip performance. While a chip waits for data to arrive, the computation cannot move forward. That is why sending independent requests to several satellites and running the same training job across several satellites are different problems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A paper by Google researchers",
+					"href": "https://arxiv.org/abs/2511.19468v2"
+				},
+				{
+					"text": " takes as its example a layout of 81 satellites operating within a 1 km radius. A short-distance optical communication test on the ground, using off-the-shelf commercial parts, reached 800 Gbps in one direction and 1.6 Tbps in both directions combined. The 81 is a number used in a layout study, not the number of satellites New Glenn will carry. Likewise, 1.6 Tbps is not a speed that two real satellites sustained in orbit. How long two moving satellites can communicate while aiming precisely at each other, and how work continues when the link drops, still need to be checked separately."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Even with longer sunlight, the heat still has to be released."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In certain sun-synchronous orbits, solar panels can receive sunlight almost continuously. That is why the paper looked at this orbit. But in a vacuum, you cannot cool things by moving air over them. "
+				},
+				{
+					"text": "Google is considering moving heat from the chips through heat pipes and radiating it away through radiator panels",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/"
+				},
+				{
+					"text": ". It is not enough to have the power needed for higher throughput. The satellite must also be able to shed the same amount of heat. Larger radiators and power systems also add to the launch weight."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the ground, a failed part in a rack can be replaced. In orbit, that is not possible in the same way. Whether the other satellites carry on the work when one stops, and how often a link opens to send results down to the ground, also change how much computing can actually be delivered. In the end, cost is also hard to judge from launch costs or solar power output alone. You also have to look at how much work the satellites complete while they are running."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 2029 launch contract matters because it creates a chance to test a larger satellite. Before that, I think how reliably the two satellites exchange data in 2027 will be the more direct clue. Now that one satellite has sent back an answer, the open question is how long linked satellites can compute together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original (Blue Origin)",
+					"href": "https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Project Suncatcher, Google's research on AI infrastructure in orbit (Blue Origin official announcement).",
+			"url": "/blog/2026-11-19-project-suncatcher/420e9bb6024b320551f076e7.png"
+		},
+		{
+			"kind": "image",
+			"caption": "In 2026, a response came back from a single satellite. The 2027 link between satellites and the dedicated launch in the first quarter of 2029 are still targets (Google and Blue Origin announcements).",
+			"url": "/blog/2026-11-19-project-suncatcher/cde56d0d26ce82417ffc3af3.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-19-project-suncatcher",
+	"sourceSha256": "ef75830e1a33b15416e843b25714e5c2466c8583f64329336b2a6228dd7bbe23",
+	"sourceUpdatedAt": "2026-11-19T14:26:14.427+00:00",
+	"translationPublishedAt": "2026-12-03T01:56:02.743Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:56:02.743Z"
+	}
+}

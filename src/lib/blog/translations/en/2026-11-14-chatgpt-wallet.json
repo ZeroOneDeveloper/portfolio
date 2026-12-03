@@ -1,0 +1,318 @@
+{
+	"slug": "2026-11-14-chatgpt-wallet",
+	"title": "OpenAI launches ChatGPT Wallet, a payment wallet for agents",
+	"description": "ChatGPT Wallet, which OpenAI launched with three card networks, issues a payment token after biometric approval of each purchase. For the real hurdle, getting into websites, OpenAI is turning to Web Bot Auth signatures.",
+	"publishedAt": "2026-11-16T00:05:19.220Z",
+	"updatedAt": "2026-11-14T00:35:08.812+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-14-chatgpt-wallet/65670b1aaf811179b955aec3.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-14-chatgpt-wallet/65670b1aaf811179b955aec3.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-14-chatgpt-wallet/65670b1aaf811179b955aec3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image combining the OpenAI logo with the logos of American Express, Mastercard, and Visa, OpenAI's partners on ChatGPT Wallet (OpenAI, Wikimedia Commons)",
+			"caption": [
+				{
+					"text": "Cover image combining the OpenAI logo with the logos of American Express, Mastercard, and Visa, OpenAI's partners on ChatGPT Wallet (OpenAI, Wikimedia Commons)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 13 (US time), OpenAI announced "
+				},
+				{
+					"text": "ChatGPT Wallet",
+					"href": "https://openai.com/index/introducing-chatgpt-wallet"
+				},
+				{
+					"text": ". It is a payment wallet for agents, built with American Express, Mastercard, and Visa. The agent pays for purchases on the user's behalf, but the real card details go to neither the agent nor the store. In return, the user has to confirm each purchase with Face ID or a fingerprint. At first, it works only in dot, for ChatGPT Pro subscribers in the US."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot is the ChatGPT agent OpenAI introduced at DevDay in September, one that keeps working while you are away. Each dot has its own dedicated computer and browser in the cloud. On the ChatGPT account, the "
+				},
+				{
+					"text": "announcement post",
+					"href": "https://x.com/ChatGPT/status/2121283151729496235"
+				},
+				{
+					"text": " drew 400,000 views, 3,500 likes, and 593 reposts."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last month, in "
+				},
+				{
+					"text": "“Stripe Link agent payments up 38x: has the age of AI shopping for us arrived?”",
+					"href": "https://www.zero0ne.dev/blog/2026-10-19-stripe-link-agent-payments"
+				},
+				{
+					"text": ", I covered Stripe's agent payments and noted that Anthropic and OpenAI also use Link, but not yet for agent payments. Less than a month later, OpenAI has released its own wallet, built directly with the card companies."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The agent never sees the real card number.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The user registers a card once. When dot picks an item, the user checks the item, the total, and the card to be charged before payment, then approves with Face ID or a fingerprint. Each approval leaves a record of which purchase the user authorized the agent to make."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once the purchase is approved, the payment network issues a payment token. It contains a card number, security code, and expiration date, but these values stand in for the real card details. The money comes out of the card the user chose, and neither the store nor the agent sees the real card number. OpenAI said users still keep card benefits such as rewards points, as well as card protection in qualifying disputes, such as over defective goods."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the demo video, a dot named Rufus picks a $66.30 herb gift box to send as a present. After the user approves, it completes the payment and points out that because it used a virtual card, the last four digits on the receipt may differ."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-14-chatgpt-wallet/57705470dd8dbce91fceabab.gif",
+			"width": 400,
+			"height": 720,
+			"alt": "A scene from OpenAI's demo video, with dot picking a $66.30 herb gift box and completing the payment once the user approves (X @ChatGPT)",
+			"caption": [
+				{
+					"text": "A scene from OpenAI's demo video, with dot picking a $66.30 herb gift box and completing the payment once the user approves (X @ChatGPT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Stores do not need to change their checkout pages.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to OpenAI's accompanying "
+				},
+				{
+					"text": "merchant documentation",
+					"href": "https://developers.openai.com/commerce/guides/accept-payments"
+				},
+				{
+					"text": ", ChatGPT Wallet works on existing checkout pages and payment forms as they are. No separate integration is needed for the wallet. Stores receive a network token rather than a card number, and they can use the Payment Account Reference (PAR) to recognize the same payment account."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The token may be used only for the transaction the user approved. It must not be stored and reused for another purchase. The documentation says subscription payments are allowed only when the store's checkout supports recurring payments and the store gets separate consent for recurring billing from the user. Order fulfillment, shipping, refunds, and customer service stay with the store, as they do today."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The design resembles Stripe Link's agent payments. Both issue a payment credential for each purchase, and both require a person's approval before payment goes through. The difference is who is involved. Link works inside Stripe's wallet, while with ChatGPT Wallet, the three card networks issue the tokens directly."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-14-chatgpt-wallet/3f604a686aa33d8524048049.png",
+			"width": 1600,
+			"height": 902,
+			"alt": "Table comparing Stripe Link agent payments, launched in September, with ChatGPT Wallet (compiled from Stripe and OpenAI announcements)",
+			"caption": [
+				{
+					"text": "Table comparing Stripe Link agent payments, launched in September, with ChatGPT Wallet (compiled from Stripe and OpenAI announcements)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stops agents is security settings more than checkout.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first thing OpenAI raised with merchants was not payment but access. A site's security settings can unintentionally block dot's purchases. ChatGPT visits sites through a browser running in the cloud, and a site's CDN and firewall can treat that traffic as a bot and block it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So OpenAI attaches a signature to every request from the ChatGPT browser. The method is called Web Bot Auth. By verifying this signature, a site can tell an unidentified bot apart from a ChatGPT agent sent by a user. "
+				},
+				{
+					"text": "OpenAI's guidance",
+					"href": "https://developers.openai.com/commerce/agent-access"
+				},
+				{
+					"text": " says Akamai, Cloudflare, HUMAN, and Vercel verify this signature automatically. Sites that use other providers have to create their own exception rules."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fraud detection at checkout is another problem. Fraud detection systems filter out bots by looking at the connecting IP and browser information, and a cloud browser can get flagged, causing the payment to fail. OpenAI has started passing the user's IP address, country, language, time zone, and similar information to stores in the HTTP Forwarded header. It also said it is working with fraud prevention companies such as Forter, Riskified, Sardine, and Signifyd, and with payment processors such as Adyen, Checkout.com, and Stripe, so that they can recognize agent purchases."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In my November 2 post, I wrote about asking an AI to check seat availability with the Korean rail operator Korail, where it seemed to get blocked on the automated path. OpenAI's answer is for the agent to identify itself with a signature and let the site decide whether to trust that signature. But the decision to let it in still rests with the site. The documentation also says there is no feature yet that lets site operators require human confirmation for specific actions. Instead, it says every user is asked for a human review before important actions."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-14-chatgpt-wallet/00c186cd9b1c0cfd09c8b025.png",
+			"width": 920,
+			"height": 740,
+			"alt": "OpenAI's guidance for site operators, noting that Akamai, Cloudflare, HUMAN, and Vercel automatically verify signatures on ChatGPT requests (OpenAI developer docs)",
+			"caption": [
+				{
+					"text": "OpenAI's guidance for site operators, noting that Akamai, Cloudflare, HUMAN, and Vercel automatically verify signatures on ChatGPT requests (OpenAI developer docs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not yet available in Korea.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT Wallet can be used only by ChatGPT Pro subscribers aged 18 or older who live in the US, and only with cards issued in the US. Based on Korean pricing, Pro starts at ₩159,000 a month. OpenAI said it will look at the results of early use and expand access together with merchants, banks, and payment networks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI also laid out its next step. Today every purchase needs approval, but the plan is to let users set a spending limit, items, and a time period, and authorize purchases within them in advance. OpenAI said this will also come with stronger safeguards, such as biometric authentication and approval records. This is the same direction as the budget feature Stripe has said it is preparing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said 1.2 billion people use ChatGPT every week, and many of them use it to choose and compare products. For tasks that used to end at choosing to carry through to payment, agents need to be able to get in and out of sites in place of people. So I think the first thing to watch is not the wallet itself but whether sites start accepting signed agent requests."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/introducing-chatgpt-wallet",
+					"href": "https://openai.com/index/introducing-chatgpt-wallet"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image combining the OpenAI logo with the logos of American Express, Mastercard, and Visa, OpenAI's partners on ChatGPT Wallet (OpenAI, Wikimedia Commons)",
+			"url": "/blog/2026-11-14-chatgpt-wallet/65670b1aaf811179b955aec3.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "A scene from OpenAI's demo video, with dot picking a $66.30 herb gift box and completing the payment once the user approves (X @ChatGPT)",
+			"url": "/blog/2026-11-14-chatgpt-wallet/57705470dd8dbce91fceabab.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A scene from OpenAI's demo video, with dot picking a $66.30 herb gift box and completing the payment once the user approves (X @ChatGPT)",
+			"url": "/blog/2026-11-14-chatgpt-wallet/05dc6aacbc27d0c6b905b19a.mp4"
+		},
+		{
+			"kind": "image",
+			"caption": "Table comparing Stripe Link agent payments, launched in September, with ChatGPT Wallet (compiled from Stripe and OpenAI announcements)",
+			"url": "/blog/2026-11-14-chatgpt-wallet/3f604a686aa33d8524048049.png"
+		},
+		{
+			"kind": "image",
+			"caption": "OpenAI's guidance for site operators, noting that Akamai, Cloudflare, HUMAN, and Vercel automatically verify signatures on ChatGPT requests (OpenAI developer docs)",
+			"url": "/blog/2026-11-14-chatgpt-wallet/00c186cd9b1c0cfd09c8b025.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-14-chatgpt-wallet",
+	"sourceSha256": "e7700940223a04e311c984a444846d22bcb4d931c7d712f32d7d99df0d40cb5a",
+	"sourceUpdatedAt": "2026-11-14T00:35:08.812+00:00",
+	"translationPublishedAt": "2026-12-03T01:52:33.167Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:52:33.167Z"
+	}
+}

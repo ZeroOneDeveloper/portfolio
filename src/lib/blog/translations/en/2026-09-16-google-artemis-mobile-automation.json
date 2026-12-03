@@ -1,0 +1,359 @@
+{
+	"slug": "2026-09-16-google-artemis-mobile-automation",
+	"title": "Google releases a tool for full mobile automation",
+	"description": "Last time, I said that if you want to check the screens AI builds, you should connect Playwright. That takes care of the web, but what about apps? That was my question.",
+	"publishedAt": "2026-09-16T10:20:37+09:00",
+	"updatedAt": "2026-09-16T10:20:37+09:00",
+	"readingMinutes": 4,
+	"tags": [
+		"Google",
+		"Artemis",
+		"AI",
+		"LLM",
+		"AI Agent"
+	],
+	"mediumId": "20269850bcd6",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EA%B5%AC%EA%B8%80%EC%9D%B4-%EA%B3%B5%EA%B0%9C%ED%95%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%99%84%EC%A0%84-%EC%9E%90%EB%8F%99%ED%99%94-%ED%88%B4-20269850bcd6",
+	"cover": {
+		"src": "/blog/2026-09-16-google-artemis-mobile-automation/1-ikeSxqu6w9PJPy_gDVffOQ.png",
+		"width": 1080,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-09-16-google-artemis-mobile-automation/1-ikeSxqu6w9PJPy_gDVffOQ.thumb.jpg",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last time, I said that if you want to check the screens AI builds, you should connect Playwright. That takes care of the web, but "
+				},
+				{
+					"text": "what about apps?",
+					"bold": true
+				},
+				{
+					"text": " That was my question."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-16-google-artemis-mobile-automation/1-ikeSxqu6w9PJPy_gDVffOQ.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I looked into it, and Google has already released one. It is a tool called "
+				},
+				{
+					"text": "ARTEMIS",
+					"bold": true
+				},
+				{
+					"text": ". It is open source, with more than 3,900 stars."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its one-line description reads: "
+				},
+				{
+					"text": "“Let AI assistants and testing tools use a real phone the way a person does.”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The demo was impressive. It opened Google Maps, set up several driving routes, and calculated the total travel time. Then it moved over to YouTube and played a Coldplay song. "
+				},
+				{
+					"text": "It moves between apps.",
+					"bold": true
+				},
+				{
+					"text": " Just the way a person uses a phone."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-16-google-artemis-mobile-automation/0-61FgTTTOs1wVcZMr.mp4",
+			"poster": "/blog/2026-09-16-google-artemis-mobile-automation/0-61FgTTTOs1wVcZMr.jpg",
+			"width": 800,
+			"height": 387,
+			"alt": "Demo video of a test run in Antigravity (a tool like Gemini CLI)",
+			"caption": [
+				{
+					"text": "Demo video of a test run in Antigravity (a tool like Gemini CLI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You give it instructions in plain language, too. For example: “Open Settings, find Battery, and tell me the current percentage.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are performance numbers as well. On AndroidWorld, a benchmark built by Google Research, it reportedly achieved "
+				},
+				{
+					"text": "99.1% ",
+					"bold": true
+				},
+				{
+					"text": ". The test covers more than 20 apps and more than 100 tasks that each take multiple steps. (Even humans score just 80% on it.)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-16-google-artemis-mobile-automation/0-6pw41OBpzwsmwuDZ.png",
+			"width": 1600,
+			"height": 836,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "How it sees the screen",
+					"bold": true
+				},
+				{
+					"text": " was the interesting part."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It combines three methods. First, it reads the structural information the screen provides. If that is not there, it recognizes the text on the screen. If that does not work either, "
+				},
+				{
+					"text": "it simply looks at the screen as an image.",
+					"bold": true
+				},
+				{
+					"text": " Some screens, such as games, have no structural information at all. This means it can still find where the buttons are."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is also where it connects to what I said about Playwright last time. "
+				},
+				{
+					"text": "It finds the coordinates on its own, instead of having a person specify them.",
+					"bold": true
+				},
+				{
+					"text": " If the screen changes, it finds them again by itself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can connect this directly to Claude Code or Codex.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "Build the latest changes into the app, install it on the connected device, open the login screen, sign in with the test account, check whether any unexpected pop-ups appear after signing in, and send back a screenshot of the final screen."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Building, installing, launching, tapping through, checking, and sending back a screenshot. All from one sentence."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I also found it interesting that it has two modes.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The fast mode takes 3 to 5 seconds per step. It looks at the screen and taps right away, so it suits simple, repetitive tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The slow mode takes 15 to 40 seconds per step. In exchange, planning, execution, and verification are split into separate roles. Before it acts, it checks the goal once more. When it gets stuck, it records that and looks for another route. It was built this way to hold up through long tasks of more than 100 steps."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I have written before about why long tasks fall apart. This design seems aimed squarely at that problem."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What about installation?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You clone the repository and run a single start script. It installs the tools it needs on its own and opens a dashboard in your browser. From there, you can give instructions while watching the phone screen in real time, and you can replay past runs as video."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You do not need a real phone.",
+					"bold": true
+				},
+				{
+					"text": " It also runs on an emulator, meaning a virtual phone running on your computer. That may even be the more convenient option."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, there are some things I should be honest about."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With Playwright, a single “install it” to your agent is all it takes, but "
+				},
+				{
+					"text": "this one needs more preparation.",
+					"bold": true
+				},
+				{
+					"text": " You need an Android development environment, and you have to connect a phone or an emulator. Because of that, I expect it to be somewhat heavier on resources (computer memory and so on)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also, on the first run, "
+				},
+				{
+					"text": "a small helper app is installed on the phone.",
+					"bold": true
+				},
+				{
+					"text": " It is there to read the screen structure. It is stated clearly that it runs only on the phone and sends nothing outside. You can remove it at any time. Still, if you are uneasy about something being installed on your actual phone, starting with an emulator will give you more peace of mind."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So I recommend it only to "
+				},
+				{
+					"text": "people who are actually building Android apps",
+					"bold": true
+				},
+				{
+					"text": ". If you only work on the web, Playwright is enough."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "iOS support and Android Studio integration are reportedly planned. So is giving instructions by voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://github.com/google/artemis",
+					"href": "https://github.com/google/artemis"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Android #TestAutomation #ClaudeCode #OpenSource"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-16-google-artemis-mobile-automation",
+	"sourceSha256": "14e7d1ef94d59ba0790b77ccbb4dfb5d10fb22558ebde5954f0e13f90403d282",
+	"sourceUpdatedAt": "2026-09-16T10:20:37+09:00",
+	"translationPublishedAt": "2026-12-03T01:34:38.829Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:34:38.829Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

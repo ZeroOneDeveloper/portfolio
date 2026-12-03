@@ -1,0 +1,722 @@
+{
+	"slug": "2026-10-23-openai-devday-exchange-seoul",
+	"title": "What I took away from OpenAI DevDay Exchange 2026 Seoul",
+	"description": "I attended OpenAI DevDay Exchange Seoul, held in Seoul on October 22, 2026. Of everything Albert Yip said in the opening keynote, what stayed with me longest was the relationship between AI and people. The point, as I remember it, was that AI should not turn people into cogs in a giant…",
+	"publishedAt": "2026-10-24T20:39:33+09:00",
+	"updatedAt": "2026-10-24T20:39:33+09:00",
+	"readingMinutes": 17,
+	"tags": [
+		"Artificial Intelligence"
+	],
+	"mediumId": "16ac457e5593",
+	"mediumUrl": "https://medium.com/@zeroone-dev/openai-devday-exchange-2026-seoul-%ED%9B%84%EA%B8%B0-16ac457e5593",
+	"cover": {
+		"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-_WGuj_gAWSIv9XiYrSTizw.jpeg",
+		"width": 1600,
+		"height": 1200,
+		"thumb": {
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-_WGuj_gAWSIv9XiYrSTizw.thumb.jpg",
+			"width": 720,
+			"height": 540
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-_WGuj_gAWSIv9XiYrSTizw.jpeg",
+			"width": 1600,
+			"height": 1200,
+			"alt": "The brand wall at the OpenAI DevDay Exchange Seoul venue. The event was held in Seoul on October 22, 2026 (photo taken at DevDay Exchange Seoul).",
+			"caption": [
+				{
+					"text": "The brand wall at the OpenAI DevDay Exchange Seoul venue. The event was held in Seoul on October 22, 2026 (photo taken at DevDay Exchange Seoul)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I attended OpenAI DevDay Exchange Seoul, held in Seoul on October 22, 2026. Of everything Albert Yip said in the opening keynote, what stayed with me longest was the relationship between AI and people. The point, as I remember it, was that AI should not turn people into cogs in a giant machine. It should make each person stronger, so they can do more valuable and important work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two sessions that followed were Bonnie Chatterjee's \"What comes after loop engineering?\" and Corey Ching's \"Build the future of the ChatGPT platform with plugins.\" Both showed fairly concrete mechanisms for turning that direction into tools. In this post, I follow the slides I photographed at the event and take apart how those mechanisms work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model chooses, and the harness executes.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Bonnie Chatterjee's talk started from a diagram that splits an agent into two boxes. On the left, the model reasons and chooses what to do next. On the right, the harness holds the instructions, actually runs the tools the model requests, and returns the results."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-YcvJas1xletOLIy-RIgoxQ.jpeg",
+			"width": 1600,
+			"height": 554,
+			"alt": "The agent structure from Bonnie Chatterjee's talk. The model handles reasoning and selection, the harness handles instructions and tool execution, and tool requests and results pass between them (photo taken at DevDay Exchange Seoul; part of the slide enlarged, perspective and sharpness corrected).",
+			"caption": [
+				{
+					"text": "The agent structure from Bonnie Chatterjee's talk. The model handles reasoning and selection, the harness handles instructions and tool execution, and tool requests and results pass between them (photo taken at DevDay Exchange Seoul; part of the slide enlarged, perspective and sharpness corrected)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The harness is the execution environment that wraps the model and lets it do real work. The model does not run commands itself. It only emits a tool call asking for a command to be run. The harness is what runs the command in a shell and brings back the output. OpenAI describes this cycle in "
+				},
+				{
+					"text": "a post that walks through the Codex agent loop",
+					"href": "https://openai.com/index/unrolling-the-codex-agent-loop/"
+				},
+				{
+					"text": ". When the model requests a tool call, the harness runs it, appends the output to the input for the next round of reasoning, and calls the model again. The loop continues until the model gives an answer without a tool call."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what a developer designs also splits in two. The model gets the goal and instructions. For the harness, you decide which tools to allow and what environment to run them in. Even with the same model, the next choice changes if the harness opens different tools or returns different results."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the loop to run, the state so far has to be kept.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The next slide showed what gets carried through that loop. The work context box holds the goal, attempts and learnings, and the next step box holds commands and test results."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-79jIGN2kE92J20cK8QBS_Q.jpeg",
+			"width": 1600,
+			"height": 924,
+			"alt": "A slide that keeps the goal, attempts and learnings as work context and links them to the commands and test results of the next step. Learnings are facts found during the work, not retraining of the model (photo taken at DevDay Exchange Seoul; part of the slide enlarged, perspective and sharpness corrected).",
+			"caption": [
+				{
+					"text": "A slide that keeps the goal, attempts and learnings as work context and links them to the commands and test results of the next step. Learnings are facts found during the work, not retraining of the model (photo taken at DevDay Exchange Seoul; part of the slide enlarged, perspective and sharpness corrected)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here, learnings does not mean retraining the model. It means facts found by trying things during the current task, such as the observation that \"changing this setting made the error go away\" or \"this path was not the cause.\" If you only feed in the goal again and again, the model may pick an attempt that has already failed. Passing along the attempts and their results gives it a basis for choosing the next command and test."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI "
+				},
+				{
+					"text": "The Agents API documentation",
+					"href": "https://developers.openai.com/api/docs/guides/agents-api/overview"
+				},
+				{
+					"text": " says a managed harness handles running commands, instructions and skills, tool connections, summarizing long context, delegating subtasks and resuming sessions. However, the boxes in the work context on screen are a design example from the talk. It does not mean the API builds these boxes for you in a fixed format."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fixing something and confirming it are separate steps.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The request example on the next slide shows how this state is used. The input box read /goal Find why search got slower and verify a fix., a goal to find out why search had slowed down and to verify that the fix is correct. Below it came three steps, Profile, Attempt fix and Verify, followed by CONTINUE."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-jWTeDVHmb5MQQdXg5JEqUQ.jpeg",
+			"width": 1600,
+			"height": 820,
+			"alt": "An example /goal request to find why search got slower and verify the fix. It goes through the Profile, Attempt fix and Verify steps and then on to CONTINUE (photo taken at DevDay Exchange Seoul; part of the slide enlarged, perspective and sharpness corrected).",
+			"caption": [
+				{
+					"text": "An example /goal request to find why search got slower and verify the fix. It goes through the Profile, Attempt fix and Verify steps and then on to CONTINUE (photo taken at DevDay Exchange Seoul; part of the slide enlarged, perspective and sharpness corrected)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you lay this flow over the earlier harness diagram, a loop a developer could build looks like this. In the Profile step, the model requests a profiling command, and the harness runs it and reports which functions or queries are taking a long time. The model looks at the result and proposes a fix for what appears to be the cause, and it is again the harness that actually applies that patch to the code. In the Verify step, you can have it rerun regression tests and performance measurements to check separately that search results are still correct and that the slow path actually got faster. Those results go back into the model's input and become the material for deciding what to do next."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The key point is that fixing and verifying are separate steps. Changing the code does not mean the work is done. The developer has to put the success criteria and the verification method in the instructions, so the model can judge when to stop. The /goal on screen is a request example from the talk. It does not mean it is a common command available in every client."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reviews can be split up, but responsibility for merging stays separate.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The talk then moved from a single agent to several. After a diagram dividing work into support tasks, core work and advisory roles, it showed an example request to a manager agent."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-1T1x7XdUk3ktha7RMctDjA.png",
+			"width": 1600,
+			"height": 453,
+			"alt": "An example request to a manager agent. It reviews each PR in a separate chat, coordinates merges into the main branch, and reports blocking problems to a person (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo).",
+			"caption": [
+				{
+					"text": "An example request to a manager agent. It reviews each PR in a separate chat, coordinates merges into the main branch, and reports blocking problems to a person (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The request splits responsibility three ways. It creates a separate chat for each PR awaiting review, and each chat reviews its own changes. The manager tracks how problems are resolved in each chat and coordinates the whole, so that every PR is merged safely into the main branch. And problems that block progress are reported to a person."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The last two responsibilities are the ones to watch. Even if each PR passes its own review, the PRs can conflict when merged together. So which PR goes in first, and whether a fix in one PR affects another, is handled separately by a coordinator, not by the individual reviewers. The path by which problems the agents cannot solve among themselves reach a person is also set from the start."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's "
+				},
+				{
+					"text": "subagents documentation",
+					"href": "https://learn.chatgpt.com/docs/agent-configuration/subagents"
+				},
+				{
+					"text": " describes a similar structure. The main thread holds the requirements, decisions and final results, while independent research or testing is handed to subagents, which return summaries. It also notes that when several agents write at the same time, conflicts and coordination costs can arise."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the goal changes, the record has to change with it.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When several agents work together, the harder case is requirements changing midway. The talk used a puzzle game as an example. The first request was for a puzzle game you play alone. It then becomes a co-op game, picks up a requirement to work offline, and finally adds shared turns."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-BfssdBgkjMcAcvw4oTYxLg.png",
+			"width": 1600,
+			"height": 872,
+			"alt": "A design example that reflects changing requirements in a shared work log. Upscaled 2x from a photo taken at DevDay Exchange Seoul, keeping its composition and the agents' expressions.",
+			"caption": [
+				{
+					"text": "A design example that reflects changing requirements in a shared work log. Upscaled 2x from a photo taken at DevDay Exchange Seoul, keeping its composition and the agents' expressions."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-kZIFZFnxRlXcNfJVaEFqog.png",
+			"width": 1122,
+			"height": 1402,
+			"alt": "The shared work log from the slide, reconstructed for readability. This is an AI recreation, not an on-site photo, and it shows the goal, decisions and tasks as separate items.",
+			"caption": [
+				{
+					"text": "The shared work log from the slide, reconstructed for readability. This is an AI recreation, not an on-site photo, and it shows the goal, decisions and tasks as separate items."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The shared work log on the right side of the slide absorbs these changes. The goal changes from a solo puzzle game to a co-op puzzle game, the decisions box records offline-first, and the tasks box lists Lay out level 1, Implement shared turns and Test offline co-op. The decision to go offline-first leads to concrete tasks: implementing shared turns and testing offline co-op."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If each agent works only from the request it first received, the one building levels may still be making a single-player game. If everyone checks the current goal and decisions in the same log, they have a basis for following the changed requirements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Keep a record to reread even after the context is compacted.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The following slide spelled out instructions for how to use this log."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-maSXVkqyIvKy_EladwoGOA.png",
+			"width": 1347,
+			"height": 1168,
+			"alt": "Instructions to read the work log first after compaction or a handoff, confirm the current state, and only then continue. The agent.md at the bottom is an example file name from the talk (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo).",
+			"caption": [
+				{
+					"text": "Instructions to read the work log first after compaction or a handoff, confirm the current state, and only then continue. The agent.md at the bottom is an example file name from the talk (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gist is this. Keep a single work log that records the goal, current instructions, owners, unfinished tasks and decisions. When new instructions arrive, check them against the work in progress, update the related items, record the decision and its outcome, and then notify the affected owners directly. And after compaction or a handoff, read the work log first, confirm the current state, and only then continue. The agent.md at the bottom of the slide is the talk's example of keeping these instructions in a file."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compaction is a way to keep working when a conversation grows long enough to overflow the context the model can see at once: earlier input is replaced with shorter items. The agent loop post mentioned earlier also describes this behavior. It frees up context space, but you cannot assume that who owns what, and what is still unfinished, survives the shortening accurately. That is why the instructions say not to rely on the compacted context, but to reread the explicitly written log before starting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The use becomes clear if you picture another agent taking over a PR review. Instead of rereading the whole conversation, the new reviewer can first check the log for the current goal, the changed conditions, the PRs it owns, the tests still failing and the approaches already decided, and then carry on. That said, this is an instruction pattern for keeping a work log. It is not a mechanism such as a store that remembers everything automatically, or vector search. The log stays current only if someone updates it, so the design also has to cover who updates the log and when."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A plugin is the bundle, and the MCP server handles the connection.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Corey Ching's plugin session covered how agents reach outside tools and data. MCP (Model Context Protocol) is a connection protocol that lets AI call external tools and data in a defined way. The most concrete slide was a diagram of the relationship between an installed plugin folder and an MCP server."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-TyTpnNeRfPCTWQBn7T2_JQ.png",
+			"width": 1600,
+			"height": 905,
+			"alt": "A slide showing the relationship between an installed plugin folder and an MCP server. The folder on the left bundles plugin.json, mcp.json, skills/ and assets/, and through the streamable-http connection in mcp.json, the app uses the tools and HTML of the MCP server on the right. The ~/.codex/plugins/cache/ path is an example of where the package is stored, and the server address is https://{name}.chatgpt.site/mcp or a similar remote URL. This image was redrawn with AI from an actual photo taken at the event, so the stage and screen textures may differ from the real ones (AI reconstruction based on a photo taken at DevDay Exchange Seoul; on-screen text and layout checked against the original photo).",
+			"caption": [
+				{
+					"text": "A slide showing the relationship between an installed plugin folder and an MCP server. The folder on the left bundles plugin.json, mcp.json, skills/ and assets/, and through the streamable-http connection in mcp.json, the app uses the tools and HTML of the MCP server on the right. The ~/.codex/plugins/cache/ path is an example of where the package is stored, and the server address is "
+				},
+				{
+					"text": "https://{name}.chatgpt.site/mcp",
+					"href": "https://{name}.chatgpt.site/mcp"
+				},
+				{
+					"text": " or a similar remote URL. This image was redrawn with AI from an actual photo taken at the event, so the stage and screen textures may differ from the real ones (AI reconstruction based on a photo taken at DevDay Exchange Seoul; on-screen text and layout checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The folder on the left holds plugin.json with the name and version, mcp.json with the MCP server connection settings, skills/ describing how to use it, and assets/ such as icons. The skills/ and assets/ folders are optional. When the desktop app loads these settings files, it connects to the MCP server at the URL given in mcp.json. The mcp.json example on screen sets type to streamable-http, a connection method that exchanges MCP messages over HTTP. The tools, HTML views and display settings live on the server side, and the app uses those tools and HTML inside the conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is how the roles divide. A skill is the procedure: what to do, when, and in what order. The MCP server is the capability that actually reads and changes data. A plugin is the distribution unit that bundles these two, plus things like icons, so they install in one go. The talk also showed an example request to build a shared to-do list that several agents read and update together through MCP, and to package it as a plugin. If a skill only says to check the to-do list before working, the model merely knows it should check. Only when the MCP server's read and update tools are connected can it actually fetch the list and change it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI "
+				},
+				{
+					"text": "The plugins documentation",
+					"href": "https://developers.openai.com/plugins/build/plugins"
+				},
+				{
+					"text": " also describes a structure in which plugin.json is optionally accompanied by mcp.json, skills/ and assets/. However, the current documentation also covers compatible formats such as .codex-plugin/plugin.json and .mcp.json, and not every plugin needs an MCP server or an HTML view. The file names on screen are best read as examples from the talk."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Opening a file and searching with @ use different entry points.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The talk also separated the entry points through which a plugin comes into a conversation. The first is the file entry point."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-ycAFTpG01j10LluC9KqpIw.png",
+			"width": 1600,
+			"height": 693,
+			"alt": "An example file entry point configuration. Opening a .pdb or .cif file leads to a viewer in a panel beside the conversation. Under the current specification, this is supported in the desktop app (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo).",
+			"caption": [
+				{
+					"text": "An example file entry point configuration. Opening a .pdb or .cif file leads to a viewer in a panel beside the conversation. Under the current specification, this is supported in the desktop app (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The configuration on screen puts an entry under entrypoints in \"openai/ui\" with type \"file\" and extensions \".pdb\" and \".cif\". Both are file formats that hold the 3D structure of molecules such as proteins, so the example is a molecular structure viewer. When a user opens a file with one of these extensions in the desktop app, the registered tool receives the file and a viewer opens in a panel beside the conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to OpenAI's "
+				},
+				{
+					"text": "MCP extensions specification",
+					"href": "https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#file-extension-entrypoint"
+				},
+				{
+					"text": ", the tool receives the file name and a resourceUri. The resourceUri is an identifier for accessing that file through the app, not a file path on the computer. In the same specification's support table, file entry points are currently supported only on desktop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The second is @mentions in the input box."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-eH4-YDzslphbKdGzttEp7g.png",
+			"width": 1600,
+			"height": 746,
+			"alt": "Composer @mentions example. It takes a search term, query, and returns items, a list of resource links to choose from. The _meta registration on screen is a method now kept only for compatibility (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo).",
+			"caption": [
+				{
+					"text": "Composer "
+				},
+				{
+					"text": "@mentions",
+					"href": "http://twitter.com/mentions"
+				},
+				{
+					"text": " example. It takes a search term, query, and returns items, a list of resource links to choose from. The _meta registration on screen is a method now kept only for compatibility (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The tool on screen takes a single search term, query, and returns items, a list of entries in ResourceLinkSchema format. When a user types @ and a search term in the input box, the server's search tool returns candidates such as files or channels, and the user picks one to attach to the conversation. Rather than calling up a whole plugin, you can bring in exactly the one piece of material you need. OpenAI's "
+				},
+				{
+					"text": "extensions guide",
+					"href": "https://developers.openai.com/plugins/build/extensions"
+				},
+				{
+					"text": " says this feature is available in the ChatGPT desktop app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Listing \"mentions/search\" under \"openai/extensions\" in _meta, as at the bottom of the slide, is an older method that the "
+				},
+				{
+					"text": "current specification",
+					"href": "https://github.com/openai/mcp-extensions/blob/main/docs/spec.md#composer-at-mentions"
+				},
+				{
+					"text": " keeps only for compatibility. The recommended approach now is to declare openai/mentions as a server capability and put the search tool's name in its searchTool field. This tool must carry the read-only hint (readOnlyHint). Picking an item through search also does not grant permission to write to it or to run anything."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a way to receive changes without waiting for a request.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The file entry points and @mentions above follow a request-and-response flow: the tool is called only when a user opens a file or types a search term. MCP events, from the later part of the talk, run the other way. When a subscribed change occurs, the server sends notice first through a webhook. The slide shows three steps: list events, subscribe to events, and webhook."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-PT5K-5I-vt0T5F1yqKjIwQ.png",
+			"width": 1600,
+			"height": 657,
+			"alt": "The MCP events flow. It goes from checking the event list to subscribing to webhook delivery. The slide labels are translations; the actual methods are events/list and events/subscribe (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo).",
+			"caption": [
+				{
+					"text": "The MCP events flow. It goes from checking the event list to subscribing to webhook delivery. The slide labels are translations; the actual methods are events/list and events/subscribe (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The MCP events documentation",
+					"href": "https://developers.openai.com/plugins/build/mcp-events"
+				},
+				{
+					"text": " lays out the flow like this. A user tells ChatGPT what to watch and how to respond, for example, \"summarize any new bug report that comes in.\" ChatGPT uses events/list to see which events the server offers and creates a subscription with events/subscribe. After that, when the event occurs, the server sends a signed HTTPS request, in other words a webhook, to the callback address registered with the subscription, and the response the user asked for runs in the subscribed chat. To end a subscription, you use events/unsubscribe."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The server has a fair amount to do as well. It has to store subscriptions and enforce permissions and filters. It must accept only HTTPS callback addresses and block private-network or local addresses. Before delivery starts, it has to verify the callback by exchanging a challenge value."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Support is also narrow. According to the current documentation, it is available in Work chats in ChatGPT on the web, in Work chats in the desktop app with Cloud selected, and in dots, and it requires MCP 2.0 (protocol version 2026-07-28). Of the Events specification, which is still a draft, only webhook callbacks are supported, not polling or streaming. This does not mean every MCP client can receive events in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Automated checks and the publication review are separate steps.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The last topic was distribution. The slide showed five steps, Upload, Automated feedback, Submit, Review and Publish, with a dashed line around Upload and Automated feedback."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-openai-devday-exchange-seoul/1-Am__CUnuZ_hwxvffPq1a5w.png",
+			"width": 1600,
+			"height": 760,
+			"alt": "The plugin distribution process. Upload and automated feedback repeat, and then it moves on to Submit, Review and Publish (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo).",
+			"caption": [
+				{
+					"text": "The plugin distribution process. Upload and automated feedback repeat, and then it moves on to Submit, Review and Publish (slide from DevDay Exchange Seoul; enhanced and reconstructed with AI for readability, text and diagrams checked against the original photo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The dashed line marks a loop. Developers can repeat the cycle of uploading the plugin, getting the automated check results and fixing issues several times. "
+				},
+				{
+					"text": "The submission documentation",
+					"href": "https://developers.openai.com/plugins/deploy/submission"
+				},
+				{
+					"text": " says the progress and findings of the automated checks appear on the plugin's detail page, and once the policy checks are done and the plugin is submitted, the review team evaluates it. Even after approval, the developer chooses when to publish. Automated feedback does not replace the review."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hosted MCP servers that are already published work a little differently. Eligible updates can go live once they pass the automated checks, without a new package version or a separate publish step. Newly added tools, however, cannot be used until they are approved."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The slides on stage are design examples.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most of the slides in this post are request examples and design diagrams. The photos cannot show whether search actually got faster, whether the PRs were merged or whether the co-op game passed its tests. In the linked documents, too, the supported apps and conditions differ by feature, and in places the guides and specifications describe things slightly differently. Rather than copying the settings on screen as they are, check the official documentation again at the time you plan to use them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What remains for people is setting the criteria.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Going back to Albert Yip's point, the structures on the slides that day were mechanisms for moving repetition over to the machine. The harness runs tools and returns results, the work log holds on to changed goals and remaining work, and plugins and MCP bring the needed data and capabilities into the conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Yet throughout those structures, there were still places where people have to decide. They are what counts as success, which checks the work must pass to be done, which tools and data to open access to and how far, and who takes the problems that get stuck. Whether each person becomes not a cog but someone who does more important work will, I think, depend on how well we design those places."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://events.openai.com/devdayexchange2026/-1?lang=en",
+					"href": "https://events.openai.com/devdayexchange2026/-1?lang=en"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-23-openai-devday-exchange-seoul",
+	"sourceSha256": "11988648ee739b3c6cb23c95205d1bb52dc2963a3907140462163c12e957335e",
+	"sourceUpdatedAt": "2026-10-24T20:39:33+09:00",
+	"translationPublishedAt": "2026-12-03T01:48:26.385Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:48:26.385Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

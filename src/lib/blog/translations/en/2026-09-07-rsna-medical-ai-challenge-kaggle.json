@@ -1,0 +1,371 @@
+{
+	"slug": "2026-09-07-rsna-medical-ai-challenge-kaggle",
+	"title": "RSNA, the North American radiology society, runs a medical AI competition every year with Kaggle",
+	"description": "Last year I did research at Sungkyunkwan University School of Medicine on detecting bleeding in the spine. Before starting, I reviewed prior studies and looked for public datasets we could use. That is when I came across a competition held in 2024 by RSNA (Radiological Society of North America) on spinal…",
+	"publishedAt": "2026-09-07T21:00:00+09:00",
+	"updatedAt": "2026-09-08T19:22:24+09:00",
+	"readingMinutes": 6,
+	"tags": [
+		"Rsna",
+		"AI",
+		"Kaggle",
+		"Kaggle Competition"
+	],
+	"mediumId": "9ac41539b9ec",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%AF%B8%EA%B5%AD-%EC%98%81%EC%83%81%EC%9D%98%ED%95%99%ED%9A%8C%EA%B0%80-%EB%A7%A4%EB%85%84-%EC%97%AC%EB%8A%94-%EC%9D%98%EB%A3%8C-ai-%EB%8C%80%ED%9A%8C-with-kaggle-9ac41539b9ec",
+	"cover": {
+		"src": "/blog/2026-09-07-rsna-medical-ai-challenge-kaggle/0-HEjZxPUoPBFGOkwE.jpeg",
+		"width": 1260,
+		"height": 1152,
+		"thumb": {
+			"src": "/blog/2026-09-07-rsna-medical-ai-challenge-kaggle/0-HEjZxPUoPBFGOkwE.thumb.jpg",
+			"width": 720,
+			"height": 658
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last year I did research at Sungkyunkwan University School of Medicine on detecting bleeding in the spine. Before starting, I reviewed prior studies and looked for public datasets we could use. That is when I came across a competition held in 2024 by RSNA (Radiological Society of North America) that asked entrants to use AI to classify “stenosis” in the spine. Even then, what I found quite interesting was that the competition's leaderboard page listed everyone's rankings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After a long while, I went back to see whether it was running again this year. This year's task is to classify findings in the knee (12 of them). Here is what I find interesting. If even I wanted to prepare for a competition like this, GPU resources for training and validation would be a real burden. And if an individual did all this, how would the organizers verify the training results, and how could they tell the methods were legitimate? Many questions come to mind."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-07-rsna-medical-ai-challenge-kaggle/0-HEjZxPUoPBFGOkwE.jpeg",
+			"width": 1260,
+			"height": 1152,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://www.rsna.org/artificial-intelligence/ai-image-challenge",
+					"href": "https://www.rsna.org/artificial-intelligence/ai-image-challenge"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-07-rsna-medical-ai-challenge-kaggle/0-ipCCNNLG5_1vOkXi.jpeg",
+			"width": 1233,
+			"height": 1123,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Organizations like RSNA (medical societies and the like) have solved these problems with Google's Kaggle platform."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is very similar to Baekjoon, a service that has since shut down but was once very well known in Korea for coding contests, bootcamps and coding tests."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kaggle is a platform Google acquired in 2017. It serves data science worldwide. People share public datasets and each other's code (notebooks), it supports AI competitions, and it even offers an environment where users build and share their own benchmarks for the latest AI models, which I wrote about earlier."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The organizer pays Kaggle a hosting fee. Entrants then upload and submit their code as often as they like, and Kaggle scores it on its own GPU resources. (Tesla T4 GPUs, 30 hours a week.)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "RSNA has held competitions 12 times since 2017 (sometimes on several topics in the same year). Each year it receives data (mostly images, such as CT and MRI) from sponsors and hospitals around the world."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a competition like this is paired with Kaggle, two things stand out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1. Data access"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 4,407 training cases can be downloaded once you agree to the rules. That is a volume of data an individual could never collect in a lifetime."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The remaining roughly 1,300 cases are kept hidden for scoring, and these are split again 30 to 70. The 30% is used to show live rankings during the competition. The 70% stays hidden until the end and is used for the final rankings. This keeps people from deliberately tuning their models to fit only the public score."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2. Less of a hardware burden"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Just as YouTube runs on Google Cloud resources, Kaggle can use GPU resources in the same way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The training data alone is 569 GB. Yet anyone can submit without trouble, even an individual and not only a lab or a company. That is what makes it so appealing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even the prize money is impressive. This year it totals $77,000. (1st place $9,000, 2nd place $7,000 …)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-07-rsna-medical-ai-challenge-kaggle/0-HkW9IEAQST40LtyR.jpeg",
+			"width": 1600,
+			"height": 933,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what do the organizer (RSNA) and Kaggle get out of offering participants these benefits?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To quote a commentary from Harvard: “For less than the cost of one full-time data scientist, thousands of people work on the problem and produce a large number of very strong, high-quality models.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In other words, if the goal is a good model with good performance, running a competition like this pays off in both cost and efficiency."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kaggle, for its part, earns hosting fees directly from these competitions. Beyond that:"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1. It builds a “talent pipeline” it can use to recruit the people it wants."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2. It brings people into the Google Cloud environment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3. It had 500,000 users when it was acquired. Today 27 million people use the platform. In effect, it has become a leading platform that no one in ML can leave out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I looked into all this because I would like to see more competitions in Korea that individuals can enter on their own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean medical societies seem to run competitions too, but:"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1. Individuals have to find their own GPUs for research."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2. Prize money is around ₩1,000,000."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3. To see real patient data, you need an IRB approval letter and a signed security pledge, and you have to enter an isolated environment called a “safe zone”. Even there, you cannot download the data. So in Korea, synthetic data is used instead. (Synthetic data is artificially generated data that reflects the various characteristics of the original data.) Government GPU support goes through yet another channel. It is aimed at companies and institutions that submit a business plan and pass a review, so it has nothing to do with competition participants."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I tried to look up competitions in Korea, news articles came up first, and the official websites did little to promote them. I found that very disappointing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What struck me most was that Kaggle handles all three of these problems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, it is not that Korea lacks the resources."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Data is piling up at every hospital, and the government is buying GPUs. There are societies that could host competitions, and there are platforms. But each of the three sits behind a different channel. Data goes through the safe zone, GPUs go through a review-based allocation, and competitions fall under yet another body. In the US, one society builds the data and Kaggle supplies everything else, so it takes just two parties. In Korea, we have to coordinate four."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another interesting point is that publicity is probably not the real reason RSNA does this every year. For the knee competition, the ground-truth labels were reportedly read by two musculoskeletal specialists, with one adjudicator resolving disagreements. They set the severity criteria in advance and decided to label ambiguous cases as negative. That decision process is, in effect, the society putting on record “at what point this finding counts as abnormal.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The dataset built this way becomes the reference point for the field. The 2024 spine competition data is still publicly available on AWS and used in papers. When a company releases a new model and writes “validated on RSNA challenge data,” the society is effectively sitting in the referee's seat."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I hope Korea, too, gets a single place where individuals can easily use AI to tackle hard problems, whether in medicine or elsewhere. So far, I don't really see one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#RSNA",
+					"href": "https://www.facebook.com/hashtag/rsna?__cft__[0]=AZgWmCOvHqbPbPVN4k1LaFYP8JAe0u_amTA40N_tG7MCbr5mXo7Ybep1dlmyr1h52g_pE4L3OlfAAWYJDrgzDXsjxaH64pK-_1MM7Oud7d6di333BWaluTBgxQbLfxdCJOHV7hedLKZnvk62xHUGzJtR6V-FMabW5FDxSBrPo0dxGiAzL1cfFjNZWfc&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#AI",
+					"href": "https://www.facebook.com/hashtag/ai?__cft__[0]=AZgWmCOvHqbPbPVN4k1LaFYP8JAe0u_amTA40N_tG7MCbr5mXo7Ybep1dlmyr1h52g_pE4L3OlfAAWYJDrgzDXsjxaH64pK-_1MM7Oud7d6di333BWaluTBgxQbLfxdCJOHV7hedLKZnvk62xHUGzJtR6V-FMabW5FDxSBrPo0dxGiAzL1cfFjNZWfc&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Challenges",
+					"href": "https://www.facebook.com/hashtag/challenges?__cft__[0]=AZgWmCOvHqbPbPVN4k1LaFYP8JAe0u_amTA40N_tG7MCbr5mXo7Ybep1dlmyr1h52g_pE4L3OlfAAWYJDrgzDXsjxaH64pK-_1MM7Oud7d6di333BWaluTBgxQbLfxdCJOHV7hedLKZnvk62xHUGzJtR6V-FMabW5FDxSBrPo0dxGiAzL1cfFjNZWfc&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Kaggle",
+					"href": "https://www.facebook.com/hashtag/kaggle?__cft__[0]=AZgWmCOvHqbPbPVN4k1LaFYP8JAe0u_amTA40N_tG7MCbr5mXo7Ybep1dlmyr1h52g_pE4L3OlfAAWYJDrgzDXsjxaH64pK-_1MM7Oud7d6di333BWaluTBgxQbLfxdCJOHV7hedLKZnvk62xHUGzJtR6V-FMabW5FDxSBrPo0dxGiAzL1cfFjNZWfc&__tn__=*NK-R"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-07-rsna-medical-ai-challenge-kaggle",
+	"sourceSha256": "fb4bcb0ddc227297ef12bf3d90802861395529b4b90bde270ea45eb40d0aa9e4",
+	"sourceUpdatedAt": "2026-09-08T19:22:24+09:00",
+	"translationPublishedAt": "2026-12-03T01:32:46.964Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:32:46.964Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

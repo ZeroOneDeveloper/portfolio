@@ -1,0 +1,503 @@
+{
+	"slug": "2026-11-05-gpt-image-26",
+	"title": "GPT Image 2.6 lets you set how much the model plans before it draws",
+	"description": "For API users, the change to look at first is a new setting called complexity.",
+	"publishedAt": "2026-11-05T01:07:20.075Z",
+	"updatedAt": "2026-11-05T00:50:06.045+00:00",
+	"readingMinutes": 7,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-05-gpt-image-26/65dfd60124947cbcb4031f95.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-05-gpt-image-26/65dfd60124947cbcb4031f95.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/65dfd60124947cbcb4031f95.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The OpenAI logo and model name next to a paper-craft soccer scene, a Sunburst example from OpenAI's guide (OpenAI)",
+			"caption": [
+				{
+					"text": "The OpenAI logo and model name next to a paper-craft soccer scene, a Sunburst example from OpenAI's guide (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 4 (US time), OpenAI released "
+				},
+				{
+					"text": "Images 2.6",
+					"href": "https://openai.com/index/introducing-images-2-6/"
+				},
+				{
+					"text": ". At 8:35 a.m. on November 5, Korea time, it posted the "
+				},
+				{
+					"text": "announcement on X",
+					"href": "https://x.com/OpenAI/status/2118124944928432327"
+				},
+				{
+					"text": ". OpenAI said it is available worldwide to every ChatGPT and Codex subscription tier, on desktop, mobile and web. It also added two models to the API: gpt-image-2.6-flare and gpt-image-2.6-sunburst."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stands out first in the announcement is GIF, SVG and the line about being 50% faster. But for API users, the change to look at first is a new setting called complexity. It sets how much the model plans before it draws. If you leave it out, both Flare and Sunburst run at high, yet OpenAI's announcement recommends low for most edits. That means if you only swap the model name, your edit requests also go out at high."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Flare is the fast one, Sunburst the precise one.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The prompting guide",
+					"href": "https://developers.openai.com/api/docs/guides/image-prompting"
+				},
+				{
+					"text": " describes Flare as a small model for work where response speed matters, and Sunburst as the default model for work that needs fine detail or precise edits. It does not disclose the architecture or the number of parameters. Both support generation, editing, transparent backgrounds, complexity, markup editing, SVG and GIF, so you choose on speed and precision, not on features. If you use 2.5, the guide advises comparing 2.5 Flare with 2.6 Flare, and 2.5 Sunburst with 2.6 Sunburst, first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The speed figures are OpenAI's own. The announcement says Images 2.6 is 50% faster than before, but does not say what it was compared with or on which task it was measured. It also says that with quality set to low, Flare can make an image in as little as 6 seconds. That does not mean every request finishes within 6 seconds. The sentence comes with a low-quality condition."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/d5a201a6441ae27a6052a14a.gif",
+			"width": 960,
+			"height": 540,
+			"alt": "A demo chosen by OpenAI comparing the time to make one luxury travel ad at low quality. GPT-Image-2.5 Flare takes 7.08 seconds and GPT-Image-2.6 Flare takes 4.84 seconds. The video plays at 8x speed (OpenAI)",
+			"caption": [
+				{
+					"text": "A demo chosen by OpenAI comparing the time to make one luxury travel ad at low quality. GPT-Image-2.5 Flare takes 7.08 seconds and GPT-Image-2.6 Flare takes 4.84 seconds. The video plays at 8x speed (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video in the announcement compares the time to make one luxury travel ad at low quality. GPT-Image-2.5 Flare takes 7.08 seconds, and GPT-Image-2.6 Flare takes 4.84 seconds. The 46% label on the video matches 7.08 divided by 4.84. In terms of time taken, that is a cut of about 32%, so neither 50% nor 46% should be read as the amount of time saved. The video's 4.84 seconds is shorter than the 6 seconds in the announcement text, and since the measurement conditions were not published, there is no way to tell which is representative. No distribution from repeated runs was published either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The complexity and quality settings are different.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the guide, quality sets how much detail is drawn, such as texture or small text. The complexity setting controls how much planning happens before drawing: low, medium or high. The "
+				},
+				{
+					"text": "image generation guide",
+					"href": "https://developers.openai.com/api/docs/guides/image-generation"
+				},
+				{
+					"text": " says low suits small edits such as changing a background or a sign, and high can help with layouts that have a lot of text or complex relationships between elements. It also notes that high adds latency and can cause unwanted changes."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/93a833652534dcd539afd4ff.png",
+			"width": 1000,
+			"height": 4595,
+			"alt": "An OpenAI example that gives Sunburst the same prompt at medium quality and changes only complexity. From the top: low, medium, high, with one image picked for each level (OpenAI prompting guide)",
+			"caption": [
+				{
+					"text": "An OpenAI example that gives Sunburst the same prompt at medium quality and changes only complexity. From the top: low, medium, high, with one image picked for each level (OpenAI prompting guide)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An example chosen by OpenAI shows the difference. It gave Sunburst the same prompt at medium quality and changed only complexity. At low, a crown sits on the trophy. At medium, the trophy gets a laurel decoration and the jerseys get a crest. In both, a CHAMPIONS banner sits in front of the players. At high, the jerseys turn blue and the CHAMPIONS sign moves up into the stands. This is not just more detail. The design decisions changed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These differences can appear because the prompt did not specify the trophy, the jerseys or the text. And since only one image was picked for each level, this is not evidence that high is better. The guide also notes that if the prompt already sets the layout, text and style, the difference may be barely visible."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the settings need separate attention when you are exploring new designs and when you are revising an approved one. The guide's migration order is to first keep the prompt, reference images, size, quality and output format the same and compare with complexity at its default, then change only one of quality or complexity at a time and measure repeatedly. If the layout is right but small text is unreadable, it advises leaving complexity as is and comparing quality."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Edits are marked on a separate layer.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Markup editing has come to the API. According to the announcement, it is a feature that already existed in ChatGPT, now brought to the API, and the "
+				},
+				{
+					"text": "API changelog",
+					"href": "https://developers.openai.com/api/docs/changelog"
+				},
+				{
+					"text": " says it was added not only to 2.6 but also to supported 2.5 models. So it is not a 2.6-only feature. You send the original together with a separate transparent PNG to POST /v1/images/edits. The markup should not be merged onto the original before sending. After orientation is applied, the markup layer must have the same width and height as the first input image, and it applies only to that first input. Any other inputs are used as reference images. It cannot be used together with mask or prompt_rewriter. The first input image and the markup layer are each accepted up to 16,777,216 pixels, and the markup file up to 50MB."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/347bd6033b6f76d3df92c19c.png",
+			"width": 1200,
+			"height": 2990,
+			"alt": "A markup editing example chosen by OpenAI. Top: a preview of a kitchen photo with the red-circle markup layer overlaid. Middle: the Flare result. Bottom: the Sunburst result. Both turned the vase blue, but that does not mean everything else stayed the same (OpenAI prompting guide)",
+			"caption": [
+				{
+					"text": "A markup editing example chosen by OpenAI. Top: a preview of a kitchen photo with the red-circle markup layer overlaid. Middle: the Flare result. Bottom: the Sunburst result. Both turned the vase blue, but that does not mean everything else stayed the same (OpenAI prompting guide)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The example prompt asks to change the striped vase inside the red circle to cobalt blue ceramic, keep its shape, the dried stems and the rest of the kitchen unchanged, and remove the red circle. In both published results, from Flare and Sunburst, the vase turned blue and the circle is gone. But zooming into the published files shows that the dried stems are shaped slightly differently from the input, and the two results also differ from each other. The input is 1200x900, while the published result files are 1448x1086, so you cannot simply overlay them to compare either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI also advises that if some areas must stay identical down to the pixel, you should composite the approved edit onto the original. In my September 10 post "
+				},
+				{
+					"text": "“ChatGPT Images 2.5, released September 8”",
+					"href": "https://zeroone-dev.medium.com/chatgpt-images-2-5-9-8-%EC%B6%9C%EC%8B%9C-53af84c40274"
+				},
+				{
+					"text": ", I covered this as the problem of keeping your fixes in place. That issue carries over to 2.6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SVG comes out as a vector file.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To get SVG, you call POST /v1/images/generations with output_format set to svg and n set to 1. It is meant for icons and illustrations where you need to edit paths, shapes and colors. The documentation says the API first makes a reference image and then builds the SVG from it. The quality setting also applies to this reference image. There is no basis for reading this as the model drawing vectors from scratch."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/ed7dde4f9ef6ab9e2a8dd524.png",
+			"width": 1600,
+			"height": 986,
+			"alt": "An example chosen by OpenAI: Field & Flour bakery logo SVGs made from the same prompt. Flare is on the left and Sunburst on the right, shown as PNG previews converted for this post (OpenAI prompting guide)",
+			"caption": [
+				{
+					"text": "An example chosen by OpenAI: Field & Flour bakery logo SVGs made from the same prompt. Flare is on the left and Sunburst on the right, shown as PNG previews converted for this post (OpenAI prompting guide)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you open the two bakery logo files OpenAI published, they are in fact made of vector elements, with no raster images or external links. There are differences, though. The Flare file has no text elements, while in the Sunburst file, Field & Flour and BAKERY are text elements set in Georgia- and Arial-family fonts. On systems with different fonts, the lettering can look different, so to use it as a logo you may need a post-processing step that converts the text to outlines."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The scope is also narrow. The edits endpoint does not output SVG, and you cannot use an SVG as an edit input. Streaming, partial images, compression settings and prompt_rewriter are not supported either. The output is a static file with no scripts or external resources. To change an SVG you got, you have to edit the file yourself or generate it again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GIF is designed for short, looping motion.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GIF is also limited to the generations endpoint. You set output_format to gif, then choose frame_count from 2 to 64 frames (default 9) and frame_duration_ms from 20 to 2,000 milliseconds per frame (default 200, rounded to the nearest 10 milliseconds). The frame count, size and number of images must fit within the pixel budget for the whole request, so this does not mean you can use every maximum at a large size."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/5d786a550b93a24fed3aec36.gif",
+			"width": 512,
+			"height": 512,
+			"alt": "An example chosen by OpenAI: a 512x512 GIF made with Sunburst. It shows 9 frames at 200 milliseconds each, so it returns to the starting pose every 1.8 seconds (OpenAI prompting guide)",
+			"caption": [
+				{
+					"text": "An example chosen by OpenAI: a 512x512 GIF made with Sunburst. It shows 9 frames at 200 milliseconds each, so it returns to the starting pose every 1.8 seconds (OpenAI prompting guide)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The guide's example is a 512x512 monkey GIF made with Sunburst. At high quality, with 9 frames at 200 milliseconds each, it returns to the starting pose every 1.8 seconds. The frame count and length of the downloaded file also matched this description."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT and the API need to be looked at separately. In "
+				},
+				{
+					"text": "X",
+					"href": "https://x.com/OpenAI/status/2118124953832935810"
+				},
+				{
+					"text": ", OpenAI said that in ChatGPT, GIF speed can be adjusted and frames can be edited one at a time. The API edits endpoint, by contrast, does not output GIF, and does not support streaming, partial images, compression settings or prompt_rewriter. The OpenArt example prompt in the announcement asks for a sprite sheet of 3 columns and 2 rows, while the API guide's example sets the number of frames with frame_count. The documentation does not reveal how frames are produced internally, so there is no basis for treating it as a video generation model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Token prices are the same as 2.5.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The pricing page",
+					"href": "https://developers.openai.com/api/docs/pricing#image-generation"
+				},
+				{
+					"text": " lists, at the Standard tier, $5 per 1 million tokens for text input, $8 for image input and $30 for image output. Flare and Sunburst have the same rates, and they also match 2.5 Flare and 2.5 Sunburst on the current pricing page."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Same rates do not mean the same bill. The guide notes that token counts can differ by model even at the same quality. It says there is no extra charge for changing complexity, but it does not say token counts stay the same. Prompt and reference image inputs also add to the total. I could not verify per-image prices for this post, so I have left them out. The guide advises tracking cost per accepted image, along with response time, failures and retries, when you migrate. Even if generation gets faster, the cost goes up if you need more rerolls, so I think this number is the more realistic measure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's selected examples are not enough to judge yet.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-05-gpt-image-26/f8195a282b9e8a811d8f1fab.png",
+			"width": 1100,
+			"height": 3399,
+			"alt": "Flare (top) and Sunburst (bottom) results for the same streetwear ad request. Both include the requested English text, but this is an English example chosen by OpenAI, so it does not show accuracy in Korean (OpenAI prompting guide)",
+			"caption": [
+				{
+					"text": "Flare (top) and Sunburst (bottom) results for the same streetwear ad request. Both include the requested English text, but this is an English example chosen by OpenAI, so it does not show accuracy in Korean (OpenAI prompting guide)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the guide's streetwear ad example, both Flare and Sunburst included the requested English text, “Yours to Create.” The results look good, but every image and figure in this post comes from demos chosen by OpenAI. These are the limits confirmed so far."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "There is no independent verification. In the sources I checked, I found no independent benchmark that measured 2.6 on its own, and no comparison table against competing models. This post is also based on OpenAI's selected examples and documentation, not on a benchmark run independently."
+					}
+				],
+				[
+					{
+						"text": "How it handles Korean is unknown. There are examples of an English ad and a diagram translated into Spanish, but they are not evidence of accuracy in Korean. And a cleanly drawn diagram does not mean its content is correct."
+					}
+				],
+				[
+					{
+						"text": "Documented limits remain. The image generation guide lists the limits of GPT Image models as text placement and clarity, consistency of recurring characters or brand elements, and structured layouts, and says complex prompts can take up to 2 minutes. This describes the model family as a whole, so it is not a failure rate for 2.6."
+					}
+				],
+				[
+					{
+						"text": "Integration support may differ. The "
+					},
+					{
+						"text": "Sunburst",
+						"href": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst"
+					},
+					{
+						"text": " and "
+					},
+					{
+						"text": "Flare",
+						"href": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare"
+					},
+					{
+						"text": " model pages list only the image generation and edit endpoints as supported, and mark Responses and Batch as not supported. For edits, input_fidelity must be removed, and reasoning.summary is not supported. Changing only the model name in 2.5 code may not work. The maximum size for 2.6 remains unconfirmed, because the 2.5 values in the general guide cannot be carried over. I also could not find GIF limits by plan or any regional exceptions."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What OpenAI documented this time is less a new visual style than a set of controls for how much to plan, where to edit and which file format to output. I think the criteria for choosing an image model will shift too, from how impressive a single image looks to how cheaply it can deliver a ready-to-use file while disturbing an approved design as little as possible."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/introducing-images-2-6/",
+					"href": "https://openai.com/index/introducing-images-2-6/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The OpenAI logo and model name next to a paper-craft soccer scene, a Sunburst example from OpenAI's guide (OpenAI)",
+			"url": "/blog/2026-11-05-gpt-image-26/65dfd60124947cbcb4031f95.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "A demo chosen by OpenAI comparing the time to make one luxury travel ad at low quality. GPT-Image-2.5 Flare takes 7.08 seconds and GPT-Image-2.6 Flare takes 4.84 seconds. The video plays at 8x speed (OpenAI)",
+			"url": "/blog/2026-11-05-gpt-image-26/d5a201a6441ae27a6052a14a.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A demo chosen by OpenAI comparing the time to make one luxury travel ad at low quality. GPT-Image-2.5 Flare takes 7.08 seconds and GPT-Image-2.6 Flare takes 4.84 seconds. The video plays at 8x speed (OpenAI)",
+			"url": "/blog/2026-11-05-gpt-image-26/d69eec1eb1ea9dc41882d64a.mp4"
+		},
+		{
+			"kind": "image",
+			"caption": "An OpenAI example that gives Sunburst the same prompt at medium quality and changes only complexity. From the top: low, medium, high, with one image picked for each level (OpenAI prompting guide)",
+			"url": "/blog/2026-11-05-gpt-image-26/93a833652534dcd539afd4ff.png"
+		},
+		{
+			"kind": "image",
+			"caption": "A markup editing example chosen by OpenAI. Top: a preview of a kitchen photo with the red-circle markup layer overlaid. Middle: the Flare result. Bottom: the Sunburst result. Both turned the vase blue, but that does not mean everything else stayed the same (OpenAI prompting guide)",
+			"url": "/blog/2026-11-05-gpt-image-26/347bd6033b6f76d3df92c19c.png"
+		},
+		{
+			"kind": "image",
+			"caption": "An example chosen by OpenAI: Field & Flour bakery logo SVGs made from the same prompt. Flare is on the left and Sunburst on the right, shown as PNG previews converted for this post (OpenAI prompting guide)",
+			"url": "/blog/2026-11-05-gpt-image-26/ed7dde4f9ef6ab9e2a8dd524.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "An example chosen by OpenAI: a 512x512 GIF made with Sunburst. It shows 9 frames at 200 milliseconds each, so it returns to the starting pose every 1.8 seconds (OpenAI prompting guide)",
+			"url": "/blog/2026-11-05-gpt-image-26/5d786a550b93a24fed3aec36.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "An example chosen by OpenAI: a 512x512 GIF made with Sunburst. It shows 9 frames at 200 milliseconds each, so it returns to the starting pose every 1.8 seconds (OpenAI prompting guide)",
+			"url": "/blog/2026-11-05-gpt-image-26/e28c1e1e5f44e4716a155d80.mp4"
+		},
+		{
+			"kind": "image",
+			"caption": "Flare (top) and Sunburst (bottom) results for the same streetwear ad request. Both include the requested English text, but this is an English example chosen by OpenAI, so it does not show accuracy in Korean (OpenAI prompting guide)",
+			"url": "/blog/2026-11-05-gpt-image-26/f8195a282b9e8a811d8f1fab.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-05-gpt-image-26",
+	"sourceSha256": "7039fe6c86952a831f756ece3b2789a6162e69ffe7e1344ce465474e55278670",
+	"sourceUpdatedAt": "2026-11-05T00:50:06.045+00:00",
+	"translationPublishedAt": "2026-12-03T01:51:59.958Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:51:59.958Z"
+	}
+}

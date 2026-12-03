@@ -1,0 +1,215 @@
+{
+	"slug": "2026-09-04-gpt-6-astra",
+	"title": "OpenAI launches GPT-6 Astra",
+	"description": "Early this morning, a new model called GPT-6 Astra arrived. I watched the promotional video OpenAI posted on YouTube. It is well made and has a grand, impressive feel.",
+	"publishedAt": "2026-09-04T21:00:53+09:00",
+	"updatedAt": "2026-09-08T19:12:45+09:00",
+	"readingMinutes": 4,
+	"tags": [
+		"ChatGPT",
+		"Gpt 6",
+		"Astra",
+		"Ax",
+		"AI"
+	],
+	"mediumId": "cf0e1c13b679",
+	"mediumUrl": "https://medium.com/@zeroone-dev/gpt-6-astra%EC%9D%98-%EC%B6%9C%EC%8B%9C-cf0e1c13b679",
+	"cover": {
+		"src": "/blog/2026-09-04-gpt-6-astra/1-Z5sT0am5l_FHwEIMlztDMw.jpeg",
+		"width": 800,
+		"height": 629,
+		"thumb": {
+			"src": "/blog/2026-09-04-gpt-6-astra/1-Z5sT0am5l_FHwEIMlztDMw.thumb.jpg",
+			"width": 720,
+			"height": 566
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Early this morning, a new model called GPT-6 Astra arrived. I watched the promotional video OpenAI posted on YouTube. It is well made and has a grand, impressive feel."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "1QNsdr-Qx_I",
+			"title": "YouTube video",
+			"thumbnail": {
+				"src": "/blog/2026-09-04-gpt-6-astra/youtube-1QNsdr-Qx_I.jpg",
+				"width": 1280,
+				"height": 720
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the key idea behind this model is “ChatGPT will do any work a person can do on a computer.” It talks with you while it works, and it completes tasks in parallel, quickly and with very strong performance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "While reading up on it, I ran into so many benchmark results that I kept asking myself: “So is it better than Fable 5.1 or not, and is it cheaper?” So I put together a few points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, on a coding agent evaluation, Astra scored 67, on par with Claude Fable 5. That is higher than the 65 scored by its predecessor, GPT‑5.6 Sol, and its cost per task is less than half that of Fable 5. Compared with Sol, it also used about a third of the tokens for coding. (The latest Fable 5.1 scored 70.)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, on overall intelligence, it is surprisingly tied with its predecessor. Astra and Sol both scored 61 on the Artificial Analysis Intelligence Index. Rather than suddenly pulling ahead in every area, it is closer to a model that has improved specifically at using real tools to get work done."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-gpt-6-astra/1-Z5sT0am5l_FHwEIMlztDMw.jpeg",
+			"width": 800,
+			"height": 629,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-gpt-6-astra/0-tZ_xF8DbsDvbrWZG.jpeg",
+			"width": 1600,
+			"height": 1200,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, the efficiency gap stands out in real work. On OpenAI’s Agents’ Last Exam, Astra scored higher than Claude Opus 5 while using about 65% fewer output tokens. It also completed OSWorld computer tasks in about 47% less time than Sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fourth, as the model has become more capable, its safeguards have become much heavier. Astra is the first OpenAI model whose cyber capabilities have reached the ‘Critical’ level. At launch, OpenAI plans to offer it first to companies in its Trusted Access Program, then expand to regular paid plans and the API over the next few days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So I think the core of Astra is not being ‘No. 1 in overall intelligence.’ It is that AI has become much better, in both cost and execution, at taking on real work and finishing it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The yardstick for comparing models is now moving beyond implementation skill to task cost, execution, and how well a model can be supervised."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because of its performance and safety considerations, Astra is currently being rolled out in stages to a limited set of organizations only. Its safety is still being evaluated and the safeguards adjusted."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is probably a model users are really looking forward to. In response, Tibo, an engineer who leads ChatGPT and Codex, said on X that Codex usage limits will be reset every day, starting today and continuing until the day before Astra is released. (Thank you tibo)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-gpt-6-astra/0-vvISwVgJJqm7Oyqc.jpeg",
+			"width": 597,
+			"height": 252,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Which do you use, Claude or Codex? Will the release of Astra change the balance between them a lot again?"
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "P.S. The 1979 clip at the very start of the promotional video looks like an ordinary ad from that era. But there is a story behind it: it is historic footage of ‘Put That There,’ an HCI research project at MIT."
+					}
+				],
+				[
+					{
+						"text": "I think the homage to that historic footage is also part of the appeal."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#ChatGPT",
+					"href": "https://www.facebook.com/hashtag/chatgpt?__cft__[0]=AZjPbZdilt4tfRTW7wKEmjlR9Dv98Uxr7MyWGwmymPn-mrJD5lkJuo-YujbmCsjvBF85UQLDMZGpkMLW6ea0v6yb9NIXhipudVW-_oq-nzyQ6W3vGgtUrhaxWZR6TBcLrQQ_dTDHWwrZkz7Tich23NlynA0XXiB-iwmzZsjv5TERLzXOelrTDGOuBLw&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Codex",
+					"href": "https://www.facebook.com/hashtag/codex?__cft__[0]=AZjPbZdilt4tfRTW7wKEmjlR9Dv98Uxr7MyWGwmymPn-mrJD5lkJuo-YujbmCsjvBF85UQLDMZGpkMLW6ea0v6yb9NIXhipudVW-_oq-nzyQ6W3vGgtUrhaxWZR6TBcLrQQ_dTDHWwrZkz7Tich23NlynA0XXiB-iwmzZsjv5TERLzXOelrTDGOuBLw&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Astra",
+					"href": "https://www.facebook.com/hashtag/astra?__cft__[0]=AZjPbZdilt4tfRTW7wKEmjlR9Dv98Uxr7MyWGwmymPn-mrJD5lkJuo-YujbmCsjvBF85UQLDMZGpkMLW6ea0v6yb9NIXhipudVW-_oq-nzyQ6W3vGgtUrhaxWZR6TBcLrQQ_dTDHWwrZkz7Tich23NlynA0XXiB-iwmzZsjv5TERLzXOelrTDGOuBLw&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#GPT6",
+					"href": "https://www.facebook.com/hashtag/gpt6?__cft__[0]=AZjPbZdilt4tfRTW7wKEmjlR9Dv98Uxr7MyWGwmymPn-mrJD5lkJuo-YujbmCsjvBF85UQLDMZGpkMLW6ea0v6yb9NIXhipudVW-_oq-nzyQ6W3vGgtUrhaxWZR6TBcLrQQ_dTDHWwrZkz7Tich23NlynA0XXiB-iwmzZsjv5TERLzXOelrTDGOuBLw&__tn__=*NK-R"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-04-gpt-6-astra",
+	"sourceSha256": "5124807bd5acc4cbe7a2859dfabc3fc237b5f2b971442c7ea8e8f86ccfa2af95",
+	"sourceUpdatedAt": "2026-09-08T19:12:45+09:00",
+	"translationPublishedAt": "2026-12-03T01:33:05.281Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:33:05.281Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

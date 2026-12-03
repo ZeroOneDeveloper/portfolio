@@ -1,0 +1,339 @@
+{
+	"slug": "2026-11-19-gemini-4-neon",
+	"title": "Google releases Gemini 4 Neon, which scores higher than Gemini 4 Carbon",
+	"description": "Google has released Gemini 4 Neon. It scored 61.4 on the Artificial Analysis index, higher than Gemini 4 Carbon, but it costs more and takes longer per task than GPT-6.2 Astra.",
+	"publishedAt": "2026-11-20T04:05:02.280Z",
+	"updatedAt": "2026-11-19T02:46:51.426+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-19-gemini-4-neon/16913a15c0739057219cbd68.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-19-gemini-4-neon/16913a15c0739057219cbd68.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-gemini-4-neon/16913a15c0739057219cbd68.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini 4 Neon (Google)",
+			"caption": [
+				{
+					"text": "Gemini 4 Neon (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 18 US time (6 a.m. on November 19 in Korea), Google released "
+				},
+				{
+					"text": "Gemini 4 Neon",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+				},
+				{
+					"text": ". It is the fourth model in the Gemini 4 series, after Gemini 4 Argon on September 30, Gemini 4 Carbon on October 28 and Gemini 4 Hydrogen on November 12. Google described Carbon as the model for hard, long-running work and Hydrogen as the model for fast everyday tasks. Neon sits between them and balances depth with efficiency. "
+				},
+				{
+					"text": "The technical document Google released",
+					"href": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf"
+				},
+				{
+					"text": " says Neon is built on Carbon. Its context window is 1 million tokens, and its knowledge runs to March 2026."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of November 19, the announcement post on "
+				},
+				{
+					"text": "Hacker News",
+					"href": "https://news.ycombinator.com/item?id=50552424"
+				},
+				{
+					"text": " had 492 points and 454 comments, and the "
+				},
+				{
+					"text": "X post",
+					"href": "https://x.com/OfficialLoganK/status/2123167791922741362"
+				},
+				{
+					"text": " from Google's Logan Kilpatrick had 9,377 likes. On Hacker News, some commenters said they could not tell from the names alone which model ranks higher. Others asked what happens to Carbon if Neon is cheaper and also scores higher."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At its highest setting, Neon scores 1.4 points above Gemini 4 Carbon.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/models/gemini-4-neon"
+				},
+				{
+					"text": " ran its own measurements on Intelligence Index v5.0.1. Neon scored 61.4 at its highest setting, xhigh. Carbon at its highest setting, high, scored 60.0. Neon (xhigh) also took less time per task on average: 21.5 minutes, against 37.2 minutes for Carbon (high)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the default setting, high, the gap is also small. Neon (high) scored 59.6, 0.4 points below Carbon (high), but took 14.8 minutes, about 40% of Carbon's time. Ranked by each model's best score, Neon is third, behind Claude Fable 5.2 (64.6) and GPT-6.2 Astra (62.1)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Astra is missing from Google's comparison table.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google compared Neon with Claude Opus 5.5 and GPT-6.2 Sol, and said the models that score higher than Neon are larger and slower. That is true of Claude Fable 5.2. At its highest setting, it cost $26.54 and took 41.6 minutes per task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Astra is a different case. At the xhigh setting it scored 61.6, almost the same as Neon (xhigh). But its cost per task was $2.52, 39% of Neon's $6.44, and it took 7.4 minutes, about a third of Neon's time. Astra's token prices are 2.7 times Neon's, yet it still costs less per task. GPT-6.2 Sol (max) scores lower, at 57.3, but finishes a task for $1.01 in 8.5 minutes."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-gemini-4-neon/afae3a1d1d9813aacdbf8b41.png",
+			"width": 2400,
+			"height": 1010,
+			"alt": "Index scores, cost per task and time per task by model (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Index scores, cost per task and time per task by model (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From December, Neon's token prices are lower than Gemini 4 Carbon's.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Neon's "
+				},
+				{
+					"text": "API prices",
+					"href": "https://aistudio.google.com/docs/pricing"
+				},
+				{
+					"text": " are $3 per 1 million input tokens and $15 per 1 million output tokens. Cached input is $0.15. Batch processing costs half: $1.50 for input and $7.50 for output. Neon is not available on the Gemini API free tier."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until November 30, Carbon is cheaper on token prices alone. That is because Carbon's introductory price is $2 for input and $10 for output, and on December 1 it rises to $4 for input and $20 for output. From then on, Neon's token prices are 25% lower."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google said Neon (high) costs 32% less per task than Carbon. The $7.76 that Artificial Analysis now shows for Carbon (high) is calculated at December prices. Against that, Neon (high) at $3.74 is 52% lower. Google's 32% matches a comparison with the $5.48 shown for Carbon on November 13, which was based on the introductory price."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-gemini-4-neon/9fe118448bbed6b7586e5f92.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Google's summary of what Gemini 4 Carbon, Neon and Hydrogen are for, their prices and where to use them (Google)",
+			"caption": [
+				{
+					"text": "Google's summary of what Gemini 4 Carbon, Neon and Hydrogen are for, their prices and where to use them (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Neon scored highest on 13 of the 16 benchmarks Google chose.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Google's 16 benchmarks, not counting cybersecurity, Neon scored higher than Claude Opus 5.5 and GPT-6.2 Sol on 13. On Zapier's AutomationBench it scored 56.3%, 13.8 points above Opus 5.5 (42.5%). On GraphWalks, which tests long context up to 1 million tokens, it scored 95.2%, 15.1 points above Sol (80.1%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It scored lower on three. Opus 5.5 was ahead on Terminal-Bench 4.1 (65.2% vs. 65.8%) and FrontierCode 2.0 (46.2% vs. 47.3%). Sol was ahead on Chartography, which tests chart reading (73.5% vs. 75.1%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SWE-sweep needs to be read in two parts. Neon scored 39.0% when run in Antigravity, Google's coding tool. On mini-SWE, where models run under the same conditions, it scored 12.8%, a 1.2-point difference from Sol's 11.6%. The 39.0% reflects the effect of Antigravity as well as the model."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-19-gemini-4-neon/7a1791376aa1dbc8e2a923eb.png",
+			"width": 2400,
+			"height": 2130,
+			"alt": "Results by model on 16 benchmarks (Google)",
+			"caption": [
+				{
+					"text": "Results by model on 16 benchmarks (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Antigravity, Neon directs Hydrogen agents.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google said that besides being used on its own, Neon can act as an Orchestrator in Antigravity, splitting work among several Gemini 4 Hydrogen subagents. My earlier post "
+				},
+				{
+					"text": "“Gemini 4 Hydrogen scored higher than Gemini 4 Argon at less than half the cost”",
+					"href": "https://www.zero0ne.dev/blog/2026-11-13-gemini-4-hydrogen"
+				},
+				{
+					"text": " described a setup in which a large model plans and a fast model executes. Neon adds one more option for that setup. To use Neon in Antigravity and the Gemini app, you need a paid Google AI Pro or Ultra subscription."
+				}
+			]
+		},
+		{
+			"type": "bookmark",
+			"href": "https://www.youtube.com/watch?v=KgLLa4WhMSo",
+			"title": "Alan Turing's lab recreated with Gemini 4 Neon (Google)"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The full safety report is not out yet.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the same document, the full safety report will come out within a few days. Google said Neon's capability gains over Gemini 4 Argon were smaller than its own threshold. So it did not rerun all of its dangerous-capability evaluations, and it is carrying over Argon's results instead. For cyberattacks and biological threats, Google kept its assessment that it cannot rule out the model having reached the risk thresholds, and it is applying the matching safeguards. Neon's rate of refusing harmless questions is 3 points lower than Hydrogen's."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With Neon, Gemini 4 now has four models in seven weeks. I think the case for choosing Carbon will get narrower once its price rises in December. Still, GPT-6.2 Astra and Sol cost less and take less time per task, so Neon seems a better fit for teams that already use Google's tools."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Gemini 4 Neon (Google)",
+			"url": "/blog/2026-11-19-gemini-4-neon/16913a15c0739057219cbd68.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Index scores, cost per task and time per task by model (Artificial Analysis)",
+			"url": "/blog/2026-11-19-gemini-4-neon/afae3a1d1d9813aacdbf8b41.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Google's summary of what Gemini 4 Carbon, Neon and Hydrogen are for, their prices and where to use them (Google)",
+			"url": "/blog/2026-11-19-gemini-4-neon/9fe118448bbed6b7586e5f92.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Results by model on 16 benchmarks (Google)",
+			"url": "/blog/2026-11-19-gemini-4-neon/7a1791376aa1dbc8e2a923eb.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-19-gemini-4-neon",
+	"sourceSha256": "db7d37062fa5e71a118e7b0e0c69ade7b30f79faf169825853bff834db4065d8",
+	"sourceUpdatedAt": "2026-11-19T02:46:51.426+00:00",
+	"translationPublishedAt": "2026-12-03T01:55:26.399Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:55:26.399Z"
+	}
+}

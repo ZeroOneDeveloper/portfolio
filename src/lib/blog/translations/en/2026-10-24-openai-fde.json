@@ -1,0 +1,427 @@
+{
+	"slug": "2026-10-24-openai-fde",
+	"title": "OpenAI explains what its FDE team does once Codex can finish months of work in one go",
+	"description": "OpenAI has described how its FDE team works. This post follows that account to see what is left for FDEs once Codex takes over the custom code.",
+	"publishedAt": "2026-10-26T12:28:59.801Z",
+	"updatedAt": "2026-10-24T00:14:23.171+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-24-openai-fde/d87ce31a731b29afbcf6a30e.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-24-openai-fde/d87ce31a731b29afbcf6a30e.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-openai-fde/d87ce31a731b29afbcf6a30e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover: the OpenAI logo over a photo of the movement of John Harrison's H4 marine timekeeper (1759). Photo: Tatters ❀, Wikimedia Commons (CC BY-SA 2.0), resized and darkened on the left.",
+			"caption": [
+				{
+					"text": "Cover: the OpenAI logo over a photo of the movement of John Harrison's H4 marine timekeeper (1759). Photo: Tatters ❀, "
+				},
+				{
+					"text": "Wikimedia Commons",
+					"href": "https://commons.wikimedia.org/wiki/File:Clock_that_changed_the_world_(H4,_1759)_-_Flickr_-_Tatters_%E2%9D%80.jpg"
+				},
+				{
+					"text": " ("
+				},
+				{
+					"text": "CC BY-SA 2.0",
+					"href": "https://creativecommons.org/licenses/by-sa/2.0"
+				},
+				{
+					"text": "), resized and darkened on the left."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 22 (US time), OpenAI published a post titled ‘What FDE means at OpenAI’. It was written by Colin Jarvis, who leads OpenAI's FDE (Forward Deployed Engineer) organization. The post opens with a question a team member put to Jarvis: “If Codex can build in one go the use cases we've spent the past few months building, what are we supposed to do?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An FDE is a developer who goes into a customer company and puts AI to work in its actual operations. This is the job I wrote about on October 14 in "
+				},
+				{
+					"text": "‘Far from being replaced by AI, developers are being hired at ₩500 million a year’",
+					"href": "https://zeroone-dev.medium.com/a999ffb6738a"
+				},
+				{
+					"text": ", the one AI companies are paying hundreds of millions of won to bring in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But if much of an FDE's work is writing code, then the better coding agents get, the less room there should be for FDEs. OpenAI answered this question directly by sharing real cases and numbers from its own FDE team."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: they go looking for harder problems.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The answer is in the post's last sentence. Once Codex can handle features that took months to build, the team goes looking for harder problems. Jarvis wrote that the FDE team is doing its job only if it makes its own involvement unnecessary every couple of months."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The team was formed in early 2025. Jarvis calls the gap between what a model appears able to do and what people can reliably use in their actual work the ‘deployment gap’, and says the team was created to narrow it. Models often do well on benchmarks but fail to get the work done amid real-world variables and constraints."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-openai-fde/b1f425c3206ccdca23acc12f.png",
+			"width": 1672,
+			"height": 941,
+			"alt": "FDEs solve hard, unsolved problems first, then turn them into reusable packages once the technology catches up (OpenAI).",
+			"caption": [
+				{
+					"text": "FDEs solve hard, unsolved problems first, then turn them into reusable packages once the technology catches up (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At first, they wrote custom code for each customer.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The case described in the most detail is a large semiconductor customer. In mid-2025, about 15 FDEs were working with this company on more than 10 use cases. The goal was to rebuild the chip verification process around AI. In the semiconductor industry, verification can take up about 70% of a project's total work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some of the FDEs on the project had joined OpenAI only days earlier and had never worked in semiconductors. They joined the customer's verification team, worked alongside it, and studied chip design whenever they could. They began by designing evaluations (evals) with the customer's engineers, then used them to check whether the AI wrote useful tests and correctly caught chip defects."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Within the first 3 to 6 months, every use case went into production. OpenAI reported the following results."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "About 48% less time spent creating directed tests with AI"
+					}
+				],
+				[
+					{
+						"text": "A median 22% performance improvement in kernel optimization"
+					}
+				],
+				[
+					{
+						"text": "Debugging that used to take weeks cut to hours"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After seeing the results, the customer's chief hardware officer reportedly asked, “Did you work as a chip designer before you came here?” Jarvis wrote that FDEs don't need to know the industry from the start, but learning it is their own responsibility. Coding assistants now let them build software faster, so understanding the customer's business has become that much more important."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They removed about 90% of the custom code.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The problem came next. The value was proven, but expanding to other teams required too much custom integration work for each use case. Each use case had its own harness (the code that connects tools to a model and manages execution), terminal UI and CLI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meanwhile, Codex got better. One FDE ran an experiment rebuilding an application around Codex, and the team moved the use cases onto a shared Codex-based harness. The custom applications became plugins and skills running on Codex. Since Codex also took over the interface, the separately built terminal UIs and CLIs were no longer needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As a result, they removed about 90% of the custom code in each project. Because every use case improves when Codex improves, there was also less glue code to add for each one. Core capabilities were bundled into skills and plugins so that the customer's AI CoE (its in-house AI team) could manage them in one place."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-openai-fde/0b3db3786d8b0cbed502b80c.jpg",
+			"width": 2000,
+			"height": 864,
+			"alt": "How the semiconductor customer's use cases changed in structure. Left: the earlier setup, which combined specialized agents and custom tools. Right: a simpler setup built around Codex, skills, MCP and code repositories (OpenAI).",
+			"caption": [
+				{
+					"text": "How the semiconductor customer's use cases changed in structure. Left: the earlier setup, which combined specialized agents and custom tools. Right: a simpler setup built around Codex, skills, MCP and code repositories (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Expanding to other teams also became simpler. You swap the connectors or MCP servers for that team's own, build new evals, and go straight into production. There was even a dedicated skill for building evals. In one case from August 2026, the first deployment took two months, while expanding to a second team took one day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What Jarvis stressed is the order. LLMs make building fast, so you use that speed to ship something useful first, learn what actually works, and then expand only what has proven effective. Writing the custom code by hand showed the team what mattered. Because they knew that, when the underlying product improved, they could replace most of the custom implementation with the product and still keep the value."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They built products the same way.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Other cases follow the same pattern. OpenAI Presence, an enterprise voice and chat agent product, grew out of real customer deployments. It started with Swarm and went through the Agents API, and today one customer handles more than half of its calls with AI. As it was deployed across several customers, the parts other teams could also use were built into Presence."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With Thrive Holdings, the team built Tax AI for accounting firms. During the pilot it processed 7,000 tax returns and raised throughput by about 50%. The hardest were rental property returns: reaching 90% precision and recall took six weeks of engineering and practitioner review. The patterns built here are now being extended to other complex tax documents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What the model can't do goes to the research team.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The FDE team does one more thing. It finds work the model itself still can't do. Jarvis wrote that if you only build what today's models can do, the research team can't find the gaps it needs to fill next."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The example given is a large telecom company. OpenAI had already built a customer support platform with this company, and the customer wanted to extend it to voice. Voice made up about 90% of all its customer support work. But on the core evaluation of whether the model could do the job in a live service, it scored about 60%. Its function calling and instruction following in customer support situations fell short."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The FDEs explained this to the customer plainly and brought the research team into the project. The FDEs built the platform with the customer and defined what the model needed to do, while the research team filled in the missing capabilities. With each new model snapshot, they checked how much it had improved against the customer's criteria. Over six months, the core evaluation score rose from about 60% to 80%, then to over 90%, reaching production level. The resulting voice model is now also used in other customers' support services and in Presence."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-openai-fde/d4667cbbbbbb8eff2fd1e354.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "Audio Big Bench accuracy of OpenAI's real-time voice models, rising from 65.6% for GPT-4o Realtime (December 2024) to 92.29% for GPT-Realtime 2 (May 2026). This benchmark is separate from the telecom company's core evaluation (OpenAI).",
+			"caption": [
+				{
+					"text": "Audio Big Bench accuracy of OpenAI's real-time voice models, rising from 65.6% for GPT-4o Realtime (December 2024) to 92.29% for GPT-Realtime 2 (May 2026). This benchmark is separate from the telecom company's core evaluation (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the end, what FDEs bring is evaluation and judgment.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The word that keeps coming up throughout the post is evaluation. At the semiconductor customer, the team started by designing evals with the customer's engineers, and building new evals was a key step in expanding to other teams. In the telecom case, seeing a 60% eval score is what led them to bring in the research team. Codex writes more and more of the code, but deciding what counts as success, and the criteria for measuring it, has to come from people who understand the customer's work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The slide Jarvis puts up at the start of every FDE team session makes the same point: “Start from the outcome you want, do what it takes to succeed, then scale.” Jarvis also noted that an impressive demo wins people over only until someone asks whether it works in a real environment."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-openai-fde/840f30693d3db31ded396988.png",
+			"width": 1698,
+			"height": 926,
+			"alt": "The message Jarvis puts up at every FDE team session. It sets Harrison's marine timekeepers H1 (1735) and H4 (1759) side by side, with the advice to make it work first and refine it later (OpenAI).",
+			"caption": [
+				{
+					"text": "The message Jarvis puts up at every FDE team session. It sets Harrison's marine timekeepers H1 (1735) and H4 (1759) side by side, with the advice to make it work first and refine it later (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This becomes even clearer when applied to Korea. In Korea, the SI (system integration) approach of building custom software for each client is familiar, and the FDE label is often placed on top of it. OpenAI's case points the other way. Custom code is used while learning the problem, and what is learned is bundled into skills and plugins so the next team can pick it up in a day. The goal is to strip custom code out, not pile it up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, these are cases OpenAI chose.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's post is also a recruiting piece that introduces its own team. It ends with a line inviting readers to join. It does not name the semiconductor customer or the telecom company, and it does not explain how figures like 48%, 22% and 90% were measured. The figures of two months for the first deployment and one day for the second team also come from a single case in August 2026. It is hard to read them as meaning this will happen at every customer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the direction is clear. With Codex able to do months of work at once, OpenAI's answer was not to cut back on FDEs but to keep moving where they stand. Problems once solved with custom code become basic product features, and FDEs move on to the next problem the model can't handle yet. I think what an FDE is worth will depend less on how fast they write code and more on how well they understand the customer's work and define what success means."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/forward-deployed-engineering-means",
+					"href": "https://openai.com/index/forward-deployed-engineering-means"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover: the OpenAI logo over a photo of the movement of John Harrison's H4 marine timekeeper (1759). Photo: Tatters ❀, Wikimedia Commons (CC BY-SA 2.0), resized and darkened on the left.",
+			"url": "/blog/2026-10-24-openai-fde/d87ce31a731b29afbcf6a30e.png"
+		},
+		{
+			"kind": "image",
+			"caption": "FDEs solve hard, unsolved problems first, then turn them into reusable packages once the technology catches up (OpenAI).",
+			"url": "/blog/2026-10-24-openai-fde/b1f425c3206ccdca23acc12f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "How the semiconductor customer's use cases changed in structure. Left: the earlier setup, which combined specialized agents and custom tools. Right: a simpler setup built around Codex, skills, MCP and code repositories (OpenAI).",
+			"url": "/blog/2026-10-24-openai-fde/0b3db3786d8b0cbed502b80c.jpg"
+		},
+		{
+			"kind": "image",
+			"caption": "Audio Big Bench accuracy of OpenAI's real-time voice models, rising from 65.6% for GPT-4o Realtime (December 2024) to 92.29% for GPT-Realtime 2 (May 2026). This benchmark is separate from the telecom company's core evaluation (OpenAI).",
+			"url": "/blog/2026-10-24-openai-fde/d4667cbbbbbb8eff2fd1e354.jpg"
+		},
+		{
+			"kind": "image",
+			"caption": "The message Jarvis puts up at every FDE team session. It sets Harrison's marine timekeepers H1 (1735) and H4 (1759) side by side, with the advice to make it work first and refine it later (OpenAI).",
+			"url": "/blog/2026-10-24-openai-fde/840f30693d3db31ded396988.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-24-openai-fde",
+	"sourceSha256": "29ef5af96b201ec567488864393462bed2db997f8d26c0a6b357d9213ccb1ca5",
+	"sourceUpdatedAt": "2026-10-24T00:14:23.171+00:00",
+	"translationPublishedAt": "2026-12-03T01:47:07.431Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:47:07.431Z"
+	}
+}

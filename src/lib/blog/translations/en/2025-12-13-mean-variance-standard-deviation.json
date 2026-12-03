@@ -1,0 +1,935 @@
+{
+	"slug": "2025-12-13-mean-variance-standard-deviation",
+	"title": "Mean, variance, and standard deviation",
+	"description": "In Korea, the elementary school math curriculum does not cover probability theory or statistics in depth. But through its ‘Data and Possibility’ strand, students build a foundation by presenting data in tables and graphs and learning the concept of the ‘average’.",
+	"publishedAt": "2025-12-13T23:36:06+09:00",
+	"updatedAt": "2025-12-14T23:13:28+09:00",
+	"readingMinutes": 9,
+	"tags": [
+		"평균",
+		"분산",
+		"표준편차",
+		"확률과통계",
+		"확통"
+	],
+	"mediumId": "3b665a2cf13d",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%ED%8F%89%EA%B7%A0-%EB%B6%84%EC%82%B0-%ED%91%9C%EC%A4%80%ED%8E%B8%EC%B0%A8-3b665a2cf13d",
+	"cover": {
+		"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-z5s18dUL23i9PntIpEu1sA.png",
+		"width": 640,
+		"height": 480,
+		"thumb": {
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-z5s18dUL23i9PntIpEu1sA.thumb.jpg",
+			"width": 640,
+			"height": 480
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, the elementary school math curriculum does not cover probability theory or statistics in depth. But through its ‘Data and Possibility’ strand, students build a foundation by presenting data in tables and graphs and learning the concept of the ‘average’."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Later, in middle and high school math, students study it systematically in the ‘Probability and Statistics’ course. It is an important field, one that continues to be taught in university mathematics as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In this post, I will cover what could be called the first step in probability and statistics: "
+				},
+				{
+					"text": "mean, variance, and standard deviation",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Mean"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Variance and standard deviation may not feel familiar, but we come across the concept of the ‘average’ all the time in daily life: ‘average grade’, ‘the average of …’."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the dictionary, the mean, or average, is defined as follows."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "「1」 Making the quality or quantity of several things uniform and even.\n「2」 『Mathematics』 A number that holds the middle value of several numbers or of quantities of the same kind. There are the arithmetic mean, the geometric mean, the harmonic mean and others, but the term generally refers to the arithmetic mean. ≒ yeondeung, jungsu, mean value, mean number, mean figure.\n"
+					},
+					{
+						"text": "- Standard Korean Language Dictionary, National Institute of Korean Language",
+						"href": "https://stdict.korean.go.kr/search/searchView.do?word_no=496006&searchKeywordTo=3#"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The mean we usually talk about is said to refer to the ‘arithmetic mean’."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In this post, I will cover only the arithmetic mean. I will cover the geometric mean and the harmonic mean in other posts.",
+					"italic": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Representative values, the values that represent a set of data, include "
+				},
+				{
+					"text": "mean",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "median",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "mode",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "quartiles",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "percentiles",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "trimmed mean",
+					"bold": true
+				},
+				{
+					"text": " and so on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of these, the ‘mean’ is the most commonly used representative value."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The mean (arithmetic mean) is the sum of all the data values divided by the number of values. It can be written as a formula as follows."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-QKqLCvq5elfaQjKKUBcYhg.png",
+			"width": 611,
+			"height": 134,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In probability and statistics classes, you have probably seen μ (mu) and x̄ (x bar) used as symbols for the mean. μ is the mean of a population (the population mean), and x̄ is the mean of a sample drawn from the population (the sample mean)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here, anyone who has studied ‘random variables’"
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "‘The expected value is the mean.’"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "has probably heard this said."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The expected value is the value that the average of the results gets closer and closer to as the same random experiment is repeated many times under the same conditions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I will cover the ‘expected value’ in more detail in the next post, on ‘random variables’.",
+					"italic": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, consider a game where you toss a fair coin and receive ₩1,000 if it lands heads and ₩0 if it lands tails. Heads and tails each have a 50% chance. After a few tosses, you may have received only ₩0, or only ₩1,000. But if you repeat this experiment enough times, the average amount you win per toss settles near ₩500. At first you do not know how much you will get, but if you toss the coin many more times, you can expect to get ₩500 on average. Calculating the expected value also shows that you can expect ₩500."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-z5s18dUL23i9PntIpEu1sA.png",
+			"width": 640,
+			"height": 480,
+			"alt": "Figure 1. In a coin toss, the average reward per toss converges to the theoretical expected value of ₩500 as the number of trials increases.",
+			"caption": [
+				{
+					"text": "Figure 1.",
+					"href": "https://github.com/ZeroOneDeveloper/MediumBlog/blob/main/01/expectationValue.py",
+					"bold": true,
+					"italic": true
+				},
+				{
+					"text": " In a coin toss, the average reward per toss converges to the theoretical expected value of ₩500 as the number of trials increases.",
+					"href": "https://github.com/ZeroOneDeveloper/MediumBlog/blob/main/01/expectationValue.py",
+					"italic": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The graph above shows the average over 100,000 trials run in Python using a random function."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In other words, just as the “average” comes to ₩500 when ₩1,000 and ₩0 each come up with a probability of one half, you can think of the expected value as ‘the mean of a random variable’."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Variance"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In daily life, we often say that something is ‘well dispersed’. Put simply, ‘dispersed’ here means something like ‘spread out evenly’. For example, suppose we have the following test scores (0 to 100 points) for 10 students each in Class A and Class B."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Class A: 78, 79, 80, 80, 81, 82, 79, 81, 80, 80"
+					}
+				],
+				[
+					{
+						"text": "Class B: 50, 60, 70, 80, 90, 90, 95, 100, 85, 80"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Just by looking, you can see that Class A's scores are mostly around 80. Class B's scores, on the other hand, are hard to describe as sitting near any particular score."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is what I think ‘variance’ means: given another data set like Class B's, it is a measure that shows in numbers which class is more evenly distributed."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "「3」 『Mathematics』 The arithmetic mean of the values obtained by squaring the deviations, where a deviation is the difference between a statistical value and the mean. When the variance is small, the data cluster around the mean. When it is large, many of the data lie far from the mean."
+					}
+				],
+				[
+					{
+						"text": "- Standard Korean Language Dictionary, National Institute of Korean Language",
+						"href": "https://stdict.korean.go.kr/search/searchView.do?word_no=434635&searchKeywordTo=3#"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To understand the mathematical definition of ‘variance’, you need to understand that it is the mean of the values you get by taking the difference between each value and the mean, the "
+				},
+				{
+					"text": "‘deviation’",
+					"bold": true
+				},
+				{
+					"text": ", and "
+				},
+				{
+					"text": "squaring",
+					"bold": true
+				},
+				{
+					"text": " it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "‘Deviation’",
+					"bold": true
+				},
+				{
+					"text": " is found by first getting the ‘mean’ of the data and then taking the difference between each data value and the mean. As a formula, it looks like this."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-gY2bcOo4KVv0kSeqydblyQ.png",
+			"width": 550,
+			"height": 39,
+			"alt": "Deviation of each data point",
+			"caption": [
+				{
+					"text": "Deviation of each data point"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Square these, add them all together, and divide by the number of data points (n), that is, take the mean, and you get the ‘variance’. As a formula, it looks like this."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-OJWZanXb_c3VWhweZv9KoA.png",
+			"width": 272,
+			"height": 134,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using the score data above, the variances are as follows."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Class A variance: 1.2"
+					}
+				],
+				[
+					{
+						"text": "Class B variance: 225.0"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the smaller the variance, the more evenly the data are distributed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the "
+				},
+				{
+					"text": "key point",
+					"bold": true
+				},
+				{
+					"text": " here is that it is the sum of the "
+				},
+				{
+					"text": "‘squared’",
+					"bold": true
+				},
+				{
+					"text": " deviations. It seems we could simply add up the differences, so why do we square them before adding?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, the biggest problem is that the sum of the deviations is 0. If you want to check whether that is really true, take the score data above, find the deviations, and add them up. The mean of that data is 80. Find the deviations and add them all, and the total comes to 0."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-LraYwiw2IvVOvb4gGNmoxQ.png",
+			"width": 500,
+			"height": 600,
+			"alt": "Figure 2. Visualizing deviations",
+			"caption": [
+				{
+					"text": "Figure 2.",
+					"href": "https://github.com/ZeroOneDeveloper/MediumBlog/blob/main/01/plot_deviations_from_mean.py",
+					"bold": true
+				},
+				{
+					"text": " Visualizing deviations",
+					"href": "https://github.com/ZeroOneDeveloper/MediumBlog/blob/main/01/plot_deviations_from_mean.py"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To prove it mathematically, it goes as follows."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-QxWs09zj72dg6PbopRHuoQ.png",
+			"width": 375,
+			"height": 98,
+			"alt": "x̄, the mean",
+			"caption": [
+				{
+					"text": "x̄, the mean"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-4o9GSxOlu3smjvxFswSdAw.png",
+			"width": 907,
+			"height": 134,
+			"alt": "Expression for the sum of deviations",
+			"caption": [
+				{
+					"text": "Expression for the sum of deviations"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-qE57jreeJp7JW0rKgJ6YhQ.png",
+			"width": 697,
+			"height": 134,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-k4YGIXyGksoev3uxoQbLQA.png",
+			"width": 321,
+			"height": 134,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This shows that the sum of the deviations is 0."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Then, since all we need to solve is “the problem of negative and positive values canceling each other out”, it might seem at first that we could just add up the absolute values of the deviations. So why squares, of all things?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are several reasons for this."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1. It is much easier to handle mathematically.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you know differentiation, you will know that the absolute value function |x| has a cusp, so it is not differentiable everywhere. (It is not differentiable at x = 0.)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Later on, we will need to find the value that minimizes the sum of errors. Differentiation lets us find that minimum efficiently, so it matters that the function is differentiable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because many theories in probability and statistics are built around the ‘mean’, squared deviations naturally became the standard choice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2. Properties that hold come along with it.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Later, when we deal with random variables, we will look at properties like the following."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Var(aX + b) = a²Var(X)"
+					}
+				],
+				[
+					{
+						"text": "Var(X + Y) = Var(X) + Var(Y) (when the random variables X and Y are independent)"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These relationships hold because we use ‘squared deviations’. As a result, variance is easy to calculate when working with sums of several random variables, and theories we will learn later, such as confidence intervals and hypothesis testing, can be developed systematically."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3. Large deviations are reflected more strongly.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using squares means we can expect an ‘exponential’ kind of change."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When there are extreme values far from the mean, we can expect the variance to reflect them even more strongly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Concepts derived for these reasons, such as "
+				},
+				{
+					"text": "M",
+					"bold": true
+				},
+				{
+					"text": "ean "
+				},
+				{
+					"text": "S",
+					"bold": true
+				},
+				{
+					"text": "quared "
+				},
+				{
+					"text": "E",
+					"bold": true
+				},
+				{
+					"text": "rror (MSE), come up often. Once you get into statistics and machine learning, there is no end to these topics, so I recommend that anyone interested look them up and build on them."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Standard deviation"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The standard deviation is something you will meet constantly as you study probability and statistics, so I hope you get the concept clear."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Simply put, the standard deviation is the square root of the variance."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "『Mathematics』 A number that shows how widely data are dispersed. It is the positive square root of the variance. A small standard deviation means the degree of dispersion around the mean is small."
+					}
+				],
+				[
+					{
+						"text": "- Standard Korean Language Dictionary, National Institute of Korean Language",
+						"href": "https://stdict.korean.go.kr/search/searchView.do?word_no=355344&searchKeywordTo=3"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The standard deviation of a population is usually written σ (sigma), and that of a sample drawn from it is written s. Since variance is the square of the standard deviation, the variances are written σ² and s², respectively."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So why, when variance is already variance, do we define the ‘degree of spread’ again as something called the standard deviation?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, part of the reason is to match the "
+				},
+				{
+					"text": "‘units’",
+					"bold": true
+				},
+				{
+					"text": " of the spread."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Variance is the sum of squared deviations. "
+				},
+				{
+					"text": "Squaring",
+					"bold": true
+				},
+				{
+					"text": " is the part to focus on here."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, suppose the squared deviation for a single data point is as follows. (Since this is score data, let's say the unit is ‘points’.)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "(75 points – 80 points)² = (-5 points)² = 25 points² ?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In daily life we understand “it's so many points”, but have we ever seen anything like ‘so many points²’?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is why we apply the square root: to bring the units back to something we can understand intuitively. Even in the example above, ‘the data are spread within about 5 points of the mean’ is easier to grasp than ‘there is a spread of 25 points²’."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The scale",
+					"bold": true
+				},
+				{
+					"text": " shrinks to something we can grasp intuitively, and the "
+				},
+				{
+					"text": "units",
+					"bold": true
+				},
+				{
+					"text": " are brought into line. That is why the standard deviation uses the square root of the variance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also, the "
+				},
+				{
+					"text": "‘normal distribution’",
+					"bold": true
+				},
+				{
+					"text": ", which we will cover later, is generalized in terms of the standard deviation rather than the variance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even on simple reflection, using the standard deviation, which already has the square root applied, is more convenient than writing the square root of the variance in formulas."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of course, we do not use the standard deviation just because it is convenient to write. In the normal distribution, it is σ (the standard deviation) that directly controls the ‘width of the distribution’."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2025-12-13-mean-variance-standard-deviation/1-UKsGy-W0ChVNvS6_xpVw2g.png",
+			"width": 256,
+			"height": 111,
+			"alt": "Standardization formula for the normal distribution",
+			"caption": [
+				{
+					"text": "Standardization formula for the normal distribution"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I will go into more detail when we cover the normal distribution, but in a formula like the one above, too, it is σ (the standard deviation) that is used directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The standard deviation is a measure that tells us, when we look at the data as a whole, how widely they are spread around the mean."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Wrapping up"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the next post, I will cover "
+				},
+				{
+					"text": "‘random variables’",
+					"bold": true
+				},
+				{
+					"text": " and "
+				},
+				{
+					"text": "‘expected value’",
+					"bold": true
+				},
+				{
+					"text": ", which I have mentioned many times above."
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2025-12-13-mean-variance-standard-deviation",
+	"sourceSha256": "bcafd79442b0923b6995e270d8ca5a157348ce8cca840129416fcd1c961fdf5a",
+	"sourceUpdatedAt": "2025-12-14T23:13:28+09:00",
+	"translationPublishedAt": "2026-12-03T01:35:44.596Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:35:44.596Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

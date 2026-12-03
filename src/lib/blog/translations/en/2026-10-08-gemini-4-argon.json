@@ -1,0 +1,456 @@
+{
+	"slug": "2026-10-08-gemini-4-argon",
+	"title": "Google announces Gemini 4 Argon: is it really number one?",
+	"description": "Google announced its new top model, Gemini 4 Argon, on September 30 (US time). It is Google’s first model above the Flash tier in just over seven months.",
+	"publishedAt": "2026-10-08T12:19:36+09:00",
+	"updatedAt": "2026-10-08T12:19:36+09:00",
+	"readingMinutes": 10,
+	"tags": [
+		"Gemini",
+		"AI",
+		"LLM"
+	],
+	"mediumId": "3643ce326314",
+	"mediumUrl": "https://medium.com/@zeroone-dev/gemini-4-argon%EC%9D%80-%EC%A0%95%EB%A7%90-1%EB%93%B1%EC%9D%BC%EA%B9%8C-3643ce326314",
+	"cover": {
+		"src": "/blog/2026-10-08-gemini-4-argon/1-6jBsk0Nm05DiyhUXdwcbZA.jpeg",
+		"width": 1408,
+		"height": 792,
+		"thumb": {
+			"src": "/blog/2026-10-08-gemini-4-argon/1-6jBsk0Nm05DiyhUXdwcbZA.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google announced its new top model, Gemini 4 Argon, on September 30 (US time). It is Google’s first model above the Flash tier in just over seven months."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-gemini-4-argon/1-6jBsk0Nm05DiyhUXdwcbZA.jpeg",
+			"width": 1408,
+			"height": 792,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The subtitle of Google’s post reads: “Gemini 4 Argon delivers frontier performance on complex tasks in real-world software development, enterprise knowledge work such as law and finance, and cyber defense.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That confidence rests on the scorecard Google released alongside it. It sets Argon against GPT-6 Astra, Claude Fable 5.1, and Claude Opus 5.5 on 18 tests, and Argon is "
+				},
+				{
+					"text": "first or tied for first on 13 of them",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-gemini-4-argon/1-gH813zXU5xKleaPX2zaNDQ.jpeg",
+			"width": 1400,
+			"height": 1404,
+			"alt": "Blue cells mark tests where Gemini 4 Argon is first (including ties). Gray cells mark tests where another model is first.",
+			"caption": [
+				{
+					"text": "Blue cells mark tests where Gemini 4 Argon is first (including ties). Gray cells mark tests where another model is first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, however, Artificial Analysis (AA), which tests AI models independently, gave Argon an overall score of 53. That matches GPT-6 Astra and Claude Fable 5.1, and is below Claude Opus 5.5 (58) and Sonnet 5.5 (56). Ranked model by model, it is tied for third."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-gemini-4-argon/1-w-IhxflZQLrrYxrlc0ftMw.jpeg",
+			"width": 1350,
+			"height": 1195,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://artificialanalysis.ai/articles/gemini-4-argon-google-top-three-labs",
+					"href": "https://artificialanalysis.ai/articles/gemini-4-argon-google-top-three-labs"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First on 13 tests, yet tied for third. To give you the conclusion first: once again, "
+				},
+				{
+					"text": "both are right.",
+					"bold": true
+				},
+				{
+					"text": " The only difference is which tests were used and which models Argon was compared with. Let’s start with what has improved."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "What has improved"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Google’s table, the biggest gaps are in workplace tasks. On a test that has models do legal research and drafting (Harvey’s Legal Agent Benchmark), Argon scores 19.6%, nearly three times the runner-up, Claude Fable 5.1 (6.7%). On a work-automation test built by Zapier (AutomationBench), it scores 51.3%, almost 9 points ahead of the runner-up, Opus 5.5 (42.5%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is also strong with long material. On a test of tracing connections through very long material (GraphWalks), it scores 84.2% at the longest length, more than 12 points above GPT-6 Astra (71.8%). On a test of understanding long videos (LVBench), it posts the top score, 91.7%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It can also write far more in one go. The output limit has grown from 64,000 tokens to 1 million tokens, more than 15 times larger. A token is the unit an AI uses to read and write text. Think of it roughly as a chunk of a word. This becomes important later, when we get to pricing. Google explains that “with room to think deeply and write hundreds of thousands of tokens at once, reasoning becomes deep enough to solve hard problems in a single attempt.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google’s own early internal use is also interesting. Argon agents analyzed memory-usage records across Google’s data centers and applied optimizations on their own, freeing up more than 300 TiB of memory, according to Google. In the existing Rust version of a video decoder (libgav1), they also converted 32,000 lines of optimized code (SIMD) into safe Rust code, making it 2.7 times faster."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Between first place and a tie for third"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Look closely at Google’s table, though, and there are gaps. It compares Argon with only three models: GPT-6 Astra, Claude Fable 5.1, and Claude Opus 5.5. Claude Sonnet 5.5, released two days earlier, and GPT-6.1 Sol, released one day earlier, are not included. Leaving out models that came out just before the announcement is understandable. Still, Sonnet 5.5 is second overall on AA (56 points), and GPT-6.1 Sol scores 52, one point below Argon, at a much lower cost per task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The tests where Argon is weak are in the table as well. On a test of completing multi-step coding tasks in the terminal (Terminal-bench 4.0), it scores 57.4%, last among the four models. On another coding test (FrontierSWE v2), it is also last, at 55.0%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AA’s tests do not sidestep this weakness. Its overall score combines ten tests, and Terminal-Bench 4.0 is one of them. There, Argon scores 57.1%, fourth behind Sonnet 5.5 (63.6%), Opus 5.5 (59.6%), and GPT-6 Astra (59.1%). On the work-automation test AA ran itself (AutomationBench-AA), by contrast, Argon is first at 77.5%, more than 6 points ahead of second-place Sonnet 5.5 (71.3%)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-gemini-4-argon/1-Kma_wUE760lOW87Ff2tymA.jpeg",
+			"width": 1400,
+			"height": 1028,
+			"alt": "Top: the work-automation test. Bottom: the terminal coding test. The same model ranks first in the top chart and fourth in the bottom one.",
+			"caption": [
+				{
+					"text": "Top: the work-automation test. Bottom: the terminal coding test. The same model ranks first in the top chart and fourth in the bottom one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A similar pattern shows up in a test of producing work deliverables (AA-Briefcase). Argon passed 65% of the grading criteria, the highest of any model AA has measured. Its scores for quality of analysis and for presenting the results, however, were relatively low. In other words, it is the best at covering the requirements, but its analysis and presentation fall short."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, "
+				},
+				{
+					"text": "Argon is first in work automation in independent testing too, while its coding results depend on the test.",
+					"bold": true
+				},
+				{
+					"text": " Its lead in legal and financial research and in handling long material still comes only from Google’s own comparison. Google’s 13 wins and AA’s tie for third are different sides of the same model."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "What stands out most: saying ‘I don’t know’"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Personally, what impressed me most in AA’s results is something else. On a knowledge test (AA-Omniscience), Argon’s rate of making things up when it does not know the answer is 15%. That is the lowest among models with an overall score of 45 or higher. GPT-6 Astra is at 51%, GPT-6.1 Sol at 54%, and Claude Opus 5.5 at 59%."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-gemini-4-argon/1-XYdTr9DuorAnLT20Mkd3qw.jpeg",
+			"width": 990,
+			"height": 600,
+			"alt": "How often a model says it does not know, instead of making something up, when it lacks the right answer. Higher is better.",
+			"caption": [
+				{
+					"text": "How often a model says it does not know, instead of making something up, when it lacks the right answer. Higher is better."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its knowledge itself is not especially broad, though. Its accuracy is 50%, 13 points below GPT-6 Astra (63%). So their combined scores are similar (Argon 42, Astra 43). In exam terms, Astra knows more of the answers, while Argon is the student who leaves a question blank rather than guessing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For anyone who uses AI every day, this matters a lot. “I don’t know” is often better than a confidently wrong answer. That is even more true in work like law or finance, where mistakes are costly."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "It looks cheap, but it talks a lot"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is $2 per million input tokens and $10 per million output tokens. That is one fifth of GPT-6 Astra ($10 and $50) and the same as Sonnet 5.5 and GPT-6.1 Sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But this is a 50% launch discount. When it ends, the price goes to $4 and $20, the same as Opus 5.5. No end date has been announced yet. According to AA, this price will stay in place for at least a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Argon also uses a lot of tokens. By AA’s measure, it uses about 62,000 output tokens per task, 2.3 times as many as GPT-6 Astra (27,000). That is because it is a model that thinks long and at length."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So handling one task costs $1.99 at the discounted price, about 60% of Astra’s cost ($3.26). The unit price is one fifth, but the cost is three fifths. Once the discount ends, it rises to $3.98, about 20% more than Astra."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-gemini-4-argon/1-guQPrJoVofrzQfWqjewA5g.jpeg",
+			"width": 1400,
+			"height": 788,
+			"alt": "How cost per task changes from the previous Gemini 3.1 Pro Preview ($0.67) to Argon ($1.99). It uses more tokens (+$1.76) and has a higher unit price (+$2.19), but cache discounts and the launch discount bring the cost back down.",
+			"caption": [
+				{
+					"text": "How cost per task changes from the previous Gemini 3.1 Pro Preview ($0.67) to Argon ($1.99). It uses more tokens (+$1.76) and has a higher unit price (+$2.19), but cache discounts and the launch discount bring the cost back down."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Putting GPT-6.1 Sol next to it makes this clearer. Sol scores 52, one point below Argon, but its cost per task is $0.72. Even at the discounted price, Argon costs more than 2.7 times as much."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "And for now, it is not available"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One last important point remains. Regular users cannot use it yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Outside Google, Argon is first being released to vetted security experts through Google’s Fairwind program. Google is also taking part in a voluntary process in which the US government reviews models before release. It says that after refining its safeguards based on feedback, it will open Argon first to paying API customers and to subscribers of AI Ultra, Google’s paid AI subscription. The date is “as soon as possible.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a reason security comes first. Argon was trained to find, verify, and fix software vulnerabilities on its own. Wiz, the security company Google acquired this year, tried it early and reportedly found a serious vulnerability that exposed sensitive personal data in medical software used by hospitals around the world. Earlier top models had missed it. Google said it is providing Argon to vetted security experts and internal teams with security-related restrictions lifted. It also wrote that “releasing this level of capability safely requires a phased approach.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its speed is also unknown. Argon is missing from AA’s speed chart, not because it is slow, but because there is no public API yet to measure it. Still, it uses 2.3 times as many tokens per task as GPT-6 Astra, so even at the same speed, getting a complete answer will inevitably take longer. The numbers may also shift a little once it is actually released."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Not whether it is first, but where"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So, is Gemini 4 Argon number one?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is first in work automation in independent testing too, and first in legal and financial research, long documents, and long videos among the models Google compared. It is also currently the best at saying it does not know when it does not know. But it is tied for third on the overall score, and Claude and GPT-6 Astra are ahead in terminal coding. Without the discount, it is not cheap, and its speed has not even been measured yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, Google is clearly back among the leaders. AA’s article is even titled “Google is back in the top three labs.” Argon scores 23 points higher than Google’s previous Pro-class model (Gemini 3.1 Pro Preview, 30 points)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These days, every new model comes with the claim of being “number one.” But as this case shows, 13 wins and a tie for third can both be true at the same time. So I think the question needs to change. We should stop asking “Which model is number one?” and ask "
+				},
+				{
+					"text": "“Which model is number one for the work I want to hand it?”",
+					"bold": true
+				},
+				{
+					"text": " instead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once Argon is released, I will try it myself and write it up again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Gemini #Gemini4 #Google #ArtificialAnalysis #LLM"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-08-gemini-4-argon",
+	"sourceSha256": "557c555c479d727e6b09e72de1a07553896e0aef4e19b4e04628b4c429e670e6",
+	"sourceUpdatedAt": "2026-10-08T12:19:36+09:00",
+	"translationPublishedAt": "2026-12-03T01:40:46.277Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:40:46.277Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

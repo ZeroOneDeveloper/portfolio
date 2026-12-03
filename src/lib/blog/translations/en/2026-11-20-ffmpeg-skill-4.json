@@ -1,0 +1,223 @@
+{
+	"slug": "2026-11-20-ffmpeg-skill-4",
+	"title": "ffmpeg-skill 4.0.0 puts the edit history and checks for AI-edited video on one screen",
+	"description": "ffmpeg-skill 4.0.0 shows an AI-edited video together with its timeline and measured checks on a single screen.",
+	"publishedAt": "2026-11-20T10:02:39.928Z",
+	"updatedAt": "2026-11-20T03:19:15.998+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-20-ffmpeg-skill-4/b3863dfa10e0f592bd0fa647.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-20-ffmpeg-skill-4/b3863dfa10e0f592bd0fa647.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-20-ffmpeg-skill-4/b3863dfa10e0f592bd0fa647.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "ffmpeg-skill 4.0.0",
+			"caption": [
+				{
+					"text": "ffmpeg-skill 4.0.0"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you ask an AI to crop a video to vertical and it replies “Done,” you still end up playing the file again from the start. Checking that the frame is 9:16 is one thing. Checking that the person who has to be visible is still inside that frame is another. "
+				},
+				{
+					"text": "ffmpeg-skill 4.0.0",
+					"href": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.0.0"
+				},
+				{
+					"text": " adds a local review screen that shows the source, the edit sequence, a timeline and the check results next to the finished video. The release time shown on GitHub is November 20, 01:49 UTC, which is 10:49 a.m. the same day in Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ffmpeg-skill is not a video generation model. It is a set of FFmpeg-based tools that coding agents use to cut existing files, add subtitles and adjust loudness. The agent decides the edit sequence and settings, and the actual file conversion runs locally. This version also covers the step where a person checks what the agent did and specifies which parts to fix."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can point to the part to fix on the timeline.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The review screen takes the edit plan and the run results and turns them into HTML. Below the player are the clips, the spans where subtitles appear and the audio waveform. Beside it are the actual measured values and the expected values. Each clip and each subtitle gets its own identifier. If a subtitle line breaks into two lines at an awkward spot, you don't have to hand the whole video back. You can put that subtitle's identifier and the line break you want into the fix request."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can change a clip's start point, end point and playback speed directly on the screen and save the edit plan. Saving does not rebuild the video, though. The revised plan has to be rendered separately. According to the "
+				},
+				{
+					"text": "review screen changelog",
+					"href": "https://github.com/kajisho5/ffmpeg-skill/pull/633"
+				},
+				{
+					"text": ", the page itself opens without a network connection and does not run commands. It is also not included in the MCP tools the agent calls. In effect, the agent can handle execution, but the place where you decide which segments to look at again is kept separate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A 9:16 video does not mean the subject is well framed.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The "
+				},
+				{
+					"text": "official demo",
+					"href": "https://kajisho5.github.io/ffmpeg-skill/#showcase"
+				},
+				{
+					"text": " published after the release shows edits made from four synthetic source videos. In the basketball video, one segment was cropped toward the player and the next toward the hoop. The switch in framing is not the result of automatic subject tracking. As described in the "
+				},
+				{
+					"text": "demo notes",
+					"href": "https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/showcase.md"
+				},
+				{
+					"text": ", the crop position was set separately for each segment, and the two clips were then joined."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-20-ffmpeg-skill-4/0cfc84d5b419bb2487ce5e2b.gif",
+			"width": 660,
+			"height": 330,
+			"alt": "A landscape basketball video and its vertical edit play side by side. The vertical frame shows the player, then switches to the hoop.",
+			"caption": [
+				{
+					"text": "Landscape basketball original and 9:16 edit, with the crop moving from the player to the hoop (ffmpeg-skill demo, synthetic source made with Grok Imagine)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here, the resolution check shows that the output is 720×1280. The player shows whether the shot of the ball flying toward the hoop made it in. The presentation video is similar. A subtitle drawn in its assigned span does not mean the actual speech was transcribed correctly. The developer said the demo subtitles were compared across two speech recognition models and were not checked by a person listening to the audio. For a client video that includes staff names or product names, there are still items you have to check by playing it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A file can exist and still fail the delivery requirements.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 4.0.0, if a single video file misses a requirement such as the required codec, resolution or frame rate, the file is kept but a verification failure is returned. On the other hand, according to the "
+				},
+				{
+					"text": "execution contract",
+					"href": "https://github.com/kajisho5/ffmpeg-skill/blob/v4.0.0/docs/contract.md#what-40-changed"
+				},
+				{
+					"text": ", when only the loudness check fails, the exit code can be 0 even though the result's verified value is false. Automation that decides whether to upload based only on whether the file exists or on the exit code will miss this difference. The same contract classifies only 12 of the 42 tools as stable in 4.x. The other 30 are beta, so automation that passes their call arguments or reads their result fields may be affected by version changes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Audio-video sync is also something the file format alone does not reveal. In an example the developer published, joining eight 4-second clips with AAC audio without re-encoding left the last clip's audio 224 ms behind the picture. The previous version marked that file as verified too. When joining with the same stream-copy method, 4.0.0 refuses the join if it calculates that any clip's audio would run more than 50 ms ahead of or behind the video. This check guards against errors in one specific joining method. It does not guarantee that a speaker's lip movements always match the sound."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "My post on how the Claude Code team verifies its work",
+					"href": "https://medium.com/p/510c2b763798"
+				},
+				{
+					"text": " also treated writing code and checking the result as separate jobs. The same distinction holds in video editing. The program reports on fixed file specifications and measurable errors, and you play the video to see what actually remains in the final frame. Having both results on one screen does not remove the need for a person to check. But I think it does make it quicker to see which segment to look at again, and why."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ffmpeg-skill 4.0.0 release",
+					"href": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.0.0"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "ffmpeg-skill 4.0.0",
+			"url": "/blog/2026-11-20-ffmpeg-skill-4/b3863dfa10e0f592bd0fa647.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "Landscape basketball original and 9:16 edit, with the crop moving from the player to the hoop (ffmpeg-skill demo, synthetic source made with Grok Imagine)",
+			"url": "/blog/2026-11-20-ffmpeg-skill-4/0cfc84d5b419bb2487ce5e2b.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Landscape basketball original and 9:16 edit, with the crop moving from the player to the hoop (ffmpeg-skill demo, synthetic source made with Grok Imagine)",
+			"url": "/blog/2026-11-20-ffmpeg-skill-4/cbaedca84f3e9d8b2af2fa52.mp4"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-20-ffmpeg-skill-4",
+	"sourceSha256": "2a796928fcaf341de3dc6b14531bb642561012b027927f48b91569b2dc15edd6",
+	"sourceUpdatedAt": "2026-11-20T03:19:15.998+00:00",
+	"translationPublishedAt": "2026-12-03T01:55:50.489Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:55:50.489Z"
+	}
+}

@@ -1,0 +1,346 @@
+{
+	"slug": "2026-10-23-php2shell",
+	"title": "AI found a PHP vulnerability, so why did it take two years to fix?",
+	"description": "On October 21 (US time), PHP released 8.5.12, 8.4.27, 8.3.36 and 8.2.35 all at once. The security update fixes two vulnerabilities (CVE-2026‑109618, CVE-2026‑109619) that let an attacker run code on a server without logging in…",
+	"publishedAt": "2026-10-23T10:57:49+09:00",
+	"updatedAt": "2026-10-23T10:57:49+09:00",
+	"readingMinutes": 10,
+	"tags": [
+		"PHP",
+		"Cybersecurity",
+		"Artificial Intelligence"
+	],
+	"mediumId": "afe4ee49a024",
+	"mediumUrl": "https://medium.com/@zeroone-dev/ai%EA%B0%80-%EC%B0%BE%EC%9D%80-php-%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%99%9C-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%8D%B0-2%EB%85%84%EC%9D%B4-%EA%B1%B8%EB%A0%B8%EC%9D%84%EA%B9%8C-afe4ee49a024",
+	"cover": {
+		"src": "/blog/2026-10-23-php2shell/1-UxVqTA5Onfa0Rf8ZGI2yBA.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-23-php2shell/1-UxVqTA5Onfa0Rf8ZGI2yBA.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-php2shell/1-UxVqTA5Onfa0Rf8ZGI2yBA.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image made from the official PHP logo (PHP)",
+			"caption": [
+				{
+					"text": "Cover image made from the official PHP logo (PHP)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 21 (US time), PHP released 8.5.12, 8.4.27, 8.3.36 and 8.2.35 all at once. The security update fixes two vulnerabilities (CVE-2026‑109618, CVE-2026‑109619) that let an attacker run code on a server without logging in. The severity score (CVSS) is 9.2. The security firms that found the flaws call the pair PHP2Shell. On Hacker News, the PHP 8.2.35 release post got 1,077 points and 558 comments. In Korea, the Ministry of Science and ICT raised the private-sector cyber crisis alert from “Interest” to “Caution” as of 12:00 on October 22."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This vulnerability became widely known as a bug that AI found. But the PHP Foundation's post shows that the first sign of the same problem appeared back in 2024. Why did a bug found by AI go unfixed for nearly two years? I read through posts from the PHP Foundation, the security firms Calif and Wiz, OpenAI and Amazon."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: AI made finding the bug faster, but fixing it was still up to people.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The root of the problem is how PHP handles running out of memory (OOM). If a request hits PHP's memory limit (memory_limit) at exactly the wrong moment, half-built internal data is left behind. When PHP later treats that data as valid, memory gets corrupted. The second vulnerability is that internal state pointing to a previous request's memory survives even after a fatal error, so the next request handled by the same worker process uses memory that has already been freed. With Apache and mod_php, an attack can start from a single request with no login, before any application code even runs."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-10-23-php2shell/1-4zpPaz9Kg5MzXjgLhQlKOg.mp4",
+			"poster": "/blog/2026-10-23-php2shell/1-4zpPaz9Kg5MzXjgLhQlKOg.jpg",
+			"width": 1200,
+			"height": 940,
+			"alt": "An animated analogy that likens PHP2Shell's two memory errors to a workshop workbench; it does not reproduce a real attack (own work, based on the PHP Foundation's explanation)",
+			"caption": [
+				{
+					"text": "An animated analogy that likens PHP2Shell's two memory errors to a workshop workbench; it does not reproduce a real attack (own work, based on the PHP Foundation's explanation)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-php2shell/1-Jd_LrcQ1PU7v1PnWifZLTA.png",
+			"width": 866,
+			"height": 528,
+			"alt": "php.net's October 21 security advisory, which says the risk is highest with mod_php because a request with no login can start an attack before any application code runs (php.net)",
+			"caption": [
+				{
+					"text": "php.net's October 21 security advisory, which says the risk is highest with mod_php because a request with no login can start an attack before any application code runs (php.net)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both problems sit in places that almost every request passes through, such as memory management and error handling. The PHP Foundation explained that this is exactly what made them dangerous, and also what made them hard to fix without breaking compatibility or hurting performance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first sign came in 2024.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 2024, PHP had its first external security audit in years, with support from Germany's Sovereign Tech Agency. A PHP core developer who was fixing another issue from that audit found the first sign of this OOM problem. However, no path to a real attack was found, and the problem was pushed aside by other issues with clearer impact."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The security team came up with several possible fixes, but each had a cost. They would break backward compatibility, open room for new denial-of-service attacks, or require changes to many third-party extensions as well. The security team works by consensus and could not settle on any of them, and the few core developers who know the engine deeply were busy with other work. Work on the fix stalled for months at a time and then started again, over and over. The PHP Foundation openly called the delay a “structural failure” caused by the security team's way of making decisions and by a lack of resources."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Calif traces the history back even further. In 2004, security researcher Stefan Esser first found a remote vulnerability that abused PHP's memory limit. In 2020, a bug report (#78876) said long variables could cause PHP to run out of memory, but it got little attention."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI brought the bug back in August 2026.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI invited Calif to Patch the Planet, its program that supports security work on open-source projects, and Calif began auditing PHP on July 30. According to OpenAI, Calif used GPT-5.6 Sol. On August 11, Calif researcher Ryan Austin reported to PHP a remote code execution bug with the same root as the 2024 OOM problem, and OpenAI separately reported the same cause. Wiz then reported more attack paths on August 24, and OpenAI did the same on September 18."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Wiz used its own tool, Wiz Atlas, along with Gemini 4 Argon and GPT-5.6 Sol, and said Gemini 4 Argon contributed the most to finding the vulnerabilities and verifying the fixes. Wiz wrote that one researcher working with frontier AI finished in a week what would once have taken a world-class team months. The PHP Foundation said it also worked with Alpha-Omega this year to scan PHP with Anthropic's Claude Mythos, and that it now uses OpenAI's Daybreak Red to verify reports and exploit code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interesting part is Calif's account. It says it did not use any special tools or models unavailable to the public when it first found the bug. Instead, it knew PHP's 20-year history of vulnerabilities, so it could ask questions in that direction. Calif wrote that AI models left to themselves start with recent, well-known bugs, not with a 20-year-old attack technique. The model was fast, but someone who knew the field decided where to dig."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "People did the fixing, with no weekends off.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After August 11, this bug became the top priority for everyone on the PHP Foundation's security staff. With the foundation's support, several people worked on it full-time, day and night, weekends included. Even so, it took about 70 days from the first report to the fix release. That is how long it took to build fixes for every supported version and hand patches in advance to Linux distributions and long-term support vendors."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI both helped with this work and added to it. Since July 1, the PHP security team has issued 15 CVEs and handled more than 100 reports that turned out to be invalid, duplicates or not reproducible. The foundation said AI helps verify reports and group those with the same cause, but people make every judgment and write every patch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Attacks were already being attempted four days before disclosure.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The original plan was to disclose at 14:00 UTC on October 22. But around 15:00 UTC on October 20, the two CVE numbers began circulating on Hacker News and social media first. They came with a wrong disclosure time and a wrong score of 10.0. PHP moved disclosure up by a day, to 14:00 UTC on October 21. In the meantime, Calif accidentally posted an attack demo video and then deleted it, and at 07:41 UTC on October 21, Chainguard shipped patched images a little over six hours before disclosure. The foundation criticized this as breaking the embargo (the agreement to hold back disclosure) on its own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon's report is more serious. Amazon Threat Intelligence said it found a PHP2Shell attack attempt on October 17, four days before disclosure, on MadPot, its decoy servers (honeypots) built to lure attackers. The attack came from an anonymization network, and Amazon said it does not know how the attacker got the information in advance. On disclosure day, too, several attackers made attempts before the embargo lifted."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-23-php2shell/1-JDvQZKsQf4pe73aE3Nbbiw.png",
+			"width": 770,
+			"height": 387,
+			"alt": "The passage where Amazon says its MadPot honeypot caught a PHP2Shell attack attempt on October 17, four days before disclosure (AWS Security Blog)",
+			"caption": [
+				{
+					"text": "The passage where Amazon says its MadPot honeypot caught a PHP2Shell attack attempt on October 17, four days before disclosure (AWS Security Blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After the patch came out, new exploit code appeared within hours and was put to use right away. Amazon said AI has made it cheaper to turn a patch diff or an advisory into exploit code, and that for serious vulnerabilities in internet-facing systems, patch deadlines should be set in hours, not 7 or 30 days. It is the same pattern I described earlier in "
+				},
+				{
+					"text": "“OpenCode Console hack: are the API keys you give coding agents safe?”",
+					"href": "/blog/2026-10-19-opencode-console-keys"
+				},
+				{
+					"text": ", with attackers keeping AI agents running nonstop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, exploiting it is not easy.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a counterargument too. In a post titled “There isn’t an easy exploit for this PHP vulnerability”, developer Elias Taylor argued that most of the thousands of proof-of-concept (PoC) exploits posted on GitHub do not work on an ordinary PHP server. Many only work if the server already has another vulnerability, such as file inclusion (LFI). He pointed out that people are trusting fake exploit code generated by LLMs, and his post also got 609 points and 439 comments on Hacker News. Korea's Ministry of Science and ICT also warned that many of the PoC exploits circulating online are fakes with malware hidden inside."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Calif and Wiz did demonstrate remote code execution without login on WordPress, Drupal and Joomla. “Not easy” and “impossible” are two different things."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, servers left off the management list come first.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Ministry of Science and ICT and KISA urged an immediate update, noting that website tools widely used in Korea, such as WordPress and Gnuboard, also run on PHP. They said PHP may also be hiding in websites built long ago and left unmaintained, in online stores built by outside contractors, and in device management screens. PHP 8.1 and earlier get no official update, so they must be upgraded to a supported version, and the update only takes effect after the web service is restarted. Bae Kyung-hoon, Deputy Prime Minister and Minister of Science and ICT, said, “The usual vulnerability management cycle of manual checks followed by patching within several days cannot defend against attacks.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Working on client systems as an FDE, I find this hits home. A newly built service has a deployment pipeline and can ship a fix within a day. But with an event page or admin screen outsourced years ago, often no one even knows who maintains it. As AI gets faster at finding vulnerabilities and writing exploit code, the first thing a company needs is to know where PHP runs inside it, and on which versions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gap between finding and fixing will keep growing.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said this bug is only one of many serious vulnerabilities it has already found and is fixing, and that similar discoveries will surge over the coming months. It also pledged $1 billion in grants for defenders to use Daybreak. The PHP Foundation points to people. Tools find bugs faster than ever, but deciding how to fix the engine's old design, weighing compatibility and reviewing patches is work for engineers who know the whole PHP codebase, and there are far too few of them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It seems AI will keep getting faster at finding bugs. What closes that gap, I think, will be people who can fix them and an operations setup that can ship the fixes within hours."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/",
+					"href": "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-23-php2shell",
+	"sourceSha256": "3294f67596039e17fb4f7e170451cafc91148d64b8ca29e7163613e483fb20f6",
+	"sourceUpdatedAt": "2026-10-23T10:57:49+09:00",
+	"translationPublishedAt": "2026-12-03T01:47:01.710Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:47:01.710Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

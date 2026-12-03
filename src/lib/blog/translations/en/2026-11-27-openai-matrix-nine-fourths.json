@@ -1,0 +1,231 @@
+{
+	"slug": "2026-11-27-openai-matrix-nine-fourths",
+	"title": "How the exponent of matrix multiplication fell from 3 to 2.25",
+	"description": "This post explains why the standard method takes n³ multiplications, and how the upper bound on the exponent came down to 2.25 by way of Strassen and Coppersmith–Winograd.",
+	"publishedAt": "2026-11-27T03:55:53.592Z",
+	"updatedAt": "2026-11-27T03:52:34.313+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-27-openai-matrix-nine-fourths/05f06647eccde96a93a729f3.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-27-openai-matrix-nine-fourths/05f06647eccde96a93a729f3.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-openai-matrix-nine-fourths/05f06647eccde96a93a729f3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The exponent of matrix multiplication has fallen from 3 to 2.25.",
+			"caption": [
+				{
+					"text": "The exponent of matrix multiplication has fallen from 3 to 2.25."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Multiply two 100×100 matrices and the result is also 100×100. The first cell of the result comes from lining up the top row of the first matrix with the leftmost column of the second. You multiply the 100 pairs of numbers one by one and add them up. Filling all 10,000 cells this way takes 1 million multiplications alone. If each side has n cells, the result has n² cells, each needing n multiplications. That makes n³."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-openai-matrix-nine-fourths/a89b19d21ea7a08328114618.gif",
+			"width": 1080,
+			"height": 674,
+			"alt": "Pair a row of A with a column of B, multiply each pair, and add. The sum is one cell of the result.",
+			"caption": [
+				{
+					"text": "Pair a row of A with a column of B, multiply each pair, and add. The sum is one cell of the result."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Strassen saved one multiplication."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 1969, "
+				},
+				{
+					"text": "Volker Strassen",
+					"href": "https://doi.org/10.1007/BF02165411"
+				},
+				{
+					"text": " showed that multiplying two 2×2 matrices takes 7 multiplications instead of 8. The method uses more additions and subtractions to save one multiplication. Split a large matrix into four blocks and repeat the same method, and the exponent drops from 3 to about 2.807."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-openai-matrix-nine-fourths/f911be44af0e1f203065f577.gif",
+			"width": 1080,
+			"height": 674,
+			"alt": "Counting only multiplications for 4×4 matrices, the standard method needs 64 and Strassen needs 49.",
+			"caption": [
+				{
+					"text": "Counting only multiplications for 4×4 matrices, the standard method needs 64 and Strassen needs 49."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Coppersmith and Winograd",
+					"href": "https://doi.org/10.1137/0211038"
+				},
+				{
+					"text": " lowered the exponent to about 2.496 in a 1982 paper. In their "
+				},
+				{
+					"text": "1990 paper",
+					"href": "https://doi.org/10.1016/S0747-7171(08)80013-2"
+				},
+				{
+					"text": ", the two brought it down to about 2.376. After that, "
+				},
+				{
+					"text": "Josh Alman and colleagues",
+					"href": "https://arxiv.org/abs/2404.16349v1"
+				},
+				{
+					"text": " showed in 2024 that it is below 2.371339, and "
+				},
+				{
+					"text": "Emilien Dupont and colleagues",
+					"href": "https://arxiv.org/abs/2608.16884"
+				},
+				{
+					"text": " showed in August 2026 that it is below 2.371177."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "OpenAI brought the exponent down to 2.25 in theory."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's October 2 paper",
+					"href": "https://github.com/openai/math/blob/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf"
+				},
+				{
+					"text": " deals with multiplying square matrices of complex numbers. Using the link to polynomial multiplication, it showed that the number of operations needed as matrices grow can be brought arbitrarily close to n^2.25. That means n^2.26, for example, is achievable. The paper does not give a method that computes in exactly n^2.25. On October 27, "
+				},
+				{
+					"text": "Amir Shpilka",
+					"href": "https://eccc.weizmann.ac.il/report/2026/281/"
+				},
+				{
+					"text": " proved the same result in a different way and also gave a concrete algorithm."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-openai-matrix-nine-fourths/9827f649f256c530dc4d8e93.gif",
+			"width": 1080,
+			"height": 674,
+			"alt": "Weighting the polynomial's coefficients puts ε only on the two terms that link the groups. Sending ε to 0 leaves three groups (OpenAI, Figure 1 of the October 2 paper).",
+			"caption": [
+				{
+					"text": "Weighting the polynomial's coefficients puts ε only on the two terms that link the groups. Sending ε to 0 leaves three groups (OpenAI, Figure 1 of the October 2 paper)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's November 24 follow-up paper",
+					"href": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+				},
+				{
+					"text": " argued that in “arithmetic circuits”, which combine operations such as addition and multiplication, the exponent cannot go below 2.25. The October paper says the exponent can go down to 2.25. The November paper says it cannot go any lower."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This paper looks at how the number of operations grows as matrices get larger. It does not check how much faster this would be on real GPUs, or at what size it starts to beat existing methods."
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The exponent of matrix multiplication has fallen from 3 to 2.25.",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/05f06647eccde96a93a729f3.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "Pair a row of A with a column of B, multiply each pair, and add. The sum is one cell of the result.",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/a89b19d21ea7a08328114618.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Pair a row of A with a column of B, multiply each pair, and add. The sum is one cell of the result.",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/b56c311316246000f7039cc5.mp4"
+		},
+		{
+			"kind": "gif",
+			"caption": "Counting only multiplications for 4×4 matrices, the standard method needs 64 and Strassen needs 49.",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/f911be44af0e1f203065f577.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Counting only multiplications for 4×4 matrices, the standard method needs 64 and Strassen needs 49.",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/8f06036b6df580e09b15c50d.mp4"
+		},
+		{
+			"kind": "gif",
+			"caption": "Weighting the polynomial's coefficients puts ε only on the two terms that link the groups. Sending ε to 0 leaves three groups (OpenAI, Figure 1 of the October 2 paper).",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/9827f649f256c530dc4d8e93.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Weighting the polynomial's coefficients puts ε only on the two terms that link the groups. Sending ε to 0 leaves three groups (OpenAI, Figure 1 of the October 2 paper).",
+			"url": "/blog/2026-11-27-openai-matrix-nine-fourths/d1fa30f3916b95a5cb92e6ae.mp4"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-27-openai-matrix-nine-fourths",
+	"sourceSha256": "3b8b7d118d39a23e83802e31f18bb2dc0925099c1c8c77d398a837bca7508e30",
+	"sourceUpdatedAt": "2026-11-27T03:52:34.313+00:00",
+	"translationPublishedAt": "2026-12-03T01:57:01.034Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:57:01.034Z"
+	}
+}

@@ -1,0 +1,345 @@
+{
+	"slug": "2026-11-03-weight-space-programming",
+	"title": "GPT-6 Astra fixed Qwen3.5–0.8B's weights directly, without any training",
+	"description": "MIT CSAIL researchers let GPT-6 Astra read and write model weights directly. It fixed Qwen3.5-0.8B's repetitive thinking by editing 0.016% of the weights. Here is a rundown of the experiment.",
+	"publishedAt": "2026-11-03T01:02:02.495Z",
+	"updatedAt": "2026-11-03T00:16:51.293+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-03-weight-space-programming/88b305372ff72650e65810a7.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-03-weight-space-programming/88b305372ff72650e65810a7.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-weight-space-programming/88b305372ff72650e65810a7.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "MIT CSAIL researchers had GPT-6 Astra edit the weights of Qwen3.5–0.8B directly.",
+			"caption": [
+				{
+					"text": "MIT CSAIL researchers had GPT-6 Astra edit the weights of Qwen3.5–0.8B directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 2 (US time), four MIT CSAIL researchers (Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab) published a blog post. They asked GPT-6 Astra to improve Qwen3.5–0.8B's math skills. Without running a single round of training, it edited only 131,072 of about 800 million weights (0.016%) and raised MATH-500 accuracy from 7.9% to 48.1%. The researchers call this approach Weight-Space Programming."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The response came quickly. The post reached No. 1 on Hacker News, with 1,709 points and more than 550 comments as of the morning of November 3. Rikiya Takehi's post introducing it on X drew 2.77 million views and 31,000 likes. It was also picked up by GeekNews in Korea and by Techmeme."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-weight-space-programming/ecf434a91e7334f00dadde83.png",
+			"width": 760,
+			"height": 435,
+			"alt": "The three experiments the researchers summarized at the top of their post: reading weights to identify a game, fixing a car that kept failing, and raising Qwen3.5–0.8B's math score (MIT CSAIL blog)",
+			"caption": [
+				{
+					"text": "The three experiments the researchers summarized at the top of their post: reading weights to identify a game, fixing a car that kept failing, and raising Qwen3.5–0.8B's math score (MIT CSAIL blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Neural network weights are lists of numbers people cannot read",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, setting a neural network's weights has been the job of optimization algorithms such as Adam. You feed in data and use gradient descent to adjust the numbers slightly according to how wrong the output was, and you repeat this countless times. For a person, looking at a list of weights and telling what game the network plays, or writing numbers by hand to build a network that plays a game, is practically impossible. The researchers argue that frontier LLMs have started doing exactly that. LLMs that used to edit only text, such as prompts or training code, now read and write the weights themselves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It identified what a network had learned from the weights alone",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first experiment is about reading. The researchers took four small networks of identical size (17,253 weights each) and trained each one with PPO for 1 billion steps on Breakout, Pong, Pac-Man or Freeway, all scaled down to a 10×10 grid. They then gave Astra only the weight values, without telling it the game names. It was not allowed to use tools either, yet Astra identified all four. For the Breakout network, it pointed out that the first-layer weights for the player input were concentrated on the bottom row of the screen, exactly where the paddle sits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was a harder experiment too. The researchers took small language models with 7.16 million parameters, trained separately on Python code, romanized Japanese and English. They removed the input and output layers and gave Astra only the four transformer blocks in the middle. There was no way to know which numbers stood for which characters, and no way to run the models. Even so, Astra identified the language of all three models in both of its two attempts. It also pinpointed the induction heads, which continue text by copying characters seen earlier, exactly matching the ground truth. Its reasoning was that code repeats variable names, so the model with many induction heads was the Python one."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-weight-space-programming/bef4b375f5243e71e70aad60.png",
+			"width": 760,
+			"height": 310,
+			"alt": "For each language, the left side shows the induction heads Astra identified from the weights alone, and the right side shows the induction heads measured by running the model. Orange cells are induction heads, and all three models matched (MIT CSAIL blog)",
+			"caption": [
+				{
+					"text": "For each language, the left side shows the induction heads Astra identified from the weights alone, and the right side shows the induction heads measured by running the model. Orange cells are induction heads, and all three models matched (MIT CSAIL blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Networks written from scratch beat PPO trained for 100 million steps",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The writing experiments are even more surprising. Kinetix, a 2D physics simulator, has a task in which a car must get over a ramp. A network trained with PPO for 1 billion steps stopped at the ramp in all 256 runs. To get over it, the car has to back up first to gain a running start, but the network was stuck in the habit of charging straight ahead. Astra received the weights, a description of the scene and one failed run. In a single response it edited 3.5% of the weights, and the edited network succeeded in all 1,024 runs. Its approach was to add a small pathway to a few units in each layer that reads the car's position and speed and makes it reverse only at the start."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Breakout, Seaquest and Asterix in MinAtar, which scales Atari games down to a 10×10 grid, Astra started from zero. With no data, no loss function and no tools, only the game rules and source code, it wrote out the weights as text in one pass. It beat PPO trained for 100 million steps on all three games. For Breakout, it reportedly set up the first layer to compute where the ball would land and the second layer to move the paddle there. Compared with PPO trained for 500 million steps, it scored about 20 times higher on Breakout but reached only about 60% of PPO's score on Seaquest."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-weight-space-programming/fb600c98f02654ed4a2ae8ed.png",
+			"width": 760,
+			"height": 133,
+			"alt": "Scores of PPO and of the networks Astra wrote in a single pass on three MinAtar games. The highest score for each game is highlighted in yellow (MIT CSAIL blog)",
+			"caption": [
+				{
+					"text": "Scores of PPO and of the networks Astra wrote in a single pass on three MinAtar games. The highest score for each game is highlighted in yellow (MIT CSAIL blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For 9×9 Go, it wrote a network with 1.48 million weights in a Python sandbox. In effect, it transcribed a Go program layer by layer: count the liberties of each stone, follow connected stones to find groups in danger, and assign scores to moves that capture or save stones. Without having played a single game, it won more than half its games against two small PPO networks. When it was allowed 50 forward passes (up to 128 games at a time), it beat a PPO network of the same size trained on 20 million games."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It found Qwen3.5–0.8B's repetitive thinking in the weights and removed it",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The experiment that got the most attention was the last one. In thinking mode, Qwen3.5–0.8B often repeats itself and fails to produce an answer, and the Qwen model card includes a warning about this. In practice, 85 of 96 practice problems ran all the way to the 32,768-token limit. Astra was given only a Python notebook with the weights loaded and no GPU, training problems from GSM8K and MATH, and a fixed number of forward passes. Gradient descent and training were not allowed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra found that a single direction written by the MLPs in layers 15 and 19 was causing the repetition. It removed that direction from 64 output columns in each of the two layers, 131,072 weights in total. Using 50 forward passes, it raised MATH-500 from 7.9% to 48.1% and GSM8K from 13.8% to 67.1%. Repetition is not only a math problem, so IFEval, which measures instruction following, also rose from 21.0% to 62.3%. The share of answers that hit the token limit fell from 93.0% to 33.1%."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-weight-space-programming/54f4c331933739c2bad99f97.png",
+			"width": 760,
+			"height": 167,
+			"alt": "Scores of Qwen3.5–0.8B after Astra's edits. The best value for each metric (the lowest for token-limit hits) is highlighted in yellow (MIT CSAIL blog)",
+			"caption": [
+				{
+					"text": "Scores of Qwen3.5–0.8B after Astra's edits. The best value for each metric (the lowest for token-limit hits) is highlighted in yellow (MIT CSAIL blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The edited model is available on Hugging Face. Like the original, it has about 873 million parameters and takes about 1.7GB in BF16, small enough to fit in the memory of most laptops. Ahsen Khaliq of Hugging Face rebuilt the model from the published logs alone, reran the evaluations, and opened a demo you can try yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It did not create abilities that were not there",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers are also clear about the limitations."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "The number of forward passes made the difference. With 10 and 25 passes, MATH-500 reached only 12.3% and 14.1%, and the share of answers hitting the token limit stayed almost unchanged at around 87%. The 48.1% figure is the result with 50 passes."
+					}
+				],
+				[
+					{
+						"text": "On Gemma 3 270M, which rarely repeats itself, the method had no effect. Its failures came from ordinary reasoning errors such as calculation mistakes, and there was no single component to switch off. No edit moved MATH-500 by more than 1 percentage point. The researchers concluded that the method only brought out an ability that had been masked, and did not add one that was not there."
+					}
+				],
+				[
+					{
+						"text": "In an experiment to tell a Gemma 3 270M fine-tuned to be sycophantic apart from an honest model using only the weights, Astra failed all four times. Once it was allowed to see the attention patterns produced by sentences it wrote itself, it identified all three pairs correctly."
+					}
+				],
+				[
+					{
+						"text": "Most of the results come from small networks, and these are early results published as a blog post, not a formal paper. On the other hand, the researchers published all the prompts sent to Astra, its responses and the code they ran on GitHub."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, some commenters suggested this was less a newly emerged ability than the result of OpenAI training Astra on weight-related data. Others said it simply comes from having read many mechanistic interpretability papers. On X, by contrast, Alex Krentsel reported reproducing the same results and described it as an ability that appeared suddenly in the latest models. That post passed 2,000 likes. Researcher Chandan Singh also posted about writing neural network weights from scratch with Claude models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The day may come when fixing a model does not start with training",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a small model behaves oddly, the usual first step is to collect data and fine-tune it. This experiment shows there may be another route before that: find the place in the weights where the problem arises and fix only that part. According to the researchers, touching only 0.016% of the weights also avoids a common fine-tuning problem, where the model forgets other abilities. For an FDE (forward deployed engineer) who plugs small open-weight models into customer environments, this opens room to diagnose problems this way, starting with failures whose cause sits in one place, such as repetition or formatting errors."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One of the next steps the researchers name is recursive self-improvement. Today this is usually described as a model writing training code to build the next model. If a model can read and fix weights directly, though, a more direct path opens up. This is the very trend I covered in September in "
+				},
+				{
+					"text": "“The recursively self-improving AI Google previewed”",
+					"href": "https://www.zero0ne.dev/blog/2026-09-21-google-recursive-self-improvement"
+				},
+				{
+					"text": ": AI building the next AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers say they are building benchmarks and experimental environments to measure this ability. I think interpretability research and model tuning, both built on the premise that people cannot read weights, are likely to change quite a bit. Still, these are early results that worked on small models, for failures whose cause is concentrated in one place, and I think that is worth keeping in mind."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://rikiyat.github.io/blog/weight-space-programming/",
+					"href": "https://rikiyat.github.io/blog/weight-space-programming/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "MIT CSAIL researchers had GPT-6 Astra edit the weights of Qwen3.5-0.8B directly.",
+			"url": "/blog/2026-11-03-weight-space-programming/88b305372ff72650e65810a7.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The three experiments the researchers summarized at the top of their post: reading weights to identify a game, fixing a car that kept failing, and raising Qwen3.5-0.8B's math score (MIT CSAIL blog)",
+			"url": "/blog/2026-11-03-weight-space-programming/ecf434a91e7334f00dadde83.png"
+		},
+		{
+			"kind": "image",
+			"caption": "For each language, the left side shows the induction heads Astra identified from the weights alone, and the right side shows the induction heads measured by running the model. Orange cells are induction heads, and all three models matched (MIT CSAIL blog)",
+			"url": "/blog/2026-11-03-weight-space-programming/bef4b375f5243e71e70aad60.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Scores of PPO and of the networks Astra wrote in a single pass on three MinAtar games. The highest score for each game is highlighted in yellow (MIT CSAIL blog)",
+			"url": "/blog/2026-11-03-weight-space-programming/fb600c98f02654ed4a2ae8ed.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Scores of Qwen3.5-0.8B after Astra's edits. The best value for each metric (the lowest for token-limit hits) is highlighted in yellow (MIT CSAIL blog)",
+			"url": "/blog/2026-11-03-weight-space-programming/54f4c331933739c2bad99f97.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-03-weight-space-programming",
+	"sourceSha256": "f9eb961796db5998c842a8efdc590784c67ea8f75c3195f780c2652845652b46",
+	"sourceUpdatedAt": "2026-11-03T00:16:51.293+00:00",
+	"translationPublishedAt": "2026-12-03T01:50:39.666Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:50:39.666Z"
+	}
+}

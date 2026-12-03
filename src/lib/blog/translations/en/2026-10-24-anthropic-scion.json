@@ -1,0 +1,343 @@
+{
+	"slug": "2026-10-24-anthropic-scion",
+	"title": "Why Anthropic replaced Git with Scion, its own source control system",
+	"description": "As daily merges grew twelvefold, Anthropic moved from Git to Scion, a system it built itself. This post covers why, the numbers behind the move, the dispute over crediting Mononoke, and the lessons for ordinary teams.",
+	"publishedAt": "2026-10-25",
+	"updatedAt": "2026-10-24T09:16:23.915+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-24-anthropic-scion/3ffa71253d5467185aa5afab.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-24-anthropic-scion/3ffa71253d5467185aa5afab.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-anthropic-scion/3ffa71253d5467185aa5afab.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image placing the name of Scion, Anthropic's new source control system, next to the Git logo (Anthropic, Git logo)",
+			"caption": [
+				{
+					"text": "Cover image placing the name of Scion, Anthropic's new source control system, next to the Git logo (Anthropic, Git logo)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 13 (US time), Anthropic said it had moved its internal monorepo from Git to Scion, a source control system it built itself. Code merges grew from about 2,500 a day in May to more than 30,000 a day in September, and Git could no longer keep up. The post drew 898 points and 1,013 comments on Hacker News."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Much has been said about Claude writing code and speeding up development. But when code arrives faster, what happens to the systems that have to take it in? Anthropic's post answers that with numbers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, the bottleneck moved from writing code to the systems that take code in.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the post's first paragraph, Anthropic wrote that writing code is no longer the bottleneck. The bottleneck is development infrastructure built for human speed: source control, builds and CI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers make this clear. The history of the monorepo's main branch alone is about 100GB, and a compressed working copy is over 25GB. Yet CI checks out the code about 25 million times a day. That figure excludes developer environments, agent sandboxes and research jobs. Fetching all of that the standard Git way would create more than 600PB of traffic a day, according to the post."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the team used every standard method for handling large repositories: shallow clones, partial checkouts and internal Git mirrors. At one point the mirrors alone numbered in the hundreds. Even so, operations got harder as the merge rate rose."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-anthropic-scion/b028204b46c3922a864b9b72.png",
+			"width": 918,
+			"height": 520,
+			"alt": "Daily merges in Anthropic's monorepo. Starting in June, change requests in Antique, the internal review tool (orange), grew in place of GitHub PRs (blue), and 30,401 changes were merged on September 9 alone (Anthropic)",
+			"caption": [
+				{
+					"text": "Daily merges in Anthropic's monorepo. Starting in June, change requests in Antique, the internal review tool (orange), grew in place of GitHub PRs (blue), and 30,401 changes were merged on September 9 alone (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Git's strengths were a burden for agents.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Git is distributed. Every clone is a complete repository, so you can view history, compare changes and go back to any version even when offline. When people did their work on laptops, this was why Git became the standard."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But at Anthropic, most of what fetches the repository is agents and CI jobs. They are always online, and they don't need the whole repository. Like other companies, Anthropic was in practice running Git tied to a single central server, and it concluded that Git's design for offline work was actually holding back scaling."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So Scion was designed the other way around."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "It assumes the client is always online. The client fetches only the files it needs from the server, when it needs them."
+					}
+				],
+				[
+					{
+						"text": "The server handles history queries, commits, merges and rebases. The client manages only a small cache and a working folder."
+					}
+				],
+				[
+					{
+						"text": "Questions like “who last changed this line?” are exposed through an API, so CI jobs don't have to download the repository at all."
+					}
+				],
+				[
+					{
+						"text": "The cost of a commit scales with the number of changed files, not the size of the repository. A commit holds only the list of changed files and the content addresses of those files."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The results showed up in agent time.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The measurements Anthropic published show a large gap. Creating a new worktree in an agent environment took 7.1 minutes with Git and 5.1 seconds with Scion. That is about 84 times faster. Source control time per change request fell from 34 minutes to 3.7 minutes, and Anthropic put the difference at about 11,000 agent hours a day. CI checkouts also went from 31 seconds to 3.5 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The infrastructure also got smaller. Each cache server has a hit rate above 99%, and the whole system is 1/200th the size of the old Git mirror infrastructure in CPU and memory. In CI alone, 25% of CPU capacity was freed up for other use."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-anthropic-scion/bf99c52703d4193ded032072.png",
+			"width": 918,
+			"height": 1118,
+			"alt": "Median command times for Git (gray) and Scion (orange) on the same monorepo. Creating a new worktree in an agent environment went from 7.1 minutes to 5.1 seconds (Anthropic)",
+			"caption": [
+				{
+					"text": "Median command times for Git (gray) and Scion (orange) on the same monorepo. Creating a new worktree in an agent environment went from 7.1 minutes to 5.1 seconds (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seven people built it.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seven people built Scion, the code review tool Antique and about six related systems, and they finished the migration in five months. Over that time, daily merge volume grew tenfold. Anthropic wrote that in the past, this would have taken a company years and many engineers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The post also describes what Claude actually did. The first version of the pipeline that moves data from Git to Scion was written mostly by hand. When the team had Claude Mythos Preview, an internal model, rewrite it from scratch, it used 1/20th the memory and ran four times as fast. Everyone on the team now says Claude writes code better than they do."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That does not mean engineers are no longer needed. The original post says the engineers' job was often to tell Claude “no.” That meant stopping the agent when it followed familiar patterns that broke the system's core rules, or when adversarial reviews pushed it into adding needless validation code. The team still reviews every change, but it looks at the intent of each change rather than reading the code line by line. This is the next stage of the problem I wrote about last month in "
+				},
+				{
+					"text": "“How should code review work in the age of AI?”",
+					"href": "https://zeroone-dev.medium.com/ai-%EC%8B%9C%EB%8C%80-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-cc19b677bf1b"
+				},
+				{
+					"text": ": code review where no one can read every line anymore."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Operations changed too. The team assigns one Claude to each Slack channel to watch the health of a single system component, and calls these Claudes superfans. The team also dropped the industry-standard global lock on the merge queue. With hundreds or thousands of changes merging while tests run, a lock no longer made sense. Instead, automated tests run after merge and before deployment, and when changes that came in at the same time conflict, Claude fixes them faster than a person would."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, the team did not come up with the design entirely on its own.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The day after the post came out, Rain, a developer who built the source control server Mononoke at Meta, published a post saying that Anthropic's Scion was heavily influenced by Mononoke. Rain pointed out that derived data, a core concept in Scion, is nearly the same as a design the Mononoke team created in 2017–2018, yet the original post only briefly mentioned Meta's Sapling and did not name Mononoke at all. Rain said reusing the design was not the problem, but without credit, the post reads as if Claude designed it all. That post also got 429 points on Hacker News."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 15, Anthropic revised its post and added a footnote saying Mononoke originated several of Scion's techniques, in particular the Bonsai data model. I think this episode shows that the more AI learns from open-source designs and quickly rebuilds them, the more it matters to say whose idea it was."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most companies do not need Scion.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic made this clear as well. It wrote that Scion is not a general replacement for Git and only makes sense for huge monorepos with tens of thousands of engineers or swarms of agents pouring out code. Anthropic also acknowledged that the volume of tokens it uses internally far exceeds what other companies could realistically use. There are no plans to release Scion either. The reason given is that code review, code search and CI would all have to change with it, which makes it hard for other companies to adopt."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instead, Anthropic expects problems like this to become common within the next 6 to 12 months. So it proposed working with GitHub, GitLab and the open-source community to change the Git server side. The idea is to leave the Git client as it is, have servers offer features such as history queries through APIs, and make partial checkout features work well together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same pattern can appear when companies bring agents into their everyday work. Agent output piles up quickly, while the people and systems that review and apply it still move at the old speed. I think what most teams need is not to drop Git, but to first measure where the next bottleneck is, such as review wait times or CI time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the speed of writing code grew tenfold, Anthropic rebuilt its source control in five months. The next things still tuned to human speed are likely CI and deployment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.anthropic.com/research/redesigning-source-control",
+					"href": "https://www.anthropic.com/research/redesigning-source-control"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image placing the name of Scion, Anthropic's new source control system, next to the Git logo (Anthropic, Git logo)",
+			"url": "/blog/2026-10-24-anthropic-scion/3ffa71253d5467185aa5afab.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Daily merges in Anthropic's monorepo. Starting in June, change requests in Antique, the internal review tool (orange), grew in place of GitHub PRs (blue), and 30,401 changes were merged on September 9 alone (Anthropic)",
+			"url": "/blog/2026-10-24-anthropic-scion/b028204b46c3922a864b9b72.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Median command times for Git (gray) and Scion (orange) on the same monorepo. Creating a new worktree in an agent environment went from 7.1 minutes to 5.1 seconds (Anthropic)",
+			"url": "/blog/2026-10-24-anthropic-scion/bf99c52703d4193ded032072.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-24-anthropic-scion",
+	"sourceSha256": "04874c55438cf2e020365fff45287d3460cc485c38fc87f02530f088f2fadeb0",
+	"sourceUpdatedAt": "2026-10-24T09:16:23.915+00:00",
+	"translationPublishedAt": "2026-12-03T01:46:27.693Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:46:27.693Z"
+	}
+}

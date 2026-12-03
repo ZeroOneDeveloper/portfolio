@@ -1,0 +1,256 @@
+{
+	"slug": "2026-09-09-stock-trading-ai-agent",
+	"title": "Tauric Research open-sources AI agents that trade stocks automatically",
+	"description": "Long before AI became as widespread as it is now, many research institutions and companies were studying how algorithms could trade stocks in place of people and earn returns. Most of that work focused on improving models that forecast time-series data, or on improving the parameters fed into those…",
+	"publishedAt": "2026-09-09T20:12:06+09:00",
+	"updatedAt": "2026-09-09T20:12:06+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"Stock Market",
+		"AI",
+		"AI Agent",
+		"Ai Skills",
+		"LLM"
+	],
+	"mediumId": "8405aac2f1f9",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EC%A3%BC%EC%8B%9D-%EC%9E%90%EB%8F%99%EB%A7%A4%EB%A7%A4-%ED%95%B4%EC%A3%BC%EB%8A%94-%EC%A3%BC%EC%8B%9D-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-8405aac2f1f9",
+	"cover": {
+		"src": "/blog/2026-09-09-stock-trading-ai-agent/0-T44ptOFN7UwDhP-3.jpeg",
+		"width": 1600,
+		"height": 1226,
+		"thumb": {
+			"src": "/blog/2026-09-09-stock-trading-ai-agent/0-T44ptOFN7UwDhP-3.thumb.jpg",
+			"width": 720,
+			"height": 552
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Long before AI became as widespread as it is now, many research institutions and companies were studying how algorithms could trade stocks in place of people and earn returns. Most of that work focused on improving models that forecast time-series data, or on improving the parameters fed into those models. For example, whether a chosen set of news outlets was carrying more negative or more positive news."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Adding skills to AI models has become so common that it is hardly a big deal anymore. Against that backdrop, an organization called Tauric Research has appeared."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tauric Research is a startup founded by Yijia Xiao, a PhD student in computer science at UCLA. As a research organization, it states its mission as “providing modular, AI-based platforms and frameworks so that researchers and companies can develop and deploy intelligent trading systems.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Two of its projects are drawing attention: TradingAgents, released as open source, and Trading-R1, published as a paper. (103k stars on GitHub)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-09-stock-trading-ai-agent/0-T44ptOFN7UwDhP-3.jpeg",
+			"width": 1600,
+			"height": 1226,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The idea behind TradingAgents is simple. It copies the org chart of an asset management firm, more or less as is."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-09-stock-trading-ai-agent/0-5C6l4GHseb-DYeCk.jpeg",
+			"width": 1181,
+			"height": 1405,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Four analysts stand at the front. The fundamentals analyst looks at financial statements and earnings metrics to find intrinsic value and warning signs. The sentiment analyst gathers news headlines, StockTwits and Reddit posts and condenses short-term market sentiment into a single score. The news analyst watches macro indicators and global news. The technical analyst reads patterns from indicators such as MACD and RSI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Up to this point it is predictable, but the next part is interesting. A bullish researcher and a bearish researcher debate each other. One argues for buying, the other for selling. A trader weighs the debate record and historical data to decide whether to buy, sell or hold, and a risk management team monitors exposure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The design has some clever touches as well. It does not need a GPU. It runs on API credits alone, and each role can use a different model. Roles that need deep reasoning get an expensive model, and simple tasks get a cheap one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So how did it perform?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper reported good numbers. A cumulative return of 23.21% or more, and a Sharpe ratio of 5.60 or more. It beat all five baseline strategies: buy-and-hold, MACD, KDJ+RSI, ZMR and SMA. The company's website advertises an annual return of 30.5%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the experimental conditions tell a different story."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "January 1 to March 29, 2024. That is three months. Five stocks: Apple, Nvidia, Microsoft, Meta and Google. All of them are large-cap tech stocks, and those three months were a bull market in which Nvidia's shares soared."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A survey published in March this year points this out bluntly. Reporting Sharpe ratios of 5.60 to 8.21 from a single three-month bull-market window, it says, is not proof of superiority. It is a case that shows the need for temporal robustness (whether the results stay consistent no matter when you run it)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Among the few reports I came across in passing, some people did seem to make money (perhaps people who were already investing?). But most of the experiment reports said returns were negative."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both this paper and other research on LLM investing point to one major limitation: “temporal knowledge leakage.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Say we give a model Nvidia news from February 2024 and ask how to interpret it. The prompt will naturally contain news from February. But because of how LLMs work, a model trained after February 2024 will remember whether the stock went up or down at that time. The model has already learned the historical data, so bias creeps in, and consistent analysis can no longer be guaranteed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the field is now changing direction. Backtests that replay the past cannot prove performance, so the idea is to run these systems live, in the period after the training cutoff (pretraining). A model cannot know what has not happened yet. LiveTradeBench and Agent Market Arena are part of this shift."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This raises new problems, though. A live evaluation is tied to a specific point in time, so no one else can reproduce it exactly. And LLMs make different trading decisions on each run, even under the same conditions. That is why some argue that a single live result cannot be trusted either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To sum up:"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The idea is good. It copies an asset manager's decision-making structure, has bulls and bears debate each other, and leaves a record of the process that people can read. That is a kind of explainability traditional quant models (mathematical forecasting models) did not have, and in regulated industries it matters as much as performance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But it is too early to say the performance has been proven. The paper was honest about its experimental conditions: January to March 2024, three months, five stocks. Move to the product page, though, and those conditions disappear. All that is left is “30.5% a year.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The official GitHub repository also says this: “The framework is designed for research purposes and is not financial, investment or trading advice. Performance varies depending on the backbone model, temperature settings, trading period and data quality.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think that statement is, for now, the most accurate summary."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "P.S. I asked TradingAgents, and it told me to invest in S&P 500 stocks."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-09-stock-trading-ai-agent/0-DO3graq6N9RH21fV.jpeg",
+			"width": 746,
+			"height": 616,
+			"alt": ""
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-09-stock-trading-ai-agent",
+	"sourceSha256": "465c4894304e479cc6fea66fbe983c6dbfc1c8355aade8b7f77e3f75907dbb18",
+	"sourceUpdatedAt": "2026-09-09T20:12:06+09:00",
+	"translationPublishedAt": "2026-12-03T01:33:01.921Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:33:01.921Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

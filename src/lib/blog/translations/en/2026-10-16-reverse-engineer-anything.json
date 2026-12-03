@@ -1,0 +1,314 @@
+{
+	"slug": "2026-10-16-reverse-engineer-anything",
+	"title": "AI can now rebuild expensive software in moments",
+	"description": "“Seen a feature in another app that you want in your own product? Ask your agent to investigate it with REA. Even without the source code, it looks inside the app, explains how the feature works, shows the evidence, and builds a version that fits your project.”",
+	"publishedAt": "2026-10-16T11:58:40+09:00",
+	"updatedAt": "2026-10-16T11:58:40+09:00",
+	"readingMinutes": 7,
+	"tags": [
+		"AI",
+		"Reverse Engineering",
+		"Open Source",
+		"Software Engineering",
+		"Cybersecurity"
+	],
+	"mediumId": "872e8be9963e",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%B9%84%EC%8B%BC-%EB%8F%88-%EB%93%A4%EC%97%AC-%EB%A7%8C%EB%93%A0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%B4%EC%A0%9C-ai%EA%B0%80-%EC%88%9C%EC%8B%9D%EA%B0%84%EC%97%90-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B2%84%EB%A6%BD%EB%8B%88%EB%8B%A4-872e8be9963e",
+	"cover": {
+		"src": "/blog/2026-10-16-reverse-engineer-anything/1-xVEzrX65bhmi1b_2hE5nGg.png",
+		"width": 1360,
+		"height": 850,
+		"thumb": {
+			"src": "/blog/2026-10-16-reverse-engineer-anything/1-xVEzrX65bhmi1b_2hE5nGg.thumb.jpg",
+			"width": 720,
+			"height": 450
+		}
+	},
+	"blocks": [
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "“Seen a feature in another app that you want in your own product? Ask your agent to investigate it with REA. Even without the source code, it looks inside the app, explains how the feature works, shows the evidence, and builds a version that fits your project.”",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is how REA, an open-source project on GitHub, introduces itself. REA stands for “Reverse Engineer Anything”, meaning anything can be taken apart and worked out backward. The project is drawing intense attention from developers right now. Its GitHub stars, the platform's equivalent of a “like”, went from 20,000 on October 8 to 200,000 on October 14, and passed 270,000 by October 16. All in just over a week."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-16-reverse-engineer-anything/1-gcpV1j4ilJGR9iAz4UvpbQ.png",
+			"width": 1050,
+			"height": 700,
+			"alt": "A graph of REA's GitHub star count. Created in April, it stayed quiet, then shot straight up in October (star-history.com).",
+			"caption": [
+				{
+					"text": "A graph of REA's GitHub star count. Created in April, it stayed quiet, then shot straight up in October (star-history.com)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What is “reverse engineering”?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most of the programs we use are distributed after the code developers wrote has been converted into a form computers understand. In that form, people cannot easily read it. Reverse engineering retraces this process backward to work out how a finished program operates inside."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This used to be specialist territory. You had to open professional tools such as Ghidra, IDA or Hopper and reason your way through machine code line by line."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-16-reverse-engineer-anything/1-4XWjutaDjcT8i9aMSW4Wyg.png",
+			"width": 1250,
+			"height": 711,
+			"alt": "REA starting an analysis inside the reverse-engineering tool Hopper. Reverse engineering used to mean a person reading screens like this one directly (REA GitHub).",
+			"caption": [
+				{
+					"text": "REA starting an analysis inside the reverse-engineering tool Hopper. Reverse engineering used to mean a person reading screens like this one directly (REA GitHub)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "REA puts those tools in the hands of AI.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At its core, REA connects AI coding agents such as Claude Code, Codex and Cursor to these analysis tools so they can use them directly. Installation takes a single command. After that, you simply tell the agent what you want. The AI runs the tools on its own, reads the results, marks what it does not yet know as unknown, and then explains the feature or tries building a similar one itself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The range of targets is wide, too. It can look into websites, desktop apps, Android apps, and even the firmware inside devices. The analysis itself runs on your own computer. One developer in Japan described REA as less a tool that does its own analysis and more a bundle that packages various analysis tools so AI can use them easily."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-16-reverse-engineer-anything/1-_e8-OoX5fTCgAkNUWDcfGg.png",
+			"width": 1400,
+			"height": 700,
+			"alt": "How REA works. When you ask your agent about an app or program, REA examines it with analysis tools and returns code, evidence and the parts still unknown. The agent uses that to explain, build and test (REA GitHub).",
+			"caption": [
+				{
+					"text": "How REA works. When you ask your agent about an app or program, REA examines it with analysis tools and returns code, evidence and the parts still unknown. The agent uses that to explain, build and test (REA GitHub)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It even took apart a game nearly 30 years old.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The examples REA highlights are interesting. In DX-Ball, a 1990s brick-breaker game, it found the formula that makes sound effects play from the left or the right depending on where a brick is. The code the AI rewrote produced the same values as the original game in 3,205 cases, and once compiled, it was identical to the original function across 63 bytes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the fourth Touhou Project game, a 1990s shooting game for Japan's PC-98, it recovered the angle calculations for a pattern in which bullets spread out in a circle. In the Notion desktop app, it traced the path block information takes when you copy and paste."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-16-reverse-engineer-anything/1-DR9oB5ADZInhugQrOt4Urw.png",
+			"width": 960,
+			"height": 263,
+			"alt": "Three examples featured on REA's GitHub. From left: DX-Ball's sound-position calculation, Notion's copy-and-paste path, and the circular bullet pattern in the fourth Touhou Project game (REA GitHub).",
+			"caption": [
+				{
+					"text": "Three examples featured on REA's GitHub. From left: DX-Ball's sound-position calculation, Notion's copy-and-paste path, and the circular bullet pattern in the fourth Touhou Project game (REA GitHub)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI makes mistakes too. So it attaches evidence.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of course, the AI does not get everything right on its own. Even in the DX-Ball case, the code shown by the analysis tool was missing one of the values passed into the function. Had it relied on that screen alone, the AI would have produced a plausible but wrong answer. That is why REA returns evidence and limitations with every conclusion, and each example includes steps a person checked by hand. There is also still a long way between recovering a single function and rebuilding an entire game."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Someone even rebuilt Photoshop wholesale.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another project drew attention the same week REA took off: PhotoCraft, released by American developer Brandon Thomas. It is a free, open-source program that rebuilds Adobe Photoshop from scratch. It handles layers and masks, adjustment layers, text and brushes, and even Photoshop files (PSD). Thomas said seven Adobe programs, including Photoshop, Illustrator, Premiere and Lightroom, were rebuilt using Claude Opus 5.5, Anthropic's AI. Thomas also said that paying early-termination fees several times when canceling Adobe subscriptions led to a dislike of the company. The PhotoCraft repository, opened on September 30, passed 60,000 GitHub stars in just over two weeks."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-16-reverse-engineer-anything/1-xVEzrX65bhmi1b_2hE5nGg.png",
+			"width": 1360,
+			"height": 850,
+			"alt": "PhotoCraft's interface. From the menus and toolbar to the layers panel on the right, it closely resembles Photoshop (PhotoCraft GitHub).",
+			"caption": [
+				{
+					"text": "PhotoCraft's interface. From the menus and toolbar to the layers panel on the right, it closely resembles Photoshop (PhotoCraft GitHub)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "PhotoCraft was not built with REA, though. If anything, it takes the opposite approach. Thomas stresses that it was written from scratch without looking inside Adobe's programs, using only public materials and observations of how the programs behave. This is the so-called “clean room” approach, the same method Compaq used in the 1980s to build computers that worked just like the IBM PC. The aim is to show that not a single line of anyone else's code was copied."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not yet good enough to replace Photoshop. PhotoCraft itself states that it is in “early alpha” and too early for professionals to use in their daily work. An overseas publication that tried it also found that it resembles Photoshop only on the surface, and that missing features and bugs pile up with daily use. Nor is Thomas a beginner who simply left everything to AI. Thomas has been a developer for 15 years and has reportedly used Rust, the programming language PhotoCraft is written in, for about 10 years. Even so, people were surprised at how close Thomas, working with AI, came to Photoshop, a product refined over more than 30 years, even if only in appearance. Thomas is now also building apps modeled on Word, Excel and PowerPoint."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Is it acceptable to recreate features?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What excited people was probably that one line in the introduction: you can take apart a feature you like in someone else's app and make it your own. But REA itself draws a line. It says it should be used only for legitimate analysis such as security research, malware analysis, education, interoperability and the preservation of old software. It states plainly that it will not help with bypassing copy protection or license checks, developing game hacks, or copying other people's code and assets as they are."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The law draws a line too. Korea's Copyright Act permits reverse engineering without permission only in narrow cases: when a person legitimately using a program cannot easily obtain, by other means, information essential for compatibility with another program, and only for the parts needed. It also prohibits using information obtained this way to make a program substantially similar to the original. So how far the introduction's promise to “understand the feature and build your own version” is acceptable has to be judged country by country and case by case."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What was hidden is no longer hidden.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This matters a great deal for security, too. Defenders can analyze malware and find vulnerabilities faster. Attackers, on the other hand, can use the same tools. I think companies that build apps should first drop the habit of putting important calculations or secret information inside an app on the assumption that “no one will be able to read it anyway.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Users also need to be careful. REA sometimes runs the program under analysis with your computer's permissions, and the target may contain hidden text designed to trick the AI. Even though the analysis runs on your computer, the results are sent to the AI company. As its popularity soared, a coin bearing the REA name even appeared. The developer disclaimed any connection to the coin and posted a separate notice asking people to download REA only through official channels, not from repositories with similar names."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Taking an app apart was long the work of a small number of specialists. Now you can ask AI to do it with a single sentence. I think the time has come to redraw the line on how far we may look into, and recreate, what others have worked hard to build."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://github.com/morluto/rea",
+					"href": "https://github.com/morluto/rea"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-16-reverse-engineer-anything",
+	"sourceSha256": "44a374d7af2ba5e84ec1d6198e6065a96acf57e3da07f889721ca2cceb04ddb9",
+	"sourceUpdatedAt": "2026-10-16T11:58:40+09:00",
+	"translationPublishedAt": "2026-12-03T01:41:43.178Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:41:43.178Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

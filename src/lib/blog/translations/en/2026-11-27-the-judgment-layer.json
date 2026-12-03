@@ -1,0 +1,273 @@
+{
+	"slug": "2026-11-27-the-judgment-layer",
+	"title": "What Anthropic's marketers and designers don't hand off to Claude",
+	"description": "Austin Lau cut the time to prepare a search ad from 30 minutes to 30 seconds, but still chose the copy to run personally. This column draws on examples from Anthropic's designers and marketers.",
+	"publishedAt": "2026-11-27",
+	"updatedAt": "2026-11-27T08:10:41.444Z",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-27-the-judgment-layer/95108f746d4f8f169bcfbb85.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-27-the-judgment-layer/95108f746d4f8f169bcfbb85.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-the-judgment-layer/95108f746d4f8f169bcfbb85.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover of The Judgment Layer. One of 100 ad drafts is marked.",
+			"caption": [
+				{
+					"text": "Cover of The Judgment Layer. One of 100 ad drafts is marked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first thing Austin Lau, a growth marketer at Anthropic, looked up when starting with Claude Code was how to open a terminal. Lau had never written code. A week later, Lau had built a Figma plugin that makes several ad variations at once, and a tool that prepares Google search ad copy. According to "
+				},
+				{
+					"text": "a case study Anthropic published",
+					"href": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing"
+				},
+				{
+					"text": ", the time to prepare the draft for a single ad dropped from 30 minutes to 30 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lau cut the time it takes to produce ad copy, but still personally chose which copy to run. I gathered public interviews and campaign examples on how Anthropic's marketers and designers use Claude, and put them together in "
+				},
+				{
+					"text": "The Judgment Layer",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original Korean PDF",
+					"href": "https://www.zero0ne.dev/blog/2026-11-27-the-judgment-layer/the-judgment-layer-ko.pdf"
+				},
+				{
+					"text": " / "
+				},
+				{
+					"text": "Original English PDF",
+					"href": "https://www.zero0ne.dev/blog/2026-11-27-the-judgment-layer/the-judgment-layer-en.pdf"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The marketer decides which ad copy to run"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lau gives Claude Code the campaign data, existing copy and keywords. Claude then drafts copy using guidelines on brand voice and how to describe the product. The examples in those guidelines were written jointly by the product marketing and copywriting teams. Lau reviews the drafts and picks the headlines that will resonate with customers and set Claude apart from competitors. Once the copy is set, Claude builds the file to upload to Google Ads, and a person checks it once more before the ads run."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-the-judgment-layer/2011904526d191cd07e2e7c5.png",
+			"width": 746,
+			"height": 348,
+			"alt": "How Austin Lau builds a search ad, step by step. Pink marks Lau's steps, blue marks Claude's (p. 9).",
+			"caption": [
+				{
+					"text": "How Austin Lau builds a search ad, step by step. Pink marks Lau's steps, blue marks Claude's (p. 9)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The ad agency behind the Super Bowl campaign wrote in its "
+				},
+				{
+					"text": "Clio Awards submission",
+					"href": "https://clios.com/winners-gallery/details/225072"
+				},
+				{
+					"text": " that before the campaign, Claude's brand awareness was 17%, against 95% for the industry leader. What Anthropic wanted the ads to convey was "
+				},
+				{
+					"text": "its commitment not to put ads in Claude conversations",
+					"href": "https://www.anthropic.com/news/claude-is-a-space-to-think"
+				},
+				{
+					"text": ". In the ads, an AI answers a question earnestly, then abruptly recommends a product."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Jenny Wen has shifted time from mockups to working with engineers"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jenny Wen, who leads design for Claude, said in a "
+				},
+				{
+					"text": "March interview on Lenny’s Podcast",
+					"href": "https://www.lennysnewsletter.com/p/the-design-process-is-dead"
+				},
+				{
+					"text": " that a few years ago, 60–70% of Wen's working time went to screen mockups and prototypes, and that it is now about 30–40%. This is Wen's own estimate, not a figure for the whole team. Wen said the time no longer spent on mockups now goes to reviewing code with engineers, or to building and shipping some features directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A button that looked fine in Figma can have its label pushed onto two lines on a small screen in the real app. Sometimes it is faster to look at the problem with a developer on a screen that already works, and fix it there, than to draw one more mockup."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Fact-checking was rarer in conversations where Claude produced documents or code"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic's AI Fluency researchers",
+					"href": "https://academy.claude.com/tutorials/the-ai-fluency-index"
+				},
+				{
+					"text": " analyzed 9,830 multi-turn conversations on Claude.ai from January 2026. In conversations that produced an output such as code or a document, the share that flagged missing context was 5.2 percentage points lower, the share that checked facts was 3.7 points lower, and the share that questioned Claude's reasoning was 3.1 points lower."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-the-judgment-layer/312aaeb26766baf7a10abb13.png",
+			"width": 809,
+			"height": 496,
+			"alt": "Difference in how often checking behaviors appeared in conversations with and without an output (p. 14, Anthropic AI Fluency Index).",
+			"caption": [
+				{
+					"text": "Difference in how often checking behaviors appeared in conversations with and without an output (p. 14, Anthropic AI Fluency Index)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These figures alone do not show that people checked less because an output was produced. The study could not tell whether people closed the chat and ran the code themselves, or asked a colleague to review it."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Before you ask for ad drafts"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before asking for ten ad drafts, start by writing down who will see them, what you want to get across, and what wording to avoid. If your team already has copy that worked well, attach one or two examples. Then pick three of the drafts you get and note why. You can try the same criteria again on your next ad."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Judgment Layer splits this work into five parts. Decide what to make. Record your taste as examples and criteria. Choose which drafts to use. Build tools for repetitive work. Check the information a decision needs by interviewing people yourself or going on site. Because Claude produces drafts quickly, writing down even one line on why you chose a draft will help with the next piece of work."
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The Judgment Layer, an independent report by Chanwoo Song based on Anthropic's public interviews and campaign examples.",
+			"url": "/blog/2026-11-27-the-judgment-layer/95108f746d4f8f169bcfbb85.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Austin Lau's search ad workflow. Magenta marks the steps handled by a person, blue the steps handled by Claude (The Judgment Layer, p. 9).",
+			"url": "/blog/2026-11-27-the-judgment-layer/2011904526d191cd07e2e7c5.png"
+		},
+		{
+			"kind": "image",
+			"caption": "In conversations that produced an output, flagging missing context was 5.2 percentage points less common, checking facts 3.7 points less common, and questioning the reasoning 3.1 points less common (The Judgment Layer, p. 14; Anthropic AI Fluency Index).",
+			"url": "/blog/2026-11-27-the-judgment-layer/312aaeb26766baf7a10abb13.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"reportPdfs": [
+		{
+			"language": "ko",
+			"src": "/blog/2026-11-27-the-judgment-layer/the-judgment-layer-ko.pdf",
+			"pagePrefix": "/blog/2026-11-27-the-judgment-layer/report/ko-",
+			"pages": 18,
+			"width": 1600,
+			"height": 900
+		},
+		{
+			"language": "en",
+			"src": "/blog/2026-11-27-the-judgment-layer/the-judgment-layer-en.pdf",
+			"pagePrefix": "/blog/2026-11-27-the-judgment-layer/report/en-",
+			"pages": 18,
+			"width": 1600,
+			"height": 900
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-11-27-the-judgment-layer",
+	"sourceSha256": "d4db0b0ff7af9e89ab3ab4cb60c82846f3f3a7a7b753c80752fa158c6195a976",
+	"sourceUpdatedAt": "2026-11-27T08:10:41.444Z",
+	"translationPublishedAt": "2026-12-03T01:57:42.369Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:57:42.369Z"
+	}
+}

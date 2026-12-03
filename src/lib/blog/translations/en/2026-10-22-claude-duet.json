@@ -1,0 +1,413 @@
+{
+	"slug": "2026-10-22-claude-duet",
+	"title": "Anthropic previews Claude Duet, an agent that leaves the final checks to people",
+	"description": "A look at Anthropic's Claude Duet research preview, focused on its approval steps, check-in intervals, plan limits and integration restrictions.",
+	"publishedAt": "2026-10-22",
+	"updatedAt": "2026-10-22T08:21:19.55+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-22-claude-duet/b4bc3c7851dfdeae6cfa6ff4.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-22-claude-duet/b4bc3c7851dfdeae6cfa6ff4.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-22-claude-duet/b4bc3c7851dfdeae6cfa6ff4.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image made from the official Claude Duet app icon (Anthropic)",
+			"caption": [
+				{
+					"text": "Cover image made from the official Claude Duet app icon (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 21 (US time), Anthropic released Claude Duet as a research preview. It is an agent that does not wait for the user to start a conversation. It watches connected apps and reaches out first when something needs attention. It runs in dedicated iOS and Android apps and on the web (claude.ai), separately from the existing Claude app. Anthropic said it designed Duet for Claude Opus 5.5. The help article states that Duet runs on Opus 5.5 and that users cannot choose the model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not everyone can use it yet. You need a US Claude account on the Pro or Max plan, and you have to join the waitlist and then receive an invitation. Invitations go out in several waves, so even once you are on the list, there is no set time for your turn. Anthropic said it plans to support Team and Enterprise plans later. No launch date for Korea has been announced. Anthropic also noted that features may change during the preview."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what is worth noting in this announcement is the process more than the feature list. Anthropic has written down in some detail who checks the results after you hand off work, where Duet stops to ask permission, and which limits that work draws on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Duet is a Claude that reaches out first.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every morning, Duet scans your email and calendar and sends a short summary of what to handle first. It can also take a first step in advance, such as drafting a reply. During the day, it checks connected accounts every few hours and sends a message when something needs your attention. Anthropic said you can hand off work with a single message, from chores like scheduling meetings to bigger jobs like financial forecasts, dashboards and web app prototypes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is not much to set up. Duet inherits the memory, skills and connected apps already in your Claude account, so you can use it from the first message. Conversations continue in a single thread, by text or voice, and you can also open separate channels by topic. Work in progress collects in the Tasks tab. Finished outputs such as documents, presentations and dashboards collect in the Make tab."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The work runs on a dedicated Duet virtual machine and browser in the cloud. That is why tasks keep going even when you turn off your laptop or phone. Several agents that work on their own computer in the cloud are already available, so this setup itself is not new. What is worth looking at in Duet is the checking and approval process built on top of it."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-22-claude-duet/31eaa9d9c6292cf9055374ac.png",
+			"width": 403,
+			"height": 833,
+			"alt": "A demo screen Anthropic showed on the Claude Duet product page to explain its features, not a screen from my own use (Anthropic)",
+			"caption": [
+				{
+					"text": "A demo screen Anthropic showed on the Claude Duet product page to explain its features, not a screen from my own use (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only a person can mark a task as done.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Tasks tab separates what Duet is working on now from what needs your answer. Posts appear in the main conversation only when work is finished or a decision is needed. One rule stands out here. Duet can tell you it thinks a task is done, but only you can mark it complete."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is one more mechanism for checking results. According to the help article, when Duet produces a number or a summary, it also tells you which email, file or spreadsheet it came from. The design leaves it to a person to compare the result against the source and judge whether the work was done properly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic also assumes mistakes will happen. It said that because this is a research preview, Duet may misread the flow of a conversation or misjudge what is urgent, so you should review drafts and approval requests before approving them. It also acknowledged that Duet is not as good at personal errands, such as booking tickets, as it is at work tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It stops before it sends, pays, signs or deletes.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Duet reads, drafts and prepares on its own. But before it sends a message, pays for something, signs a document or deletes anything, it is designed to show exactly what it intends to do and wait for your approval. If you cannot respond right away, it finishes the rest of the work first and brings the approval request back later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some things are off-limits even with approval. Duet will not trade securities, transfer money between accounts or access other people's accounts, even if you allow it. It also cannot make phone calls or text other people. It sends email from the account you connected, after getting your approval. You can disconnect a connected app at any time, but the help article notes that what Duet learned in conversations before you disconnected stays in memory."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic said it filters Duet's actions with the auto mode classifier, which keeps Claude and Claude Code from doing things they were not asked to do. It also handles credentials the same way as Claude Managed Agents, so Duet never sees passwords or login tokens directly. When a site asks for a password, you enter it in a separate input field on your own device, and the value goes straight to the browser without passing through your conversation with Duet. Anthropic also added a new classifier that filters sensitive information. The most sensitive information, such as card numbers and ID details, is never sent out. Health or personal financial information is sent only when you explicitly instruct it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic added a caveat on prompt injection. Duet reads email and web pages written by others, and they may contain hidden instructions meant to trick it. Anthropic said it built Duet to treat what it reads as information only and to do only what the user asked. But it also said no defense is perfect, and that this is one reason Duet asks for approval before actions with significant consequences. In other words, the approval step is not just a convenience. It is also a security measure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Payments follow the same principle. Duet can pay for purchases with Link, Stripe's wallet, and Shopify's Shop Pay. Both require approval for each purchase and pay with a single-use card that works only for that purchase. Link requires a US payment method, a maximum amount must be approved in the Link app before a payment goes through, and recurring payments are not supported. Even after you approve, if the merchant blocks the payment, you may have to complete it yourself. Duet can see the card type, the last four digits and the shipping address, but it never receives the full card number. The Stripe connector, which looks up unpaid invoices, is connected separately from Link. The Shopify connector, which manages your store, is connected separately from Shop Pay. In my earlier post "
+				},
+				{
+					"text": "“Stripe Link agent payments up 38x: is the age of AI shopping for us here?”",
+					"href": "https://www.zero0ne.dev/blog/2026-10-19-stripe-link-agent-payments"
+				},
+				{
+					"text": ", I noted that Anthropic was not yet using Link for agent payments. Link is now built into Duet, but it is still not available in Claude, Cowork or Claude Code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is always on, but it does not watch in real time.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Duet checks connected accounts every few hours. Because it checks at set intervals, it may not notice an urgent email right away if one arrives between checks. Anthropic has not disclosed the exact interval. It also explained why Duet does not check constantly: doing so would use up plan limits much faster. You can choose what Duet tells you about and how often. Anthropic said it is still refining Duet's judgment about when to reach out, based on tester feedback."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So it seems hard to hand Duet work that needs a response within minutes. If you must answer customer inquiries right away or cannot miss an outage alert, the right approach is to keep your existing alerting in place and let Duet handle the follow-up work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Limits come from the same pool as chat.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During the preview, Duet is included in Pro and Max plans at no extra cost. That does not mean unlimited use, though. Duet shares plan limits, including the 5-hour session limit and the weekly limit, with Claude's other features, and it uses them at the same rate as chat. Work Duet does while you are not watching, such as morning briefings and check-ins during the day, also counts toward the limits. According to the help article, large tasks such as financial models or presentations run the model more times and involve more background work. As a result, they can hit limits faster than chatting alone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic has not published exactly how much of the limits each kind of task uses. But since background checks draw from the same limits, the more you hand off, the less room you may have to talk with Claude directly. If you already use Claude chat heavily, it is better to decide first what Duet should tell you about, and how often."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not all 6,000 connected apps work at the same level.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic said Duet can use more than 6,000 connectors and plugins from the Claude Marketplace. The use cases in the announcement are broad, too. They include finding missed messages in Gmail and Slack, finding unpaid invoices in QuickBooks or Stripe and drafting reminder emails, preparing and running payroll in Gusto, writing follow-up emails from HubSpot deal records, sending contracts for signature with Docusign, creating social campaigns with Canva, and managing a Shopify store. These are use cases the company highlighted, and each service has its own connection and permission requirements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The help article is more cautious. It lists Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign and Calendly as examples you can connect and use now. It also notes that some connectors, such as Slack, work only in a limited way in Duet, and that Microsoft 365 is not yet available. Duet cannot see files on your computer or all of your projects. It can read work done in Claude but cannot edit it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For sites without a connector, Duet goes in through its own browser in the cloud. In the preview, however, you cannot watch that browser screen or take it over. You can follow progress through the Tasks tab and updates in the conversation, but you cannot see on screen what Duet clicked on a site or how. That is why the source citations and approval steps covered earlier matter even more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some features have not arrived yet. Shopify's visual editor, for designing and previewing a storefront, and the ability to sign in to sites with logins saved in 1Password were only described in the announcement as coming soon. They are not available now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Company-picked examples and first user reviews should be read separately.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement included stories from early users. One was a real estate agent: Duet was the first to spot a listing notice with the wrong date on the calendar. Another was a restaurant owner with about 110 employees who sorted invoices by location. A third was a brand strategist: Duet noticed a client call scheduled just before a flight and suggested rescheduling. These are early tester stories chosen by Anthropic. No figures such as success rates, processing times or user counts were disclosed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, Claire Vo, who hosts How I AI at Lenny’s Newsletter, posted a review of using Duet for real work. Based on the public intro and table of contents, the review calls it the most polished agent launch Vo has seen, in terms of onboarding, the task list, outputs and channel setup. It also says it covers the drawbacks: a proactive agent that rarely tells you anything first, slow model responses that make quick back-and-forth work difficult, where Duet fell short in real tasks such as email triage, sales materials and a launch video, and the lack of a desktop app and multi-user features. It is one person's experience and cannot be generalized, but it is a different kind of record from the company's examples."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, the discussion drew more than 300 comments (as of October 22). They included complaints that you cannot join the waitlist directly inside Claude, concerns about sharing plan limits, and worries about how much access to give an agent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Handing off work means deciding where to check.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One example request from the help article lets us follow Duet's process. The request is to find unpaid invoices in Stripe and draft reminder emails for approval. The flow below pieces together the published descriptions. It is not the result of actually running it."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Duet finds unpaid invoices through the Stripe connector. This is reading, so it does it on its own."
+					}
+				],
+				[
+					{
+						"text": "It drafts a reminder email for each client. It writes the drafts on its own, too."
+					}
+				],
+				[
+					{
+						"text": "Before sending, it shows what it will send and stops. If you cannot respond right away, it finishes the rest of the work first."
+					}
+				],
+				[
+					{
+						"text": "Once you approve, it sends the emails from the connected email account."
+					}
+				],
+				[
+					{
+						"text": "Even if Duet says it thinks the work is done, you are the one who marks it complete."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In this flow, three things are left to people: checking what is in an approval request against the source, closing finished work yourself, and deciding what Duet watches and how often. The first two prevent mistakes, and the last one protects your limits. If you hand off work without setting these three points, people can easily be reduced to just pressing the approve button."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Duet is still a research preview available only to invited Pro and Max users in the US, and it is not available in Korea. Still, any company building a personal agent will eventually have to answer the same questions: how much to let it do on its own, where to make it stop, and how to divide the limits that work consumes. Duet is the product that wrote its answers into its documentation first. I think the range of work we can trust a personal agent with will depend on how the check interval and limits are adjusted."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://claude.com/resources/articles/claude-duet",
+					"href": "https://claude.com/resources/articles/claude-duet"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image made from the official Claude Duet app icon (Anthropic)",
+			"url": "/blog/2026-10-22-claude-duet/b4bc3c7851dfdeae6cfa6ff4.png"
+		},
+		{
+			"kind": "image",
+			"caption": "A demo screen Anthropic showed on the Claude Duet product page to explain its features, not a screen from my own use (Anthropic)",
+			"url": "/blog/2026-10-22-claude-duet/31eaa9d9c6292cf9055374ac.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-22-claude-duet",
+	"sourceSha256": "40db4b4e2c3e483bcec7280e167c4a0fef194e08233c5a7170e31b9ff5636fe2",
+	"sourceUpdatedAt": "2026-10-22T08:21:19.55+00:00",
+	"translationPublishedAt": "2026-12-03T01:46:01.311Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:46:01.311Z"
+	}
+}

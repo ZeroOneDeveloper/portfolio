@@ -1,0 +1,112 @@
+{
+	"slug": "2026-11-27-claude-code-ios-simulator",
+	"title": "Claude Code desktop lets you test iPhone apps directly",
+	"description": "You can open an iPhone simulator in the Claude Code desktop app, and on the iPhone Duo you can also check how the screen looks folded and unfolded.",
+	"publishedAt": "2026-11-27T06:06:45.239Z",
+	"updatedAt": "2026-11-27T06:03:01.503+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-27-claude-code-ios-simulator/6ffa71eeb786fbb6f98fc761.png",
+		"width": 2672,
+		"height": 1435,
+		"thumb": {
+			"src": "/blog/2026-11-27-claude-code-ios-simulator/6ffa71eeb786fbb6f98fc761.png",
+			"width": 2672,
+			"height": 1435
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-claude-code-ios-simulator/6ffa71eeb786fbb6f98fc761.png",
+			"width": 2672,
+			"height": 1435,
+			"alt": "iPhone 17 simulator running next to the Claude Code chat",
+			"caption": [
+				{
+					"text": "iPhone 17 simulator running next to the Claude Code chat"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "While I was working in Claude Code, an iPhone screen appeared next to the chat. When I looked it up, it turned out to be "
+				},
+				{
+					"text": "a feature released in public beta on July 22, Korea time",
+					"href": "https://x.com/ClaudeDevs/status/2079674432038248611"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If Xcode and the iOS Simulator are installed on your Mac, you can ask Claude to build and run your app. When the simulator opens next to the chat, you can watch Claude tap the app's buttons to test it, or tap them yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The blue notice that first appeared said "
+				},
+				{
+					"text": "you can also test on the foldable iPhone Duo",
+					"href": "https://code.claude.com/docs/en/desktop-ios-simulator#test-your-app-on-an-iphone-duo"
+				},
+				{
+					"text": ". Duo support was added on "
+				},
+				{
+					"text": "November 17, Korea time",
+					"href": "https://x.com/ClaudeDevs/status/2122439098740674839"
+				},
+				{
+					"text": ". With Xcode 27.1 or later and Claude Desktop 4.29.0 or later, you can check the app's screen in each state: folded, half-open, and fully open."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-claude-code-ios-simulator/00adcc76893a8b2b5b941aa0.png",
+			"width": 334,
+			"height": 190,
+			"alt": "Claude Code's notice about iPhone Duo testing",
+			"caption": [
+				{
+					"text": "Claude Code's notice about iPhone Duo testing"
+				}
+			],
+			"intrinsic": true
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "iPhone 17 simulator running next to the Claude Code chat",
+			"url": "/blog/2026-11-27-claude-code-ios-simulator/6ffa71eeb786fbb6f98fc761.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-27-claude-code-ios-simulator",
+	"sourceSha256": "2052f939f83b0d738e200e752dc38c7de5d8e81bfc0f84c1af158315b356a3c7",
+	"sourceUpdatedAt": "2026-11-27T06:03:01.503+00:00",
+	"translationPublishedAt": "2026-12-03T01:55:45.263Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:55:45.263Z"
+	}
+}

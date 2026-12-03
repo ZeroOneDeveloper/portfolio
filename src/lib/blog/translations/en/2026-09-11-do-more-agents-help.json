@@ -1,0 +1,426 @@
+{
+	"slug": "2026-09-11-do-more-agents-help",
+	"title": "Is running multiple AI agents really better?",
+	"description": "Lately, when you use Claude Code or Codex at the “Ultra” or “Ultracode” effort (reasoning level), the agent proactively spins up subagents and runs the work in parallel. Then I started to wonder…",
+	"publishedAt": "2026-09-11T08:02:08+09:00",
+	"updatedAt": "2026-09-11T08:02:08+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"AI",
+		"AI Agent",
+		"LLM",
+		"Harness Engineering"
+	],
+	"mediumId": "718d0ef67d0c",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%97%AC%EB%9F%AC-%EA%B0%9C-%EB%9D%84%EC%9A%B0%EB%A9%B4-%EC%A0%95%EB%A7%90-%EB%8D%94-%EC%A2%8B%EC%9D%84%EA%B9%8C-718d0ef67d0c",
+	"cover": {
+		"src": "/blog/2026-09-11-do-more-agents-help/1-ZBUMJuuw8IMzcDKJu9N03Q.png",
+		"width": 963,
+		"height": 1165,
+		"thumb": {
+			"src": "/blog/2026-09-11-do-more-agents-help/1-ZBUMJuuw8IMzcDKJu9N03Q.thumb.jpg",
+			"width": 720,
+			"height": 872
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-11-do-more-agents-help/1-ZBUMJuuw8IMzcDKJu9N03Q.png",
+			"width": 963,
+			"height": 1165,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lately, when you use Claude Code or Codex at the “Ultra” or “Ultracode” effort (reasoning level), the agent proactively spins up subagents and runs the work in parallel. Then I started to wonder. Is this actually better, or does it only look like something is getting done because several agents are running?"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-11-do-more-agents-help/1-YxiGPgLimrDRE-bBZ64hEQ.png",
+			"width": 1172,
+			"height": 735,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Opinions in the industry seem to split depending on where people stand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last year, Anthropic released its multi-agent research system. A lead agent spins up three or four subagents in parallel and combines their results. Anthropic said that in its own evaluation, the system "
+				},
+				{
+					"text": "outperformed a single agent by 90.2%",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-11-do-more-agents-help/1-gEGhh5_uCzxARXHDImQvww.png",
+			"width": 1172,
+			"height": 766,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In June of the same year, Cognition (the company behind the Devin agent) published a post with the opposite title: "
+				},
+				{
+					"text": "“Don’t build multi-agents.”",
+					"bold": true
+				},
+				{
+					"text": " Its position was to stick to a single thread and leave context compression to a separate model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Up to this point, it looked like a simple difference of opinion, but there are "
+				},
+				{
+					"text": "two points",
+					"bold": true
+				},
+				{
+					"text": " worth focusing on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, Anthropic’s own post also mentioned the downsides.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same post goes on to mention two drawbacks: the system used "
+				},
+				{
+					"text": "about 15 times the tokens",
+					"bold": true
+				},
+				{
+					"text": " of a regular chat, and "
+				},
+				{
+					"text": "token usage alone explained about 80% of the variance in scores",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once you hear this, it looks less like the system won because the model was capable and coordinated cleverly, and more like "
+				},
+				{
+					"text": "the side that spent five times the money won",
+					"bold": true
+				},
+				{
+					"text": ". Fanning out to five agents also means spending five times the reasoning budget."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In April this year, a paper came out that tested this. Its point is simple: "
+				},
+				{
+					"text": "the comparisons so far had not been fair",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Look at the experiments where multi-agent setups won, and the multi-agent side spent far more on thinking than the single agent did. Naturally, each agent keeps a smaller context, and from the number of agents alone, a better result was much more likely."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the authors allowed both sides "
+				},
+				{
+					"text": "only the same amount of thinking",
+					"bold": true
+				},
+				{
+					"text": " and measured again, with Qwen3, DeepSeek-R1 and Gemini 2.5. The result: "
+				},
+				{
+					"text": "the single agent caught up or won.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper also explains why, and a photocopier makes it easy to picture. What happens if you copy an original, then copy that copy again? No matter how good the copier, "
+				},
+				{
+					"text": "it never gets sharper than the original.",
+					"bold": true
+				},
+				{
+					"text": " It just gets a little blurrier each time."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-11-do-more-agents-help/1-Or9Khsn9h8g_tkUzzVjeeQ.png",
+			"width": 1600,
+			"height": 605,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Information works the same way. When agent A reads something, summarizes it and hands it to B, what B gets is not the original but A’s summary. A little is lost at every handoff, and nothing puts it back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I had thought of parallelization as “looking widely with many eyes,” but in reality it was closer to "
+				},
+				{
+					"text": "splitting one thing into pieces and having each agent see its own piece less clearly",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, a year on, both sides have ended up in the same place.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In April, though, Cognition published a follow-up post itself. It did not reverse its position. It was a post that "
+				},
+				{
+					"text": "narrowed the conditions",
+					"bold": true
+				},
+				{
+					"text": ". It still said that setups where several agents write code at the same time don’t work, but that multiple agents make sense when "
+				},
+				{
+					"text": "one agent does the writing and only the judgment is split",
+					"bold": true
+				},
+				{
+					"text": ", and only in that narrow case."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic also moved the other way during the same period, from wide, fanned-out parallelism toward "
+				},
+				{
+					"text": "subagents with narrowly defined roles",
+					"bold": true
+				},
+				{
+					"text": ". In April, OpenAI went as far as turning off, by default, the passing of conversation history between agents, to reduce context leaking from one agent into another."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So one pattern remains today: "
+				},
+				{
+					"text": "a single agent holds the full context, hands off only independent side tasks, and gets back only summaries.",
+					"bold": true
+				},
+				{
+					"text": " Subagents are not allowed to talk to each other directly, and no shared state is created."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Code’s Task tool, OpenAI’s approach and Cognition’s new feature all take this shape. The loud debate of a year ago has, in effect, been settled."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "One point from the Latent Space podcast stuck with me. They tried letting Devin create other Devins at will and send messages to each other. The result was ",
+						"italic": true
+					},
+					{
+						"text": "“a really chaotic world”",
+						"bold": true,
+						"italic": true
+					},
+					{
+						"text": ", and in the end the most useful setup day to day was ",
+						"italic": true
+					},
+					{
+						"text": "a single Devin",
+						"bold": true,
+						"italic": true
+					},
+					{
+						"text": ", they said.",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The case of Microsoft’s Azure SRE team points the same way. They had moved toward multi-agent specialization, then "
+				},
+				{
+					"text": "found that the handoffs themselves hurt reliability, and reversed course.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the decision rule comes down to this."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If subtasks are independent of each other and don’t touch shared state, parallel is the right choice. That covers things like research, skimming multiple sources, and fixing several unrelated files."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If decisions constrain one another, a single agent is the right choice. That covers work where the design keeps branching as it progresses, and work where each step depends on the result of the one before."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If it’s unclear, I recommend a single agent.",
+					"bold": true
+				},
+				{
+					"text": " For now, the efficient approach seems to be exploring formats that summarize material well, such as OKF, and starting a fresh session for each unit of work."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-11-do-more-agents-help/1-j0KBCfnELHWqPzqDakyPDg.png",
+			"width": 1172,
+			"height": 837,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In my previous post, I looked at why agents can’t hold up through long tasks. Parallelization tries to solve that problem by splitting up the context. But information is lost when the pieces are merged back together. It is a different answer to the same problem, and it turns out not to be a free one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Agent #LLM #ClaudeCode #MultiAgent"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-11-do-more-agents-help",
+	"sourceSha256": "159a951c7f59f9080f52c2038f0a67431b5abccc3ae06053eb689fef4a359170",
+	"sourceUpdatedAt": "2026-09-11T08:02:08+09:00",
+	"translationPublishedAt": "2026-12-03T01:34:21.825Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:34:21.825Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

@@ -1,0 +1,694 @@
+{
+	"slug": "2026-09-21-nari-labs-fastest-tts-stt",
+	"title": "Two Korean university students built the fastest TTS/STT model",
+	"description": "Last week, a Korean startup called Nari Labs appeared on a voice AI benchmark.",
+	"publishedAt": "2026-09-21T15:32:50+09:00",
+	"updatedAt": "2026-09-21T15:50:28+09:00",
+	"readingMinutes": 7,
+	"tags": [
+		"AI",
+		"Tts",
+		"Stt"
+	],
+	"mediumId": "32f041662978",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EB%8C%80%ED%95%99%EC%83%9D-2%EB%AA%85%EC%9D%B4-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B2%84%EB%A6%B0-%EA%B0%80%EC%9E%A5-%EB%B9%A0%EB%A5%B8-tts-stt-%EB%AA%A8%EB%8D%B8-32f041662978",
+	"cover": {
+		"src": "/blog/2026-09-21-nari-labs-fastest-tts-stt/1-A3pGEuNtEJ4atPphVXVGfw.png",
+		"width": 1080,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-09-21-nari-labs-fastest-tts-stt/1-A3pGEuNtEJ4atPphVXVGfw.thumb.jpg",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-21-nari-labs-fastest-tts-stt/1-A3pGEuNtEJ4atPphVXVGfw.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last week, a Korean startup called "
+				},
+				{
+					"text": "Nari Labs",
+					"bold": true
+				},
+				{
+					"text": " appeared on a voice AI benchmark."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of September 14, on Coval, a benchmark that compares voice AI performance in real time, it ranked "
+				},
+				{
+					"text": "first in speed for turning speech into text (STT)",
+					"bold": true
+				},
+				{
+					"text": ". Its rivals were specialist voice AI companies such as Deepgram, Soniox, and Inworld AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The team's background is interesting.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Two university students founded it last year. They loved the podcast feature in Google's NotebookLM and wanted to build something similar, so they tried every speech synthesis API on the market. None of them sounded natural, they say. So they decided to build their own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Their funding was "
+				},
+				{
+					"text": "₩0",
+					"bold": true
+				},
+				{
+					"text": ". They trained the model on Google's AI chips (TPUs), which Google lends to researchers for free through a program called "
+				},
+				{
+					"text": "TPU Research Cloud",
+					"bold": true
+				},
+				{
+					"text": ", and they also received free GPU support from Hugging Face. What came out of it was "
+				},
+				{
+					"text": "Dia",
+					"bold": true
+				},
+				{
+					"text": ", a voice model for dialogue. It generates two people talking, mixed with sounds like laughter and coughing, and it drew a lot of attention right after release. It has been downloaded more than 2 million times so far."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This time, though, they did not build a model.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The models that took first place this time are Alibaba's "
+				},
+				{
+					"text": "Qwen3-TTS and Qwen3-ASR",
+					"bold": true
+				},
+				{
+					"text": ". They are open models that anyone can take and use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What Nari Labs built is "
+				},
+				{
+					"text": "the engine that actually runs those models",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The question they started from was this. Open voice models have become this good, so "
+				},
+				{
+					"text": "why is the market still dominated by closed models?",
+					"bold": true
+				},
+				{
+					"text": " Their view was that the answer lies not in the models but in "
+				},
+				{
+					"text": "how they are run",
+					"bold": true
+				},
+				{
+					"text": ". The tools commonly used to run AI models were built for text models. So they fit poorly with models like voice that go through several stages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So they built "
+				},
+				{
+					"text": "a dedicated engine for the Qwen3 voice models",
+					"bold": true
+				},
+				{
+					"text": " and released it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here are the results.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Coval is an independent benchmark that measures the speed of voice AI services by calling them over a real network from the eastern United States. It updates its rankings in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the rankings changed while I was writing this post.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 14, Nari was first in speech-to-text (STT) at 44ms. When I checked again, it was "
+				},
+				{
+					"text": "second",
+					"bold": true
+				},
+				{
+					"text": ". Soniox took first place at 38ms. In text-to-speech (TTS), Nari also slipped from second to "
+				},
+				{
+					"text": "third (71ms)",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interesting part is that "
+				},
+				{
+					"text": "Nari did not get slower",
+					"bold": true
+				},
+				{
+					"text": ". Its speech recognition is still at 44ms. A competitor got much faster, going from 60ms to 38ms. In a single week. It shows how fast this field moves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The rankings are also more complicated than they look. According to Nari, the model from Fluxions, which ranks first in text-to-speech, is about one-sixth the size of Qwen3-TTS. "
+				},
+				{
+					"text": "In other words, Nari is competing for the top spots while running a model nearly six times larger",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For reference, in conversation between people, the time from when one person stops speaking to when the other starts to reply is said to average "
+				},
+				{
+					"text": "200ms",
+					"bold": true
+				},
+				{
+					"text": " or so. The top entries all fit comfortably within that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, there is a comparison that matters more than the rankings.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of September 14, Alibaba's own "
+				},
+				{
+					"text": "official Qwen3 TTS service took 692ms to its first sound",
+					"bold": true
+				},
+				{
+					"text": ". At the same time, Nari took 63ms."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Run by the company that made the model: 692ms. Run by Nari: 63ms.",
+					"bold": true
+				},
+				{
+					"text": " It is the same model, with an "
+				},
+				{
+					"text": "11x",
+					"bold": true
+				},
+				{
+					"text": " difference."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Baseten, a US service that offers dedicated deployments of the same model, came in at 101ms. The rankings may change every day, but the fact that "
+				},
+				{
+					"text": "who runs a model, and how, makes this much difference",
+					"bold": true
+				},
+				{
+					"text": " stays the same."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So how did they get to 11x?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Inside, Qwen3-TTS goes through three stages to produce a voice."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-21-nari-labs-fastest-tts-stt/1-hisU8i9ymmzNTm787SiQWQ.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Stage 1: building the skeleton.",
+					"bold": true
+				},
+				{
+					"text": " It sets the broad outline of the sound that comes next. "
+				},
+				{
+					"text": "Stage 2: filling in the details.",
+					"bold": true
+				},
+				{
+					"text": " It fills that outline with fine-grained sound information. "
+				},
+				{
+					"text": "Stage 3: producing the sound.",
+					"bold": true
+				},
+				{
+					"text": " It turns all of that into sound you can actually hear and sends it out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nari changed three main things."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, they split the three stages apart and had a single manager watch over all of them.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Normally, stages 1 and 2 are bundled together and only stage 3 runs separately. Everything follows a fixed order, starting with whichever request came in first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nari separated the three stages completely. A single manager that sets the order (the scheduler) sees every stage of every request at once. So it chooses not only “which request to handle first” but also “which stage of that request to run first.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Priority goes by urgency. "
+				},
+				{
+					"text": "Requests whose audio is about to cut out",
+					"bold": true
+				},
+				{
+					"text": " are handled first, and requests waiting for the same stage are grouped and processed together. In restaurant terms, it is not first come, first served. You look after the table where the wait is about to get awkward, and you cook all orders of the same dish in one batch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, they bundled a repetition that is identical every time so it runs in one go.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Stage 2 repeats the same calculation "
+				},
+				{
+					"text": "exactly 15 times",
+					"bold": true
+				},
+				{
+					"text": " for each chunk of sound. Originally, each time one pass finished, the CPU had to tell the GPU, “Do the next one.” Nari bundled those 15 passes into a fixed program that the GPU runs straight through without stopping. The time spent passing instructions back and forth disappeared entirely."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, they cut the silence at the start.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first audio a model outputs often contains tens of milliseconds of "
+				},
+				{
+					"text": "silence",
+					"bold": true
+				},
+				{
+					"text": " before the voice begins, they say. Nari finds the point where the real voice starts and cuts off everything before it. The model does not think any faster, but for the listener, the voice really does arrive sooner."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "None of the three involved retraining the model. "
+				},
+				{
+					"text": "They only changed the order and the way the work gets done",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And because the same GPU handles more work, "
+				},
+				{
+					"text": "the price comes down too.",
+					"bold": true
+				},
+				{
+					"text": " Nari's published price for text-to-speech is $10 per million characters. By their own comparison, ElevenLabs' conversational model costs 5 times as much, and Cartesia 6.5 times as much."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They also published this record: "
+				},
+				{
+					"text": "837 audio files totaling 115.6 hours, processed in 88.6 seconds",
+					"bold": true
+				},
+				{
+					"text": ". That was on a single GPU, while also identifying which speaker said what."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This echoes something I wrote about before.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I covered OpenAI's legal AI, I wrote that “they left the model unchanged, only built out what surrounds it, and 38.7% became 54.0%.” One line from the technical blog post Nari Labs published in August says exactly that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "“The model was not the bottleneck. The bottleneck was the serving architecture around it.”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Depending on who runs the same model and how, the speed differs by 11x. It is a contest you don't see if you only watch the race between models."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are a few caveats, though.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Coval rankings "
+				},
+				{
+					"text": "change in real time.",
+					"bold": true
+				},
+				{
+					"text": " They update every 30 minutes, and as you saw above, the order shifted within a single week. By the time you read this, it may be different again. If you're curious, you can check for yourself at benchmarks.coval.ai."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also, the figures Nari posted on its own blog differ slightly from Coval's. Nari said its internal tests showed under 50ms to the first TTS sound, but when Coval measures across the network, it lands in the 60–70ms range. The gap comes from different measurement conditions, so "
+				},
+				{
+					"text": "it makes sense to go by the independent measurements.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On accuracy, Nari's blog said it ranked first in TTS and second in STT. Those figures are as of September 14, and I have not been able to confirm the current standings separately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So "
+				},
+				{
+					"text": "“competing near the top of a voice AI speed benchmark,” not “the world's fastest,”",
+					"bold": true
+				},
+				{
+					"text": " is the accurate description."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And the voice category is English-centered for now. Korean-language performance needs to be looked at separately."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, this team's trajectory is impressive."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last year, "
+				},
+				{
+					"text": "they built a model with no money at all",
+					"bold": true
+				},
+				{
+					"text": ", and this year they pivoted to "
+				},
+				{
+					"text": "running models built by others faster than anyone else",
+					"bold": true
+				},
+				{
+					"text": ". The race to build models has become a game for giant companies, but when it comes to "
+				},
+				{
+					"text": "running those models well",
+					"bold": true
+				},
+				{
+					"text": ", I think they showed there is still room for a small team."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And I can't help feeling glad that two Korean university students pulled it off."
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-21-nari-labs-fastest-tts-stt",
+	"sourceSha256": "a6d8c9af8dd004c89743352f1e581269a851997d8e0ee612ba10837d861e98d8",
+	"sourceUpdatedAt": "2026-09-21T15:50:28+09:00",
+	"translationPublishedAt": "2026-12-03T01:39:18.951Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:39:18.951Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

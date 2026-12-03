@@ -1,0 +1,305 @@
+{
+	"slug": "2026-10-19-opus55-game-demo",
+	"title": "Alliance Arts cancels its public demo as AI starts rebuilding entire games",
+	"description": "On October 16, Japanese game company Alliance Arts canceled the demo of “Drunken Goddess Reflux” that it had planned to release three days later. The demo was meant to be open for anyone to download and play. Instead, the company switched to a private online play session for a fixed number of participants.",
+	"publishedAt": "2026-10-21T11:02:09+09:00",
+	"updatedAt": "2026-10-21T14:33:39+09:00",
+	"readingMinutes": 7,
+	"tags": [
+		"AI",
+		"Gaming",
+		"Game Development",
+		"Claude",
+		"Reverse Engineering"
+	],
+	"mediumId": "21106658c156",
+	"mediumUrl": "https://medium.com/@zeroone-dev/ai%EA%B0%80-%EA%B2%8C%EC%9E%84%EC%9D%84-%ED%86%B5%EC%A7%B8%EB%A1%9C-%EB%8B%A4%EC%8B%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%8B%9C%EB%8C%80-%EA%B2%8C%EC%9E%84-%EC%B2%B4%ED%97%98%ED%8C%90%EC%9D%80-%EC%82%AC%EB%9D%BC%EC%A7%88%EA%B9%8C-21106658c156",
+	"cover": {
+		"src": "/blog/2026-10-19-opus55-game-demo/1-eMwJlfoEOWPIH6rsmk5m1g.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-19-opus55-game-demo/1-eMwJlfoEOWPIH6rsmk5m1g.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-opus55-game-demo/1-eMwJlfoEOWPIH6rsmk5m1g.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover: made with the Steam key art for “Drunken Goddess Reflux” (Steam)",
+			"caption": [
+				{
+					"text": "Cover: made with the Steam key art for “Drunken Goddess Reflux” (Steam)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 16, Japanese game company Alliance Arts canceled the demo of “Drunken Goddess Reflux” that it had planned to release three days later. The demo was meant to be open for anyone to download and play. Instead, the company switched to a private online play session for a fixed number of participants."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There were two reasons. First, the company had planned to release the demo with limits on posting and streaming gameplay videos, but decided it could not properly enforce those limits with its current team. Second, it cited the concern that someone could use the demo and tools such as AI to quickly imitate or directly recreate the game's presentation and gameplay, and release it before the official launch."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-opus55-game-demo/1-KpZ0h0hy2cJ-vmaSdTaPeg.png",
+			"width": 598,
+			"height": 1317,
+			"alt": "Alliance Arts' October 16 notice on X canceling the demo, which gives AI as the second reason (Alliance Arts X)",
+			"caption": [
+				{
+					"text": "Alliance Arts' October 16 notice on X canceling the demo, which gives AI as the second reason (Alliance Arts X)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The X post by Dexerto, the gaming outlet that reported the story, passed 876,000 views and 22,000 likes in under two days. That is more than 14 times the reach of Alliance Arts' own notice (61,000 views). Can a single demo really be enough to copy a game?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer is that the worry is not overblown.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.5 came out on September 22 (US time). Six days later, on September 28, developer Chris First posted “Fallout: New York” on X. It is a Fallout game that runs directly in the browser, and First said it was built with Claude Opus 5.5. Quests, dialogue choices, V.A.T.S. (Fallout's signature targeting system) and even the Pip-Boy, the device worn on the wrist, all work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The next part of the explanation is even more striking. According to First, the buildings, weapons, faces and sounds were all made in code, without a single texture file or sound file. The post passed 3.64 million views."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-10-19-opus55-game-demo/1-3P01rvfPF-W1d_SmkZw--A.mp4",
+			"poster": "/blog/2026-10-19-opus55-game-demo/1-3P01rvfPF-W1d_SmkZw--A.jpg",
+			"width": 520,
+			"height": 293,
+			"alt": "Pip-Boy map and combat scene from “Fallout: New York”, built with Claude Opus 5.5 and reportedly drawn entirely in code without image or sound files (Chris First X)",
+			"caption": [
+				{
+					"text": "Pip-Boy map and combat scene from “Fallout: New York”, built with Claude Opus 5.5 and reportedly drawn entirely in code without image or sound files (Chris First X)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It did not last long. Three days later, on October 1, Chris First shut the project down. First posted a screenshot of the document in which Bethesda demanded that the project stop over intellectual property infringement."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This time, real game code was brought back",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fallout: New York is a new game written from how the original looks. It does not use the original game's code. But around the same time, the entire code of a real game was being brought back as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 30, developer Maurice Heumann posted on X about decompiling the original PC version of “Call of Duty: Modern Warfare 2” with generative AI. Decompiling means taking a program that has been converted into a form the computer understands and reversing it into code that people can read. Heumann wrote that “17 agents are working at the same time,” and said the game could now be played through to the end, with almost all visible bugs fixed. Activision had the video taken down with a copyright claim."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 9 (US time), gaming outlet Kotaku reported that hundreds of AI-decompiled emulators and games had appeared over the previous two weeks. The reason it gave was Claude Opus 5.5, which it said is very good at decompiling. The reporter highlighted browser ports of Call of Duty: Black Ops, Halo: Combat Evolved, GTA: Vice City, Skate 3 and The Simpsons: Hit & Run, and wrote that after trying them, some were close to flawless. The Simpsons game ran at up to 240 frames per second, and one of the four Halo ports even had working online servers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kotaku described Claude Opus 5.5 as an AI that will decompile a game for you if you leave it running overnight. That used to take months. Last week, in "
+				},
+				{
+					"text": "“Expensive software, now made by AI in an instant”",
+					"href": "/blog/2026-10-16-reverse-engineer-anything"
+				},
+				{
+					"text": ", I covered AI reverse engineering. It has now moved beyond a single function to an entire game."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Anthropic released Opus 5.5, it also said the model's biology and cybersecurity capabilities were on a par with Claude Mythos 5.1, so it would ship with safeguards similar to those applied to Claude Fable 5.1. Reverse engineering, taking a program apart to see how it works, is also a basic skill in security analysis."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-opus55-game-demo/1-n5KQh_q4s-FNjyKtaTOFrg.png",
+			"width": 598,
+			"height": 90,
+			"alt": "The X post collecting the browser ports Kotaku featured, now unavailable in every country for copyright reasons (X)",
+			"caption": [
+				{
+					"text": "The X post collecting the browser ports Kotaku featured, now unavailable in every country for copyright reasons (X)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Demos make good raw material",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Making a port requires the original game files. For a game that is already out, those are not hard to get. Unreleased games are different. The demo is effectively the only material. A demo is an executable cut from part of the full game, so the art, presentation, feel of the controls and rules are all in it as they are."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So releasing a demo opens two paths at once. One is to write a new game from how it looks, as with Fallout: New York. The other is to take the files apart. Alliance Arts' concern, too, was a game imitating its presentation and gameplay coming out before the official launch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alliance Arts chose private play sessions instead of a demo. Participants must read and agree in advance to the participation terms and the rules for posting or streaming gameplay videos. Applications and announcements go through the official Discord. Dexerto reported that the rules include a ban on using AI to analyze or copy the game."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now, it is mostly older games",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of course, not every game can be taken apart overnight. As Kotaku noted, most of the games ported to the browser are from the PS2/PS3 era. The PS3 had about 512MB of memory, while the single web browser the reporter was writing in was using about 1,200MB. For today's computers, these are light games."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI agents can also wreck the work. Heumann, who was decompiling Modern Warfare 2, posted a series of complaints that an AI agent had deleted all of the work done so far."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The law is still in the way. Bethesda and Activision stepped in right away, and the collection of ports Kotaku featured has also been made unavailable in every country for copyright reasons. But as Kotaku put it, when making these is this easy, it is hard to stop new versions from appearing where the old ones were taken down. It has become a game of whack-a-mole."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not just games",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Letting people try software first has been the most common way to sell it. Game demos, free app trials and public betas all work this way. But if whatever is shown becomes material for copying, I think companies will start by limiting how much they show. That could mean collecting consent forms in closed tests, keeping key features on the server, and fixing things faster than the people copying them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alliance Arts' decision is one small company's choice. Still, now that the time it takes to build something has shrunk to a single night, I think deciding what to show, and when, is becoming an increasingly important call."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://x.com/AllianceArtsEN/status/2111043223326163101",
+					"href": "https://x.com/AllianceArtsEN/status/2111043223326163101"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-19-opus55-game-demo",
+	"sourceSha256": "347874f20235b19706050c38219a5989810ea5d61fdaa0bf0048b515cf093d2d",
+	"sourceUpdatedAt": "2026-10-21T14:33:39+09:00",
+	"translationPublishedAt": "2026-12-03T01:43:13.769Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:43:13.769Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

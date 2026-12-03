@@ -1,0 +1,242 @@
+{
+	"slug": "2026-11-26-gpt-62-usage-correction",
+	"title": "OpenAI fixes a subscription usage counting error for GPT-6.2 Astra and GPT-6.2 Sol",
+	"description": "OpenAI has corrected a usage counting error for GPT-6.2 Astra and GPT-6.2 Sol. The same work now uses more of the subscription limit than it did the week before.",
+	"publishedAt": "2026-11-26T07:02:51.876Z",
+	"updatedAt": "2026-11-26T05:52:34.872+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-26-gpt-62-usage-correction/377817adfb059e02e6915572.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-26-gpt-62-usage-correction/377817adfb059e02e6915572.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-26-gpt-62-usage-correction/377817adfb059e02e6915572.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "GPT-6.2 Astra and GPT-6.2 Sol (OpenAI launch announcement)",
+			"caption": [
+				{
+					"text": "GPT-6.2 Astra and GPT-6.2 Sol ("
+				},
+				{
+					"text": "OpenAI launch announcement",
+					"href": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+				},
+				{
+					"text": ")"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When GPT-6.2 Astra and GPT-6.2 Sol launched, an error caused most users’ subscription usage to be counted lower than it actually was. OpenAI has fixed it. OpenAI’s Thibault Sottiaux "
+				},
+				{
+					"text": "announced this on November 25 at 6:50 p.m. U.S. Pacific Time, which was 11:50 a.m. on November 26 in Korea",
+					"href": "https://x.com/thsottiaux/status/2125784147889393806"
+				},
+				{
+					"text": ". The same tasks now hit the limit sooner than they did the week before. The figures OpenAI gave are 40% for GPT-6.2 Astra and 25% for GPT-6.2 Sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said it will not charge later for the difference on past usage. Other models were not affected by the fix. OpenAI also said it will add one extra limit reset, to be used later, to each of Go, Plus, Pro and Business. What the notice contains is a promise to add it. This announcement alone does not tell you when it will be available on each account."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 40% and 25% are compared with the previous week’s usage.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This does not mean GPT-6.2 Astra uses up the subscription limit 40% faster than GPT-6 Astra. It is a comparison with the same model as used the week before. OpenAI explained that even after the fix, GPT-6.2 Astra and GPT-6.2 Sol can do more work within the same limit than GPT-6 Astra and GPT-6.1 Sol, respectively. However, the notice did not disclose a fixed ratio that applies to every task, or a deduction formula that users can see."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI’s "
+				},
+				{
+					"text": "Codex usage guide",
+					"href": "https://developers.openai.com/codex/pricing/"
+				},
+				{
+					"text": " lists estimated ranges of local messages per 5 hours for Plus and Standard Business: 6 to 50 for GPT-6.2 Astra and 17 to 180 for GPT-6.2 Sol. The document says this table is not a fixed message limit. The amount deducted depends on the model, the context built up in the conversation, reasoning, tool calls, search, and whether previously processed input is reused. Cloud tasks and local messages draw on the same subscription usage, and a weekly limit may also apply. The guide says this 5-hour limit does not apply to Pro."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-26-gpt-62-usage-correction/c911b4e8c612e853d476de51.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The week-over-week change in how fast you reach the limit and the estimated local messages per 5 hours use different baselines. The message ranges are for local tasks on Plus and Standard Business (fix announcement, Codex usage guide).",
+			"caption": [
+				{
+					"text": "The week-over-week change in how fast you reach the limit and the estimated local messages per 5 hours use different baselines. The message ranges are for local tasks on Plus and Standard Business ("
+				},
+				{
+					"text": "fix announcement",
+					"href": "https://x.com/thsottiaux/status/2125784147889393806"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Codex usage guide",
+					"href": "https://developers.openai.com/codex/pricing/"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even the same “fix the tests” request can mean different things. One request ends after reading a single file. Another has the agent read many parts of the repository to find the cause of the failure and run the tests again. In the chat window, each is one message, but the agent did not do the same work. So you cannot simply subtract 40% from your old message count, or use the published ranges to work out how many tasks your account has left."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cost per task on the benchmark is different from subscription deductions.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI’s November 17 launch announcement",
+					"href": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+				},
+				{
+					"text": " reported that on Agents’ Last Exam, which evaluates multi-step real-world work tasks, GPT-6.2 Astra scored 5.2 percentage points higher than GPT-6 Astra at less than one third of the cost per task. That is a cost comparison for the tasks run in the evaluation. It is not a promise that a coding team will get that much more work out of its actual subscription. The fix notice also contains no change to API pricing. Teams evaluating through the API should look at token costs. Teams working on a subscription should look at their plan’s actual deductions and reset times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two numbers can also move in opposite directions. A model can be more efficient than the previous generation because it reads fewer files and passes the tests on the first try. Yet the same request can still use more of the subscription than it did the week before, when the discount error was in place. The launch tests measure the effect of a new generation. This notice explains a change in how usage is counted within the same generation."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-26-gpt-62-usage-correction/d101d47861c78dea00c00cfa.png",
+			"width": 1600,
+			"height": 780,
+			"alt": "Cost per task on Agents’ Last Exam is a different figure from the usage deducted from subscription limits. (OpenAI launch announcement)",
+			"caption": [
+				{
+					"text": "Cost per task on Agents’ Last Exam is a different figure from the usage deducted from subscription limits. (OpenAI launch announcement)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "How many tasks can you finish with the same limit?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, if your team hands an agent tasks such as fixing a failing test, changing one screen, or updating deployment docs, you can start by comparing tasks that can be repeated from the same repository state. That means recording the model and reasoning settings, the usage shown before and after the task, the checks that passed, and the time people spent fixing or re-reviewing the work. If other sessions were using the same limit at the same time, or the limit reset partway through, it is hard to attribute that deduction to one task. If the usage display is coarse, look at several tasks together. When you switch models, apply the same definition of done, or the comparison does not hold."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The number of tasks that passed the checks is a better unit than the number of handoffs or changed files for gauging your team’s workload next week. An earlier "
+				},
+				{
+					"text": "post on the share of tasks OpenAI’s research team gave to agents that finished without human intervention",
+					"href": "https://medium.com/p/1ef169b6663a"
+				},
+				{
+					"text": " also separated starting a task from finishing it without human hands. Here too, what matters is not how many messages you start, but how much work you finish and verify within the same limit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI announcement of the usage counting fix",
+					"href": "https://x.com/thsottiaux/status/2125784147889393806"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "GPT-6.2 Astra and GPT-6.2 Sol (OpenAI launch announcement)",
+			"url": "/blog/2026-11-26-gpt-62-usage-correction/377817adfb059e02e6915572.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The week-over-week change in how fast you reach the limit and the estimated local messages per 5 hours use different baselines. The message ranges are for local tasks on Plus and Standard Business (fix announcement, Codex usage guide).",
+			"url": "/blog/2026-11-26-gpt-62-usage-correction/c911b4e8c612e853d476de51.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Cost per task on Agents’ Last Exam is a different figure from the usage deducted from subscription limits. (OpenAI launch announcement)",
+			"url": "/blog/2026-11-26-gpt-62-usage-correction/d101d47861c78dea00c00cfa.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-26-gpt-62-usage-correction",
+	"sourceSha256": "d558a6a123cb41047a4dac3750aca862d2b6080ccd8444564de7329594951e63",
+	"sourceUpdatedAt": "2026-11-26T05:52:34.872+00:00",
+	"translationPublishedAt": "2026-12-03T01:56:58.112Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:56:58.112Z"
+	}
+}

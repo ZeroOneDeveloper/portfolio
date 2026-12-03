@@ -1,0 +1,572 @@
+{
+	"slug": "2026-09-21-google-recursive-self-improvement",
+	"title": "Google previews recursive self-improvement AI",
+	"description": "On the 12th, Lyra (@lyraxana), an X account that posts AI leaks, put up a short post tagging Google DeepMind's official account.",
+	"publishedAt": "2026-09-21T09:21:02+09:00",
+	"updatedAt": "2026-09-21T09:21:02+09:00",
+	"readingMinutes": 6,
+	"tags": [
+		"AI",
+		"Recursiveselfimprovement",
+		"Google"
+	],
+	"mediumId": "f9ea48cc0b48",
+	"mediumUrl": "https://medium.com/@zeroone-dev/google%EC%9D%B4-%EB%B0%9C%ED%91%9C%ED%95%9C-%EC%9E%AC%EA%B7%80%EA%B0%9C%EC%84%A0-ai-f9ea48cc0b48",
+	"cover": {
+		"src": "/blog/2026-09-21-google-recursive-self-improvement/0-WF127mm5a3cFJ9SK.png",
+		"width": 1402,
+		"height": 696,
+		"thumb": {
+			"src": "/blog/2026-09-21-google-recursive-self-improvement/0-WF127mm5a3cFJ9SK.thumb.jpg",
+			"width": 720,
+			"height": 358
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the 12th, an X account that posts AI leaks, "
+				},
+				{
+					"text": "Lyra (@lyraxana)",
+					"bold": true
+				},
+				{
+					"text": ", put up a short post tagging Google DeepMind's official account."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "“huge RegratulationS Indeed!”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Take only the capital letters and you get "
+				},
+				{
+					"text": "R, S, I",
+					"bold": true
+				},
+				{
+					"text": ". That stands for Recursive Self-Improvement."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The community was in an uproar. Soon after, "
+				},
+				{
+					"text": "Lentils80(@Lentils80)",
+					"bold": true
+				},
+				{
+					"text": ", an X news account, posted a screenshot. Developers who use Google's AI have a screen where they check "
+				},
+				{
+					"text": "“the list of models available right now (the catalog)”",
+					"bold": true
+				},
+				{
+					"text": ". The claim was that a name never before released to the public had slipped into that list. It was a codename starting with "
+				},
+				{
+					"text": "‘rsi-model’",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The context played a big part as well. Last month, Reuters reported that Google had more than 1,000 people working on AI self-improvement and the next generation of Gemini. It was also reported that "
+				},
+				{
+					"text": "co-founder Sergey Brin urged staff at an all-hands meeting in April to focus all resources on RSI",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Then, "
+				},
+				{
+					"text": "two days later, on the 14th, Google actually published a paper.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is called "
+				},
+				{
+					"text": "Dream-RSI",
+					"bold": true
+				},
+				{
+					"text": ". It comes from Google, Google DeepMind, the University of Maryland and the University of Virginia, and its subtitle is ‘Recursive Self-Improvement through World Evolution.’"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To be clear up front, "
+				},
+				{
+					"text": "there is no evidence that the model in the leak rumors and this paper are the same thing.",
+					"bold": true
+				},
+				{
+					"text": " The screenshot has not been verified either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is the idea.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When an AI works on a hard problem, it tries several paths. It tries one approach, and if that fails, it tries another. Naturally, if a hypothesis cannot be verified with scripts or similar tools, it is thrown away. If a hypothesis or data fits the conditions, the AI digs into it intensively."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Dream-RSI "
+				},
+				{
+					"text": "does not throw those records away.",
+					"bold": true
+				},
+				{
+					"text": " It saves every path, successful and failed, in a tree structure, and "
+				},
+				{
+					"text": "reuses that like a virtual lab",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-21-google-recursive-self-improvement/0-WF127mm5a3cFJ9SK.png",
+			"width": 1402,
+			"height": 696,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That makes the following possible. Strategies such as “which path to try first,” “how many to try at once” and “when to give up and switch to another path” get "
+				},
+				{
+					"text": "tested by the thousands, without running the model again.",
+					"bold": true
+				},
+				{
+					"text": " It judges them by looking at results it has already recorded."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It picks the most efficient of those strategies, applies it to the real problem, and feeds the new records from that run back into the lab. As this repeats, "
+				},
+				{
+					"text": "the search method itself keeps getting better.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is one important distinction here.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because it is called ‘self-improvement,’ you might picture an AI taking itself apart and rebuilding itself, "
+				},
+				{
+					"text": "but that is not what happens.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It does not touch the model's weights. The base model stays the same, and so does the evaluation system that does the scoring. "
+				},
+				{
+					"text": "What it changes is a single layer of code that decides “where to look first and when to stop”",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-21-google-recursive-self-improvement/1-JZHsRh3KaSKSv5en3y7xBg.png",
+			"width": 769,
+			"height": 1035,
+			"alt": ""
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "The top shows performance, and the bottom shows the number of attempts made to reach it. While performance rose, the number of attempts fell from 110 to 50. Then, when performance plateaued (E4–E5), it increased the attempts again. Nobody taught it to do this. It found the pattern on its own.",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As an analogy, what changes is not the chef but "
+				},
+				{
+					"text": "the way the chef looks for recipes",
+					"bold": true
+				},
+				{
+					"text": ". The skill is unchanged. There is just less time spent wandering."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here are the numbers.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was tested on eight tasks, including algorithm design, mathematical optimization and GPU code optimization."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In algorithm design, compared with existing methods, it cut the number of AI calls "
+				},
+				{
+					"text": "to as little as 1/162",
+					"bold": true
+				},
+				{
+					"text": ". Even against a fixed search using the same model and conditions, it reached the same results with 1.7 times fewer calls."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For GPU code, it needed "
+				},
+				{
+					"text": "1.79 to 2.43 times",
+					"bold": true
+				},
+				{
+					"text": " fewer attempts to reach similar performance, or delivered performance "
+				},
+				{
+					"text": "up to 2.09 times",
+					"bold": true
+				},
+				{
+					"text": " higher on the same budget."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-21-google-recursive-self-improvement/1-nIBA7sxQSJ3MNz5Z3Ke-vQ.png",
+			"width": 1592,
+			"height": 933,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also an interesting result. When you give the Dream-RSI model hints such as “search in this direction,” its performance actually drops."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This matters",
+					"bold": true
+				},
+				{
+					"text": ", because that is where the competition has been moving lately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google DeepMind has already said that a data center scheduling algorithm built by AlphaEvolve "
+				},
+				{
+					"text": "recovered an additional 0.7% of Google's computing resources worldwide",
+					"bold": true
+				},
+				{
+					"text": ". It also made a core operation used in Gemini 23% faster, cutting overall training time by 1%. GPU optimization work that used to take people weeks has shrunk to days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The percentage looks small, but at Google's scale, 0.7% is a huge number."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This connects to something I wrote earlier.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In “The data has run out, so why does AI keep getting better?” I concluded that the answer was not new data but "
+				},
+				{
+					"text": "expanding the environments where models can roam and learn",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Dream-RSI goes one step further. "
+				},
+				{
+					"text": "It builds that environment out of the records of its own failures.",
+					"bold": true
+				},
+				{
+					"text": " That is what ‘world evolution’ in the paper's title means. It is a structure in which wasted effort becomes an asset."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, I think we need to be careful with our words.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The community erupting over three capital letters in a tweet is itself a sign of this. The term RSI is being overused right now. Critics point out that, with the concept never clearly defined, both those who want to show off their technical edge and those who want to warn that AI is moving too fast "
+				},
+				{
+					"text": "are using it however it suits them",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In fact, ‘AGI’ is the same. Everyone uses it, but what it actually refers to differs depending on who is speaking. It seems the bigger a word gets, the more each person projects the picture they want onto it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A survey paper published in July sorted this out. It reviewed 1,250 arXiv papers from 2024 to 2026 and separated two things. One is "
+				},
+				{
+					"text": "practical improvement, where results converge and can be evaluated",
+					"bold": true
+				},
+				{
+					"text": ". The other is "
+				},
+				{
+					"text": "open-ended, true RSI",
+					"bold": true
+				},
+				{
+					"text": ". The survey concluded that the latter is still held back by limits on every axis it measured."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Dream-RSI clearly belongs to the first group. The weights do not change, the evaluation system is fixed, and what improves is a single layer of search code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So "
+				},
+				{
+					"text": "reading this as “AI has started evolving on its own, without humans” goes too far.",
+					"bold": true
+				},
+				{
+					"text": " It is more accurate to read it as "
+				},
+				{
+					"text": "“AI has started cutting costs by fixing its own research methods”",
+					"bold": true
+				},
+				{
+					"text": " instead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, this is not a small story. Computing resources are the most expensive part of AI development right now, and this lets you try more with the same resources."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And above all, one idea stays with me: "
+				},
+				{
+					"text": "do not throw away the records of failure",
+					"bold": true
+				},
+				{
+					"text": ". It applies just as well to the way people work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Google #DeepMind #RSI #RecursiveSelfImprovement"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-21-google-recursive-self-improvement",
+	"sourceSha256": "c23f6ff48a234207939790e710781bede7fcb7239094ecac089dd9e684995ec7",
+	"sourceUpdatedAt": "2026-09-21T09:21:02+09:00",
+	"translationPublishedAt": "2026-12-03T01:38:18.412Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:38:18.412Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

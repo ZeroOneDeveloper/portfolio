@@ -1,0 +1,342 @@
+{
+	"slug": "2026-10-19-ai-korean-books",
+	"title": "Why did AI companies try to buy 100,000 Korean books, one copy each?",
+	"description": "On October 14, an exclusive report by JoongAng Ilbo revealed that Kyobo Book Centre, Korea's largest bookstore, had been receiving a string of unusual order inquiries. Since early this year, about 10 overseas companies from the US, the UK and elsewhere had contacted it about buying Korean books, but they did not want any particular books. Regardless of title…",
+	"publishedAt": "2026-10-20T09:04:33+09:00",
+	"updatedAt": "2026-10-20T12:12:06+09:00",
+	"readingMinutes": 8,
+	"tags": [
+		"AI",
+		"Anthropic",
+		"Copyright",
+		"Publishing",
+		"Books"
+	],
+	"mediumId": "e254937ea17c",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%ED%95%B4%EC%99%B8-%EC%97%85%EC%B2%B4%EB%93%A4%EC%9D%80-%EC%99%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%B1%85-10%EB%A7%8C-%EC%A2%85%EC%9D%84-%ED%95%9C-%EA%B6%8C%EC%94%A9-%EC%82%AC%EB%A0%A4-%ED%96%88%EC%9D%84%EA%B9%8C-e254937ea17c",
+	"cover": {
+		"src": "/blog/2026-10-19-ai-korean-books/1-xESJO-lNd2As3HQyF2-NiQ.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-19-ai-korean-books/1-xESJO-lNd2As3HQyF2-NiQ.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-ai-korean-books/1-xESJO-lNd2As3HQyF2-NiQ.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Photo: Teemeah, Wikimedia Commons (CC BY-SA 4.0), cropped and darkened",
+			"caption": [
+				{
+					"text": "Photo: Teemeah, "
+				},
+				{
+					"text": "Wikimedia Commons",
+					"href": "https://commons.wikimedia.org/wiki/File:Kyobo_bookstore,_Seoul.jpg"
+				},
+				{
+					"text": " ("
+				},
+				{
+					"text": "CC BY-SA 4.0",
+					"href": "https://creativecommons.org/licenses/by-sa/4.0/deed.ko"
+				},
+				{
+					"text": "), cropped and darkened"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 14, an exclusive report by JoongAng Ilbo revealed that Kyobo Book Centre, Korea's largest bookstore, had been receiving a string of unusual order inquiries. Since early this year, about 10 overseas companies from the US, the UK and elsewhere had contacted it about buying Korean books, but they did not want any particular books. Regardless of title or subject, they wanted to buy about 100,000 different books, one copy of each."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Kyobo Book Centre asked who the end customer was, the companies replied that “information on the end customer is confidential and cannot be disclosed.” One company said it was “not for AI training,” but described the end customer as “a data-related company.” Kyobo Book Centre ended the talks, saying it could not rule out that the books would be used for AI training."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An X post summarizing the story went up on the morning of October 19. By that evening it had passed 200,000 views and drawn 4,800 likes. But what deserves attention is how the orders were placed. Why did the companies want to buy just one copy of each book?"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-ai-korean-books/1-vV932XNJqbc58WuRZacobA.png",
+			"width": 599,
+			"height": 1408,
+			"alt": "An X post summarizing the Kyobo Book Centre story. As of the evening of October 19, it had 208,000 views and 4,800 likes (X @juhyeon6749).",
+			"caption": [
+				{
+					"text": "An X post summarizing the Kyobo Book Centre story. As of the evening of October 19, it had 208,000 views and 4,800 likes (X "
+				},
+				{
+					"text": "@juhyeon6749",
+					"href": "http://twitter.com/juhyeon6749"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, buying “one copy each” is exactly how books are collected for AI training.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A buyer who plans to resell picks books that will sell well and buys several copies. Kyobo Book Centre also explained that “overseas bookstores that buy Korean books, in the US, Europe, Vietnam and elsewhere, generally provide a list of titles and their purpose of purchase.” AI training, by contrast, does not need two copies of the same book. Scanning it once is enough."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In August, a company in Arizona in the US asked the YES24 used bookstore and Seoul Book Bogo about buying used books in bulk. When a JoongAng Ilbo reporter asked the company directly, it replied, “We buy one copy of each title, so the number of different titles matters more than the total number of copies.” The company also contacted Kyobo Book Centre."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The company that did this on the largest scale is Anthropic. According to a June 2025 US court ruling, Anthropic bought millions of print books. Many were used copies. It stripped the bindings, cut the pages, scanned them and threw away the paper originals. An internal document reported by The Washington Post in January 2026 called this ‘Project Panama’ and described it as “an effort to destructively scan all the books in the world.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean books have already been sold.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In an October 18 Newsis report, Korean book distributor Woongjin Booxen said it “signed a contract with Anthropic in 2024 and supplied the books in 2025.” It declined to say how many books it sent, citing the contract. Woongjin Booxen said, “In 2024 we were not familiar with the issue of AI training, so we treated it as an ordinary book deal and supplied them.” It said it will not take on deals that could end up with AI companies from now on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Japan went down the same path. The Japanese book distributor Nippan (日販) Group admitted that it sold new Japanese-language books to Anthropic for one year starting in December 2024. Nippan also said it did not know at the time that they would be used for AI training."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kyobo Book Centre was not the only one contacted. YES24 even met with a company that visited Korea in August, and Aladin received a bulk purchase inquiry from a Canadian used-book distributor in September. Neither led to a deal."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Buying and scanning is legal. Downloading costs about ₩4 million a book.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a reason the companies bother to pay for books and buy them one copy at a time. In a class action that US authors filed against Anthropic in 2024, Judge William Alsup split his decision in two in June 2025. He found that training AI on books, and scanning purchased print books to convert them to digital form, were fair use. By contrast, he found that stockpiling books downloaded from pirate sites was not fair use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price for that was $1.5 billion. Anthropic had downloaded about 7 million files from Library Genesis (LibGen) and Pirate Library Mirror (PiLiMi), and it agreed to pay authors and publishers about $3,000 per work. The settlement website describes this as the largest copyright class action settlement in history. The court gave the settlement final approval on July 20, 2026."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a licensed route. In November 2024, HarperCollins signed a deal to receive $5,000 per book in return for allowing the book to be used for AI training for three years, and the money was split equally between author and publisher. Bloomberg reported that the other party was Microsoft. A book costs ₩10,000 to ₩20,000 at a bookstore, so buying one copy of each and scanning it is hundreds of times cheaper."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-ai-korean-books/1-9syx-9iqZh9d_FdJ8rBDUw.png",
+			"width": 1400,
+			"height": 529,
+			"alt": "What it costs to use one book for AI training, three ways. The cheapest is shaded yellow (settlement website, court ruling, Bloomberg).",
+			"caption": [
+				{
+					"text": "What it costs to use one book for AI training, three ways. The cheapest is shaded yellow (settlement website, court ruling, Bloomberg)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Han Kang's books were on the settlement list too.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 17, the Literature Translation Institute of Korea found 21 books by Korean authors on the settlement's list of works eligible for payment and notified the authors. They include Han Kang's Human Acts, The Vegetarian and The White Book, Kim Young-ha's Your Republic Is Calling You, Shin Kyung-sook's Please Look After Mom, Kim Ae-ran's My Brilliant Life, Kim Soom's One Left, Hwang Sun-mi's The Hen Who Dreamed She Could Fly and Hwang Sok-yong's The Guest. All of them are English translations."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-ai-korean-books/1-XVhwcSUpyr5YfECLZhuWUw.png",
+			"width": 1480,
+			"height": 395,
+			"alt": "Results of a search for Han Kang in the settlement website's list of works. The person registered as author with the US Copyright Office is the translator, Deborah Smith (Anthropic copyright settlement website).",
+			"caption": [
+				{
+					"text": "Results of a search for Han Kang in the settlement website's list of works. The person registered as author with the US Copyright Office is the translator, Deborah Smith (Anthropic copyright settlement website)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean-language originals are unlikely to make this list. Only books registered with the US Copyright Office in time are covered by the settlement. According to the settlement website, of the roughly 4 million unique works Anthropic downloaded, about 2.5 million were not in English, and most of them were left off the list because they were not registered. This means that even if Korean-language originals were on the pirate sites, this settlement pays nothing for them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is little Korean text on the web.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This also suggests why the companies are looking for Korean-language originals. In the September 2026 crawl by Common Crawl, which archives public web pages, Korean pages made up 0.84%, ranking 17th. English was 41.86% and Japanese 5.17%. A book carries edited Korean prose from start to finish, and that is hard to find on the web instead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last month, in "
+				},
+				{
+					"text": "“If AI has run out of training data, why does it keep getting better?”",
+					"href": "/blog/2026-09-07-why-ai-keeps-improving"
+				},
+				{
+					"text": ", I wrote about reinforcement learning, which can churn out as many math and coding problems as needed, as long as there is a verifier. Human-written Korean prose cannot be churned out that way, so in the end it has to be bought."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But we still don't know who the buyers are.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It has not been confirmed whether the end customers of the companies that contacted Kyobo Book Centre are AI companies. Kyobo Book Centre itself only said it could not rule out that the books would be used for AI training. How many books Woongjin Booxen sent to Anthropic, and which ones, has not been disclosed either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The viral X post also needs some corrections. It said a lawsuit followed illegal training done by buying, shredding and scanning books, but what the US court took issue with was books downloaded from pirate sites. Scanning purchased books was found to be fair use. That does not guarantee the same would hold in Korea, though. Professor Park Jeong-in of the AI research institute at Duksung Women's University noted, “Buying used books is generally lawful in itself, but it does not mean one also acquires the right to scan and copy those books and use them for AI training.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The publishing industry has started to act as well. The Korean Publishers Association decided to survey bookstores, used bookstores and distributors on the situation. On October 16, together with the Korea Publishers Society and others, it issued an “Appeal to the Republic of Korea.” By that day, 174 organizations and 358 individuals had signed it. The appeal calls on AI companies to disclose their training data, obtain permission for use and pay fair compensation. In the US, book distributor Ingram has, since January this year, allowed publishers that do not want their books sold to AI companies to opt out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price of a book is splitting in two. For people it is ₩10,000 to ₩20,000, but for AI training it was about ₩4 million via piracy and about ₩6.7 million via a licensing deal. With Kyobo Book Centre and Woongjin Booxen saying they will not take orders whose use they do not know, I think Korean books will also shift from being bought and scanned toward being used at prices agreed with publishers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.joongang.co.kr/article/25469854",
+					"href": "https://www.joongang.co.kr/article/25469854"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-19-ai-korean-books",
+	"sourceSha256": "1222653fa5f3324103c661ab6fb25d5f7938def776e1ee40dee20fbbb68a0eb4",
+	"sourceUpdatedAt": "2026-10-20T12:12:06+09:00",
+	"translationPublishedAt": "2026-12-03T01:42:14.516Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:42:14.516Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

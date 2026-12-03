@@ -1,0 +1,342 @@
+{
+	"slug": "2026-11-16-qwen4-max",
+	"title": "Alibaba's Qwen4-Max cuts cost to a third of its predecessor's but still trails Opus 5.5",
+	"description": "Alibaba's Qwen4-Max cut the cost per task to a third of Qwen3.8 Max's, as measured by Artificial Analysis. But it comes first on 4 of the 16 benchmarks in Qwen's own comparison, and it trails Opus 5.5 and Kimi K3.1 in coding.",
+	"publishedAt": "2026-11-17T01:05:28.080Z",
+	"updatedAt": "2026-11-16T04:19:39.08+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-16-qwen4-max/30ebe9df155cb71eb0bbe23c.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-16-qwen4-max/30ebe9df155cb71eb0bbe23c.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-16-qwen4-max/30ebe9df155cb71eb0bbe23c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The official featured image the Qwen team used for the Qwen4 announcement (Qwen)",
+			"caption": [
+				{
+					"text": "The official featured image the Qwen team used for the Qwen4 announcement (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 16, Alibaba's Qwen team released its new flagship model "
+				},
+				{
+					"text": "Qwen4-Max",
+					"href": "https://qwen.ai/blog?id=qwen4-max"
+				},
+				{
+					"text": ", the first model built on the new Qwen4 architecture. It is a MoE model with 2.4 trillion parameters in total, of which it uses only 71 billion to process each token. The context window is 1 million tokens, and it also accepts images and video as input. The API went live on QwenCloud right away, and the model is also available in Qwen Studio, QwenWork and Qoder."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of the afternoon of November 16, the announcement post on Qwen's official X account had passed 350,000 views and 5,300 likes. On Hacker News it drew 168 points and 42 comments. According to a Bloomberg report summarized on Techmeme, Alibaba said the model beat Claude Fable 5.1 and Kimi K3.1 Pro on coding benchmarks. But Fable 5.1 does not appear in the benchmarks the Qwen team posted on its blog, and the top model in that comparison was Claude Opus 5.5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen4-Max comes first on 4 of the 16 benchmarks.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Qwen team compared Qwen4-Max with its previous model, Qwen3.8-Max-0902, as well as Claude Opus 5.5, GPT-6.1 Sol, GPT-6 Astra and Kimi K3.1 on 16 benchmarks. Qwen4-Max had the highest score on 4 of them. On the agentic coding benchmark DeepSWE v1.1, it scored 75.7, narrowly ahead of Kimi K3.1 (75.5) and GPT-6.1 Sol (75.2). On Agents’ Last Exam v1.1, which tests whether a model can carry long tasks through to the end, it scored 46.7, above Opus 5.5 and Kimi K3.1 (43.4 each). It also came first on HLAB-Vals-1.1, which covers legal agent work (21.3 vs. 11.7 for Kimi K3.1), and on BioMysteryBench, which covers bioinformatics research (85.0 vs. 84.4 for GPT-6.1 Sol)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model with the most first places is Opus 5.5, with 7. The largest gaps are in coding. On ProgramBench, which asks a model to rebuild software from its behavior alone, Qwen4-Max scored 31.5, less than half of Opus 5.5's 65.0. On Terminal-Bench 4.0, which covers getting work done in a terminal, it scored 48.5, 18.7 points below Kimi K3.1 (67.2). On CodeArena for web development, its 1,750 points were also below Opus 5.5's 1,816. Of the 4 coding benchmarks, DeepSWE is the only one where it leads."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-16-qwen4-max/5dcdf942f0aee50ebcfa0861.png",
+			"width": 1600,
+			"height": 1407,
+			"alt": "The 16 benchmarks published by the Qwen team, recompiled into one table, with the best value in each row marked in yellow (compiled from the Qwen blog)",
+			"caption": [
+				{
+					"text": "The 16 benchmarks published by the Qwen team, recompiled into one table, with the best value in each row marked in yellow (compiled from the Qwen blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Artificial Analysis index, it scores 3 points below Kimi K3.1 Pro.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis, an independent evaluator, published its own measurements on the day of the announcement. Qwen4-Max (xhigh) scored 43 on the Intelligence Index, 9 points up from Qwen3.8 Max (34) but 3 points below Kimi K3.1 Pro (46). That puts it 38th of the 81 models evaluated. On Terminal-Bench 4.0, Artificial Analysis also measured 48%, far behind Kimi K3.1 Pro (67%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The reaction on Hacker News was similar. One comment called the results disappointing for a 2.4-trillion-parameter model in late 2026. Another said Qwen3.8 was a good model but slow, at around 30 tokens per second, and hoped this one would be served faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost per task is a third of Qwen3.8 Max's.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cost changed more than the scores did. "
+				},
+				{
+					"text": "QwenCloud pricing",
+					"href": "https://qwencloud.com/models/qwen4-max"
+				},
+				{
+					"text": " is $1.50 per million input tokens and $4.50 per million output tokens, and input read again from the cache costs $0.075. That is 25% lower than the Qwen3.8 Max price listed by Artificial Analysis ($2 for input, $6 for output), and 70% lower than its cache price ($0.25)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also uses fewer tokens. The Qwen team said that on Terminal-Bench 4.0, at the same reasoning effort level, it used about 48–49% fewer tokens. Artificial Analysis's measurements also show output tokens per index task falling 39%, from about 171,000 to about 105,000. As a result, one index task costs $3.27 to solve, about a third of Qwen3.8 Max ($10.02) and about 11% less than Kimi K3.1 Pro ($3.68). On Work360, a work benchmark built by the Qwen team, the team said the average cost per task fell 62%, from $4.43 to $1.67."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compared with US models, though, it is hard to call it cheap. In the Artificial Analysis results as of November 12, which I covered in my earlier post "
+				},
+				{
+					"text": "“Gemini 4 Hydrogen scored higher than Gemini 4 Argon at less than half the cost”",
+					"href": "https://www.zero0ne.dev/blog/2026-11-13-gemini-4-hydrogen"
+				},
+				{
+					"text": ", GPT-6.1 Sol (max) scored 55 at $1.27 per task. That is 12 points higher than Qwen4-Max, at less than half the cost."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-16-qwen4-max/6f25a4bef526a5efab71b5d2.png",
+			"width": 3060,
+			"height": 1440,
+			"alt": "Tokens used per task and scores for Qwen4-Max and Qwen3.8-Max-0902 at each reasoning effort level; at the same level, Qwen4-Max uses fewer tokens and scores higher (Qwen)",
+			"caption": [
+				{
+					"text": "Tokens used per task and scores for Qwen4-Max and Qwen3.8-Max-0902 at each reasoning effort level; at the same level, Qwen4-Max uses fewer tokens and scores higher (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The finance, legal and medical cases are grouped under the name FDE in Action.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Much of the announcement covers work use cases rather than benchmarks. The finance, legal and medical cases among them are grouped in a separate section called FDE in Action. FDE (Forward Deployed Engineer) is the term for an engineer who goes on site with a customer and connects AI to their actual work."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Finance: Using 90 MCP tools, the model gathered data on China A-shares, Hong Kong and US stocks, bonds, funds and derivatives. In a CSI 300 index futures case, it calculated the theoretical basis and handed off the results in Excel and an editable PowerPoint, according to the team. Clicking a link in an Excel cell leads to the source data, and each PowerPoint chart matches the Excel figures one to one."
+					}
+				],
+				[
+					{
+						"text": "Legal: A client sent 198 pre-IPO due diligence documents in several batches, with inconsistent names and formats. The model sorted them into 14 folders, built an index, checked them against public records, and wrote an 86-page report of more than 60,000 Chinese characters, according to the team. Each conclusion cites the supporting documents."
+					}
+				],
+				[
+					{
+						"text": "Medical: For a critically ill patient who went into ventricular fibrillation after a carotid stent procedure, the model organized dozens of test results, more than 10,000 characters of progress notes and 1,433 original images in a single conversation. Several subagents split up and read hundreds of chest CT slices, and the team said the model reached the same findings as the attending physician's diagnosis."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All three cases attach sources so that a person can check the results again. But all of them are demos the Qwen team chose, and I could not find anything in the announcement on how often this works in real-world settings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen4-Max built a cat wizard game with Unreal Engine.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Qwen team said Qwen4-Max can work with Unity, Unreal Engine and Godot. From a single natural-language request, it added scenes, game rules, external assets, a HUD and effects, then ran the game itself to adjust the camera, character animation and the feel of hits. The result is Meow of Magic, in which a cat wizard picks spells to take on enemies and bosses."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-16-qwen4-max/5992f815ebb0fedf07e257f9.gif",
+			"width": 560,
+			"height": 315,
+			"alt": "Meow of Magic, a cat wizard game Qwen4-Max built with Unreal Engine: a scene of casting spells and fighting enemies, clipped from the Qwen team's demo video (Qwen)",
+			"caption": [
+				{
+					"text": "Meow of Magic, a cat wizard game Qwen4-Max built with Unreal Engine: a scene of casting spells and fighting enemies, clipped from the Qwen team's demo video (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a manufacturing case. In the real production environments of auto parts companies SANF and Pacific Union, the model handled everything from 3D modeling of production lines to part design and machining path verification. The team said the programming work needed to machine a single part fell from about 475 minutes to 24."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For long tasks, it uses an approach called Live Delivery. Instead of showing everything at once after the work is done, it delivers a usable first version early and then keeps delivering revised versions. People can review the intermediate versions and correct mistakes or change direction at any time. The Qwen-Live-Delivery-Plugin, which uses this approach, has been released as open source."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen4-Max's weights have not been released.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen4-Max is available only through the QwenCloud API. On Hacker News, one commenter had assumed it could be downloaded and used right away and was disappointed to find there were no weights. Instead, the Qwen team said it will release smaller Qwen4 models, trained with techniques from the same generation, as open source. No date was given, and on Hacker News, several comments followed saying they were waiting for a 27B model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compared with its predecessor, Qwen4-Max gained 9 points on the Artificial Analysis index and cut its cost per task to a third. Still, a gap remains with Opus 5.5 and Kimi K3.1 in coding. So for now, I think its uses will be tested first in the areas the Qwen team emphasized, such as legal work and long tasks. If anything, I expect more attention to go to the smaller Qwen4 models built with the same techniques: when they will come out, and how good they will be."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://qwen.ai/blog?id=qwen4-max",
+					"href": "https://qwen.ai/blog?id=qwen4-max"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The official featured image the Qwen team used for the Qwen4 announcement (Qwen)",
+			"url": "/blog/2026-11-16-qwen4-max/30ebe9df155cb71eb0bbe23c.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The 16 benchmarks published by the Qwen team, recompiled into one table, with the best value in each row marked in yellow (compiled from the Qwen blog)",
+			"url": "/blog/2026-11-16-qwen4-max/5dcdf942f0aee50ebcfa0861.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Tokens used per task and scores for Qwen4-Max and Qwen3.8-Max-0902 at each reasoning effort level; at the same level, Qwen4-Max uses fewer tokens and scores higher (Qwen)",
+			"url": "/blog/2026-11-16-qwen4-max/6f25a4bef526a5efab71b5d2.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "Meow of Magic, a cat wizard game Qwen4-Max built with Unreal Engine: a scene of casting spells and fighting enemies, clipped from the Qwen team's demo video (Qwen)",
+			"url": "/blog/2026-11-16-qwen4-max/5992f815ebb0fedf07e257f9.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Meow of Magic, a cat wizard game Qwen4-Max built with Unreal Engine: a scene of casting spells and fighting enemies, clipped from the Qwen team's demo video (Qwen)",
+			"url": "/blog/2026-11-16-qwen4-max/c4ae7933eb2a973f8649eb6c.mp4"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-16-qwen4-max",
+	"sourceSha256": "b9b1f7a046ac0c08033d50c0c237d208b539cd942e87bff524a8cba9baf40b67",
+	"sourceUpdatedAt": "2026-11-16T04:19:39.08+00:00",
+	"translationPublishedAt": "2026-12-03T01:54:06.750Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:54:06.750Z"
+	}
+}

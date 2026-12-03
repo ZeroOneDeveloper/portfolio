@@ -1,0 +1,490 @@
+{
+	"slug": "2026-09-23-tencent-auk-voice-editing",
+	"title": "Tencent releases a “Nano Banana” for voice, free to use",
+	"description": "Remember Google's Nano Banana? It is the image editing AI where you upload a photo and give an instruction in plain words, like “change the background to the sea” or “make them smile.” It then edits the photo exactly as asked.",
+	"publishedAt": "2026-09-23T08:01:02+09:00",
+	"updatedAt": "2026-09-23T09:50:03+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"AI",
+		"Tencent",
+		"Audio Engineering"
+	],
+	"mediumId": "191143a6a88b",
+	"mediumUrl": "https://medium.com/@zeroone-dev/tencent%EA%B0%80-%EA%B3%B5%EA%B0%9C%ED%95%9C-%EB%AA%A9%EC%86%8C%EB%A6%AC%ED%8C%90-%EB%82%98%EB%85%B8%EB%B0%94%EB%82%98%EB%82%98%EA%B0%80-%EB%AC%B4%EB%A3%8C%EB%A1%9C-%ED%92%80%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4-191143a6a88b",
+	"cover": {
+		"src": "/blog/2026-09-23-tencent-auk-voice-editing/1-ndEgditxgALrfY2Y4VibEw.png",
+		"width": 1600,
+		"height": 797,
+		"thumb": {
+			"src": "/blog/2026-09-23-tencent-auk-voice-editing/1-ndEgditxgALrfY2Y4VibEw.thumb.jpg",
+			"width": 720,
+			"height": 358
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Remember Google's Nano Banana? It is the image editing AI where you upload a photo and give an instruction in plain words, like “change the background to the sea” or “make them smile.” It then edits the photo exactly as asked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Now there is a voice version. On September 9, Tencent released "
+				},
+				{
+					"text": "AuK",
+					"bold": true
+				},
+				{
+					"text": ". When announcing it, Tencent gave it the nickname "
+				},
+				{
+					"text": "“Nano Banana for audio”",
+					"bold": true
+				},
+				{
+					"text": ", according to reports."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was built by Hunyuan, Tencent's AI group, together with Shanghai Jiao Tong University and others. The code and model were released "
+				},
+				{
+					"text": "under terms that allow free use, including commercial use",
+					"bold": true
+				},
+				{
+					"text": ". It is also fairly small by today's standards."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what can it do?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You upload a recording and write out what you want in plain words."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It changes what was said.",
+					"bold": true
+				},
+				{
+					"text": " Ask it to change the phrase “accepting it” in a recording to “living well,” and only that part changes, still in the same person's voice. There is no need to re-record. It works on songs too. With the melody and voice left as they are, "
+				},
+				{
+					"text": "just the lyrics",
+					"bold": true
+				},
+				{
+					"text": " can be changed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It changes how things are said.",
+					"bold": true
+				},
+				{
+					"text": " It can make the same sentence sound angry or excited, "
+				},
+				{
+					"text": "remove a regional dialect",
+					"bold": true
+				},
+				{
+					"text": ", or turn a whisper into a normal speaking voice. It can also remove breaths, laughs or coughs in the middle of speech, or add them in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It cleans up the sound.",
+					"bold": true
+				},
+				{
+					"text": " It adjusts pitch, speed and volume, and removes noise and reverb."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It picks out sounds.",
+					"bold": true
+				},
+				{
+					"text": " From a recording where several people talk at once, it can keep just one person's voice, or pull only the vocals out of a song. The interesting part is that you can also point to a speaker by what they said."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It even creates voices that did not exist.",
+					"bold": true
+				},
+				{
+					"text": " Give it a voice sample a few seconds long and it reads new sentences in that voice. Even without a sample, a description such as "
+				},
+				{
+					"text": "“a woman in her 20s with a warm, slightly cutesy way of speaking”",
+					"bold": true
+				},
+				{
+					"text": " is enough for it to create a voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The key point is that all of this is one model with one input box.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, each of these needed its own tool. One for speech synthesis, one for noise removal, one for voice separation. You had to find a different program for each task. AuK puts 16 tasks into one model and handles every one of them "
+				},
+				{
+					"text": "through plain-language instructions",
+					"bold": true
+				},
+				{
+					"text": " alone. In effect, it does for voice what Nano Banana did for photos."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the results Tencent published, it is this "
+				},
+				{
+					"text": "“editing”",
+					"bold": true
+				},
+				{
+					"text": " side that stands out most."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-23-tencent-auk-voice-editing/1-ndEgditxgALrfY2Y4VibEw.png",
+			"width": 1600,
+			"height": 797,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AuK's speech editing performance. The two blue bars are AuK and its fast version, and the gray bars are existing editing models. AuK leads on all three tests, by nearly double where the gap is widest (Tencent)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The training data collected for this amounts to "
+				},
+				{
+					"text": "about 3 billion examples pairing instructions with audio, or 1.95 million hours",
+					"bold": true
+				},
+				{
+					"text": ". The model was first taught to generate voices, then taught to edit them as well, and finally refined using human ratings, according to Tencent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It has already been picked up by academia. The audio editing challenge at next year's international speech conference (ICASSP 2027) adopted it as its "
+				},
+				{
+					"text": "baseline model",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A faster version was released alongside it.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Called AuK-Flash, it is a compressed version that cuts the generation process from 32 steps to "
+				},
+				{
+					"text": "4",
+					"bold": true
+				},
+				{
+					"text": ", which reportedly makes it 4.5 times faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was also an interesting report. One developer ran it and found it "
+				},
+				{
+					"text": "extremely slow at first",
+					"bold": true
+				},
+				{
+					"text": ". But it turned out the model was not the problem. The inference code bundled with it was using far too much memory. After fixing that, "
+				},
+				{
+					"text": "the same model ran 7 times faster",
+					"bold": true
+				},
+				{
+					"text": ", the developer said."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is the same as the Nari Labs story I wrote about last time. More often than you might think, speed depends less on the model than on "
+				},
+				{
+					"text": "how you run it",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are some caveats, though.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The performance figures come from "
+				},
+				{
+					"text": "Tencent's own evaluation",
+					"bold": true
+				},
+				{
+					"text": ". And if you lay out the same benchmarks in full, you can also see where it is strong and where it is merely average."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-23-tencent-auk-voice-editing/1-iO0NEAH9usMR4sRhptUUhQ.png",
+			"width": 1600,
+			"height": 702,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Voice generation at top left, editing at top right, and noise removal and separation at the bottom (Tencent)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It leads by a wide margin in generation and editing. But in the bottom row, "
+				},
+				{
+					"text": "noise removal and separation, there is almost no gap between it and dedicated models from Meta, NVIDIA and others.",
+					"bold": true
+				},
+				{
+					"text": " Tencent itself only describes this part as “competitive.” "
+				},
+				{
+					"text": "Editing is the real strength, and the rest comes along with it",
+					"bold": true
+				},
+				{
+					"text": ". That is a fair way to see it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean support has to be checked separately.",
+					"bold": true
+				},
+				{
+					"text": " The published examples are only in English and Chinese."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also needs more setup than you might expect.",
+					"bold": true
+				},
+				{
+					"text": " The auxiliary models you have to download separately come to about 11GB. The feature that rewrites loosely worded requests into something the model can follow only turns on with "
+				},
+				{
+					"text": "an API key for a separate AI service",
+					"bold": true
+				},
+				{
+					"text": ". The default is Tencent Cloud. With the official integration tool, a single run can handle source and output audio totaling at most "
+				},
+				{
+					"text": "30 seconds",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That leaves the most serious point.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Being able to “change what someone said in a recording, in their own voice” also means, put the other way around, that you can "
+				},
+				{
+					"text": "make someone appear to have said things they never said",
+					"bold": true
+				},
+				{
+					"text": ". And this is now available to anyone for free. In the public documents I looked at, I could not find any mention of a way to mark audio as AI-generated."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is a genuinely useful tool for fixing dubbing, correcting mistakes in an audiobook without re-recording, and editing podcasts. At the same time, the old assumption that "
+				},
+				{
+					"text": "“if there is a recording, the person said it”",
+					"bold": true
+				},
+				{
+					"text": ", after photos, now seems to be quietly breaking down for voice as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a public demo you can try yourself. Upload a recording and edit it with plain-language instructions. It will make much more sense than reading about it. "
+				},
+				{
+					"text": "https://huggingface.co/spaces/tencent/AuK",
+					"href": "https://huggingface.co/spaces/tencent/AuK"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #VoiceAI #Tencent #AuK #OpenSource #NanoBanana"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-23-tencent-auk-voice-editing",
+	"sourceSha256": "95e9641355fd4e62d49adaa8e139bac02a4678e3fb14756b2a8e565d5c0a955b",
+	"sourceUpdatedAt": "2026-09-23T09:50:03+09:00",
+	"translationPublishedAt": "2026-12-03T01:37:49.279Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:37:49.279Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

@@ -1,0 +1,220 @@
+{
+	"slug": "2026-11-25-claude-mcp-task-input",
+	"title": "Anthropic updates Claude's MCP support so it can keep working during long-running tasks",
+	"description": "Using Shopify and Railway as examples, this post explains Claude's MCP update. Claude can receive instructions for using tools, do other work while it waits on long-running tasks, and check with the user when needed.",
+	"publishedAt": "2026-11-25T03:04:54.846Z",
+	"updatedAt": "2026-11-25T03:02:39.183+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-25-claude-mcp-task-input/168d938e84e58a915c49c838.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-25-claude-mcp-task-input/168d938e84e58a915c49c838.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-25-claude-mcp-task-input/168d938e84e58a915c49c838.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude's November MCP update (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude's November MCP update (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 24, US local time, Anthropic published a "
+				},
+				{
+					"text": "product update",
+					"href": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+				},
+				{
+					"text": ". The official developer account posted its announcement at "
+				},
+				{
+					"text": "3 a.m. on November 25, Korea time",
+					"href": "https://x.com/ClaudeDevs/status/2125289794871963935"
+				},
+				{
+					"text": ". Skills over MCP, which lets a server supply instructions for the work in Claude and Claude Code, is in public beta. Tasks lets you hand off long-running work, and Elicitation lets a service ask the user questions partway through. Both are generally available on Pro, Max and Ultra, and are rolling out gradually to Team/Enterprise. File Uploads, for passing files, was still listed as coming soon in this announcement."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-25-claude-mcp-task-input/5369ece1e62f104a4f2a58cd.png",
+			"width": 1600,
+			"height": 815,
+			"alt": "Skills in public beta, Tasks and Elicitation generally available on some plans, file transfer still to come (Anthropic)",
+			"caption": [
+				{
+					"text": "Skills in public beta, Tasks and Elicitation generally available on some plans, file transfer still to come (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "External services provide instructions along with their tools",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, being able to see a product list in Shopify does not mean Claude knows the steps for changing an online store's design. With "
+				},
+				{
+					"text": "Skills over MCP",
+					"href": "https://modelcontextprotocol.io/extensions/skills/overview"
+				},
+				{
+					"text": ", Shopify can provide its store-editing tools along with instructions for using them. Claude loads only the instructions it needs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the tools change, the service operator can update the instructions along with them. According to the "
+				},
+				{
+					"text": "Claude Code documentation",
+					"href": "https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers"
+				},
+				{
+					"text": ", skills are in public beta and require v2.1.331 or later. On Team, an admin has to turn them on. Enterprise support is still planned."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude does not have to sit idle until research finishes",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tasks",
+					"href": "https://modelcontextprotocol.io/extensions/tasks/overview"
+				},
+				{
+					"text": ": when a service that supports it receives a long-running request, it first sends back a task ID instead of the result. Claude can use that ID to check progress while it does other work. Anthropic gave the example of ZoomInfo, which uses this feature to research companies and their contacts. It did not disclose how much speed or accuracy changed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you are pulling a report from an external service, you need to be able to see the task ID, whether the search has finished, and whether there is a result to download, each on its own. If a message saying only that the request was received looks like the result, the user ends up waiting for a report that does not exist. Also, according to the "
+				},
+				{
+					"text": "Claude Code documentation",
+					"href": "https://code.claude.com/docs/en/mcp#mcp-tasks-that-run-on-the-server"
+				},
+				{
+					"text": ", a server-side task is different from a regular call that runs long and gets moved to the background inside Claude Code. A task handled by the remote server can keep going even after you leave the session. A regular call that has been moved to the background does not gain that property just because it moved."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In scheduled runs where no one can answer, tasks may be canceled",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Elicitation",
+					"href": "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation"
+				},
+				{
+					"text": ": an external service can ask the user a question partway through a task. Railway, one of Anthropic's examples, asks for the user's confirmation before actions that are hard to undo, such as deleting a service."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you add this to a scheduled run, there is a difference to watch for. According to the "
+				},
+				{
+					"text": "Claude Code documentation",
+					"href": "https://code.claude.com/docs/en/mcp#answer-a-question-from-an-mcp-task"
+				},
+				{
+					"text": ", a person running it in a terminal can answer the questions. But in a one-off run that does not interact with a user, or in a job run through the Agent SDK, Claude Code asks for a task to be canceled if work handed off through MCP Tasks sends a question partway through."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If we added this kind of integration to AXIT, which we are building, we would run report drafting on a schedule but confirm the recipients and the scope of the data before anything goes out. If no one is there to answer the questions, nothing is sent. The run leaves the draft and a list of items to check instead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, if a report contains personal information, it should not go out just because someone answered a form. Who is allowed to receive which data, and who approved sending it, need to be checked separately."
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Claude's November MCP update (Anthropic)",
+			"url": "/blog/2026-11-25-claude-mcp-task-input/168d938e84e58a915c49c838.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Skills in public beta, Tasks and Elicitation generally available on some plans, file transfer still to come (Anthropic)",
+			"url": "/blog/2026-11-25-claude-mcp-task-input/5369ece1e62f104a4f2a58cd.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-25-claude-mcp-task-input",
+	"sourceSha256": "d6518b8c9d9ec688db0cffdeb77cf87dd5368ce0e9da2dbae7c9a55186d7922b",
+	"sourceUpdatedAt": "2026-11-25T03:02:39.183+00:00",
+	"translationPublishedAt": "2026-12-03T01:57:23.645Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:57:23.645Z"
+	}
+}

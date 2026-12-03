@@ -1,0 +1,474 @@
+{
+	"slug": "2026-10-21-karpathy-obsidian-opus55-jev",
+	"title": "Karpathy did not write the “Obsidian + Opus 5.5 + Jev” paper circulating on X",
+	"description": "The “Karpathy's Obsidian + Opus 5.5 + Jev” paper image spreading on X was not written by Karpathy, and its 10x and 80% figures have no basis. So I also lay out how to follow the LLM wiki method Karpathy actually published, using Claude Code.",
+	"publishedAt": "2026-10-23",
+	"updatedAt": "2026-10-21T01:24:57.165+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/bdd53dc00526f0ec25497599.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/bdd53dc00526f0ec25497599.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/bdd53dc00526f0ec25497599.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "\n",
+			"caption": [
+				{
+					"text": "\n"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 14, Mr. Buzzoni (@Mr_Buzzoni), an account with 27,000 followers on X, posted a single image that looks like a paper. Its title is “Andrej Karpathy, Obsidian + Opus 5.5 + Jev: an integrated cognitive system for 10x chat speed and 80% less work time.” It even came with an architecture diagram. The note app Obsidian handles memory, Claude Opus 5.5 handles reasoning, and Jev directs the agents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of October 21, it had 47,000 views, 770 likes and 957 bookmarks. More people saved it for later than liked it. The next day, another account reposted the same text and image as is."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/28e477d11a3dbc8144a4cfa7.png",
+			"width": 979,
+			"height": 1285,
+			"alt": "The one-page “technical note” posted on X on October 14, marked “made by @polydao” at the bottom right (X @Mr_Buzzoni)",
+			"caption": [
+				{
+					"text": "The one-page “technical note” posted on X on October 14, marked “made by @polydao” at the bottom right (X "
+				},
+				{
+					"text": "@Mr_Buzzoni",
+					"href": "http://twitter.com/Mr_Buzzoni"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Replies included “organized like a paper, and the diagram is beautiful” and “sending this to my agent right now.” Is this really Karpathy's method? Will chat get 10 times faster if you follow it? I checked it, point by point, against Karpathy's own posts and each tool's official pages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: Karpathy did not write it.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Andrej Karpathy is a researcher who was a founding member of OpenAI and led AI at Tesla. Karpathy has 4.38 million followers on X, so anything carrying the name travels far."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is true that Karpathy has talked about Obsidian. On April 2 (US time), Karpathy posted a long piece on X titled "
+				},
+				{
+					"text": "‘LLM Knowledge Bases’",
+					"href": "https://x.com/karpathy/status/2039805659525644595"
+				},
+				{
+					"text": ". As of October 21, it had passed 21.98 million views and 100,000 bookmarks. Two days later, Karpathy put the same idea into a document, "
+				},
+				{
+					"text": "‘llm-wiki’",
+					"href": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+				},
+				{
+					"text": ", and posted it as a GitHub Gist."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/171b791cf0b903eb152cc5ec.png",
+			"width": 598,
+			"height": 218,
+			"alt": "Karpathy's “LLM Knowledge Bases” post from April 2 (US time), where the Obsidian-based Karpathy method began (X @karpathy)",
+			"caption": [
+				{
+					"text": "Karpathy's “LLM Knowledge Bases” post from April 2 (US time), where the Obsidian-based Karpathy method began (X "
+				},
+				{
+					"text": "@karpathy",
+					"href": "http://twitter.com/karpathy"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But neither piece mentions Opus 5.5 or Jev. They could not have. Jev came out on September 15 and Opus 5.5 on September 22. Searching Karpathy's posts on X for Jev or Opus 5.5 returns nothing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The image has no author, no date and no link to an original source. I could not find the conference or journal named at the top, “Agentic Software Engineering Practice 2026.” And @polydao, the account in the watermark, does not exist on X."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 10x and 80% figures have no basis.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both numbers appear again and again: in the title, the abstract, the diagram and the “key effects” list. But there is not a single line on what was measured or how. There is no experiment, no baseline and no conditions. There is only a sentence saying it is “based on proven patterns and real-world use.” It has the shape of a paper, but it is missing the most important part of one: the experiment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers in Karpathy's original post are about scale, not speed. The only figures are that Karpathy's research wiki has about 100 articles and about 400,000 words. If anything, the post says the current setup is a hacky collection of scripts, and that there is room here for a proper new product."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The description of Jev is wrong.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The image casts Jev as the layer for “agent orchestration, tools and execution automation.” Jev, released by the startup TypeSafe AI on September 15, is indeed a model used for automation. But all it does is take a set of options, pick one and return it with a probability attached, along the lines of “refund inquiry, confidence 0.91.” It does not write text, so it cannot make plans or direct work across several tools. It is the same model I covered last month in "
+				},
+				{
+					"text": "“An AI model that doesn't talk: Jev launches”",
+					"href": "https://medium.com/@zeroone-dev/%EB%A7%90%EC%9D%84-%EC%95%88-%ED%95%98%EB%8A%94-ai-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-18d4e29350a6"
+				},
+				{
+					"text": ", the one that puts out values instead of sentences."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The job the image gives Jev actually belongs to Opus 5.5. On its Opus 5.5 introduction page, Anthropic writes that the model directs complex tasks that use many tools and coordinates subagents. By contrast, one sentence in the body of the X post, “Jev reads every note before Opus does,” is the one part that sounds like Jev. As a cheap filter that sorts each note into relevant or not relevant, Jev could do that job. But that is not how the diagram in the image is drawn."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Same template, only the names changed.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mr. Buzzoni's October post quotes the account's own X Article from June 17, titled “Karpathy-Style Knowledge Stack: Why I Put Hermes, MiniMax M3 and Obsidian at the Core.” Back then, Obsidian handled memory, the open-source agent Hermes handled the agent role, and MiniMax M3 handled reasoning. The cover image read, “If Karpathy built a personal AGI today, it would probably look suspiciously like this.” That article passed 2.2 million views."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/f767231bedd603c13c88746a.png",
+			"width": 597,
+			"height": 737,
+			"alt": "Mr. Buzzoni's X Article from June 17, which featured Hermes and MiniMax M3 at the time (X @Mr_Buzzoni)",
+			"caption": [
+				{
+					"text": "Mr. Buzzoni's X Article from June 17, which featured Hermes and MiniMax M3 at the time (X "
+				},
+				{
+					"text": "@Mr_Buzzoni",
+					"href": "http://twitter.com/Mr_Buzzoni"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What changed over those four months is the model names. Obsidian and Karpathy's name stayed, and the other slots went to whatever models were in the news at the time. On October 19, another account posted “opus 5.5 + REA + Jev + Dots + Grok Bot + Obsidian, 6 tools, 1 system, 0 manual work,” and it passed 14,000 views. The more names you string together, the newer it looks. But what each tool actually does is left out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Karpathy's real method is much simpler.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The method Karpathy posted on Gist has three layers."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Raw sources: material you have collected, such as articles, papers and images. The AI only reads them and never changes them."
+					}
+				],
+				[
+					{
+						"text": "Wiki: a collection of markdown documents that the AI writes and maintains. The AI creates the summaries, the concept pages and the links between pages, and you read them."
+					}
+				],
+				[
+					{
+						"text": "Rules file: a file that sets out how the wiki should be organized. For Claude Code that is CLAUDE.md; for Codex, AGENTS.md."
+					}
+				]
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/b05066f79f0a580a62c83ad3.png",
+			"width": 914,
+			"height": 388,
+			"alt": "The structure section of Karpathy's “llm-wiki” Gist, naming CLAUDE.md and AGENTS.md as example rules files, with yellow highlights added (GitHub Gist)",
+			"caption": [
+				{
+					"text": "The structure section of Karpathy's “llm-wiki” Gist, naming CLAUDE.md and AGENTS.md as example rules files, with yellow highlights added (GitHub Gist)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are three tasks: adding, asking and checking. When you add a new source, the AI reads it, writes a summary page, and then updates 10 to 15 related pages. When you ask a question, it searches the wiki to answer, and useful answers become new wiki pages. Now and then, you have it look for contradictions between pages or broken links. Karpathy says that with index.md as the wiki's table of contents and log.md as a work log, it runs well without a separate retrieval system (RAG) up to about 100 sources and a few hundred pages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Obsidian is the window into this folder. Karpathy describes keeping the AI agent open on one side and Obsidian on the other, reading pages as soon as the AI edits them. Karpathy also put it this way: “Obsidian is the IDE, the LLM is the programmer, and the wiki is the codebase.” No model is specified, either. The document says to paste it into your own agent, such as OpenAI Codex, Claude Code or OpenCode, and build the wiki together with it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is how to do it with Claude.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Install Obsidian and create a vault (a notes folder) that holds a raw-sources folder and a wiki folder. You are not required to buy a license to use Obsidian at work."
+					}
+				],
+				[
+					{
+						"text": "Open Claude Code in that folder. Claude Code is included from the Pro plan at $20 a month, and you can choose Opus 5.5 as the model."
+					}
+				],
+				[
+					{
+						"text": "Paste Karpathy's llm-wiki document into Claude Code, and work with it to write a CLAUDE.md that fits your own material."
+					}
+				],
+				[
+					{
+						"text": "Add the skill bundle Obsidian CEO Steph Ango released, "
+					},
+					{
+						"text": "obsidian-skills",
+						"href": "https://github.com/kepano/obsidian-skills"
+					},
+					{
+						"text": ". It lets Claude properly use Obsidian-style links and properties, Bases and Canvas files, and it has about 50,000 stars on GitHub. In Claude Code, you start with one line: /plugin marketplace add kepano/obsidian-skills."
+					}
+				],
+				[
+					{
+						"text": "Save web articles as markdown files with Obsidian's official Web Clipper, put them in the raw-sources folder, and have Claude organize them one at a time."
+					}
+				],
+				[
+					{
+						"text": "As the wiki grows, add qmd, a local search tool Karpathy recommends. It was built by Shopify's Tobi Lütke (Tobias Lütke) and supports both a command line and an MCP server."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Since Obsidian 1.12.7, there is also an official command-line tool (Obsidian CLI). With it, Claude Code can search notes, create new ones and add to-dos to the daily note from the terminal. If you want to use the Claude desktop app instead, there are community plugins such as Local REST API that open your vault as an MCP server."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you really want to include Jev, its place is at the entrance, not at the center of the diagram. You would have it decide which category a new source belongs to and whether it is worth adding to the wiki. Input costs $0.042 per million tokens, about 1/95 of Opus 5.5's $4 input price. But this is a suggestion drawn from the uses TypeSafe AI lists (classification, scoring and checking other AI output), not a result anyone has measured."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But it is not a way to go faster.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Karpathy's method is less a way to go faster than a way to build up knowledge. Each time you add a source, the AI updates 10 to 15 pages, so you actually use more tokens. Through the API, Opus 5.5 costs $4 per million input tokens and $20 per million output tokens, and the Pro plan has usage limits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because the AI writes the whole wiki, one badly organized entry can spread to other pages. That is why Karpathy made checking a separate step. Scale has limits, too. Karpathy wrote that past about 100 sources you need a search tool, and that documents with images are awkward, because the AI has to read the text first and then be shown the images separately. You should also weigh the fact that your notes go to the model company's servers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, this method has already spread quite widely. On June 22, a Korean X user wrote that “if you set up an Obsidian vault, connect Claude Code and drop in the Karpathy wiki prompt,” it documents each new source and links it up on its own. That post passed 78,000 views. The real method was public from the start."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think this image spread because of how it looked, not what it said. With AI, you can now quickly make something shaped like a paper, complete with figure numbers, an abstract and index terms. There will be more “papers” carrying famous names. The more there are, the more I think the cheapest check will be to open the original that person actually wrote."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+					"href": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image made from the Obsidian, Claude and TypeSafe AI logos",
+			"url": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/bdd53dc00526f0ec25497599.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The one-page “technical note” posted on X on October 14, marked “made by @polydao” at the bottom right (X @Mr_Buzzoni)",
+			"url": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/28e477d11a3dbc8144a4cfa7.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Karpathy's “LLM Knowledge Bases” post from April 2 (US time), where the Obsidian-based Karpathy method began (X @karpathy)",
+			"url": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/171b791cf0b903eb152cc5ec.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Mr. Buzzoni's X Article from June 17, which featured Hermes and MiniMax M3 at the time (X @Mr_Buzzoni)",
+			"url": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/f767231bedd603c13c88746a.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The structure section of Karpathy's “llm-wiki” Gist, naming CLAUDE.md and AGENTS.md as example rules files, with yellow highlights added (GitHub Gist)",
+			"url": "/blog/2026-10-21-karpathy-obsidian-opus55-jev/b05066f79f0a580a62c83ad3.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-21-karpathy-obsidian-opus55-jev",
+	"sourceSha256": "efb7ae9c2342f30d353e37b11d58b938843b055be63b29b2e1478d5f21e0dd86",
+	"sourceUpdatedAt": "2026-10-21T01:24:57.165+00:00",
+	"translationPublishedAt": "2026-12-03T01:46:55.415Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:46:55.415Z"
+	}
+}

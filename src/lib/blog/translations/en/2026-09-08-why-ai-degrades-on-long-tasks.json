@@ -1,0 +1,445 @@
+{
+	"slug": "2026-09-08-why-ai-degrades-on-long-tasks",
+	"title": "Google proposes a fix for AI that gets worse the longer it works",
+	"description": "If you have run Claude Code or Codex for long sessions, you will know this. It does well at first. Then, at some point, it starts acting strangely. Lately I also get the sense that on long runs it no longer gets things done in one pass. It only gets to them, belatedly, after I point them out again.",
+	"publishedAt": "2026-09-08T21:42:20+09:00",
+	"updatedAt": "2026-09-08T21:42:20+09:00",
+	"readingMinutes": 8,
+	"tags": [
+		"AI",
+		"AI Agent",
+		"Google Okf",
+		"Axit"
+	],
+	"mediumId": "3a5000821aa7",
+	"mediumUrl": "https://medium.com/@zeroone-dev/ai%EB%8A%94-%EC%99%9C-%EC%98%A4%EB%9E%98-%EC%9D%BC%ED%95%98%EB%A9%B4-%EB%B0%94%EB%B3%B4%EA%B0%80-%EB%90%A0%EA%B9%8C-%EA%B5%AC%EA%B8%80%EC%9D%B4-%EB%82%B4%EB%86%93%EC%9D%80-%ED%95%B4%EA%B2%B0%EC%B1%85-3a5000821aa7",
+	"cover": {
+		"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-VfrhOhg9Tckl8T_9.jpeg",
+		"width": 957,
+		"height": 1159,
+		"thumb": {
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-VfrhOhg9Tckl8T_9.thumb.jpg",
+			"width": 720,
+			"height": 872
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-VfrhOhg9Tckl8T_9.jpeg",
+			"width": 957,
+			"height": 1159,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you have run Claude Code or Codex for long sessions, you will know this. It does well at first. Then, at some point, it starts acting strangely. Lately I also get the sense that on long runs it no longer gets things done in one pass. It only gets to them, belatedly, after I point them out again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In my last post, I wrote that AI companies are expanding their “long-horizon” environments dozens of times over. With that many more environments, why does AI still struggle with long tasks in practice? I was curious, so I looked into the relevant papers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Surprisingly, part of it can be explained with simple arithmetic."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If each step succeeds 90% of the time, ten steps come out to 35%. That is because the probabilities multiply. Multiply 0.9 by itself ten times and you get about 0.35. That alone is fairly pessimistic. It means every single step is excellent, yet the whole task fails two times out of three."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-ahkmXYCFm3IddW6-.jpeg",
+			"width": 1116,
+			"height": 886,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the actual measurements were worse than even that pessimistic prediction."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One paper measured 10 models across 23,392 episodes. Qwen3 30B had a task completion rate of 75.8% on short tasks. By the probabilities, its completion rate on long tasks should then be 33.0%. The measured rate was 22.2%. Mistral Nemo (a model developed jointly with NVIDIA) had a predicted success rate of 28.6% but a measured rate of 12.1%, a 2.4x gap."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of course, it depended on the model. In the same paper, frontier models stayed at 79% or above even on very long tasks. The gap between prediction and measurement was larger for open models and for relatively smaller models (in cost, parameters and so on)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/1-rlMi8twUXt_Nwgn6u0mXuA.jpeg",
+			"width": 800,
+			"height": 584,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So why is it worse than predicted? This is the part of this post I found most interesting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The per-step error rate itself rises as the task goes on. It is not a constant."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The arithmetic assumes that each step is independent of the others, like flipping a coin over and over. Real agents do not work that way. Once an agent calls the wrong tool or forms a wrong hypothesis, it cannot get out of it and keeps building on top of it. It is less like a coin toss and more like a slope where one slip leads to the next."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One paper calls this “self-conditioning.” It also adds that humans are the opposite. People get used to a task as they go, and they get better at it."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-Zhat4q7VuOM4ygSC.jpeg",
+			"width": 1089,
+			"height": 856,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This shows up in the numbers, too. The share of runs that fail before finishing even the first subtask is 1% on short tasks, but it jumps to 25% on very long ones. They fall apart before they have really started."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Other studies show a similar picture. Past 120 steps, accuracy converges to zero, and on a harder variant it collapses within 15 steps. There is an even more disappointing result. In some cases, an agent given tools (web search, browser control and so on) did worse than one without them. In one experiment the agent scored 25.0% against 58.3%. The key point is that the problems the agent solved were a subset of the ones the non-agent setup solved. In other words, the agent had no unique ability to justify its higher cost."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At this point you may be thinking, “Then why not summarize partway through and continue from there?” That is in fact what happens. It is called compaction, and it does help."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But each summary loses a little. The more often it is rewritten, the shorter it gets. Details drop out, and in the end even useful knowledge disappears."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And there is a harder problem. Once a wrong judgment slips into a summary, it becomes fact, because there is no original left to check it against. As the error gets compressed, it actually becomes more solid."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So compaction does not remove the problem. It is closer to changing its form."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Things need to be written out to files, and the next session should start by reading the originals, not a summary. Conversation history wears down, but files do not."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So on June 12, Google made this a standard: the Open Knowledge Format (OKF)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The structure is surprisingly simple. Each concept is saved as a Markdown (.md) file, and the folder as a whole serves as the path where the concepts are stored. At the top of each Markdown file, a few lines of YAML record the type, title, description, tags and timestamp. Files are connected with ordinary Markdown links, and as those links build up, they form a graph."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To put it another way: if you have existing source code, you mirror its paths and write short summaries of what each folder and file does. OKF turns that approach into a spec."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-xpCZcrF6BvjXUEgo.jpeg",
+			"width": 1189,
+			"height": 1038,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-RCqMEgFFr3xeKCMk.jpeg",
+			"width": 1158,
+			"height": 1249,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One line in Google’s announcement stood out to me: “What is missing is not another service, but a format.” Indeed, OKF is not a skill you have to install or a runtime that runs like a server. It is not a search index or a model either. It is a very lightweight system that still lets agents perform strongly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Notion, which recently made major upgrades to its agent features, also said in an interview that “context starts with nothing but the instruction the user gave.” They said it is similar to how new sub-agents are spun up. It can be seen as a sign that they have been thinking about the problem described above."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-why-ai-degrades-on-long-tasks/0-3f1yrp6No1-Trk1r.jpeg",
+			"width": 1600,
+			"height": 965,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On our AXIT platform, project-level work runs very long, so we have the work continuously organized in the OKF format. We ended up adopting a structure that keeps context as small as possible and that people can edit at any time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Finally, the paper mentioned earlier makes this point: even a small gain in per-step accuracy makes the length of task that can be completed grow exponentially."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why a 1 to 2 percentage point gain on a benchmark may look dull, yet feels like several times the improvement in practice. In fact, the length of task that frontier models can complete with 50% probability has doubled every seven months over the past six years. It was 55 minutes in 2025, and it is expected to reach four hours around 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until then, I recommend paying attention to context management as you work. At the same time, I expect companies like Anthropic and OpenAI, which want to take as much of this burden off users as possible, to work on bringing good approaches like this into the models themselves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI",
+					"href": "https://www.facebook.com/hashtag/ai?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Agent",
+					"href": "https://www.facebook.com/hashtag/agent?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#LLM",
+					"href": "https://www.facebook.com/hashtag/llm?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#OKF",
+					"href": "https://www.facebook.com/hashtag/okf?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#OpenKnowledgeFormat",
+					"href": "https://www.facebook.com/hashtag/openknowledgeformat?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Google",
+					"href": "https://www.facebook.com/hashtag/google?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#ClaudeCode",
+					"href": "https://www.facebook.com/hashtag/claudecode?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#AXIT",
+					"href": "https://www.facebook.com/hashtag/axit?__cft__[0]=AZgodgpZdearrnItC7igpWNZm9wdIfEbobHY9aqz0r12GKucg9-g2Kz5Sgw5N0sbkNprPBeFirhmeVcGMqfI3HEzaZSj_OQyRXk74ycEDjSDVInz30y_6HAPlA1YZM61742g4dOMKo6eGvpMF9NR3Dk0L-r4jiPfGcrVnnkVnC5Jib4fRxZnNoA0mc0&__tn__=*NK-R"
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "Measuring reliability: "
+					},
+					{
+						"text": "https://arxiv.org/abs/2603.29231",
+						"href": "https://arxiv.org/abs/2603.29231"
+					},
+					{
+						"text": " (Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents)"
+					}
+				],
+				[
+					{
+						"text": "Measuring long-horizon execution and “self-conditioning”: "
+					},
+					{
+						"text": "https://arxiv.org/abs/2509.09677",
+						"href": "https://arxiv.org/abs/2509.09677"
+					},
+					{
+						"text": " (Measuring Long Horizon Execution in LLMs)"
+					}
+				],
+				[
+					{
+						"text": "LORE benchmark: "
+					},
+					{
+						"text": "https://openreview.net/pdf?id=dAn82lpLx4",
+						"href": "https://openreview.net/pdf?id=dAn82lpLx4"
+					},
+					{
+						"text": " (The Agent’s Marathon (LORE: Long-horizon Reasoning Evaluation))"
+					}
+				],
+				[
+					{
+						"text": "「Less Is More」 "
+					},
+					{
+						"text": "https://arxiv.org/abs/2604.21746",
+						"href": "https://arxiv.org/abs/2604.21746"
+					},
+					{
+						"text": " (Less Is More: Measuring How LLM Involvement affects Chatbot Accuracy in Static Analysis)"
+					}
+				],
+				[
+					{
+						"text": "「ACE」 "
+					},
+					{
+						"text": "https://arxiv.org/abs/2510.04618",
+						"href": "https://arxiv.org/abs/2510.04618"
+					},
+					{
+						"text": " (Agentic Context Engineering)"
+					}
+				],
+				[
+					{
+						"text": "OKF specification and announcement: "
+					},
+					{
+						"text": "https://cloud.google.com/.../how-the-open-knowledge...",
+						"href": "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing"
+					}
+				],
+				[
+					{
+						"text": "https://github.com/.../knowledge.../blob/main/okf/SPEC.md",
+						"href": "https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md"
+					}
+				]
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-08-why-ai-degrades-on-long-tasks",
+	"sourceSha256": "82931fd7ed9f0e21717b24f7b4368b7e86a34fea07b0e61107f1a6f7631f6387",
+	"sourceUpdatedAt": "2026-09-08T21:42:20+09:00",
+	"translationPublishedAt": "2026-12-03T01:33:44.297Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:33:44.297Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

@@ -1,0 +1,195 @@
+{
+	"slug": "2026-09-12-fruit-fly-connectome-in-minecraft",
+	"title": "A developer brings a fruit fly's neural map into Minecraft",
+	"description": "Last week (September 3), Cell, a top-tier journal in the life sciences, published a map of the entire central nervous system of a male fruit fly. It charts every neuron and how many synapses link it to which other neurons, a map researchers call a connectome…",
+	"publishedAt": "2026-09-12T08:01:01+09:00",
+	"updatedAt": "2026-09-12T08:01:01+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"Connectome",
+		"Drosophila",
+		"Neuroscience",
+		"Minecraft",
+		"AI"
+	],
+	"mediumId": "84c06d507101",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8%EC%97%90%EC%84%9C-%EA%B5%AC%ED%98%84%ED%95%9C-%EC%B4%88%ED%8C%8C%EB%A6%AC%EC%9D%98-%EC%8B%A0%EA%B2%BD%EC%A7%80%EB%8F%84-84c06d507101",
+	"cover": {
+		"src": "/blog/2026-09-12-fruit-fly-connectome-in-minecraft/0-S6yMf-trOV3QcXEJ.jpeg",
+		"width": 1200,
+		"height": 675,
+		"thumb": {
+			"src": "/blog/2026-09-12-fruit-fly-connectome-in-minecraft/0-S6yMf-trOV3QcXEJ.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-12-fruit-fly-connectome-in-minecraft/0-S6yMf-trOV3QcXEJ.jpeg",
+			"width": 1200,
+			"height": 675,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://natverse.org/malecns/",
+					"href": "https://natverse.org/malecns/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last week (September 3), Cell, a top-tier journal in the life sciences, published a map of the entire central nervous system of a male fruit fly. It charts every neuron and how many synapses link it to which other neurons, a map researchers call a connectome. This one goes beyond the wiring of neurons alone. It captures one fly's whole nervous system, including both optic lobes and the ventral nerve cord, which corresponds to the spinal cord. 166,700 neurons, 125 million synaptic connections, 11,710 cell types. "
+				},
+				{
+					"text": "Janelia (HHMI) started the work in 2008, so it took 18 years,",
+					"bold": true
+				},
+				{
+					"text": " and Cambridge, MRC LMB and Google Research collaborated on it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The word that matters more than the numbers is “entire.” Until now, fruit fly neural maps came out separately, region by region: half a brain in 2020 (25,000 neurons), a whole female brain in 2024 (about 140,000), and the nerves of a male's body in 2024. This time the nerve bundle at the neck is intact. So within a single animal, you can trace the full route a signal takes from the eyes to the leg muscles."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is how it is made. The brain is sliced thin and imaged with an electron microscope, millions of images in all. On each slice, the cut ends of neurons show up as gray blotches. To get a 3D wiring diagram, you have to match every blotch to the neuron it continues into on the slices above and below. That is far too much work to do by hand alone. And building a 3D map by comparing each slice image with the ones above and below is very hard."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here we turn to "
+				},
+				{
+					"text": "Google Research's flood-filling network",
+					"bold": true
+				},
+				{
+					"text": ". Think of it as Photoshop's paint bucket tool, built with deep learning. You place a single point inside a neuron. A 3D convolutional neural network then fills the region out to the ends of its branches, judging whether each neighboring pixel belongs to the same neuron. When one neuron is done, it moves on to the next point. The older approach predicted all the cell membrane boundaries at once and then stitched the fragments together. Compared with that, this method makes far fewer errors where two neurons get merged or one neuron gets cut in two. Technology from this line has been used from the first automated reconstruction of a fruit fly brain in 2019 through to this new map."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the final step falls to people. Humans check every neuron the AI has filled in, one at a time, and give each one a name. Google's blog goes as far as saying that “verifying and annotating the shapes alone takes years of human effort.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This raises a question. If you had a perfect blueprint, would the brain work if you simply ran it as is? Or, at the very least, "
+				},
+				{
+					"text": "how do you feed in information such as sight and touch, and get the brain to interact?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As it happens, ChatGPT-6 Astra was just released, and someone has tried this with Astra: "
+				},
+				{
+					"text": "NeuroCraft Fly",
+					"href": "https://github.com/evnsnclr/neurocraft-fly-public"
+				},
+				{
+					"text": ", a project that loads this connectome into Minecraft as is, with all 166,700 neurons and 25,582,938 directed edges, and connects it to a single fly. When the player rubs the fly with a brush, the input goes into the neural network. A readout reads the activity and picks a body-movement program, and the fly grooms itself. There are six inputs: approach, mob, brush, attack, food and light. A HUD in the corner of the screen shows live activity values for LC4 (visual neurons that detect approaching objects) and TTMn (the motor neuron that drives the jump muscle)."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "Neither the code nor the mod has been released yet."
+					}
+				]
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-12-fruit-fly-connectome-in-minecraft/1-Y8FOVER9o9AhQjJxEdx6IQ.mp4",
+			"poster": "/blog/2026-09-12-fruit-fly-connectome-in-minecraft/1-Y8FOVER9o9AhQjJxEdx6IQ.jpg",
+			"width": 1280,
+			"height": 720,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, the project is careful to make one thing clear. The GitHub landing page states firmly that this fly does not move because it thinks like a real fruit fly brain. How brush strokes reach the network and how signals spread through it are assumptions the developer made. A person also chose which parts of the network to read. Body movements such as grooming are prebuilt animations. The network works more like a switch that picks which of those movements to play."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the developer added their own validation experiments. The same brushing is applied to a fly whose wiring has been randomly shuffled and to a fly whose sensory input has been cut off entirely. If the response stays the same even with scrambled wiring, the response is not coming from the wiring diagram. The write-up notes that some responses did survive the shuffling, and that the fly still shows its default wandering behavior with its input cut off. On the other hand, when the escape circuit was stimulated, the signal jumped to 35 times its usual level. It spread over four steps, from a command neuron called the giant fiber to the neurons that drive the jump muscle. This has the same shape as the escape reflex pathway in real fruit flies. Even so, the developer states again that “this is not biological validation.” They also report plainly that steering the fly with the neural network produced 95 times more error than a simple controller."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, a neural map is, quite literally, a map, not an engine. It tells you which neuron connects to which, through how many synapses, and even the predicted neurotransmitter. But it does not show how strongly, or with what timing, signals actually pass, or what neuromodulators change depending on state. The Minecraft fly grooms because a person filled those gaps with assumptions. The project's merit is that it does not hide this."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what is the next wall? Google has set the whole zebrafish brain and part of a mouse brain as its next targets. The human brain, with 86 billion neurons, is still out of reach. For the fruit fly, the map is now complete, so what remains is to fill in what actually flows across it. For reference, all the data is public, so with a few lines of the R package (natverse/malecns) you can load a single neuron and draw it in 3D."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#Connectome #Drosophila #Neuroscience #Janelia #Minecraft #AI"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-12-fruit-fly-connectome-in-minecraft",
+	"sourceSha256": "2c2fe582b4b2ab3ba1b609219e2d42130e584c53f182220d0bd0138a13bb7dce",
+	"sourceUpdatedAt": "2026-09-12T08:01:01+09:00",
+	"translationPublishedAt": "2026-12-03T01:34:53.611Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:34:53.611Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

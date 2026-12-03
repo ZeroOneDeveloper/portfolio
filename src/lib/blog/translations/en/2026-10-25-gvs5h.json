@@ -1,0 +1,411 @@
+{
+	"slug": "2026-10-25-gvs5h",
+	"title": "Does calling Qwen3.8-27B several times really match Claude Fable 5 at coding?",
+	"description": "A paper reports that Qwen3.8-27B, run through GVS5H, scored close to Claude Fable 5 at coding. This post goes back through the paper's numbers, covering cost, method and limits.",
+	"publishedAt": "2026-10-26",
+	"updatedAt": "2026-10-26T03:01:48.081+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-25-gvs5h/26df329210027362c4189846.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-25-gvs5h/26df329210027362c4189846.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-gvs5h/26df329210027362c4189846.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The image of five children standing on each other's shoulders next to a gorilla is the logo of the GVS5H repository. Image: Victor Gao et al., GVS5H GitHub (CC BY 4.0). I added the background color, the Qwen and Claude logos, and the model names.",
+			"caption": [
+				{
+					"text": "The image of five children standing on each other's shoulders next to a gorilla is the logo of the GVS5H repository. Image: Victor Gao et al., "
+				},
+				{
+					"text": "GVS5H GitHub",
+					"href": "https://github.com/slee-persis/GVS5H/blob/master/assets/gvs5h-mark-humans.png"
+				},
+				{
+					"text": "("
+				},
+				{
+					"text": "CC BY 4.0",
+					"href": "https://creativecommons.org/licenses/by/4.0/"
+				},
+				{
+					"text": "). I added the background color, the Qwen and Claude logos, and the model names."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 25 (Korea time), a post claiming that “five Qwen3.8-27B models code as well as Claude Fable 5 with the GVS5H harness” reached the Hacker News front page. It got 158 points and 55 comments, and the Korean tech news site GeekNews featured it the same day. On X, summaries such as “one-fifth the cost of Fable 5” and “a single GPU is enough” spread quickly, mostly among Chinese-speaking users."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seven people, mostly researchers at Persis Capital in Toronto, Canada, are behind the project. They published the paper, the code and even the run logs on GitHub. If an open-weight 27B model really codes as well as the top paid models, companies have one more reason to run models in-house. But if you go through the paper's tables one by one, a good deal of it differs from the summaries going around."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short: the scores are similar, but the cost depends on the model.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper had each model solve the 100 most recent hard problems in LiveCodeBench five times. Claude Fable 5 answered each problem in a single pass and scored 90.4%. Qwen3.8-27B scored 66.8% on its own, but reached 92.4% when run through GVS5H. That is a gain of 25.6 points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, 92.4 versus 90.4 is too small a gap to call a win. In the paper's own statistical test, the difference from Fable 5 was not significant (p=0.88). That is why the paper says the model “reached a comparable level,” not that it “surpassed” Fable 5."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-gvs5h/445d9b2bbde0d4e7b179267e.png",
+			"width": 2200,
+			"height": 1144,
+			"alt": "Pass rates on the 100 most recent hard problems in LiveCodeBench. Gray bars show each model on its own, colored bars show it with GVS5H, and the red dashed line is Fable 5 (90.4%). Opus 5 was run only once, with an early version of the method (GVS5H GitHub, CC BY 4.0).",
+			"caption": [
+				{
+					"text": "Pass rates on the 100 most recent hard problems in LiveCodeBench. Gray bars show each model on its own, colored bars show it with GVS5H, and the red dashed line is Fable 5 (90.4%). Opus 5 was run only once, with an early version of the method (GVS5H GitHub, CC BY 4.0)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cost needs a separate look. The “one-fifth the cost” claim is about Qwen3.8-Flash-Next, which was tested alongside the 27B, not about the 27B itself. Solving the 100 problems once cost $61.11 with Fable 5. Flash-Next with GVS5H scored 93.0% for $5.76. It reached the same level at 9% of the cost."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen3.8-27B, on the other hand, cost $47.82 for the same 100 problems. That is about 78% of what Fable 5 cost. The 27B thinks at great length on each problem, so it produced more than 20 times as many tokens per run as the OpenAI models. A model can be cheap per token and still run up a large bill if it talks a lot."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-25-gvs5h/4735a0cd4deaff0993b6ee64.png",
+			"width": 2200,
+			"height": 1892,
+			"alt": "Cost of solving the 100 problems once. Light bars show each model on its own, dark bars show it with GVS5H, and the number at the end of each bar is the pass rate. Fable 5 cost $61.11 (GVS5H GitHub, CC BY 4.0).",
+			"caption": [
+				{
+					"text": "Cost of solving the 100 problems once. Light bars show each model on its own, dark bars show it with GVS5H, and the number at the end of each bar is the pass rate. Fable 5 cost $61.11 (GVS5H GitHub, CC BY 4.0)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not five models running at once.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GVS5H stands for Gorilla vs. 5 Humans. The name comes from a picture in which five children standing on each other's shoulders are as tall as one gorilla. But the method does not run five 27B models side by side. It calls the same model several times, each time with a fresh, empty conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In one call, the model plays the manager. The manager reads the problem and writes a plan of 3 to 6 sentences and a to-do list. In the next call, a worker takes a single item from that list and handles it. This repeats up to 10 times. The calls do not share a conversation. They pass state only through five files on disk."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "task.md: the problem"
+					}
+				],
+				[
+					{
+						"text": "plan.md: the manager's plan"
+					}
+				],
+				[
+					{
+						"text": "tasks.json: the to-do list"
+					}
+				],
+				[
+					{
+						"text": "notes.md: what has been learned so far, and failed attempts"
+					}
+				],
+				[
+					{
+						"text": "solution.py: the current solution"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a worker produces a new solution, the program itself runs it on the problem's sample inputs and reports the result back to the manager. If the solution fails a sample, the work continues even if the manager says it is “done.” plan.md is capped at 4,000 characters and notes.md at 8,000, so the files cannot grow without limit. There was no extra training and no problem-specific examples."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What raised the scores was the habit of writing things down in files.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For each model, the researchers went through the cases it got wrong on its own but right with GVS5H. They found three things in common. Writing the key idea of the solution to a file before coding let the next call pick it up instead of working it out again. Tangled goals were split up and implemented separately. And because each call was short, fewer answers were cut off by the output limit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The last reason matters more than you might expect. When Qwen3.8-27B was allowed up to 250,000 tokens per call, it used up the whole limit just thinking in 8 cases and produced no code at all. On one problem, it repeated the same sentence 7,743 times. Most of the cut-off answers already had a finished solution early on, but the model ran past the limit while reviewing it again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The longer a single conversation runs, the more the model drifts. So the approach is to keep what matters in files and start again with a new conversation. It is the same approach I covered in September in "
+				},
+				{
+					"text": "“Why does AI get dumber the longer it works?”",
+					"href": "https://zeroone-dev.medium.com/ai%EB%8A%94-%EC%99%9C-%EC%98%A4%EB%9E%98-%EC%9D%BC%ED%95%98%EB%A9%B4-%EB%B0%94%EB%B3%B4%EA%B0%80-%EB%90%A0%EA%B9%8C-%EA%B5%AC%EA%B8%80%EC%9D%B4-%EB%82%B4%EB%86%93%EC%9D%80-%ED%95%B4%EA%B2%B0%EC%B1%85-3a5000821aa7"
+				},
+				{
+					"text": ": break long work into short pieces and link them through written records."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not every model improved.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The effect was larger for smaller models and for models less able to organize their own reasoning. Models that were already strong improved only a little. DeepSeek V4.1 Flash rose 3.6 points, from 88.4% to 92.0%, and GPT-5.6 Terra rose 7.2 points, from 80.8% to 88.0%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some models even got worse. Qwen3.6-35B with thinking turned off fell 8 points, to 27%. On one problem, it came up with the same optimization in the initial idea stage that it had used when solving alone. Then it dropped the idea as “easy to get wrong” and chose a slower method. Splitting up the work ruined what would have been short, correct code. Kimi K3 with thinking turned on stayed at 86%, unchanged."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5 rose from 88% to 95%, the highest score in the whole experiment. But this result comes from a single run through OpenRouter with an early version of the method. It cannot be compared directly with the main experiment, which was run five times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers also found bugs in the grader.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One of the most useful parts of the paper is, surprisingly, the appendix. While going through the logs, the researchers found two bugs in the LiveCodeBench grader. First, when a Python solution read input with sys.stdin.buffer.readline(), the grader returned only the first line every time. Correct solutions were marked wrong. Second, for 4 problems with more than one valid answer, the grader only checked whether the output matched a single reference answer character for character."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "How much the first bug hurt a model depended on its coding habits. Of the 371 solutions that read input this way, 86% were marked wrong, compared with only 18% of the other solutions. Fable 5 never used this method, so its score did not change. GPT-5.6 Terra's GVS5H score rose 12.6 points once the bug was fixed. This means some of the gaps on public leaderboards may come from how models read input, not from how good they are."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The limits are clear, too.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The most common criticism in the Hacker News comments was about the comparison. Fable 5, the baseline, was run only on its own because it is expensive. We do not know how much Fable 5 would gain with the same method. There is also no comparison with Fable 5.1, Opus 5.5 or the GPT-6 family."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also only one benchmark. LiveCodeBench consists of algorithm problems where the program prints the correct answer for a given input. That is far from real development work, such as changing a large codebase. The paper says math and knowledge benchmarks were left out because scores on them are already close to perfect. The method uses three times as many tokens on average, so it also takes longer, but the paper did not compare time taken."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen3.8",
+					"bold": true
+				},
+				{
+					"text": "-"
+				},
+				{
+					"text": "Here is what it takes to run the 27B yourself.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The original weights are about 55.6GB in BF16. The researchers ran the official FP8 version (about 30.9GB) on a vLLM server they hosted themselves. That fits on a single NVIDIA L40S with 48GB of memory. On AWS, the g6e.xlarge instance with one L40S costs about $1.86 an hour in US East, or about $1,340 a month if left running the whole time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To go smaller, 4-bit quantized files are about 16–18GB and fit on a single 24GB graphics card. On Hacker News, one user wrote that they run a 4-bit file with llama.cpp at a 130,000-token context. But the paper's 92.4% was measured with FP8, and it has not been confirmed that 4-bit gives the same score."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time needs its own look as well. For one pass over the 100 problems with GVS5H, the 27B produced about 18.63 million output tokens. Even at 100 tokens per second, that is more than 50 hours. Reproducing the experiment as is on a single GPU at home would be hard. You need a server that handles many requests at once to get a practical speed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before you change models, you can change how the work is done.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What GVS5H shows is not that the 27B is smarter than Fable 5. It shows that the same model can score very differently when it writes its plan to a file, takes on one task at a time, and actually runs its results to check them. When building agents at work, I think fixing the structure first, by splitting up tasks and keeping records, is likely to cost less than switching to a more expensive model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://github.com/slee-persis/GVS5H",
+					"href": "https://github.com/slee-persis/GVS5H"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The image of five children standing on each other's shoulders next to a gorilla is the logo of the GVS5H repository. Image: Victor Gao et al., GVS5H GitHub (CC BY 4.0). I added the background color, the Qwen and Claude logos, and the model names.",
+			"url": "/blog/2026-10-25-gvs5h/26df329210027362c4189846.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Pass rates on the 100 most recent hard problems in LiveCodeBench. Gray bars show each model on its own, colored bars show it with GVS5H, and the red dashed line is Fable 5 (90.4%). Opus 5 was run only once, with an early version of the method (GVS5H GitHub, CC BY 4.0).",
+			"url": "/blog/2026-10-25-gvs5h/445d9b2bbde0d4e7b179267e.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Cost of solving the 100 problems once. Light bars show each model on its own, dark bars show it with GVS5H, and the number at the end of each bar is the pass rate. Fable 5 cost $61.11 (GVS5H GitHub, CC BY 4.0).",
+			"url": "/blog/2026-10-25-gvs5h/4735a0cd4deaff0993b6ee64.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-25-gvs5h",
+	"sourceSha256": "c846ba8096730dedc436eb2920233946ce46c6052624f5138dc45c44df5f2191",
+	"sourceUpdatedAt": "2026-10-26T03:01:48.081+00:00",
+	"translationPublishedAt": "2026-12-03T01:48:09.221Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:48:09.221Z"
+	}
+}

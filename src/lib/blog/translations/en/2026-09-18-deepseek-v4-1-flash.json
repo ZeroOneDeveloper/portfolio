@@ -1,0 +1,357 @@
+{
+	"slug": "2026-09-18-deepseek-v4-1-flash",
+	"title": "DeepSeek releases V4.1 Flash, a smaller but powerful model",
+	"description": "Last week (September 10), DeepSeek released a new model, V4.1 Flash.",
+	"publishedAt": "2026-09-18T09:01:03+09:00",
+	"updatedAt": "2026-09-18T09:01:03+09:00",
+	"readingMinutes": 4,
+	"tags": [
+		"AI",
+		"LLM",
+		"Deepseek",
+		"Deepseek V4",
+		"AI Agent"
+	],
+	"mediumId": "2030f77b899b",
+	"mediumUrl": "https://medium.com/@zeroone-dev/deepseek-v4-1-flash-%EB%8D%94-%EC%9E%91%EC%A7%80%EB%A7%8C-%EA%B0%95%EB%A0%A5%ED%95%9C-%EB%AA%A8%EB%8D%B8-2030f77b899b",
+	"cover": {
+		"src": "/blog/2026-09-18-deepseek-v4-1-flash/0-aHtERu3vaDaWsTZp.png",
+		"width": 1600,
+		"height": 821,
+		"thumb": {
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/0-aHtERu3vaDaWsTZp.thumb.jpg",
+			"width": 720,
+			"height": 370
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last week (September 10), DeepSeek released a new model, "
+				},
+				{
+					"text": "V4.1 Flash",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Starting September 14, all calls to V4-Pro go to this Flash model. They are billed at Flash rates, too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its very name marks it as the “small model,” and yet it pushed out the flagship."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/0-aHtERu3vaDaWsTZp.png",
+			"width": 1600,
+			"height": 821,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/0-VOOWWU4K97tsjcVj.png",
+			"width": 1600,
+			"height": 1639,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once I looked at the numbers, I could see why."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is a 552B model, but only 8B of it actually runs.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To be precise, it works like this. It uses "
+				},
+				{
+					"text": "8B to read",
+					"bold": true
+				},
+				{
+					"text": " the question we put in, and "
+				},
+				{
+					"text": "16B to write",
+					"bold": true
+				},
+				{
+					"text": " the answer. The rest simply stays asleep. It keeps a large pool of experts and wakes only the few it needs each time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the key to this release is that it uses different amounts for reading and for writing.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It makes sense when you think about it. Reading a long document and composing an answer are not equally hard. Reading only needs a skim, but writing takes real thought. So it is designed to "
+				},
+				{
+					"text": "keep reading cheap and give writing double",
+					"bold": true
+				},
+				{
+					"text": " the allocation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a separate reason it is cheap and efficient."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "890 bytes per token.",
+						"bold": true
+					}
+				]
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/0-Rx5vFjrABYFkjyoF.png",
+			"width": 1600,
+			"height": 821,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is what that means. As a conversation gets longer, the AI does not reread the earlier parts every time. It saves what it has read as notes and refers to them. The problem is that "
+				},
+				{
+					"text": "these notes keep growing as the conversation gets longer",
+					"bold": true
+				},
+				{
+					"text": ". And the cost of holding on to those notes is what you end up paying."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why running agents for a long time costs so much."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "V4.1 Flash shrinks these notes to "
+				},
+				{
+					"text": "a quarter of the previous generation's size",
+					"bold": true
+				},
+				{
+					"text": ". The copy kept on disk for longer is down to an eighth. DeepSeek said this is what allowed it to lower prices."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is what the prices look like."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reusing content it has already read costs "
+				},
+				{
+					"text": "$0.003 per million tokens",
+					"bold": true
+				},
+				{
+					"text": ", reading new content costs $0.15, and writing the answer costs $0.60. In yuan terms, these are reportedly 60%, 33% and 11% lower than the previous model, respectively."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/0-nK2t64PXEhhvdrS4.jpeg",
+			"width": 1600,
+			"height": 882,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first number is the one that matters.",
+					"bold": true
+				},
+				{
+					"text": " Agents read the same context over and over. That cost makes up a large share of the total, and shrinking the notes made it drop sharply."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here are the rest of the specs. The context window is 1 million tokens, it understands images directly, and it was trained from scratch on 45 trillion tokens. And "
+				},
+				{
+					"text": "the weights are released under the MIT license",
+					"bold": true
+				},
+				{
+					"text": ". That means you can use it freely for commercial purposes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis also gave it a score of 40 on its Intelligence Index, and its output speed is 221 tokens per second, about 2.4 times that of the existing V4 Pro."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/1-OYmm0Y7fmiZ3O0OdckMm-g.png",
+			"width": 800,
+			"height": 495,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-18-deepseek-v4-1-flash/1-EvR0h_XwDFUSRFon9XI7sg.png",
+			"width": 1600,
+			"height": 986,
+			"alt": ""
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I once wrote about “Why does AI keep getting better when the data has run out?” The answer then was “not new data, but training environments.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This release is another answer. "
+				},
+				{
+					"text": "They did not make the model bigger. They changed its architecture.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It uses different amounts for reading and writing, compresses the notes it keeps, and so can run longer for the same money. It feels like the weight has shifted from competing on performance to "
+				},
+				{
+					"text": "competing on operating costs",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Perhaps that is also because running agents for long stretches has become the norm."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think a small model retiring its own maker's flagship is proof of that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://deepseek.com/en/news/deepseek-v4-1-flash/",
+					"href": "https://deepseek.com/en/news/deepseek-v4-1-flash/"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-18-deepseek-v4-1-flash",
+	"sourceSha256": "6293ba6f92bac67e387bb1765b7e514ffeecb79f347f70a98a964eaabac28e3d",
+	"sourceUpdatedAt": "2026-09-18T09:01:03+09:00",
+	"translationPublishedAt": "2026-12-03T01:35:36.017Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:35:36.017Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

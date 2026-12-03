@@ -1,0 +1,383 @@
+{
+	"slug": "2026-10-08-claude-haiku-5-5",
+	"title": "Anthropic releases Claude Haiku 5.5",
+	"description": "On October 7 (US time), Anthropic released Claude Haiku 5.5.",
+	"publishedAt": "2026-10-08T14:51:41+09:00",
+	"updatedAt": "2026-10-08T15:50:32+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"AI",
+		"Claude",
+		"Haiku",
+		"Anthropic Claude",
+		"LLM"
+	],
+	"mediumId": "a76d4d908b92",
+	"mediumUrl": "https://medium.com/@zeroone-dev/claude%EC%9D%98-%EB%A7%89%EB%82%B4-%EB%AA%A8%EB%8D%B8-%EA%B0%92%EC%9D%B4-10%EB%B6%84%EC%9D%98-1%EC%9D%B4-%EB%90%90%EC%8A%B5%EB%8B%88%EB%8B%A4-a76d4d908b92",
+	"cover": {
+		"src": "/blog/2026-10-08-claude-haiku-5-5/1-M4wNrH3JgmYNF67PAUN4Kw.jpeg",
+		"width": 1125,
+		"height": 445,
+		"thumb": {
+			"src": "/blog/2026-10-08-claude-haiku-5-5/1-M4wNrH3JgmYNF67PAUN4Kw.thumb.jpg",
+			"width": 720,
+			"height": 284
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 7 (US time), "
+				},
+				{
+					"text": "Anthropic released Claude Haiku 5.5.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-claude-haiku-5-5/1-M4wNrH3JgmYNF67PAUN4Kw.jpeg",
+			"width": 1125,
+			"height": 445,
+			"alt": "Claude Haiku 5.5 announcement page (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude Haiku 5.5 announcement page (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Haiku is the smallest Claude",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude usually comes in three sizes, from largest to smallest: Opus, Sonnet and Haiku. Haiku is the smallest and fastest. Anthropic presents this Haiku as a model for "
+				},
+				{
+					"text": "handling large volumes of short, repetitive tasks",
+					"bold": true
+				},
+				{
+					"text": " like summarizing, classifying and looking up data. That is the same spot Jev and the Decisions API were aiming for."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But this is not a model that “doesn't talk.” It is a regular model that writes text as usual. Its price, however, is now close to theirs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price drops to one-tenth",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Input fell from $1 per million tokens to "
+				},
+				{
+					"text": "$0.10",
+					"bold": true
+				},
+				{
+					"text": ", and output from $5 to "
+				},
+				{
+					"text": "$0.50",
+					"bold": true
+				},
+				{
+					"text": ". That is the same input price as the Decisions API in my last post, and the same price as the model it is built on, OpenAI GPT-6 Luna."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is one condition. If the text you send in a single request "
+				},
+				{
+					"text": "exceeds 100,000 tokens, the price is five times higher",
+					"bold": true
+				},
+				{
+					"text": ": $0.50 for input and $2.50 for output. Anthropic says about 90% of requests to the previous Haiku were 100,000 tokens or less. That is why it says prices are about 75% lower on average."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-claude-haiku-5-5/1--hQuyjkMUCArFx4MSX7p7A.jpeg",
+			"width": 1232,
+			"height": 557,
+			"alt": "Pricing table; in the Haiku 5.5 column, the first number applies up to 100,000 tokens and the second to anything longer (Anthropic)",
+			"caption": [
+				{
+					"text": "Pricing table; in the Haiku 5.5 column, the first number applies up to 100,000 tokens and the second to anything longer (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Performance is up sharply",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to Anthropic's table, on a test where the model looks at a computer screen and gets work done with a mouse and keyboard (OSWorld), the previous Haiku 4.5 scored 15.7%, while Haiku 5.5 scored "
+				},
+				{
+					"text": "72.4%",
+					"bold": true
+				},
+				{
+					"text": ". On a test where it solves coding tasks in a terminal the way a developer would (Terminal-Bench), it went from 0% to 39.2%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On every test that has a Luna score, Haiku 5.5 scored higher than Luna. It is still below Sonnet 5.5, one tier up."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-claude-haiku-5-5/1-6U4rbb_I56B_tIoEz-efTg.jpeg",
+			"width": 1400,
+			"height": 967,
+			"alt": "Benchmark table; the pink column is Haiku 5.5, and the gray column on the far right is Sonnet 5.5 for reference (Anthropic)",
+			"caption": [
+				{
+					"text": "Benchmark table; the pink column is Haiku 5.5, and the gray column on the far right is Sonnet 5.5 for reference (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Independent scores look similar",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Since those numbers come from the company itself, I also looked for independent measurements. On the overall score from Artificial Analysis (AA), which tests and compares AI models on its own, Haiku 5.5 scores "
+				},
+				{
+					"text": "43",
+					"bold": true
+				},
+				{
+					"text": ". The previous Haiku 4.5 scores 17, and GPT-6 Luna scores 38. Its output speed is also about twice Luna's: 243 tokens per second versus 128."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the 10 tests AA ran itself, Haiku came out ahead on 5, Luna on 2, and the remaining 3 were tied."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-claude-haiku-5-5/1-1HbHMvt9FQp_UiJvaobZnw.jpeg",
+			"width": 1404,
+			"height": 640,
+			"alt": "Comparison view; from left, overall score, speed and cost per problem. Haiku 5.5 was measured separately at its highest thinking setting (max) and its lowest (low), and asterisks (*) mark AA estimates (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Comparison view; from left, overall score, speed and cost per problem. Haiku 5.5 was measured separately at its highest thinking setting (max) and its lowest (low), and asterisks (*) mark AA estimates (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the cost per task is a different story",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same price per token does not mean the same cost for the work. When an AI thinks at length before answering, it uses more tokens."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running the full AA overall-score tests once took Haiku 5.5 (max) more than 400 million output tokens, and Luna about 140 million. That is roughly three times as many. So "
+				},
+				{
+					"text": "the cost per problem is $0.21 for Haiku 5.5 and $0.07 for Luna",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hence the new effort setting",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the first Haiku with "
+				},
+				{
+					"text": "a setting that controls how much it thinks",
+					"bold": true
+				},
+				{
+					"text": ", called effort. At the lowest setting, its AA score drops to 29, but each problem costs $0.02, which is cheaper than even Luna. Token use also falls to 32 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic's chart shows the same pattern. The higher you turn the dial, the higher both the score and the cost. Even at the lowest level (Low), the score is more than double that of the previous Haiku 4.5, and the cost is much lower."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-claude-haiku-5-5/1-l_wY6qlAkXwJ0oMhCLZZRQ.jpeg",
+			"width": 1400,
+			"height": 985,
+			"alt": "OSWorld chart; the horizontal axis is cost per attempt (further right is more expensive), and the vertical axis is score. The pink line shows Haiku 5.5's dial levels (Low to Max), the single light pink dot at bottom right is Haiku 4.5, the blue line is Sonnet 5.5 and the gray line is GPT-6 Luna (Anthropic)",
+			"caption": [
+				{
+					"text": "OSWorld chart; the horizontal axis is cost per attempt (further right is more expensive), and the vertical axis is score. The pink line shows Haiku 5.5's dial levels (Low to Max), the single light pink dot at bottom right is Haiku 4.5, the blue line is Sonnet 5.5 and the gray line is GPT-6 Luna (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So you can choose: let it think longer on hard judgment calls, and keep easy classification short."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running errands beside a bigger model",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The customer examples point the same way. Rogo, a financial AI company, says that while a larger model builds a presentation, it has Haiku 5.5 pull the business-unit revenue figures it needs from companies' annual reports. AlphaSense, a market research platform, says it calls the model "
+				},
+				{
+					"text": "about 8 million times a week",
+					"bold": true
+				},
+				{
+					"text": " for its document Q&A feature alone. When a model is called this often, cutting the price of each call to one-tenth would make a big difference."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Now the choice is how much to let it think",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a little over three weeks, Jev, the OpenAI Decisions API and now Haiku 5.5 have all come out. The price of a single judgment keeps falling. At these prices, I think that rather than “Should I hand this task to AI?”, the first question will be "
+				},
+				{
+					"text": "“How much thinking should I buy for this judgment?”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.anthropic.com/claude-haiku-5-5",
+					"href": "https://www.anthropic.com/claude-haiku-5-5"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-08-claude-haiku-5-5",
+	"sourceSha256": "e7e5378c31a4511e5791921753c1b1085216f327cc8d581409804e3b29916fdb",
+	"sourceUpdatedAt": "2026-10-08T15:50:32+09:00",
+	"translationPublishedAt": "2026-12-03T01:40:08.308Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:40:08.308Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

@@ -1,0 +1,209 @@
+{
+	"slug": "2026-11-20-performance-factory",
+	"title": "OpenAI has Codex fix ChatGPT models when they slow down",
+	"description": "OpenAI's Performance Factory keeps Codex's diagnosis of performance regressions separate from engineers' deployment decisions, and rechecks the affected metrics after deployment.",
+	"publishedAt": "2026-11-23T05:35:10.033+00:00",
+	"updatedAt": "2026-11-23T05:20:17.137149+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-20-performance-factory/1d1096bcf2622b036ab4832d.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-20-performance-factory/1d1096bcf2622b036ab4832d.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-20-performance-factory/1d1096bcf2622b036ab4832d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Performance Factory flow from alert to investigation and verification",
+			"caption": [
+				{
+					"text": "OpenAI Performance Factory"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If ChatGPT is answering more slowly than usual, where should you look first? The model may have slowed down. But it may also be that more requests that naturally take longer came in than usual."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When ChatGPT slows down, OpenAI hands the investigation to Codex. The internal system it uses for this is called \"Performance Factory.\" OpenAI made the system public on November 19. Codex finds the cause and then proposes a fix. Engineers decide whether to apply that fix to the live ChatGPT service."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Comparing requests of the same kind"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, it checks when the slowdown started and which requests were affected. For example, if the overall average got worse, Codex groups similar requests together and looks at them. The goal is to tell whether the same kind of request now takes longer than before, or whether only the share of slow requests has gone up."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "A second Codex checks the cause the first Codex found"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At first, Codex would sometimes find one plausible explanation and end the investigation there. So OpenAI opened a separate Codex session to look at the possibility that the first explanation was wrong. For example, if newly deployed code is the suspected cause, it checks whether similar requests without that code were still fast."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In one real case where image requests were failing, the first investigation pointed to an internal service that looks up file locations. But image requests kept failing even after that service recovered. The second review caught this, and the investigation started over."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-20-performance-factory/4f3599c0592194a4d27d51fa.png",
+			"width": 1400,
+			"height": 525,
+			"alt": "After a performance alert, Codex investigates the cause, goes through a separate review, and proposes a fix. Once engineers review and deploy it, Codex checks whether the metrics have recovered.",
+			"caption": [
+				{
+					"text": "Codex investigates performance regressions and drafts fixes, engineers review them and decide on deployment, and Codex verifies recovery after deployment (Source)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "After the fix, it looks at the slow requests again"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once engineers review and deploy the fix, Codex checks whether the requests that had the problem are fast again. If there is no improvement, it investigates the same problem again. Deploying the code alone does not count as solving the problem."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said it tracked more than 1,700 investigations over a little more than three months and found the cause in over 600 cases. Of 100 proposed causes that people reviewed separately, 70 were rated accurate. This does not mean Codex fixed 600 problems or resolved 70% of them automatically."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "You need to confirm the problem is gone after deployment"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the AXIT platform we are building, we also use Sentry, a monitoring and error-tracking service. When Sentry catches an error, we start on a fix right away. AI investigates the cause and drafts a fix, and engineers check the changes before deploying."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-20-performance-factory/0529e15ff4fb5872c777c0ad.png",
+			"width": 1600,
+			"height": 790,
+			"alt": "When an error is detected, AI investigates the cause and proposes a fix, and engineers review and deploy it. After deployment, the same request is run again, and if the problem remains, it is investigated again.",
+			"caption": [
+				{
+					"text": "An AI-assisted incident response loop"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To build this kind of process, start by attaching the failed request and the deployed version to the task when an alert comes in. AI uses that record to find the cause and propose a fix and tests. Separately from error alerts, you can use a tool like AWS CloudWatch Synthetics to check regularly that key pages and APIs load properly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After deployment, rerun the requests that failed. Check whether the error still reproduces and whether response times are back to normal. If the problem remains, keep the task open and investigate again. Having AI write fixes is not enough on its own. What matters more is a process that checks, after deployment, whether the problem is actually gone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI technical blog",
+					"href": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "OpenAI Performance Factory",
+			"url": "/blog/2026-11-20-performance-factory/1d1096bcf2622b036ab4832d.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Codex investigates performance regressions and drafts fixes, engineers review them and decide on deployment, and Codex verifies recovery after deployment (Source)",
+			"url": "/blog/2026-11-20-performance-factory/4f3599c0592194a4d27d51fa.png"
+		},
+		{
+			"kind": "image",
+			"caption": "An AI-assisted incident response loop",
+			"url": "/blog/2026-11-20-performance-factory/0529e15ff4fb5872c777c0ad.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-20-performance-factory",
+	"sourceSha256": "60a0f59a9772b99ebf4bdf6f6eb3785eab7bd3ce7dd7e1ab07ca2e2bdf5f20bd",
+	"sourceUpdatedAt": "2026-11-23T05:20:17.137149+00:00",
+	"translationPublishedAt": "2026-12-03T01:54:52.714Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:54:52.714Z"
+	}
+}

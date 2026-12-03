@@ -1,0 +1,157 @@
+{
+	"slug": "2026-07-20-ai-as-organizational-experience",
+	"title": "From organizations that use AI to organizations that experience AI",
+	"description": "Preparing AI agent training for leaders",
+	"publishedAt": "2026-07-20T21:00:32+09:00",
+	"updatedAt": "2026-09-08T12:16:57+09:00",
+	"readingMinutes": 2,
+	"tags": [
+		"Ai Agents",
+		"Ai Transformation",
+		"Leadership",
+		"Axit"
+	],
+	"mediumId": "712f514d113b",
+	"mediumUrl": "https://medium.com/@zeroone-dev/ai%EB%A5%BC-%EC%93%B0%EB%8A%94-%EC%A1%B0%EC%A7%81%EC%97%90%EC%84%9C-ai%EA%B0%80-%EA%B2%BD%ED%97%98%EC%9D%B4-%EB%90%98%EB%8A%94-%EC%A1%B0%EC%A7%81%EC%9C%BC%EB%A1%9C-712f514d113b",
+	"cover": {
+		"src": "/blog/2026-07-20-ai-as-organizational-experience/0--KQtIgAfrU102A2x.jpeg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-07-20-ai-as-organizational-experience/0--KQtIgAfrU102A2x.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Preparing AI agent training for leaders"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-07-20-ai-as-organizational-experience/0-eLRnT_7j3_B7l0ya.jpeg",
+			"width": 1274,
+			"height": 1800,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This Friday I'm going to a somewhat special event."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I'm running a workshop called “AI Agent Training for Leaders” for member organizations of the Yukaehan Banran (Joyful Rebellion) Social Impact Forum."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Honestly, when I look at AI training these days, it seems full of the same talk: this is how LLMs work, prompts should always state a clear goal, build your PowerPoint slides this way so they don't look AI-made. The easy parts seem like things everyone already knows. The hard parts are hard to follow."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI is advancing at a pace that's hard to keep up with, so more organizations now give each person their own account for popular tools like Claude or ChatGPT. I'm not saying that's wrong at all."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But when a CEO, or really any member of an organization, wants to test a business model, this setup falls short. It falls short on capability, and it falls short when people want to build together and share in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AXIT, the platform used at Uniquegood, is this concern turned into a real product. When anyone has an idea like “Should I make a game?” or “Should I add an AI chat feature?”, they just describe it in chat. Claude and Codex then get to work and present a polished, finished result."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I plan to share how far you can go with AI agents like these, and how to put platforms like AXIT to use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#YukaehanBanran",
+					"href": "https://www.facebook.com/hashtag/%EC%9C%A0%EC%BE%8C%ED%95%9C%EB%B0%98%EB%9E%80?__cft__[0]=AZihr324lD-d0gHJBQpg8awc7nyBKQEuUPFSt6c5frv_zjlUBGvHAN4sHpwK5e0ucQmTOHqUjWqUTdlmL0nEOlW_JFMsHBQZ8VNSQsrR6b4CvkCYcYWPd7xQbJ290R3BXHNGLvRcKQg&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#SocialImpactForum",
+					"href": "https://www.facebook.com/hashtag/%EC%86%8C%EC%85%9C%EC%9E%84%ED%8C%A9%ED%8A%B8%ED%8F%AC%EB%9F%BC?__cft__[0]=AZihr324lD-d0gHJBQpg8awc7nyBKQEuUPFSt6c5frv_zjlUBGvHAN4sHpwK5e0ucQmTOHqUjWqUTdlmL0nEOlW_JFMsHBQZ8VNSQsrR6b4CvkCYcYWPd7xQbJ290R3BXHNGLvRcKQg&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#AXTransformation",
+					"href": "https://www.facebook.com/hashtag/ax%EC%A0%84%ED%99%98?__cft__[0]=AZihr324lD-d0gHJBQpg8awc7nyBKQEuUPFSt6c5frv_zjlUBGvHAN4sHpwK5e0ucQmTOHqUjWqUTdlmL0nEOlW_JFMsHBQZ8VNSQsrR6b4CvkCYcYWPd7xQbJ290R3BXHNGLvRcKQg&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#AIAgents",
+					"href": "https://www.facebook.com/hashtag/ai%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8?__cft__[0]=AZihr324lD-d0gHJBQpg8awc7nyBKQEuUPFSt6c5frv_zjlUBGvHAN4sHpwK5e0ucQmTOHqUjWqUTdlmL0nEOlW_JFMsHBQZ8VNSQsrR6b4CvkCYcYWPd7xQbJ290R3BXHNGLvRcKQg&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#AXIT",
+					"href": "https://www.facebook.com/hashtag/axit?__cft__[0]=AZihr324lD-d0gHJBQpg8awc7nyBKQEuUPFSt6c5frv_zjlUBGvHAN4sHpwK5e0ucQmTOHqUjWqUTdlmL0nEOlW_JFMsHBQZ8VNSQsrR6b4CvkCYcYWPd7xQbJ290R3BXHNGLvRcKQg&__tn__=*NK-R"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-07-20-ai-as-organizational-experience/0--KQtIgAfrU102A2x.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-07-20-ai-as-organizational-experience",
+	"sourceSha256": "e8e6dc82ede1e87f5fcccbf45ee546971ecd99c5600885dd4b26ec316c02a126",
+	"sourceUpdatedAt": "2026-09-08T12:16:57+09:00",
+	"translationPublishedAt": "2026-12-03T01:31:55.192Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:31:55.192Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

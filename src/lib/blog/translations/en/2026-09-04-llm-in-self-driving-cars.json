@@ -1,0 +1,312 @@
+{
+	"slug": "2026-09-04-llm-in-self-driving-cars",
+	"title": "Qwen team puts a ChatGPT-style LLM into a self-driving car",
+	"description": "Open-source AI models from China are a hot topic these days. They range from Deepseek, the well-known model that made the news, to Qwen, Kimi, GLM and Seedance, which has almost no competition right now (it is not open source). All of them are AI…",
+	"publishedAt": "2026-09-04T21:00:37+09:00",
+	"updatedAt": "2026-09-08T19:12:06+09:00",
+	"readingMinutes": 6,
+	"tags": [
+		"Qwen",
+		"Autonomous Cars",
+		"AI"
+	],
+	"mediumId": "ba8cf574aeed",
+	"mediumUrl": "https://medium.com/@zeroone-dev/chatgpt%EA%B0%80-%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89%EC%B0%A8%EC%97%90-%EB%93%A4%EC%96%B4%EA%B0%84%EB%8B%A4%EB%A9%B4-ba8cf574aeed",
+	"cover": {
+		"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-TSRuCwWbOhEagt6Q.jpeg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-TSRuCwWbOhEagt6Q.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-TSRuCwWbOhEagt6Q.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Open-source AI models from China are a hot topic these days. They range from Deepseek, the well-known model that made the news, to Qwen, Kimi, GLM and Seedance, which has almost no competition right now (it is not open source). All of them are AI models from China. China is releasing many more models besides these, more than we can keep track of."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 3, the Qwen team published a paper that I found quite interesting, so I'm sharing it here."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model is called "
+				},
+				{
+					"text": "Qwen-Drive-1.0",
+					"bold": true
+				},
+				{
+					"text": ". Research of this kind is called VLA (Vision + LLM + Action)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Earlier VLA research had clear limitations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, the model judged only through the LLM's multimodal ability (its ability to read images). So it could only give instructions in text, such as “There is a car ahead, so we need to brake” or “We need to turn right.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, because these models are LLMs, training them too heavily on specific situations such as driving (fine-tuning) reportedly makes them forget general knowledge. This is called “catastrophic forgetting.” When the problem gets serious, the model becomes weak at judging unexpected situations, such as road signs or wildlife on the road."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, in a real vehicle, the car's GPU has to be used for driving alone. Cars today increasingly come with infotainment AI that sets a destination from a spoken request and can hold a conversation. Earlier research, however, reportedly focused only on driving."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To address these problems, the Qwen team designed an architecture that adds 3D information to the existing Qwen 3.5 model (4B, fairly lightweight) and reasons over both together."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-oQw4Q9t60nNsbEaa.jpeg",
+			"width": 1600,
+			"height": 771,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model is also designed to generate 50 specific waypoints after reasoning, showing exactly how the car should move."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the image below, AI models including Qwen are given several photos and asked: “These photos show the surroundings over the past 5 seconds, in order. Don't judge from a single photo. Consider the sequence and the motion across the photos, and tell me how many vehicles are parked.” (GT stands for Ground Truth, the correct answer. The paper explains that the correct answer is Zero/None.)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-WF1YzQqvhDZ-tCCH.jpeg",
+			"width": 1054,
+			"height": 1096,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Qwen model says there are no parked vehicles. If you look closely, the photos show the vehicles moving forward. In particular, the white truck alongside is not parked. It gets closer over time, which shows that it is overtaking (moving)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The other models, however, answer “The red bus is stopped” and “The white truck is stopped on the right side of the road.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Take a look at the other comparison images too. It is interesting to see how each model answers based on the images."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-fiDDfVZUUCDJY9dR.jpeg",
+			"width": 1054,
+			"height": 1096,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-m41Vkm2qEeiyYthy.jpeg",
+			"width": 1054,
+			"height": 1150,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-PFl5Y_U7en3WrpzO.jpeg",
+			"width": 1054,
+			"height": 1150,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The image below visualizes how the AI gives instructions in unexpected situations and in everyday driving (“A fox has appeared, slow down,” “Slow down and turn right,” and so on). It also shows the points the car should move through in real time. I find figures like these more interesting to look at than the numbers."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-04-llm-in-self-driving-cars/0-ieqSCz3efMzypCLb.jpeg",
+			"width": 1516,
+			"height": 1090,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is remarkable that Chinese companies are releasing their LLMs as open source, which keeps speeding up progress and producing models that come close to frontier models. The Qwen team, even if partly to promote its own model, is saying “We applied our model to self-driving technology and got this kind of performance.” I also find these attempts to bring LLMs into self-driving interesting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#Qwen",
+					"href": "https://www.facebook.com/hashtag/qwen?__cft__[0]=AZjtD4HQpP0yOaM8-ob4EOO8QK-7QHoX5QdXPE0jKGRi0nnw1klqIRuu9YN_aspZN_OVNaT1wccaKz43CSFYvd4f8yC5IYYoQgs6ce7XatohNf_sdyjf272DuLpVFe9KYKg5AaX8WQGy3G0K3rXHaBrH3riDS7BxKx--HJmahDOf3Nz4BDGLOqBFge4&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#QwenDrive",
+					"href": "https://www.facebook.com/hashtag/qwendrive?__cft__[0]=AZjtD4HQpP0yOaM8-ob4EOO8QK-7QHoX5QdXPE0jKGRi0nnw1klqIRuu9YN_aspZN_OVNaT1wccaKz43CSFYvd4f8yC5IYYoQgs6ce7XatohNf_sdyjf272DuLpVFe9KYKg5AaX8WQGy3G0K3rXHaBrH3riDS7BxKx--HJmahDOf3Nz4BDGLOqBFge4&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#LLM",
+					"href": "https://www.facebook.com/hashtag/llm?__cft__[0]=AZjtD4HQpP0yOaM8-ob4EOO8QK-7QHoX5QdXPE0jKGRi0nnw1klqIRuu9YN_aspZN_OVNaT1wccaKz43CSFYvd4f8yC5IYYoQgs6ce7XatohNf_sdyjf272DuLpVFe9KYKg5AaX8WQGy3G0K3rXHaBrH3riDS7BxKx--HJmahDOf3Nz4BDGLOqBFge4&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#VLA",
+					"href": "https://www.facebook.com/hashtag/vla?__cft__[0]=AZjtD4HQpP0yOaM8-ob4EOO8QK-7QHoX5QdXPE0jKGRi0nnw1klqIRuu9YN_aspZN_OVNaT1wccaKz43CSFYvd4f8yC5IYYoQgs6ce7XatohNf_sdyjf272DuLpVFe9KYKg5AaX8WQGy3G0K3rXHaBrH3riDS7BxKx--HJmahDOf3Nz4BDGLOqBFge4&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#AutoDriving",
+					"href": "https://www.facebook.com/hashtag/autodriving?__cft__[0]=AZjtD4HQpP0yOaM8-ob4EOO8QK-7QHoX5QdXPE0jKGRi0nnw1klqIRuu9YN_aspZN_OVNaT1wccaKz43CSFYvd4f8yC5IYYoQgs6ce7XatohNf_sdyjf272DuLpVFe9KYKg5AaX8WQGy3G0K3rXHaBrH3riDS7BxKx--HJmahDOf3Nz4BDGLOqBFge4&__tn__=*NK-R"
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "Blog: "
+					},
+					{
+						"text": "https://qwen.ai/blog?id=qwen-drive-1.0",
+						"href": "https://qwen.ai/blog?id=qwen-drive-1.0"
+					}
+				],
+				[
+					{
+						"text": "Paper: "
+					},
+					{
+						"text": "https://arxiv.org/abs/2609.00111",
+						"href": "https://arxiv.org/abs/2609.00111"
+					}
+				],
+				[
+					{
+						"text": "The paper describes its limitations in three points."
+					}
+				],
+				[
+					{
+						"text": "First, weak judgment of urgency."
+					}
+				],
+				[
+					{
+						"text": "A sudden hazard calls for hard braking, while a light turning red far ahead calls for slowing down gradually. The paper says the model is still unstable at judging the time frame (temporal scope) over which it should act."
+					}
+				],
+				[
+					{
+						"text": "Second, mismatch between the reasoning text and the real-time trajectory it generates."
+					}
+				],
+				[
+					{
+						"text": "The driving rationale the model gives in words (“Slowing down to follow the car ahead”) does not always match 100% the physical trajectory (the line) the car actually follows. Sometimes the stated reason and the hands and feet (the steering) act separately. The paper notes that more mechanisms are needed to enforce causal consistency, that is, whether the car actually drove the way it said it would."
+					}
+				],
+				[
+					{
+						"text": "Third, limited synergy across tasks because each task takes its input differently."
+					}
+				],
+				[
+					{
+						"text": "The current model handles 3D perception, conversation (VQA) and driving plans (planning) in a single model. But the input settings for each task, such as camera resolution and the number of video frames it looks at, are set separately. Because these settings are not fully unified, the paper says there are still limits to how well seeing (perception), thinking in words (reasoning) and driving (planning) reinforce one another."
+					}
+				]
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-04-llm-in-self-driving-cars",
+	"sourceSha256": "861ad5112470715967af208876eb3d5bcea357458b9cc5e7b72076b345f960d0",
+	"sourceUpdatedAt": "2026-09-08T19:12:06+09:00",
+	"translationPublishedAt": "2026-12-03T01:32:16.943Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:32:16.943Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

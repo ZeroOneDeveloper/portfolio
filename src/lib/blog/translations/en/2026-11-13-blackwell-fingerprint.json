@@ -1,0 +1,398 @@
+{
+	"slug": "2026-11-13-blackwell-fingerprint",
+	"title": "Unemployment Labs finds Blackwell GPU fingerprints in DeepSeek-V4 and Kimi K3 weights",
+	"description": "Using only the layout of initial values in open weights, Unemployment Labs found fingerprints showing that six Chinese models, including DeepSeek-V4 and Kimi K3, were made on NVIDIA Blackwell, an export-controlled chip. The report also sets out its limits: it cannot tell where the chips were or whether export controls were violated.",
+	"publishedAt": "2026-11-15T05:03:22.787Z",
+	"updatedAt": "2026-11-13T08:18:59.979339+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-13-blackwell-fingerprint/90c285a074b70fd7684b9a88.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-13-blackwell-fingerprint/90c285a074b70fd7684b9a88.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-blackwell-fingerprint/90c285a074b70fd7684b9a88.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image: DeepSeek and Kimi logos over a photo of an NVIDIA Blackwell B200 server. The photo was uploaded by Javils00 to Wikimedia Commons under CC0, with the right side darkened.",
+			"caption": [
+				{
+					"text": "Cover image: DeepSeek and Kimi logos over a photo of an NVIDIA Blackwell B200 server. The photo was uploaded by Javils00 to "
+				},
+				{
+					"text": "Wikimedia Commons",
+					"href": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg"
+				},
+				{
+					"text": " under "
+				},
+				{
+					"text": "CC0",
+					"href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+				},
+				{
+					"text": ", with the right side darkened."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 12 (US time), Will DePue of Unemployment Labs published a "
+				},
+				{
+					"text": "report",
+					"href": "https://unemploymentlabs.com/checkpoint-forensics"
+				},
+				{
+					"text": " finding traces of NVIDIA Blackwell GPUs in the open weights of six Chinese AI models. The models are DeepSeek-V4-Flash and DeepSeek-V4-Pro, Moonshot AI's Kimi K3 and Kimi K3.1-Pro, MiniMax-M3, and Ant Group's Ling-3.1-flash. Blackwell chips need a US government license to be exported to China, and there have been no reports that such a license was granted."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "US government officials and the press had already claimed that DeepSeek and Moonshot AI use Blackwell. But no technical evidence had been put forward. What sets this report apart is that it reached that conclusion without insider tips or leaks, using only weight files that anyone can download."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 12, the day the report came out, "
+				},
+				{
+					"text": "NVIDIA",
+					"href": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+				},
+				{
+					"text": " announced that Jensen Huang had stepped down as CEO and left the board. Earlier, on October 29, "
+				},
+				{
+					"text": "The New York Times",
+					"href": "https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html"
+				},
+				{
+					"text": " reported that US officials had concluded that Alice Huang, an executive at a Singapore data center company, was an informant for Chinese intelligence, and that the executive was close to Jensen Huang. The story cited anonymous people described as having been briefed on classified information, and "
+				},
+				{
+					"text": "China's Ministry of Foreign Affairs",
+					"href": "https://la.china-embassy.gov.cn/eng/news/202611/t20261110_12056776.htm"
+				},
+				{
+					"text": " rejected the claims as baseless."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NVIDIA's board",
+					"href": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors"
+				},
+				{
+					"text": " opened an independent investigation on November 8 and said it saw no reason to believe that national security or company secrets had leaked. The findings have not been released yet. So far, no evidence has emerged linking these allegations to the six models in this report."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Initial weight values land in different places on different GPUs.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before a model is trained, its billions of weights are first filled with random values. These values are not truly random. They are generated with a method called Philox, which always produces the same sequence of values for a given number, called a seed. The same seed gives the same values, so an experiment can be repeated exactly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When PyTorch does this on a GPU, though, it splits the work across many threads. It uses 2,048 threads per compute unit (SM), so a different number of SMs means a different number of threads. The Hopper-family H100, H200 and H800 have 132 SMs, which means 270,336 threads. Blackwell B200/B300 have 148, which means 303,104, and GB200/GB300 have 152, which means 311,296. Each thread produces its values in the same order, but the positions those values land in change."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-blackwell-fingerprint/f09de41e06c418a2855a165e.png",
+			"width": 2048,
+			"height": 1097,
+			"alt": "A simplified diagram of how a GPU fills in the initial weight values. Each outlined block is the area one thread fills, and that area shifts when the number of threads changes (Unemployment Labs).",
+			"caption": [
+				{
+					"text": "A simplified diagram of how a GPU fills in the initial weight values. Each outlined block is the area one thread fills, and that area shifts when the number of threads changes (Unemployment Labs)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once training is done, most of these initial values have changed. But some places stay as they were. Tokens that are in the vocabulary but never appear in the training data have rows that are never touched during training, so their initial values survive. Using these rows, the report varied the seed and the SM count to find the combination that produces the same layout. It searched about 6 trillion combinations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report reproduced the values bit for bit on real chips.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek used the same seed (953049583) across several generations of models. Running unmodified PyTorch with this seed on an NVIDIA H100 reproduced the 57,344 preserved values of DeepSeek-V3, released in December 2024, bit for bit. Running the same seed on a Blackwell B300 matched 461 of the 469 rows of DeepSeek-V4-Flash, released in April 2026, with a correlation above 0.99, and 445 of those were identical bit for bit. The H100 could not reproduce V4-Flash, and the B300 could not reproduce V3. Changing the seed by just 1 left no matching rows at all."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For Kimi K3, all 13 preserved rows were also reproduced on a rented GB200 using Moonshot AI's seed. Kimi K3.1-Pro shares K3's seed, so the report notes it may be a model trained further from K3."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-blackwell-fingerprint/66c28dbcd83546fdf13ec7e0.png",
+			"width": 1860,
+			"height": 1680,
+			"alt": "Initial values generated from the same seed, plotted against the published weights. DeepSeek-V3 lines up on the diagonal only with the Hopper layout, and DeepSeek-V4-Flash only with the Blackwell layout (Unemployment Labs).",
+			"caption": [
+				{
+					"text": "Initial values generated from the same seed, plotted against the published weights. DeepSeek-V3 lines up on the diagonal only with the Hopper layout, and DeepSeek-V4-Flash only with the Blackwell layout (Unemployment Labs)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The method was also tested on cases where the answer is known. In 24 cases where companies had disclosed the hardware they trained on, it gave the matching answer every time. Meta's Llama 3.1, trained on H100s, read as 132. EleutherAI's Pythia, trained on A100s, read as 108. NVIDIA's Nemotron-3 Ultra, whose technical report describes a stage run on GB200, read as 152, the same as Kimi K3. Searching 6 trillion combinations means some matches will happen by chance. The report puts the highest score chance could produce at about 8 sigma, and says the results for the six models ranged from 49 to 1,385 sigma."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same companies' earlier models were on Hopper.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can see when each company switched. DeepSeek was on Hopper through V3 and on Blackwell from V4. Moonshot AI was on Hopper through Kimi K2.5 in January 2026 and on Blackwell from Kimi K3 in July. MiniMax was on Hopper through M2.7 in April, and Ant Group through Ling-3.0-flash in August. The Kimi K3.1 Pro I covered earlier in "
+				},
+				{
+					"text": "“Has Kimi K3.1 Pro really caught up with Opus 5.5?”",
+					"href": "https://www.zero0ne.dev/blog/2026-10-24-kimi-k31-pro"
+				},
+				{
+					"text": " is also on this list."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-13-blackwell-fingerprint/20d3a786fafc119eadeb9eaa.png",
+			"width": 2400,
+			"height": 1524,
+			"alt": "A reproduction of Table 1 from the Unemployment Labs report. Orange cells mark the models that showed a Blackwell fingerprint (compiled from the Unemployment Labs report).",
+			"caption": [
+				{
+					"text": "A reproduction of Table 1 from the Unemployment Labs report. Orange cells mark the models that showed a Blackwell fingerprint (compiled from the Unemployment Labs report)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not every Chinese company has switched. The latest models from Alibaba (Qwen), Zhipu (GLM), Tencent, Xiaomi and StepFun all read as Hopper. Meituan's LongCat-2.0 showed no NVIDIA fingerprint, and Meituan states in its model card that it was trained only on clusters of dedicated AI chips (ASICs). For DeepSeek-V4.1-Flash, the report says it found no fingerprint even after an exhaustive search."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report also estimated the scale of training. Assuming the chips that generated the initial values were also used for training, and working from model size and the number of training tokens, it estimates that the two largest runs, Kimi K3 and DeepSeek-V4-Pro, used about 4,500 and 3,000 Blackwell GPUs, respectively, for two to three months. The five training runs together come to about 12,000 GPUs. These numbers rest on guesses about how efficiently the GPUs were used and how long training took, and the report says it is not confident in this estimate. At about $70,000 per GPU, the largest cluster works out to $200 million to $300 million, and all five together to more than $500 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Where the chips were remains unknown.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report sets out its limits at length. The method only reveals the chip that generated the initial values. The initial values could be generated in one place, with training moved to different hardware. The weights also cannot show who had the chips or where they were. Because Blackwell GPUs can be rented in data centers outside China, the report says it cannot go so far as to say the chips were smuggled or that export controls were broken."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is an example of what renting outside China looks like. In Japan, "
+				},
+				{
+					"text": "GMO Internet",
+					"href": "https://internet.gmo/en/news/article/122/"
+				},
+				{
+					"text": " launched a cloud service in December 2025 that rents out dedicated B300 servers located in Japan. In Taiwan, "
+				},
+				{
+					"text": "Taiwan Mobile",
+					"href": "https://english.taiwanmobile.com/about/news/pressReleases_20260728_162332.html"
+				},
+				{
+					"text": " announced a service in April 2026 for using GPUs such as GB200, located in Taiwan, over a dedicated line. The chips stay in Japan or Taiwan, and training is run from China over the network. There is no evidence that these companies handled training for any of the six models. They are only examples showing that this kind of arrangement exists."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Renting like this may be a different transaction from exporting chips to China, so it cannot be called an export control violation on that basis alone. But it cannot be assumed to be fine either. The US Commerce Department's Bureau of Industry and Security (BIS) said in its "
+				},
+				{
+					"text": "May 31 guidance",
+					"href": "https://media.bis.gov/media/documents/bis-guidance-may-31-2026.pdf"
+				},
+				{
+					"text": " that a license is required to export advanced AI chips to a company whose headquarters or ultimate parent company is in China, even if that entity is located outside China. A bill that would separately regulate remote access ("
+				},
+				{
+					"text": "Remote Access Security Act",
+					"href": "https://www.congress.gov/bill/119th-congress/house-bill/2683"
+				},
+				{
+					"text": ") passed the US House in January but has not yet become law. In the end, the answer depends on who rented the chips, what they were used for, and what the license conditions were. For the six models, none of this is known."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report also considered whether another chip could explain the results. Older NVIDIA chips cannot use more SMs than they actually have, so they cannot produce 148 or 152. The AMD MI300X, however, produces the same layout if its SM-equivalent units are partitioned so that only 152 or 148 are used. The report says it confirmed this on a real MI300X. So it looked at the places where the two companies' chips compute very slightly differently. For DeepSeek-V4-Flash, 363 of the 377 values that differ matched NVIDIA, and none matched AMD. This test could not settle the other five models, but the report judged it very unlikely that an entire cluster had been deliberately set up that way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is another limit: the method works only on open weights. Closed models cannot be checked. It also could not identify the chip for some Qwen3 models, whose initial values were generated on a CPU, or for Baidu ERNIE-5.5, which was built with PaddlePaddle and so leaves no fingerprint."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, the report drew 108 points and 27 comments. Commenters noted that the author is formerly of OpenAI and has long supported export controls, and that the analysis code was not released at first. The code and preserved rows are now on "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/macrogrants/checkpoint-forensics"
+				},
+				{
+					"text": ", so the results for DeepSeek-V3, DeepSeek-V4-Flash, Kimi K3, MiniMax-M3 and Ling-3.1-flash can be rerun without a GPU. Another comment noted that DeepInfer, the inference engine DeepSeek released, already includes kernels only for Blackwell and Huawei Ascend 950, and that all of its performance results were measured on Blackwell."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, open weights have been something anyone could download and use. This report showed that the files also carry a record of the hardware training started on. I expect companies that release models will now also weigh what else they are releasing along with them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://unemploymentlabs.com/checkpoint-forensics",
+					"href": "https://unemploymentlabs.com/checkpoint-forensics"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image: DeepSeek and Kimi logos over a photo of an NVIDIA Blackwell B200 server. The photo was uploaded by Javils00 to Wikimedia Commons under CC0, with the right side darkened.",
+			"url": "/blog/2026-11-13-blackwell-fingerprint/90c285a074b70fd7684b9a88.png"
+		},
+		{
+			"kind": "image",
+			"caption": "A simplified diagram of how a GPU fills in the initial weight values. Each outlined block is the area one thread fills, and that area shifts when the number of threads changes (Unemployment Labs).",
+			"url": "/blog/2026-11-13-blackwell-fingerprint/f09de41e06c418a2855a165e.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Initial values generated from the same seed, plotted against the published weights. DeepSeek-V3 lines up on the diagonal only with the Hopper layout, and DeepSeek-V4-Flash only with the Blackwell layout (Unemployment Labs).",
+			"url": "/blog/2026-11-13-blackwell-fingerprint/66c28dbcd83546fdf13ec7e0.png"
+		},
+		{
+			"kind": "image",
+			"caption": "A reproduction of Table 1 from the Unemployment Labs report. Orange cells mark the models that showed a Blackwell fingerprint (compiled from the Unemployment Labs report).",
+			"url": "/blog/2026-11-13-blackwell-fingerprint/20d3a786fafc119eadeb9eaa.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-13-blackwell-fingerprint",
+	"sourceSha256": "976fd4fbebe1f3f8a02a5fba0e90f3c623642614882d66a208b040fb6837ad05",
+	"sourceUpdatedAt": "2026-11-13T08:18:59.979339+00:00",
+	"translationPublishedAt": "2026-12-03T01:53:55.207Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:53:55.207Z"
+	}
+}

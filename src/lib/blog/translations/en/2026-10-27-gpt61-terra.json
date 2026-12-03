@@ -1,0 +1,333 @@
+{
+	"slug": "2026-10-27-gpt61-terra",
+	"title": "OpenAI says GPT-6.1 Terra handles computer use at one-ninth the cost of Opus 5.5",
+	"description": "This post compares the price and performance of GPT-6.1 Terra, which OpenAI built for computer use, with Claude Opus 5.5 and GPT-6.1 Sol. It also sets out how to split repetitive screen work across models.",
+	"publishedAt": "2026-10-27T03:02:44.434Z",
+	"updatedAt": "2026-10-27T00:27:15.857+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-27-gpt61-terra/4051eff9d4c3bf3a8655978c.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-27-gpt61-terra/4051eff9d4c3bf3a8655978c.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-gpt61-terra/4051eff9d4c3bf3a8655978c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The key image from OpenAI's GPT-6.1 Terra announcement, with the logo added (OpenAI)",
+			"caption": [
+				{
+					"text": "The key image from OpenAI's GPT-6.1 Terra announcement, with the logo added (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 26 (US time), OpenAI released GPT-6.1 Terra. It is a mid-tier model built for computer use, where the model looks at the screen and operates apps directly. The API price is $1 per million input tokens and $5 per million output tokens. OpenAI says this is 50% cheaper than both its predecessor GPT-5.6 Terra and GPT-6.1 Sol. OpenAI's announcement post on X passed 19,000 likes and 2.29 million views, and on Hacker News it drew 471 points and 294 comments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI is leading with one number. At the highest reasoning setting, the cost per task is about one-ninth that of Claude Opus 5.5. For a company that wants to hand repetitive screen work to agents, this is also the number that matters most. So does GPT-6.1 Terra really use a computer at one-ninth the cost of Opus 5.5?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: the price is clearly lower, and the score sits just below Opus 5.5.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI measured computer use with a benchmark called Agents’ Last Exam. It is a set of real-world tasks, such as turning architectural drawings into 3D models, or going through an animated film scene by scene to build a time log for a restoration team. At the medium reasoning setting, OpenAI says GPT-6.1 Terra scored 15 percentage points higher than GPT-5.6 Terra at about one-third of the cost. It also says GPT-6.1 Terra reached a similar score to GPT-6 Astra at one-tenth the price per token. And it says GPT-6.1 Terra completed tasks more than three times faster than GPT-6 Astra and GPT-6.1 Sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is where the one-ninth figure comes from. At the highest setting, GPT-6.1 Terra uses one-third or fewer of the tokens Opus 5.5 needs for the same work, and its price per token is one-quarter. Multiply the two and the cost per task comes to about one-ninth. But OpenAI's chart also shows Opus 5.5 scoring about 63%, a little higher than GPT-6.1 Terra's roughly 60%. Reading off the chart, one task cost about $1 with GPT-6.1 Terra and about $8.80 with Opus 5.5."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-gpt61-terra/5cb418aacc96b442d164eb25.png",
+			"width": 680,
+			"height": 589,
+			"alt": "Agents’ Last Exam scores and cost per task, with GPT-6.1 Terra in light green and Claude Opus 5.5 as the gray dot at top right (OpenAI)",
+			"caption": [
+				{
+					"text": "Agents’ Last Exam scores and cost per task, with GPT-6.1 Terra in light green and Claude Opus 5.5 as the gray dot at top right (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On price, it is the cheapest in its class.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to OpenAI's price list, GPT-6.1 Terra costs $1 for input, $0.05 for cached input and $5 for output. According to Artificial Analysis, GPT-5.6 Terra was $2 for input, $0.20 for cached input and $12 for output. From the same company, GPT-6.1 Sol is $2/$0.10/$10 and GPT-6 Astra is $10/$1/$50. Anthropic's Claude Opus 5.5 is $4/$0.20/$20. The smaller GPT-6 Luna is far cheaper at $0.10/$0.01/$0.50, but the performance gap is large."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-gpt61-terra/b01b18773a8056de88449d4f.png",
+			"width": 1400,
+			"height": 560,
+			"alt": "Price per million tokens by model, with the cheapest price in each row in yellow (OpenAI and Anthropic pricing pages, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Price per million tokens by model, with the cheapest price in each row in yellow (OpenAI and Anthropic pricing pages, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The drop in the cached input price to one-quarter matters most. At every step, an agent feeds the screens and conversation so far back into the model. So the longer it works, the more of the cost comes from cached input. OpenAI also says that in ChatGPT Work and Codex, the same usage limits get you more work than GPT-5.6 Terra, and much more than GPT-6.1 Sol or GPT-6 Astra."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Coding and factual accuracy also improved substantially.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI says it put a lot of effort into reducing hallucinations this year. On an internal test of questions designed to induce errors, the error rate at the low reasoning setting fell by nearly 37 percentage points, from 53.6% for GPT-5.6 Terra to 16.7%. At the highest setting it fell to 4.3%, nearly the same as GPT-6 Astra and GPT-6.1 Sol. In Artificial Analysis's own test, the rate of making up answers to questions the model does not know fell from 88% to 38%."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-gpt61-terra/d123a1e61c1894c7e50b75d3.png",
+			"width": 680,
+			"height": 589,
+			"alt": "Share of answers with factual errors on questions designed to induce errors, where lower is better and GPT-6.1 Terra is in light green (OpenAI)",
+			"caption": [
+				{
+					"text": "Share of answers with factual errors on questions designed to induce errors, where lower is better and GPT-6.1 Terra is in light green (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Terminal-Bench 4.0, which tests solving coding problems in a terminal, it solved 50.3% at the highest setting. That is more than double the 21.5% announced for GPT-5.6 Terra. On Artificial Analysis's coding agent index, it scored 48. That is 6 points below GPT-6.1 Sol's 54 and 17 points above GPT-6 Luna's 31. OpenAI itself notes that GPT-6.1 Sol or GPT-6 Astra is still better for the most complex coding."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's example is invoice entry.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI lists writing proposals, reading technical drawings, filling in forms and editing video as good fits for GPT-6.1 Terra. It also says the price suits automating high-volume work, such as reading incoming invoices and entering them into accounting software. In the launch video, the model gets a single photo of a Lisbon tram and a request for a 3D model for a die-cast toy. It then builds the tram by operating a 3D program directly. The video is marked as real speed, with some sections cut."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-gpt61-terra/4c18df59cbc0dd0365da7a12.gif",
+			"width": 560,
+			"height": 315,
+			"alt": "GPT-6.1 Terra operating a 3D program to build a model from a tram photo, shown at real speed with some sections cut (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-6.1 Terra operating a 3D program to build a model from a tram photo, shown at real speed with some sections cut (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you build agents at a company, this is the kind of request that comes in most often. Moving invoices that arrive by email into the internal ERP, submitting approvals in the groupware, downloading documents from a vendor's website. Many old internal systems have no API, so in most cases the screen has to be operated directly, and the work repeats hundreds of times a day. When the cost per task differs ninefold, for work that runs hundreds of times a day, the choice of model becomes the budget. Last time, in "
+				},
+				{
+					"text": "‘Does Cloudflare Clairic really read receipts and emails better than LLMs?’",
+					"href": "https://zeroone-dev.medium.com/cloudflare-clairic%EC%9D%80-%EC%A0%95%EB%A7%90-llm%EB%B3%B4%EB%8B%A4-%EC%98%81%EC%88%98%EC%A6%9D%EA%B3%BC-%EB%A9%94%EC%9D%BC%EC%9D%84-%EC%9E%98-%EC%9D%BD%EC%9D%84%EA%B9%8C-8bfc266faeeb"
+				},
+				{
+					"text": ", I looked at pulling values out of receipts and invoices. This is the step right after that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So rather than handling everything with one model, it seems better to split the work by task."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Extracting values goes to a dedicated model like Clairic or a small model like GPT-6 Luna."
+					}
+				],
+				[
+					{
+						"text": "Repetitive work that means reading the screen and moving between apps goes to GPT-6.1 Terra."
+					}
+				],
+				[
+					{
+						"text": "Complex coding and work that needs judgment goes to GPT-6.1 Sol, GPT-6 Astra or Claude Opus 5.5."
+					}
+				],
+				[
+					{
+						"text": "Steps that spend money or send anything outside stay with a person for approval."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, keep in mind that OpenAI chose the test.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The one-ninth figure comes from a benchmark OpenAI picked and costs OpenAI measured. The same chart also shows Opus 5.5 still scoring a little higher. In real work, token use varies widely with screen layout, logins and edge cases. So it is hard to take one-ninth at face value until you measure the cost yourself on a few of your own internal tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Security needs attention too. OpenAI says GPT-6.1 Terra meets the Critical threshold, the highest cybersecurity risk level in its own preparedness framework. It says it applied the same safeguards it used for GPT-6 Astra. It also says the model showed strong resistance in prompt injection tests. But an agent that reads and acts on text shown on screen is easily exposed to instructions hidden in web pages or emails."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reactions on Hacker News were split. A comment saying the Luna, Terra, Sol, Astra naming scheme is confusing drew the most replies. Another asked why a mid-tier model like Terra is needed when you could run the next model up at a lower setting. On the other side, one comment said that if the chart is right, Terra has caught up with GPT-6 Astra at a much lower price."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, computer use has mostly been a job for the most expensive models. Now a mid-tier model does similar work for a fraction of the price. Whether to hand off repetitive screen work seems to be becoming a question of cost rather than performance. I think the next race will be about how few tokens it takes to finish the same job."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/introducing-gpt-6-1-terra/",
+					"href": "https://openai.com/index/introducing-gpt-6-1-terra/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The key image from OpenAI's GPT-6.1 Terra announcement, with the logo added (OpenAI)",
+			"url": "/blog/2026-10-27-gpt61-terra/4051eff9d4c3bf3a8655978c.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Agents’ Last Exam scores and cost per task, with GPT-6.1 Terra in light green and Claude Opus 5.5 as the gray dot at top right (OpenAI)",
+			"url": "/blog/2026-10-27-gpt61-terra/5cb418aacc96b442d164eb25.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Price per million tokens by model, with the cheapest price in each row in yellow (OpenAI and Anthropic pricing pages, Artificial Analysis)",
+			"url": "/blog/2026-10-27-gpt61-terra/b01b18773a8056de88449d4f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Share of answers with factual errors on questions designed to induce errors, where lower is better and GPT-6.1 Terra is in light green (OpenAI)",
+			"url": "/blog/2026-10-27-gpt61-terra/d123a1e61c1894c7e50b75d3.png"
+		},
+		{
+			"kind": "gif",
+			"caption": "GPT-6.1 Terra operating a 3D program to build a model from a tram photo, shown at real speed with some sections cut (OpenAI)",
+			"url": "/blog/2026-10-27-gpt61-terra/4c18df59cbc0dd0365da7a12.gif"
+		},
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.1 Terra operating a 3D program to build a model from a tram photo, shown at real speed with some sections cut (OpenAI)",
+			"url": "/blog/2026-10-27-gpt61-terra/75795298169acd7f144cf9f4.mp4"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-27-gpt61-terra",
+	"sourceSha256": "4a1b2bfcc577718eecac4ffeb76dc016599d0733396df484bbcf0cc29291fbaa",
+	"sourceUpdatedAt": "2026-10-27T00:27:15.857+00:00",
+	"translationPublishedAt": "2026-12-03T01:48:29.550Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:48:29.550Z"
+	}
+}

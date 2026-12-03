@@ -1,0 +1,622 @@
+{
+	"slug": "2026-09-29-claude-sonnet-5-5-cost",
+	"title": "Anthropic releases Sonnet 5.5: cheaper or more expensive?",
+	"description": "Anthropic released Claude Sonnet 5.5 on September 28 (early on September 29 in Korea). It is the second model in the Claude 5.5 family, following Opus 5.5, which came out last week.",
+	"publishedAt": "2026-09-29T15:02:13+09:00",
+	"updatedAt": "2026-09-29T15:02:13+09:00",
+	"readingMinutes": 11,
+	"tags": [
+		"AI",
+		"LLM",
+		"Claude",
+		"Claude Code",
+		"Claude Sonnet"
+	],
+	"mediumId": "906803c63212",
+	"mediumUrl": "https://medium.com/@zeroone-dev/sonnet-5-5%EB%8A%94-%EC%8B%B8%EC%A7%84-%EA%B1%B8%EA%B9%8C-%EB%B9%84%EC%8B%B8%EC%A7%84-%EA%B1%B8%EA%B9%8C-906803c63212",
+	"cover": {
+		"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-lvdPYbq8aWpYMoZq.jpeg",
+		"width": 1600,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-lvdPYbq8aWpYMoZq.thumb.jpg",
+			"width": 720,
+			"height": 486
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic released Claude Sonnet 5.5 on September 28 (early on September 29 in Korea). It is the second model in the Claude 5.5 family, following Opus 5.5, which came out last week."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-lvdPYbq8aWpYMoZq.jpeg",
+			"width": 1600,
+			"height": 1080,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://www.anthropic.com/claude-sonnet-5-5",
+					"href": "https://www.anthropic.com/claude-sonnet-5-5"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement opens like this: “Clearly better than Sonnet 5, more than 30% faster, and up to 30% cheaper on most tasks.”"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-XYAu_TLWQGuGC_j2.jpeg",
+			"width": 1020,
+			"height": 262,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But on the same day, Artificial Analysis (AA), which tests AI models independently, published numbers that tell a different story. Sonnet 5.5 ranked second in score, right behind Opus 5.5. But the cost of completing a single task is "
+				},
+				{
+					"text": "nearly 50% higher than with Sonnet 5",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-pc7LR2kYHGqGyNZ1.jpeg",
+			"width": 1340,
+			"height": 505,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://artificialanalysis.ai/articles/claude-sonnet-5-5",
+					"href": "https://artificialanalysis.ai/articles/claude-sonnet-5-5"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "30% cheaper and 50% more expensive. It is the same model, yet the numbers point in opposite directions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To give you the bottom line first, "
+				},
+				{
+					"text": "both are right.",
+					"bold": true
+				},
+				{
+					"text": " The difference comes down to “how long the AI was told to think.” This is the most important point to understand when using Sonnet 5.5, so let me go through it step by step, starting with what got better."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "What got better"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, the scorecard Anthropic published."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-GS_i_jyCaiX3mr73.jpeg",
+			"width": 1360,
+			"height": 1040,
+			"alt": "Sonnet 5.5 is outlined in blue, and shaded cells mark the top score for each benchmark.",
+			"caption": [
+				{
+					"text": "Sonnet 5.5 is outlined in blue, and shaded cells mark the top score for each benchmark."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On a test of carrying multi-step tasks through to the end in a command-line terminal (Terminal-Bench 4.0), Sonnet 5 scored 10.3%, while Sonnet 5.5 scores "
+				},
+				{
+					"text": "70.6%",
+					"bold": true
+				},
+				{
+					"text": ". That is higher than even Opus 5.5 (66.4%), the model one tier up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On a test that assigns real work from 44 occupations (GDPval-AA), the score rose from 1449 to 1844, just 2 points behind Opus 5.5 (1846). On a test of looking at a computer screen and operating it directly (OSWorld), it jumped from 57.0% to 80.1%. On a chart-reading test (Chartography), it went from 15.6% to 61.6%. It is also the first Sonnet to finish the game Pokémon Red using only screenshots."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Beyond the numbers, there was an interesting test. Internally, Anthropic gave the model a listed company's quarterly earnings materials, a conference call transcript and a slide template, and had it build a 10-page report. Two experts reportedly judged that "
+				},
+				{
+					"text": "the first draft could be sent out as is",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is unchanged: $2 per million input tokens and $10 per million output tokens. Both input and output are exactly half the price of Opus 5.5."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-ngOJ68fhB2UuM1Ms.jpeg",
+			"width": 1020,
+			"height": 470,
+			"alt": "Price per million tokens, Sonnet 5.5 and Opus 5.5",
+			"caption": [
+				{
+					"text": "Price per million tokens, Sonnet 5.5 and Opus 5.5"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The app builder Base44 had it build 118 real apps. It says the model reached the same quality as Opus 5 in 3.6 attempts on average. Opus 5 took 7.7. The hedge fund Balyasny says that across 2,441 finance tasks, the tokens used per answer fell from 497,000 with Sonnet 5 to 121,000."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, Anthropic's account is that "
+				},
+				{
+					"text": "it got smarter while using fewer tokens",
+					"bold": true
+				},
+				{
+					"text": ", and the price stays the same."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Second place in independent testing, too"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AA runs models from many companies through the same set of tests and ranks them. On its overall score combining ten tests (the Intelligence Index), Sonnet 5.5 scored 56, second only to Opus 5.5 (58). That is 18 points above Sonnet 5 (38), and higher than OpenAI's GPT-6 Astra and Claude Fable 5.1 (53 each)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-vzd606vxX6cHlKdv.jpeg",
+			"width": 1600,
+			"height": 612,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://artificialanalysis.ai/articles/claude-sonnet-5-5",
+					"href": "https://artificialanalysis.ai/articles/claude-sonnet-5-5"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On AA's own Terminal-Bench 4.0 run, it scored 64%, ahead of Opus 5.5 and GPT-6 Astra (60% each). On work tasks (GDPval-AA 1844 vs. 1846, AA-Briefcase 1811 vs. 1822), it is effectively on par with Opus 5.5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So far, it looks like “Opus-level at half the price.” But AA shows one more chart alongside."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "But it uses the most tokens on record"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By AA's measure, the output tokens Sonnet 5.5 used per task at its longest-thinking setting (max) came to about "
+				},
+				{
+					"text": "193,000",
+					"bold": true
+				},
+				{
+					"text": ". That is the most of any model AA has measured so far. It is about 60% more than Opus 5.5 (119,000) or Sonnet 5 (118,000), and seven times as many as GPT-6 Astra (27,000)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-3xiznssO9RLKBmqr.jpeg",
+			"width": 1600,
+			"height": 634,
+			"alt": "Output tokens used per task. Sonnet 5.5 (max) is at the far right.",
+			"caption": [
+				{
+					"text": "Output tokens used per task. Sonnet 5.5 (max) is at the far right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even at the same price per token, using more tokens costs more. So by AA's calculation, one task costs $7.60, nearly 50% more than Sonnet 5 (max) at $5.09. That is the “50% more expensive” figure from earlier."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Effort"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is where the effort setting (reasoning intensity) comes in. It tells the AI how long and how deeply to think. Sonnet 5.5 has five levels: low, medium, high, xhigh and max."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Think of an exam. It is the difference between solving a problem once and handing it in, and checking your work three times before handing it in. The more you check, the higher your score, but it takes more time and more scratch paper (tokens)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AA's “50% more expensive” compares the two models at max, the longest-thinking setting. When you look at AA's results across all five levels, the picture changes."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-2_bVkJN2AEaKTBev.jpeg",
+			"width": 720,
+			"height": 884,
+			"alt": "Scores (top) and cost per task (bottom) by effort level https://artificialanalysis.ai/models/releases/claude-sonnet-5-5",
+			"caption": [
+				{
+					"text": "Scores (top) and cost per task (bottom) by effort level "
+				},
+				{
+					"text": "https://artificialanalysis.ai/models/releases/claude-sonnet-5-5",
+					"href": "https://artificialanalysis.ai/models/releases/claude-sonnet-5-5"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Comparing each level with the same level on Sonnet 5, from low through xhigh, Sonnet 5.5 scores 12 to 18 points higher and costs 5% to 41% less per task. Only max is more expensive ($7.60 vs. $5.09)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In other words, "
+				},
+				{
+					"text": "at the same level it is smarter and cheaper, and it only costs more at max, where you squeeze out everything it has.",
+					"bold": true
+				},
+				{
+					"text": " Anthropic's “30% cheaper” and AA's “50% more expensive” were looking at different points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Medium stands out in particular. Sonnet 5.5 (medium) scores 41, beating Sonnet 5's best (max, 38), and costs $0.59, about one-ninth of Sonnet 5 at max ($5.09). Anthropic also said that “on several tests, low or medium alone beats Sonnet 5's top score at about one-tenth of the cost,” and AA's numbers come out about the same."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-w9HLm0AwvjJcnPIu.jpeg",
+			"width": 1356,
+			"height": 1080,
+			"alt": "Anthropic's chart of Terminal-Bench 4.0 scores against cost. The blue line is Sonnet 5.5, and the faint line at the bottom is Sonnet 5.",
+			"caption": [
+				{
+					"text": "Anthropic's chart of Terminal-Bench 4.0 scores against cost. The blue line is Sonnet 5.5, and the faint line at the bottom is Sonnet 5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And medium is the default in the Claude app and Claude Code. The Claude Platform for developers (web chat) defaults to high. So unless you change anything, most people end up using it in the “value for money” range."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Interestingly, max is not always better. On a test of whether code fixes can be merged directly without human edits (FrontierCode), Sonnet 5.5 scored 52.1% at xhigh but only 46.2% at max. According to Anthropic, at max it sometimes split code review across several subagents and ran out of time, or lost points for changing parts it had not been asked to touch. "
+				},
+				{
+					"text": "More reasoning does not always mean better results.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "So should you use Sonnet instead of Opus?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Push Sonnet all the way to max and it does get close to Opus. But for that money, you are better off using Opus."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By AA's numbers, Opus 5.5 at xhigh scores 56 for $3.46. For Sonnet 5.5 to reach the same 56, it needs max, at $7.60. Opus 5.5 at medium (51 points, $1.34) also scores about the same as Sonnet 5.5 at xhigh (52 points, $2.74), at half the cost. Opus costs twice as much per token, but it reaches the same score with far fewer tokens."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-29-claude-sonnet-5-5-cost/0-r3lmy2vEIXG0TgSe.jpeg",
+			"width": 1600,
+			"height": 749,
+			"alt": "The horizontal axis is cost per task, and the vertical axis is score. The closer to the top left, the better the result for the same money.",
+			"caption": [
+				{
+					"text": "The horizontal axis is cost per task, and the vertical axis is score. The closer to the top left, the better the result for the same money."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In fact, even in Anthropic's Terminal-Bench chart above, Opus 5.5 (orange line) sits above Sonnet 5.5 (blue line) for most of the range where their costs overlap. Sonnet 5.5 leads mainly below $1, where Opus does not reach, and at max at the far end. Anthropic itself wrote that Sonnet 5.5 “best complements Opus 5.5 at low effort.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So my conclusion is this. "
+				},
+				{
+					"text": "Use Sonnet 5.5 on medium for everyday work. For truly hard work, use Opus 5.5 rather than squeezing Sonnet at max.",
+					"bold": true
+				},
+				{
+					"text": " This applies all the more if you use the API and pay for it directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, Sonnet 5.5's real strength is speed. AA measured it at 89 to 143 tokens per second, clearly faster than Opus 5.5 (75 to 95 tokens) and even Sonnet 5 (56 to 81 tokens). For work where you refine things through quick back-and-forth, Sonnet 5.5 will be much more comfortable."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "A few caveats"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, "
+				},
+				{
+					"text": "AA's evaluation used a pre-release version.",
+					"bold": true
+				},
+				{
+					"text": " There was a bug that could make answers worse when a specific format (structured output) was requested. It has reportedly been fixed. AA has said it will rerun the tests soon, so the numbers may change slightly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, "
+				},
+				{
+					"text": "benchmark scores are not everything.",
+					"bold": true
+				},
+				{
+					"text": " Anthropic itself wrote that “Opus 5.5 is still clearly stronger at complex, open-ended work that requires sustained judgment.” On a test of factual knowledge (AA-Omniscience), Sonnet 5.5 also scores lower, at 54% against 66% for Opus 5.5. Its rate of making things up when it does not know, however, was lower: 47%, against 59% for Opus."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, "
+				},
+				{
+					"text": "there are new security restrictions.",
+					"bold": true
+				},
+				{
+					"text": " Its hacking-related capabilities have risen to the level of Opus 5, so high-risk security requests are visibly handed off to Sonnet 5. Ordinary bug fixes are reportedly fine, and in AA's evaluation this switch happened on about 0.1% of tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fourth, "
+				},
+				{
+					"text": "safeguards against “distillation attacks” have been added for the first time.",
+					"bold": true
+				},
+				{
+					"text": " They are meant to stop people from using thousands of fake accounts to extract a model's capabilities at scale, especially its thinking process, and build other models from it. Because the thinking process is tied to the account that produced it, you may be affected if you switch accounts in the middle of a task in Claude Code. Most people reportedly will not notice anything."
+				}
+			]
+		},
+		{
+			"type": "h3",
+			"spans": [
+				{
+					"text": "Reasoning effort matters more than the model name"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The question used to be “Which model do you use?” Now I think we also need to ask “Which model, and how long do you let it think?” Even with the same Sonnet 5.5, the gap between low and max is 20 points in score and 18 times in cost per task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The lighter, cheaper Haiku 5.5 is reportedly coming in a few weeks. That will add even more combinations to choose from. In the end, what matters is not the most expensive combination but the one that fits your work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Next time you use Claude, take a look at the effort setting next to the model name. The difference is bigger than you might think."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.anthropic.com/claude-sonnet-5-5",
+					"href": "https://www.anthropic.com/claude-sonnet-5-5"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Claude #Sonnet55 #Anthropic #ArtificialAnalysis #LLM"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-29-claude-sonnet-5-5-cost",
+	"sourceSha256": "694a3ae989c682854a3ce7edef41e65981e251abf7c091e351d827222a37b03d",
+	"sourceUpdatedAt": "2026-09-29T15:02:13+09:00",
+	"translationPublishedAt": "2026-12-03T01:38:28.244Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:38:28.244Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

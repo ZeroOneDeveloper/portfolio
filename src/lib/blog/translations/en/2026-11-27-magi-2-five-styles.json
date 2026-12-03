@@ -1,0 +1,182 @@
+{
+	"slug": "2026-11-27-magi-2-five-styles",
+	"title": "MAGI-2 and Seedance 2.5 are 5 points apart in video preference but 7 times apart in API price",
+	"description": "A comparison of MAGI-2 and Seedance 2.5 on image-to-video preference scores and 1080p API pricing.",
+	"publishedAt": "2026-11-27T02:36:31.245Z",
+	"updatedAt": "2026-11-27T01:50:28.208+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-27-magi-2-five-styles/c6a4cb948d9e2b0431b4ea7b.webp",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-27-magi-2-five-styles/c6a4cb948d9e2b0431b4ea7b.webp",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "MAGI-2 and Seedance 2.5 are 5 points apart in video preference but 7 times apart in API price"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-magi-2-five-styles/c6a4cb948d9e2b0431b4ea7b.webp",
+			"width": 1600,
+			"height": 900,
+			"alt": "A riverside walkway stretching under a blue night sky",
+			"caption": [
+				{
+					"text": "The opening scene of the official demo released by Sand AI (Sand AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis's image-to-video comparison table",
+					"href": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+				},
+				{
+					"text": " lists the 1080p API price per minute at $4.80 for MAGI-2 and $34.12 for Seedance 2.5. Halving the per-minute rate gives a 30-second price of about ₩3,200 and about ₩22,900. That puts MAGI-2 at roughly one-seventh the cost."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These figures are simple conversions of the table's 1080p API per-minute prices. They do not reflect what you will actually pay on every platform. "
+				},
+				{
+					"text": "Sand AI's pricing page",
+					"href": "https://platform.sand.ai/docs/model-pricing/"
+				},
+				{
+					"text": " also lists $0.08 per second, but Sand AI does not currently support topping up API credits. Seedance 2.5 pricing also varies by the platform you use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the same table, the image-to-video Elo scores with audio are 1163 for MAGI-2 and 1158 for Seedance 2.5. That is a 5-point gap, but the two models' 95% confidence intervals overlap. So it is not possible to say for certain that either model is ahead, or that the two are on par."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 30-second official demo video released by Sand AI opens on a riverside walkway at night. As the shot moves along the path, the sun rises and night turns to day. Through that change, the railings and trees stay in the same positions. When the view drops toward the water, a water lily pond appears. A moment later, a wave covers the screen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even where the painting style changes, there is no cut. The video continues as a single camera move. Sand AI said it made this video using five paintings as reference inputs. However, this is a single demo that the company selected and released. It has not been independently reproduced with the same paintings and prompt."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-11-27-magi-2-five-styles/01f847c8f459fa2b2831796d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Official MAGI-2 demo: a video that moves from a riverside at night to a water lily pond and waves",
+			"caption": [
+				{
+					"text": "Official MAGI-2 demo made with five paintings as references (Sand AI)"
+				}
+			],
+			"poster": "/blog/2026-11-27-magi-2-five-styles/c6a4cb948d9e2b0431b4ea7b.webp"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original official video from Sand AI",
+					"href": "https://static.magi.world/media/website/01f847c8f459fa2b2831796dade7fa9b72acdfe5f77538044d455973f07c6362.mp4"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-27-magi-2-five-styles/6e11be63c003da55695f59af.webp",
+			"width": 1600,
+			"height": 900,
+			"alt": "A frame from Sand AI's timeline control demo",
+			"caption": [
+				{
+					"text": "A separate timeline control demo from the same announcement (Sand AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a separate demo, Sand AI also showed a timeline control feature that cuts and switches scenes at chosen points. According to the announcement, MAGI-2 accepts not only images but also video and audio as reference inputs. It generates up to 30 seconds of video together with audio, at 1080p and 25 frames per second."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This MAGI-2 is a different model from the Preview released in August. Sand AI said it will also release the weights for this model at a later date."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sand AI's announcement and full demos",
+					"href": "https://sand.ai/blog/magi-2/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The opening scene, a riverside at night (Sand AI)",
+			"url": "/blog/2026-11-27-magi-2-five-styles/c6a4cb948d9e2b0431b4ea7b.webp"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Official MAGI-2 demo made with five paintings as references (Sand AI)",
+			"url": "/blog/2026-11-27-magi-2-five-styles/01f847c8f459fa2b2831796d.mp4"
+		},
+		{
+			"kind": "image",
+			"caption": "Timeline control demo (Sand AI)",
+			"url": "/blog/2026-11-27-magi-2-five-styles/6e11be63c003da55695f59af.webp"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-27-magi-2-five-styles",
+	"sourceSha256": "ea0fb936237ea58a1b45838e88524d9a94927f5f10fee3ad52119b1b3c87f80d",
+	"sourceUpdatedAt": "2026-11-27T01:50:28.208+00:00",
+	"translationPublishedAt": "2026-12-03T01:56:22.687Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:56:22.687Z"
+	}
+}

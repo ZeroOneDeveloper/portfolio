@@ -1,0 +1,420 @@
+{
+	"slug": "2026-09-17-hyundai-autonomous-driving-ai",
+	"title": "Hyundai Motor Group unveils its self-driving AI",
+	"description": "On the 11th, Hyundai Motor Group held an autonomous driving media day at the Pangyo headquarters of 42dot (the group's autonomous driving software company). It showed, for the first time, videos of Atria AI-equipped cars driving through central Seoul with no driver intervention. Within a few days of going up on YouTube…",
+	"publishedAt": "2026-09-17T11:50:54+09:00",
+	"updatedAt": "2026-09-17T12:14:14+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"Hyundai",
+		"AI",
+		"Vlm",
+		"Vla",
+		"Autonomous Cars"
+	],
+	"mediumId": "f2bca03671ca",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%ED%98%84%EB%8C%80%EC%B0%A8%EA%B0%80-%EB%82%B4%EB%86%93%EC%9D%80-%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89-ai-f2bca03671ca",
+	"cover": {
+		"src": "/blog/2026-09-17-hyundai-autonomous-driving-ai/1-vR3AZVHWuNw7hn2aq3XK6g.png",
+		"width": 1600,
+		"height": 828,
+		"thumb": {
+			"src": "/blog/2026-09-17-hyundai-autonomous-driving-ai/1-vR3AZVHWuNw7hn2aq3XK6g.thumb.jpg",
+			"width": 720,
+			"height": 372
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-17-hyundai-autonomous-driving-ai/1-vR3AZVHWuNw7hn2aq3XK6g.png",
+			"width": 1600,
+			"height": 828,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the 11th, Hyundai Motor Group held an autonomous driving media day at the Pangyo headquarters of 42dot (the group's autonomous driving software company). "
+				},
+				{
+					"text": "Atria AI",
+					"bold": true
+				},
+				{
+					"text": "-equipped cars driving through central Seoul with no driver intervention appeared on video for the first time. Within a few days of going up on YouTube, the videos are drawing a good number of views."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I liked how the videos were put together.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are three kinds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first shows executives and development leaders riding in the car themselves, from Pangyo along the Gyeongbu Expressway and Olympic-daero, across Dongjak Bridge, to Sungnyemun and Gwanghwamun."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The second is a set of three single-take driving videos, one each for "
+				},
+				{
+					"text": "rush-hour Gangnam, Jamsil with its many large vehicles, and Pangyo in the rain",
+					"bold": true
+				},
+				{
+					"text": ". The company says nothing was edited except the playback speed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The third was the most interesting. It brings together "
+				},
+				{
+					"text": "10 edge cases",
+					"bold": true
+				},
+				{
+					"text": ", including avoiding a car parked on the shoulder, a car suddenly cutting in, an unprotected left turn, spotting pedestrians in congested areas and an oncoming car on a narrow side street. These are not situations staged for testing. They are things that happen on real back streets."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But the real story was not in the videos. It was behind them.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The core concept Hyundai Motor Group put forward this time is the "
+				},
+				{
+					"text": "‘data flywheel’",
+					"bold": true
+				},
+				{
+					"text": ". It is a virtuous cycle: collect data from the cars, train the AI, validate it, then put the improved model back into the cars to get new data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This reminded me of something I wrote earlier. In “If the training data has run out, why does AI keep getting better?”, I concluded that the answer was not new data but "
+				},
+				{
+					"text": "expanding the environments where models can knock around and learn",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hyundai's announcement had almost the same line: "
+				},
+				{
+					"text": "“In the end, the essence of the autonomous driving race is a race in learning speed.”",
+					"bold": true
+				},
+				{
+					"text": " Competitiveness, the company said, comes less from how much data you collect than from how quickly you turn it into training, validation and performance gains."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They also shared their specific methods, and this part was interesting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They pick out only the hard situations.",
+					"bold": true
+				},
+				{
+					"text": " From all the driving data, scenes where the AI struggles are selected automatically for focused training. The idea is that more data alone does not make the model better. Finding the hard data does."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They recreate dangerous situations virtually.",
+					"bold": true
+				},
+				{
+					"text": " Real driving data is reconstructed in 3D. Situations that are hard or dangerous to repeat on the road are then created in simulation and evaluated over and over. It is like safely replaying a near-miss a hundred times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They develop around the clock.",
+					"bold": true
+				},
+				{
+					"text": " Sites in Korea and the US are linked, so when one side's workday ends, the other picks up data collection and issue analysis."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The car records itself.",
+					"bold": true
+				},
+				{
+					"text": " When the system detects an anomaly, such as sudden acceleration, hard braking or an unstable following distance, or when the driver turns off autonomous driving, the data from that moment is saved automatically. Material to learn from builds up without anyone sorting it by hand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The group currently runs some 40 dedicated data-collection vehicles day and night. It says it will also start a Level 4 pilot in Gwangju with Korea's Ministry of Land, Infrastructure and Transport at the end of the year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Then there is VLA.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예전에 중국 Qwen 팀의 자율주행 논문을 소개한 적이 있는데요. 시각 정보와 언어 추론, 차량 행동을 하나의 모델로 묶는 VLA 기술이었습니다. 그때 “우리나라는 어디쯤일까” 싶었는데, 마침 답이 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "42dot has officially announced that it has started developing next-generation autonomous driving based on VLA. Where the existing approach links driving inputs directly to vehicle actions, VLA adds "
+				},
+				{
+					"text": "a step of understanding and reasoning about the situation in language",
+					"bold": true
+				},
+				{
+					"text": " to that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The released video shows this. In a scene where the car changes lanes, "
+				},
+				{
+					"text": "it puts a sentence on screen explaining why it made that decision.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I wrote about the Qwen paper, this was the part I found most interesting: an AI putting the reasoning behind its decision into words, like “A fox has appeared, slow down.” Now the same idea has come from a Korean company too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Why add language at all? The company says it is to handle "
+				},
+				{
+					"text": "rare situations that are hard to learn from driving data alone",
+					"bold": true
+				},
+				{
+					"text": ". The model draws on general common sense gained through large-scale pretraining."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Making decisions through logical ‘words’ means that when the car reacts oddly, you can trace why it responded that way, and there is room to correct it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Through its collaboration with NVIDIA, the group plans to put Level 2+ into production cars in the first half of 2028 and Level 2++ in the second half. For Level 2++ based on its in-house Atria AI, the target is the second half of 2029."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For reference, Level 2+ enables autonomous driving only on highways, while Level 2++ enables it only on certain roads judged to be safe. With Level 2++, the areas where it can be switched on are expected to widen gradually through software."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is a two-track approach: move fast with proven outside technology while bringing the core in-house. VLA is now at the simulation validation stage and will go into real-vehicle testing between the end of this year and early next year."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some points call for a sober look.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Everything released this time is material provided by the company. It says the videos are single takes, but the company chose which drives to show, and there has been no independent verification."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also, "
+				},
+				{
+					"text": "Level 2++ is not an official level.",
+					"bold": true
+				},
+				{
+					"text": " The international standard goes from Level 2 straight to Level 3, and the industry uses this term to describe the space in between. The driver is still responsible at this stage."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mass production is also three years away. Nobody knows how the competition will shift in the meantime."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, "
+				},
+				{
+					"text": "a Korean company releasing unedited city driving videos and formally announcing VLA development",
+					"bold": true
+				},
+				{
+					"text": " does look like clear progress."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can watch the videos on Hyundai Motor Group's YouTube channel. The Gangnam, Jamsil and Pangyo videos run 2 to 4 minutes each, so they are easy to watch, and the full media day video is up too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.youtube.com/@HyundaiLive",
+					"href": "https://www.youtube.com/@HyundaiLive"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AutonomousDriving #Hyundai #42dot #AtriaAI #VLA #AI"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-17-hyundai-autonomous-driving-ai",
+	"sourceSha256": "e88b94d1b6a9e2ba24aaf09fd4eccc5f94305ffb2648fb168063698d1fa8bf31",
+	"sourceUpdatedAt": "2026-09-17T12:14:14+09:00",
+	"translationPublishedAt": "2026-12-03T01:35:19.546Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:35:19.546Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

@@ -1,0 +1,218 @@
+{
+	"slug": "2026-10-19-stripe-link-agent-payments",
+	"title": "Stripe's Link reports 38-fold growth in agent payments. Is AI now doing our shopping?",
+	"description": "On September 29 (US time), Link, Stripe's one-click checkout service, said that “agent purchases paid with Link grew 38-fold over the past month.” AI assistants such as Meta's new personal agent Muse, Grok Bot and Instinct pick products for users…",
+	"publishedAt": "2026-10-20T12:03:45+09:00",
+	"updatedAt": "2026-10-20T12:03:45+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"AI",
+		"Fintech",
+		"Payments",
+		"Stripe",
+		"Ecommerce"
+	],
+	"mediumId": "d58f75875046",
+	"mediumUrl": "https://medium.com/@zeroone-dev/stripe-link-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B2%B0%EC%A0%9C-38%EB%B0%B0-ai%EA%B0%80-%EB%8C%80%EC%8B%A0-%EC%9E%A5-%EB%B3%B4%EB%8A%94-%EC%8B%9C%EB%8C%80%EA%B0%80-%EC%99%94%EC%9D%84%EA%B9%8C-d58f75875046",
+	"cover": {
+		"src": "/blog/2026-10-19-stripe-link-agent-payments/1-WcoUZEmsyzBKDhUKDqhRUA.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-19-stripe-link-agent-payments/1-WcoUZEmsyzBKDhUKDqhRUA.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-stripe-link-agent-payments/1-WcoUZEmsyzBKDhUKDqhRUA.png",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 29 (US time), Link, Stripe's one-click checkout service, said that “agent purchases paid with Link grew 38-fold over the past month.” AI assistants such as Meta's new personal agent Muse, Grok Bot and Instinct pick products for users and pay with Link."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 18, the startup outlet Upstarts Media published exclusive September data it received from Stripe. Payment volume grew 20-fold. Retail shopping led in both the number of purchases and the amount spent. The average purchase was about $100. Has the age of AI doing our shopping really arrived?"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-stripe-link-agent-payments/1-qcP2htnx7by372DxTKBEuQ.png",
+			"width": 598,
+			"height": 668,
+			"alt": "Link's announcement on X on September 29 (US time), saying agent purchases grew 38-fold in one month (X @link).",
+			"caption": [
+				{
+					"text": "Link's announcement on X on September 29 (US time), saying agent purchases grew 38-fold in one month (X "
+				},
+				{
+					"text": "@link",
+					"href": "http://twitter.com/link"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: it is growing fast, but it is still at the starting line.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Link is Stripe's checkout service that lets people pay without entering card details every time. It is used by companies such as Airbnb and Uber and has 300 million users. Of the apps using Link, about 70 had added agent payments in September. Now about 200 have. Dan Hill, who leads Link at Stripe, said: “Agentic commerce is already here, and people are using it. The scale we're seeing is becoming quite meaningful.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the absolute amounts have not been disclosed. The 38-fold figure is growth over a single month, and a small starting point makes big multiples easy. Alex Konrad, who wrote the story, said on X that it included as much as could be obtained from Stripe, and agreed that “there are many unanswered questions.” Anthropic and OpenAI also use Link, but not yet for agent payments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Agents are not handed your card outright.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The agent does not carry your card number around. According to Stripe's description of the Link CLI, the agent receives a single-use payment method from the Link wallet for each purchase. This can be a virtual card that works at any checkout, or a payment token for Stripe checkout pages. The user sees the total and approves it, and the real card details are never passed to the agent. In the announcement image, Muse also asks whether it may spend $470 before paying, and the payment goes through only after the user taps “Allow.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sellers are also getting ready for agents. Stripe's checkout page now lets agents complete payment themselves through WebMCP. If a seller uses Machine Payment Protocols (MPP), which let programs send and receive money between themselves, an agent can also pay directly with a shared payment token, without going through a checkout page."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The September 29 announcement also included features that keep agents from getting stuck at checkout. If a user adds checked baggage after approving a flight, the approved amount can be raised without starting the payment over. If the card issuer asks for additional authentication, Link provides a verification link to send to the user. If a card is declined, it lets the user choose another payment method."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Stripe also added safeguards for when an agent makes a mistake. For eligible purchases, it covers accidental damage and loss, price drops after purchase, and returns. Muse is the first to offer this protection. With the user's permission, an agent can also see transaction history from more than 12,000 US financial institutions and recommend products based on the stores the user visits often and how they spend."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Budgets come next. Stripe is preparing a feature that lets users give an agent a budget, so it can buy on its own without approval for each purchase. For example, an agent could buy limited-edition shoes released at 1 a.m. even if the user is not awake."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Banks are starting to tell people and agents apart.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The other side of the payment is getting ready too. On October 18, World, co-founded by Sam Altman, launched a suite of World ID products for banks and financial companies. One of them, World ID for Agents, lets a person delegate proof of their identity to an AI agent, which can then present that proof to other services. There is now a need to tell whether a payment request comes from a person, from an agent a person has authorized, or from a bot no one has authorized. Citing a Deloitte forecast, World said losses from AI-enabled financial fraud in the US could rise from $12.3 billion in 2023 to $40 billion in 2027. More than 18 million World ID users have been verified as human. However, no bank using the product has been named yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not yet available in Korea.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Link's agent wallet is currently available only to Link accounts in the US and Canada. According to Konrad, Stripe is only now building international payments for agents, and is still working out payments that are charged later, such as subscriptions and travel bookings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers, too, only tell Link's story so far. The 38-fold, 20-fold and $100 average figures all come from Link alone. No data has been released on how many agent purchases were returned or what share were bought by mistake."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI shopping on our behalf has already begun, but for now only in the US, and only within limits where a person approves the total. Payment companies are paving the way with single-use cards and purchase protection, and identity companies with credentials for agents. I think having AI shop for us will truly become part of everyday life once agents can buy on their own within a budget the user sets."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://x.com/link/status/2105002239823864093",
+					"href": "https://x.com/link/status/2105002239823864093"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-19-stripe-link-agent-payments",
+	"sourceSha256": "2fe189afe0448ce1d6c7fdfe361fbf1b993d3f853e6fa2b900db74f4a7d1ba3e",
+	"sourceUpdatedAt": "2026-10-20T12:03:45+09:00",
+	"translationPublishedAt": "2026-12-03T01:42:59.973Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:42:59.973Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

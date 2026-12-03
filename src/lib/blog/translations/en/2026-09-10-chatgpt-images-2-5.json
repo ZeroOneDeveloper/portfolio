@@ -1,0 +1,257 @@
+{
+	"slug": "2026-09-10-chatgpt-images-2-5",
+	"title": "OpenAI releases ChatGPT Images 2.5 on September 8",
+	"description": "OpenAI released ChatGPT Images 2.5 on September 8. It comes five months after Images 2 launched in April. More recently, on August 20, the GPT-Image-2 API gained transparent background output as a preview, and the September 3 GPT-6 Astra…",
+	"publishedAt": "2026-09-10T09:39:32+09:00",
+	"updatedAt": "2026-09-10T09:48:32+09:00",
+	"readingMinutes": 6,
+	"tags": [
+		"AI",
+		"Image Generation",
+		"ChatGPT"
+	],
+	"mediumId": "53af84c40274",
+	"mediumUrl": "https://medium.com/@zeroone-dev/chatgpt-images-2-5-9-8-%EC%B6%9C%EC%8B%9C-53af84c40274",
+	"cover": {
+		"src": "/blog/2026-09-10-chatgpt-images-2-5/1-1BmAXvWy7oy2vNZfgakjdw.jpg",
+		"width": 688,
+		"height": 914,
+		"thumb": {
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-1BmAXvWy7oy2vNZfgakjdw.thumb.jpg",
+			"width": 688,
+			"height": 914
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI released ChatGPT Images 2.5 on September 8. It comes five months after Images 2 launched in April. More recently, on August 20, the GPT-Image-2 API gained transparent background output as a preview. The September 3 GPT-6 Astra announcement did not include an image model. Five days later came ChatGPT Images 2.5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The update focuses on the three most common pieces of feedback on 2.0. Generation is slow. People change with every edit. And parts you did not want changed, meaning parts you never asked it to touch, get quietly altered."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1. "
+				},
+				{
+					"text": "Reference photo fidelity",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#image-fidelity-as-you-create"
+				},
+				{
+					"text": ". When you move a person in a photo to a different background or art style, the face stays recognizable."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-1BmAXvWy7oy2vNZfgakjdw.mp4",
+			"poster": "/blog/2026-09-10-chatgpt-images-2-5/1-1BmAXvWy7oy2vNZfgakjdw.jpg",
+			"width": 688,
+			"height": 914,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/introducing-chatgpt-images-2-5/#image-fidelity-as-you-create",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#image-fidelity-as-you-create"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-mU0wRds8M8sm41QaYXABcQ.png",
+			"width": 961,
+			"height": 637,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/introducing-chatgpt-images-2-5/#image-fidelity-as-you-create",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#image-fidelity-as-you-create"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2. "
+				},
+				{
+					"text": "Precise editing",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#precision-editing"
+				},
+				{
+					"text": ". It changes only the part you ask for and leaves the rest alone. Change the jacket but keep the pose, change the background but keep the product, change the text but keep the composition. I liked how early customer Higgsfield put it: the model “understands what not to change.”"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-YbcuV4TrbVeHz4rtcjCg4g.mp4",
+			"poster": "/blog/2026-09-10-chatgpt-images-2-5/1-YbcuV4TrbVeHz4rtcjCg4g.jpg",
+			"width": 960,
+			"height": 600,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/introducing-chatgpt-images-2-5/#precision-editing",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#precision-editing"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3. "
+				},
+				{
+					"text": "Multi-turn editing consistency",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#multi-turn-editing-consistency"
+				},
+				{
+					"text": ". As you keep revising over a conversation, earlier edits do not come undone, and image quality does not degrade as turns pile up. There are example videos, such as rotating a cube, a travel infographic, and changing the number of candles on a birthday cake."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-O6GVPnPCMxFpHYE08SYtnA.mp4",
+			"poster": "/blog/2026-09-10-chatgpt-images-2-5/1-O6GVPnPCMxFpHYE08SYtnA.jpg",
+			"width": 720,
+			"height": 1149,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/introducing-chatgpt-images-2-5/#multi-turn-editing-consistency",
+					"href": "https://openai.com/index/introducing-chatgpt-images-2-5/#multi-turn-editing-consistency"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "4. Speed. Generation latency is down by up to 50% compared with 2.0."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "5. Transparent backgrounds. This first arrived last month (August 20) as a preview background=transparent option in the GPT-Image-2 API. Instead of removing the background after the image is made, the model creates the alpha channel during generation. The point was that areas that are hard to cut out, like glass or fine fur, come out clean. The cookbook examples were product shots, diagrams for slides, icons and stickers, and merchandise artwork. Complaints that ChatGPT struggled to produce transparent PNGs had been on the developer forum since May. 2.5 reportedly handles complex layouts, including transparent backgrounds, better. Manus also said the improved transparent background generation works well for brand assets and presentations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also reportedly improves the accuracy of information in infographics and how well it follows a specified style."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/0-8ppXfTL62ST2I14V.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/0-eqbRZcubAXbQas06.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A few features were added as well. Type @Sketch in the chat box to draw your own sketch and add it as a reference (for things like a room layout or a clothing silhouette). Popular formats such as posters and merchandise can start from a template. You can leave comments directly on an image so that only that part gets changed. When you share a result, you can attach the prompt so others can recreate it with their own photos. It is rolling out to all ChatGPT tiers, including free, as well as Work and Codex."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-rJnxmI8E3ddscasA7yf7Zg.mp4",
+			"poster": "/blog/2026-09-10-chatgpt-images-2-5/1-rJnxmI8E3ddscasA7yf7Zg.jpg",
+			"width": 720,
+			"height": 405,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For developers, the API comes as two models. GPT-Image-2.5 Flare is the standard model, with higher quality than GPT-Image-2 at half the latency. Sunburst is the premium model: it takes longer to generate but edits more precisely. Both have the same token price, exactly double that of GPT-Image-2 (from $15 to $30 per 1 million output image tokens). Faster does not mean cheaper. It was added to Adobe Firefly right away, and Manus says Flare was 2 to 4 times faster than GPT-Image-2 in its own evaluation."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-10-chatgpt-images-2-5/1-x6_U8YxMmdbZxSctN102Iw.png",
+			"width": 809,
+			"height": 298,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Two things stood out in the system card. It states plainly that higher realism raises deepfake risk. In OpenAI's own adversarial testing, the share of violating images that reached users fell from 1.64% for 2.0 to 1.09% for Sunburst and 1.41% for Flare (OpenAI itself notes the difference is not statistically significant). And "
+				},
+				{
+					"text": "for watermarking, it uses Google DeepMind's SynthID in addition to C2PA",
+					"href": "https://deploymentsafety.openai.com/chatgpt-images-2-5"
+				},
+				{
+					"text": ". In effect, Google technology now sits inside an OpenAI product."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Overall, I think this update puts the emphasis on ‘keeping what you fixed’ rather than ‘drawing better.’ At the least, it seems like one more step toward applying your corrections precisely when you do not like what it produced."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#OpenAI #ChatGPT #GPTImage #ImageGeneration #AI"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-10-chatgpt-images-2-5",
+	"sourceSha256": "68ba4c33ffba468cb62b7e735921db19c8edc93d7d24cf2fa75fa753f4c9265f",
+	"sourceUpdatedAt": "2026-09-10T09:48:32+09:00",
+	"translationPublishedAt": "2026-12-03T01:32:59.622Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:32:59.622Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

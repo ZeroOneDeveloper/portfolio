@@ -1,0 +1,330 @@
+{
+	"slug": "2026-09-08-openclaw-2-0",
+	"title": "OpenClaw releases version 2.0",
+	"description": "Version 2.0 of OpenClaw, the AI assistant that once caused a stir around the world, was announced on August 30.",
+	"publishedAt": "2026-09-08T19:23:42+09:00",
+	"updatedAt": "2026-09-08T19:26:54+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"Openclaw",
+		"AI",
+		"AI Agent",
+		"LLM"
+	],
+	"mediumId": "33078bae078a",
+	"mediumUrl": "https://medium.com/@zeroone-dev/openclaw-2-0-%EC%B6%9C%EC%8B%9C-33078bae078a",
+	"cover": {
+		"src": "/blog/2026-09-08-openclaw-2-0/1-7_nxPphGJfsUrQl3mYYoNg.png",
+		"width": 512,
+		"height": 512,
+		"thumb": {
+			"src": "/blog/2026-09-08-openclaw-2-0/1-7_nxPphGJfsUrQl3mYYoNg.thumb.jpg",
+			"width": 512,
+			"height": 512
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-openclaw-2-0/1-7_nxPphGJfsUrQl3mYYoNg.png",
+			"width": 512,
+			"height": 512,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Version 2.0 of OpenClaw, the AI assistant that once caused a stir around the world, was announced on August 30."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "(v2026.8.1; called version 2.0 here for convenience)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is no exaggeration to say OpenClaw set off a rush on Mac minis. So what has changed?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1. Security"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You may remember the criticism that the earlier OpenClaw made it easy to steal secret values through prompt injection. In those cases, maliciously built skills spread and caused problems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Security is said to be the area this release focused on most. The key change is that secret values are now hidden from the AI model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the agent needs a credential, it now asks for it through a masked prompt (a kind of encryption). The value then never enters the conversation history or the AI model's context at all. Until now, plaintext API keys kept ending up in logs or conversation history and then leaking through indirect prompt injection. This change is meant to fix that problem."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also, if you connect through Discord (the gateway), for example, a stranger who sends a DM is asked for a pairing code. There is also a new openclaw security audit command. It checks network exposure, tool permission scope, browser control exposure and the plugin allowlist in one pass."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The documentation also states the limits plainly. It notes that this protection is weaker in shared session control, which is covered below."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2. Stronger collaboration"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is another feature the release emphasizes. OpenClaw is no longer just a tool for solo developers. Its collaboration features have been strengthened so that teams and whole organizations can use it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before, there was no way at all to bring another person into work in progress. If someone joined midway, the agent lost all the context it had built up. Shared cloud sessions fix that. A second person can now join work in progress or take it over with the context intact."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interesting part is that this collaboration feature was built with OpenClaw's own collaboration features. For two months, OpenClaw's internal development team reportedly gave up their individual local environments and moved to a shared agent environment, using OpenClaw to build OpenClaw."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3. Stronger browser features"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "i) Using OpenClaw from a browser"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was already a web panel for chatting and changing settings. It has been rebuilt from scratch and is now the main interface rather than a secondary control panel. The conversation sits in the center, with files, approval requests, settings and running tasks beside it. You can now also search for, install and disable plugins from this screen. Overall, the web UI is much more capable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Right after installing it, I noticed that my local Claude and Codex sessions were all synced, and that I could now choose from a range of models. I had not set anything up myself. In this respect, I think it has become much more convenient."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-openclaw-2-0/0-X28Zwd4wRfpeFKgF.jpeg",
+			"width": 1111,
+			"height": 636,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-openclaw-2-0/0-0u4CvGfjvfODY89z.jpeg",
+			"width": 849,
+			"height": 605,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ii) OpenClaw using a browser"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It can run logged-in browser sessions in an isolated, dedicated profile, or be limited to only the Chrome tabs the user shares. Computer control works only on paired Macs and on Windows machines where it has been explicitly turned on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "4. Broader model connections"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You could already connect API keys, subscription OAuth and local models. But you had to set them up yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In version 2.0, setup first scans your computer. If you are already logged in to Codex or Claude CLI, it reuses that login, and it also finds installed Ollama and LM Studio models. It then checks that the combination actually responds before saving it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "5. New storage format (faster and more stable)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sessions and conversation history have moved from local JSONL files to SQLite. Speed and stability are much better, but downgrading from 2.0 to an earlier version has become harder."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Personally, what impressed me most was not a feature but the development process. The project shipped 106 releases in 230 days, mostly a day or two apart. Then it paused releases for seven weeks, and the result was 2.0. Half of all PRs merged to date went into this single release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The official blog explains why. Releases slowed down, but development actually sped up. As the team grew, the workload outgrew both the foundation and the process, so they rebuilt both at the same time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the same time, as the AGI era approaches, we are in a period of ‘recursive improvement’. In other words, as you develop agent systems, you use the existing system to build an improved one. I think this is a time when building that kind of system matters for any organization."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-08-openclaw-2-0/0-_gs8s5Hjs6unQIGj.jpeg",
+			"width": 1181,
+			"height": 1243,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI",
+					"href": "https://www.facebook.com/hashtag/ai?__cft__[0]=AZh0vdT93pPm9jceRTRqZemwTv-DHpUlpeQv_1A_d9cPCeqlEzmXwLM-8xzyV_ZJC5VzKiPGsgM_gyjFVC29LVOMC8aixT0MgOIJIHuRdc99K0zZ_eR9bx2E2xDICdNxAWXQJNOQXpl69bwjef56hSCvLslqmCrVuStv14zQh8mrGUgXyBoqWBe3AGU&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#Agent",
+					"href": "https://www.facebook.com/hashtag/agent?__cft__[0]=AZh0vdT93pPm9jceRTRqZemwTv-DHpUlpeQv_1A_d9cPCeqlEzmXwLM-8xzyV_ZJC5VzKiPGsgM_gyjFVC29LVOMC8aixT0MgOIJIHuRdc99K0zZ_eR9bx2E2xDICdNxAWXQJNOQXpl69bwjef56hSCvLslqmCrVuStv14zQh8mrGUgXyBoqWBe3AGU&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#LLM",
+					"href": "https://www.facebook.com/hashtag/llm?__cft__[0]=AZh0vdT93pPm9jceRTRqZemwTv-DHpUlpeQv_1A_d9cPCeqlEzmXwLM-8xzyV_ZJC5VzKiPGsgM_gyjFVC29LVOMC8aixT0MgOIJIHuRdc99K0zZ_eR9bx2E2xDICdNxAWXQJNOQXpl69bwjef56hSCvLslqmCrVuStv14zQh8mrGUgXyBoqWBe3AGU&__tn__=*NK-R"
+				},
+				{
+					"text": " "
+				},
+				{
+					"text": "#OpenClaw",
+					"href": "https://www.facebook.com/hashtag/openclaw?__cft__[0]=AZh0vdT93pPm9jceRTRqZemwTv-DHpUlpeQv_1A_d9cPCeqlEzmXwLM-8xzyV_ZJC5VzKiPGsgM_gyjFVC29LVOMC8aixT0MgOIJIHuRdc99K0zZ_eR9bx2E2xDICdNxAWXQJNOQXpl69bwjef56hSCvLslqmCrVuStv14zQh8mrGUgXyBoqWBe3AGU&__tn__=*NK-R"
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "Official website: "
+					},
+					{
+						"text": "https://openclaw.ai/",
+						"href": "https://openclaw.ai/"
+					}
+				]
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-08-openclaw-2-0",
+	"sourceSha256": "77febdb2c5a581868dca766ecd315c1976ba56588cca90083a441b4eddb5e89f",
+	"sourceUpdatedAt": "2026-09-08T19:26:54+09:00",
+	"translationPublishedAt": "2026-12-03T01:32:01.271Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:32:01.271Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

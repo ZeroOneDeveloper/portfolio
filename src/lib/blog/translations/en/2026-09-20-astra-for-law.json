@@ -1,0 +1,660 @@
+{
+	"slug": "2026-09-20-astra-for-law",
+	"title": "OpenAI launches Astra for Law, your AI law firm",
+	"description": "On the 17th, OpenAI released Astra for Law. It is a version built specifically for legal work.",
+	"publishedAt": "2026-09-20T08:01:01+09:00",
+	"updatedAt": "2026-09-20T08:01:01+09:00",
+	"readingMinutes": 6,
+	"tags": [
+		"AI",
+		"Gpt 6 Astra",
+		"Law",
+		"Technology"
+	],
+	"mediumId": "afc76830f55c",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%8B%B9%EC%8B%A0%EC%9D%98-ai-%EB%A1%9C%ED%8E%8C-astra-for-law-%EC%B6%9C%EC%8B%9C-afc76830f55c",
+	"cover": {
+		"src": "/blog/2026-09-20-astra-for-law/1-rsl_CbZ6SP-jpz3gT2U62w.png",
+		"width": 1600,
+		"height": 693,
+		"thumb": {
+			"src": "/blog/2026-09-20-astra-for-law/1-rsl_CbZ6SP-jpz3gT2U62w.thumb.jpg",
+			"width": 720,
+			"height": 312
+		}
+	},
+	"blocks": [
+		{
+			"type": "youtube",
+			"id": "YeeGHCixr7o",
+			"title": "YouTube video",
+			"thumbnail": {
+				"src": "/blog/2026-09-20-astra-for-law/youtube-YeeGHCixr7o.jpg",
+				"width": 1280,
+				"height": 720
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the 17th, OpenAI released "
+				},
+				{
+					"text": "Astra for Law",
+					"bold": true
+				},
+				{
+					"text": ". It is a version built specifically for legal work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One thing to note first. "
+				},
+				{
+					"text": "This is not a new model.",
+					"bold": true
+				},
+				{
+					"text": " It is GPT-6 Astra, released earlier this month, "
+				},
+				{
+					"text": "configured",
+					"bold": true
+				},
+				{
+					"text": " for legal work. The model weights were left untouched."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what was added? Three things."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1) A legal search index",
+					"bold": true
+				},
+				{
+					"text": " has been attached. It covers U.S. case law (the judgments courts have actually issued), statutes, regulations, court rules and administrative decisions. It comes to "
+				},
+				{
+					"text": "more than 230 million URLs",
+					"bold": true
+				},
+				{
+					"text": ", and new material is added every day. Working with the organization that runs "
+				},
+				{
+					"text": "CourtListener",
+					"bold": true
+				},
+				{
+					"text": " (a nonprofit database that collects U.S. court opinions and makes them freely available), OpenAI says it has included "
+				},
+				{
+					"text": "published U.S. precedential opinions",
+					"bold": true
+				},
+				{
+					"text": " (rulings that later cases cite as the standard)"
+				},
+				{
+					"text": ", more than 99.9% of them",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2) Working instructions",
+					"bold": true
+				},
+				{
+					"text": " have been built in. These are settings such as how long answers should be."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3) Industry tools",
+					"bold": true
+				},
+				{
+					"text": " have been connected. There are "
+				},
+				{
+					"text": "26 plugins",
+					"bold": true
+				},
+				{
+					"text": ", which fall into three broad groups."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One group is existing legal infrastructure, such as "
+				},
+				{
+					"text": "Thomson Reuters",
+					"bold": true
+				},
+				{
+					"text": " (the company behind Westlaw, a leading paid database U.S. lawyers use to look up case law), "
+				},
+				{
+					"text": "Relativity",
+					"bold": true
+				},
+				{
+					"text": " (a platform for searching hundreds of thousands of documents for evidence in litigation), and "
+				},
+				{
+					"text": "Clio",
+					"bold": true
+				},
+				{
+					"text": " (practice management software that small and midsize law firms use to manage cases, clients and billing)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But this list is a little odd.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Harvey and Legora are "
+				},
+				{
+					"text": "products built on OpenAI or Anthropic models",
+					"bold": true
+				},
+				{
+					"text": ". Their business is to take another company's model, refine it for legal work and sell it. Now they appear on OpenAI's plugin list, yet at the same time OpenAI itself has effectively entered the legal market directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Earlier, when Anthropic launched its legal service, shares of listed legal software companies fell. Each side is both "
+				},
+				{
+					"text": "partner and competitor",
+					"bold": true
+				},
+				{
+					"text": " to the other."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The released video gives a sense of what this looks like.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the bottom of the screen is the label "
+				},
+				{
+					"text": "‘Innovation, Inc.’",
+					"bold": true
+				},
+				{
+					"text": ". Workspaces are split by case or deal, and each one holds its own files and plugins. The model selector reads "
+				},
+				{
+					"text": "‘GPT-6 Astra Law",
+					"bold": true
+				},
+				{
+					"text": " Ultra’."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-20-astra-for-law/1-rsl_CbZ6SP-jpz3gT2U62w.png",
+			"width": 1600,
+			"height": 693,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The request is specific. "
+				},
+				{
+					"text": "“Use the connected data room and the company fact sheet to draft an S-1 item mapping for Innovation, Inc. If you have questions you need answered to finish it, ask me in the chat.”",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "S-1",
+					"bold": true
+				},
+				{
+					"text": " is the filing a company submits to the Securities and Exchange Commission when listing its shares in the U.S. It has to cover the company's business, finances and risk factors in full, so it is long, and errors can be very costly. "
+				},
+				{
+					"text": "Item mapping",
+					"bold": true
+				},
+				{
+					"text": " means matching each item the filing must include to the company's own materials, one by one. It ranks among the heaviest work a law firm does."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Then the screen shows elapsed times of "
+				},
+				{
+					"text": "34 seconds and 43 seconds",
+					"bold": true
+				},
+				{
+					"text": " before the result comes out as a Word file. The summary is organized item by item, covering whether it is a primary offering, emerging growth company status, board composition and even which years of financial statements are included."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stood out most was one sentence in the middle.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "“There are no further issues I need to confirm to complete this mapping. ",
+						"italic": true
+					},
+					{
+						"text": "I need you to approve the mapping or tell me what to change",
+						"bold": true,
+						"italic": true
+					},
+					{
+						"text": " before I start work on the S-1 draft.”",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-20-astra-for-law/1-3WhZ51NvJ4-oj9rkaJ5Gag.png",
+			"width": 1600,
+			"height": 655,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It produces everything, then stops and waits for a person to approve. In effect, that step is built into the product by default. In a field where mistakes carry heavy liability, it probably had to be built that way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The screen also shows the names of skills built by the community: "
+				},
+				{
+					"text": "deposition prep",
+					"bold": true
+				},
+				{
+					"text": " (getting ready for witness questioning before trial), "
+				},
+				{
+					"text": "NDA review",
+					"bold": true
+				},
+				{
+					"text": " (checking nondisclosure agreements), "
+				},
+				{
+					"text": "contract revision",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "precedent search",
+					"bold": true
+				},
+				{
+					"text": " (finding similar past rulings), "
+				},
+				{
+					"text": "regulatory gap analysis",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "due diligence review",
+					"bold": true
+				},
+				{
+					"text": " (digging into the other company before a merger or acquisition), "
+				},
+				{
+					"text": "board minutes",
+					"bold": true
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "closing checklist",
+					"bold": true
+				},
+				{
+					"text": " (the list of things to confirm before a deal closes), among others. It reads almost like "
+				},
+				{
+					"text": "the actual task list of a junior associate at a law firm",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So how much better is it?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Results are out from a test on 200 U.S. legal research questions. GPT-6 Astra using web search alone scored 38.7%, while Astra for Law passed "
+				},
+				{
+					"text": "54.0%",
+					"bold": true
+				},
+				{
+					"text": " of them. On case-law questions it found 24% more of the reference cases, and under the same conditions it retrieved up to 54% more relevant passages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But these numbers deserve a second look.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Going from 38.7% to 54.0% is a big improvement. But look at it the other way, and "
+				},
+				{
+					"text": "it still fails 46% of the time",
+					"bold": true
+				},
+				{
+					"text": ". Even with a top model and nearly all of U.S. case law in hand, it got only a little over half right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "News articles lead with “found 24% more,” but for practitioners, what matters is "
+				},
+				{
+					"text": "the absolute number",
+					"bold": true
+				},
+				{
+					"text": ". Being wrong about half the time on legal documents means you cannot use the output as is."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, what impressed me was something else.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model did not change. Only what surrounds it was built out, and the score went from 38.7% to 54.0%",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I wrote about agents earlier, I said that “these days, performance is decided not by the model but by the shell around it.” This case is exactly that. With the same model, "
+				},
+				{
+					"text": "what it was allowed to look up",
+					"bold": true
+				},
+				{
+					"text": " made a difference of 15 percentage points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a field like law, where precise sources are everything, this becomes even clearer. A case the model pulls from memory can be wrong, but a case it retrieves through search can be checked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And this market is very crowded right now.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic launched its legal service in May this year, so it was "
+				},
+				{
+					"text": "three months ahead",
+					"bold": true
+				},
+				{
+					"text": ", and Google also expanded its enterprise service for legal professionals last month. Three companies are now competing for a limited pool of customers: large law firms."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI has put real effort in, too. In June it hired the founder of a legal software company, and it reportedly sent its own engineers to law firms to build contract analyzers and M&A due diligence tools with them."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, quite a few things are missing.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pricing has not been disclosed.",
+					"bold": true
+				},
+				{
+					"text": " There is no API yet either, and for now it is offered only to selected law firms."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The performance figures are OpenAI's own measurements.",
+					"bold": true
+				},
+				{
+					"text": " They were also measured on a private evaluation set, so third parties cannot reproduce them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Security certification is not in place yet.",
+					"bold": true
+				},
+				{
+					"text": " That is the first thing a law firm's general counsel would ask about, and it has been pointed out that, as of September, no related certification documentation was available."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So for now, it is fair to put it at the "
+				},
+				{
+					"text": "“limited release for large law firms”",
+					"bold": true
+				},
+				{
+					"text": " stage. For it to come to Korea, it would need a separate index covering Korean case law and statutes, so that will take longer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the direction looks clear. The competition seems to be moving from building new models to "
+				},
+				{
+					"text": "how well each product connects to the materials and tools each profession actually uses",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #OpenAI #LegalAI #AstraforLaw #LegalTech"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-20-astra-for-law",
+	"sourceSha256": "c6cdc4d2bccf87e81c6caa5bf8a0d43e55d1139443a50973923d274a34b33c15",
+	"sourceUpdatedAt": "2026-09-20T08:01:01+09:00",
+	"translationPublishedAt": "2026-12-03T01:40:12.278Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:40:12.278Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

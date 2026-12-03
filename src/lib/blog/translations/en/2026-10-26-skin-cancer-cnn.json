@@ -1,0 +1,369 @@
+{
+	"slug": "2026-10-26-skin-cancer-cnn",
+	"title": "A 10-year-old CNN beats GPT-6 Astra at diagnosing skin cancer",
+	"description": "A dermatologist tested 200 lesions: Inception v3 from 2015 got 62% right, while GPT-6 Astra and Claude Fable 5.1 got 42%. I also look at how to split work between general-purpose LLMs and specialized models.",
+	"publishedAt": "2026-10-27T09:03:03.705Z",
+	"updatedAt": "2026-10-26T00:14:41.007+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-26-skin-cancer-cnn/d35cc7c63160b0c5debf18bd.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-26-skin-cancer-cnn/d35cc7c63160b0c5debf18bd.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-26-skin-cancer-cnn/d35cc7c63160b0c5debf18bd.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Photo: Abessemans94, Wikimedia Commons (CC BY-SA 4.0). I placed the dermatoscope photo on the right and added the OpenAI, Claude and Google logos on top.",
+			"caption": [
+				{
+					"text": "Photo: Abessemans94, "
+				},
+				{
+					"text": "Wikimedia Commons",
+					"href": "https://commons.wikimedia.org/wiki/File:IDS-1100C_Dermatoscope_in_hand_with_light_on.jpg"
+				},
+				{
+					"text": " ("
+				},
+				{
+					"text": "CC BY-SA 4.0",
+					"href": "https://creativecommons.org/licenses/by-sa/4.0"
+				},
+				{
+					"text": "). I placed the dermatoscope photo on the right and added the OpenAI, Claude and Google logos on top."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Magnus Lynch, a dermatologist at Guy's Hospital in the UK, showed GPT-6 Astra and Claude Fable 5.1 photos of 200 skin lesions, asked them for a diagnosis, and published the results on October 25 (UK time). The two models were compared against Inception v3, an image recognition model Google released in 2015. Of the 200, Inception v3 got 62% right, and both LLMs got 42%. On Hacker News, the post drew 387 points and 184 comments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6 Astra and Claude Fable 5.1 are among the most expensive models available today. Yet at picking a diagnosis from a photo, they lost to a 10-year-old model retrained for about 20 minutes on a single H100. Below, I go through how the test was run and how to read the result when bringing AI into a company."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, the specialized model scored 20 percentage points higher.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The test data was MILK10k, released in 2025 by the International Skin Imaging Collaboration (ISIC). Each lesion has one regular close-up photo and one dermoscopy photo (taken with the lighted magnifier dermatologists use). From this set, Lynch randomly chose 200 lesions confirmed by biopsy. Half need treatment (30 melanomas, 25 basal cell carcinomas, 25 squamous cell carcinomas and 20 actinic keratoses). The other half can be left alone (50 moles and 50 seborrheic keratoses)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every one of these lesions went as far as a biopsy, so these are not easy cases. Even a benign mole here is one a doctor was worried enough about to remove."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two LLMs got only the two photos. They were asked to reply in JSON with the most likely of the six diagnoses, their confidence, a second choice, and whether the patient could be discharged without treatment or follow-up. Each case was asked once with default settings, and there were no refusals."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Inception v3 was a model pretrained on everyday photos and then retrained on 68,011 skin photos from the ISIC Archive. The 200 test lesions, and any other photos of the same lesions or the same patients, were all removed from the training data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Inception v3 got 125 of the 200 right, GPT-6 Astra 84 and Claude Fable 5.1 85. Counting the second choice too, the gap widens to 173 against 134 and 138. When I recounted from the raw response files Lynch published, I got the same numbers."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-26-skin-cancer-cnn/f971421d0999e6581bc247fc.png",
+			"width": 1328,
+			"height": 1376,
+			"alt": "Correct first-choice diagnoses from GPT-6 Astra, Claude Fable 5.1 and Inception v3. The number next to each bar is how many lesions with that diagnosis the model got right (Lynch Lab).",
+			"caption": [
+				{
+					"text": "Correct first-choice diagnoses from GPT-6 Astra, Claude Fable 5.1 and Inception v3. The number next to each bar is how many lesions with that diagnosis the model got right (Lynch Lab)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The biggest gap was in benign lesions.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the 30 melanomas, Inception v3 got 13 right, Claude Fable 5.1 got 11 and GPT-6 Astra got 8, so none of the three got even half. The widest gaps were actually in lesions that can be left alone. Of the 50 moles, Inception v3 got 37 right and GPT-6 Astra 16. On the 50 seborrheic keratoses, Inception v3 got 26, GPT-6 Astra 13 and Claude Fable 5.1 6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The LLMs had habits in how they went wrong. GPT-6 Astra answered basal cell carcinoma for 75 of the 200 lesions, when only 25 actually were. It also called 14 of the 30 melanomas basal cell carcinoma. The same habit is why it got all 25 basal cell carcinomas right. Claude Fable 5.1 answered actinic keratosis for 53 lesions, when there were really 20."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether a patient could be discharged, the LLMs kept almost everyone.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the 100 lesions that needed treatment, GPT-6 Astra kept 97 instead of discharging them, Claude Fable 5.1 kept 96 and Inception v3 kept 77. Up to this point, the LLMs do better. But of the 100 safe lesions, GPT-6 Astra discharged 32, Claude Fable 5.1 22 and Inception v3 76. The LLMs usually say to come back for another look. That means they miss fewer dangerous lesions, but by the same token they keep patients who are fine tied to the hospital."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At its default threshold, Inception v3 judged 18 melanomas safe to discharge. But Lynch wrote that when its threshold was set to keep as many patients as the LLMs do, this dropped to 1 or 2. With a specialized model, the hospital can set this threshold itself."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-26-skin-cancer-cnn/4e2c7431d8fabe8f36de300b.png",
+			"width": 1328,
+			"height": 930,
+			"alt": "The three models' results in one table. The best value for each measure is marked in yellow, and for melanomas discharged, lower counts as better (Lynch Lab).",
+			"caption": [
+				{
+					"text": "The three models' results in one table. The best value for each measure is marked in yellow, and for melanomas discharged, lower counts as better (Lynch Lab)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was the same when the models were asked the way a patient would ask. Given a single close-up photo and asked whether to see a doctor, both LLMs said to go in almost every case, including benign lesions. On a separately selected set of 100 melanomas, GPT-6 Astra recommended seeing a doctor for 99 and Claude Fable 5.1 for 98. Answers that put patients at risk were rare, but for use as a diagnostic tool, these answers cannot tell cases apart."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "General-purpose models were never trained for this specific job.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Inception v3 learned only one thing from 68,000 skin photos: telling six diagnoses apart. For GPT-6 Astra and Claude Fable 5.1, by contrast, skin lesion photos are a tiny slice of their training data. One Hacker News comment noted that KataGo, a Go AI with 30 million parameters, beats humans, while LLMs more than 10,000 times larger do not play Go well. Another point raised was that LLMs do well at tasks that appear often in their training data and that they get separate reinforcement learning on, such as coding."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The comment with the most replies (33) took a different angle. Since LLMs have brought the cost of building a specialized classifier close to zero, the argument goes, you can simply use an LLM to build a model suited to the job. In fact, Lynch said the analysis and first draft were made with Claude Code. This follows the same line as my previous post, "
+				},
+				{
+					"text": "“Does Cloudflare Clairic really read receipts and emails better than LLMs?”",
+					"href": "https://www.zero0ne.dev/blog/2026-10-21-cloudflare-clairic"
+				},
+				{
+					"text": ", which covered how small specialized models are more accurate and cheaper for well-defined tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The specialized model also has the edge on cost, speed and privacy.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The published response logs show that Claude Fable 5.1 cost about $0.018 per lesion and took 6.6 seconds on average. GPT-6 Astra averaged 5.2 seconds. Running all 200 cases costs about $3.50 with Claude Fable 5.1, so price is not a big problem."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The bigger difference is where the photos go. Inception v3 runs inside a phone's browser using WebGPU and does not send photos to a server. For a hospital, the fact that patient photos never leave the device may matter as much as accuracy."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, the test is small.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lynch also noted the limits clearly. Two hundred lesions are enough to see a trend but too few to rank close results, and with only 30 melanomas, the margin of error is large. The LLMs were asked only once per case, and the same question can get a different answer each time it is run. MILK10k has been public since 2025, so the LLMs may have seen it during training. If they did, that would have worked in the LLMs' favor."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Inception v3 is not a state-of-the-art skin cancer AI either. Products approved as medical devices combine several transformer models trained on more data, and they perform far better. Nor did the test compare the models against doctors' diagnoses. On X, one user posted that running the same test with Gemini 4 Argon gave 54%, but I could not verify that figure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same question comes up when bringing AI into a company.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A common question when adopting AI is whether you can just use the single best model. This test shows that the answer depends on the shape of the task."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Where the answer is one of a few fixed options and labeled examples have built up, a specialized model is better. Examples include spotting defective products, classifying documents and extracting line items from receipts."
+					}
+				],
+				[
+					{
+						"text": "Where the task is to read a situation and decide what to do next, or to work across several tools, an LLM is better."
+					}
+				],
+				[
+					{
+						"text": "Where mistakes are costly, people need to be able to set the threshold. A specialized model's threshold can be adjusted, but an LLM's decision criteria can only be changed indirectly, through the prompt."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And now that LLMs can handle the data preparation and write the training code and evaluation scripts for you, I think the realistic answer is probably to use an LLM to build a specialized model rather than choosing one or the other."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are high hopes that frontier models will be the best at everything, but at picking out a disease from a single photo, a 10-year-old model is still ahead. In fields like medicine, where mistakes are not acceptable, I expect to see more setups that split the work between specialized models and LLMs rather than leaving it all to one general-purpose model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://lynchlab.net/llm-skin-cancer",
+					"href": "https://lynchlab.net/llm-skin-cancer"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Photo: Abessemans94, Wikimedia Commons (CC BY-SA 4.0). I placed the dermatoscope photo on the right and added the OpenAI, Claude and Google logos on top.",
+			"url": "/blog/2026-10-26-skin-cancer-cnn/d35cc7c63160b0c5debf18bd.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Correct first-choice diagnoses from GPT-6 Astra, Claude Fable 5.1 and Inception v3. The number next to each bar is how many lesions with that diagnosis the model got right (Lynch Lab).",
+			"url": "/blog/2026-10-26-skin-cancer-cnn/f971421d0999e6581bc247fc.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The three models' results in one table. The best value for each measure is marked in yellow, and for melanomas discharged, lower counts as better (Lynch Lab).",
+			"url": "/blog/2026-10-26-skin-cancer-cnn/4e2c7431d8fabe8f36de300b.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-26-skin-cancer-cnn",
+	"sourceSha256": "0024b4d57df7cc5f1ba5ea56ff134ac24a7582a91b69c7a04166113847cb2378",
+	"sourceUpdatedAt": "2026-10-26T00:14:41.007+00:00",
+	"translationPublishedAt": "2026-12-03T01:49:59.469Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:49:59.469Z"
+	}
+}

@@ -1,0 +1,326 @@
+{
+	"slug": "2026-10-24-kimi-k31-pro",
+	"title": "Has Kimi K3.1 Pro really caught up with Opus 5.5?",
+	"description": "I compare Moonshot's newly released Kimi K3.1 Pro with Claude Opus 5.5 on benchmarks, price, cyber capability and running costs.",
+	"publishedAt": "2026-10-25",
+	"updatedAt": "2026-10-24T04:04:41.072+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-24-kimi-k31-pro/d1c0131457feb05a10d2ad40.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-24-kimi-k31-pro/d1c0131457feb05a10d2ad40.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-kimi-k31-pro/d1c0131457feb05a10d2ad40.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image from Moonshot's Kimi K3.1 Pro blog post, with the Kimi logo and model name over the main image (Moonshot AI)",
+			"caption": [
+				{
+					"text": "Cover image from Moonshot's Kimi K3.1 Pro blog post, with the Kimi logo and model name over the main image (Moonshot AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 23 (US time), China's Moonshot AI released Kimi K3.1 Pro. It builds on Kimi K3, whose weights came out in June, with more post-training. It supports a 1-million-token context. Moonshot also released Kimi K3.1 Pro Highspeed, which is 2 to 3 times faster. The company said it would release the weights by November 4."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The response has been strong. The release got 672 points and 427 comments on Hacker News. Artificial Analysis, which measures model performance independently, said Kimi K3.1 Pro ranks fourth on its Intelligence Index, behind Claude Opus 5.5, Claude Sonnet 5.5 and Muse Wonder Full. It added that once the weights are released, it will be the top open model. So has Kimi K3.1 Pro really caught up with Opus 5.5?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: it has caught up on agent work, but not yet on coding.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Moonshot's comparison table puts Kimi K3.1 Pro up against Claude Fable 5.1, GPT-6 Astra, Claude Opus 5.5, DeepSeek-V4.1-Flash-1017 and GLM-5.3 on 46 benchmarks. All results use maximum reasoning effort."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the 46, Kimi K3.1 Pro had the top score on 16, the most of the six models. Opus 5.5 had 14 and GPT-6 Astra had 11. Looking only at Kimi K3.1 Pro and Opus 5.5, there are 41 benchmarks where both have a score. Kimi wins 21 and loses 20. By the numbers, it is nearly a tie."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Split by category, though, the picture changes. On 25 agent benchmarks that involve multiple steps, such as document analysis, web search and financial work, Kimi leads Opus 5.5 with 15 wins and 7 losses. On 10 coding benchmarks, by contrast, it has 3 wins and 6 losses."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Opus 5.5 still leads on coding.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The number Moonshot put at the top of its blog post is Terminal-Bench 4.0. This benchmark tests whether a coding agent can complete tasks in a real terminal environment. Kimi K3.1 Pro scored 65.7%, ahead of GPT-6 Astra (58.2%) and 0.7 points behind Opus 5.5 (66.4%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On other coding benchmarks, the gap widens. Kimi trails 38.1 to 63.3 on Terminal-Bench Science 0.1 and 31.5 to 65.0 on Program Bench, both large leads for Opus 5.5. Kimi's wins are limited to SWE Marathon v1.1, which covers long-running software tasks (51.7 to 46.3), DeepSWE v1.1 (75.5 to 74.2) and a Moonshot internal benchmark."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-kimi-k31-pro/bc9265a0dabb46b7679bb266.png",
+			"width": 1040,
+			"height": 785,
+			"alt": "Coding section of the Kimi K3.1 Pro comparison table, with the top score on each benchmark highlighted in yellow (Moonshot AI)",
+			"caption": [
+				{
+					"text": "Coding section of the Kimi K3.1 Pro comparison table, with the top score on each benchmark highlighted in yellow (Moonshot AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Agent work is a different story. On Humanity’s Last Exam with tools (HLE-Full), Kimi scores 70.0, above Opus 5.5 (67.7). On BrowseComp, which tests finding answers by searching the web, it scores 92.1, ahead of GPT-6 Astra (91.5) and Opus 5.5 (90.8). On OfficeQA Pro v2, which covers financial document analysis, its 64.4 is the highest in the table. That explains why Moonshot gave financial work and 3D creation special emphasis in this release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It costs half as much as Opus 5.5.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Kimi API, Kimi K3.1 Pro costs $2 per million input tokens and $10 per million output tokens. Opus 5.5 costs $4 for input and $20 for output, so Kimi is exactly half. It is also cheaper than the previous model, Kimi K3, at $3 for input and $15 for output. Highspeed costs twice as much as Kimi K3.1 Pro."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The catch is that it is verbose. While Artificial Analysis ran its Intelligence Index, Kimi K3.1 Pro used 150 million output tokens. The median for other models was 87 million. Cheap tokens help less if a model uses more of them for the same work. Artificial Analysis put the cost per task at $2.11. Its output speed was 77.1 tokens per second, 106th of 186 models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As I covered on October 19 in "
+				},
+				{
+					"text": "“Did DeepSeek V4.1 Flash 1017 really beat Opus 5?”",
+					"href": "https://zeroone-dev.medium.com/5b4eb7ccf720"
+				},
+				{
+					"text": ", open models have been chasing the top models by competing on price. Kimi K3.1 Pro shows that the chase has now reached just below Opus 5.5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its hacking ability was lowered on purpose.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What drew the most discussion in this release was not performance but the section on cybersecurity. Moonshot said it saw vulnerability research ability rise steadily as it scaled up post-training. When it traced the cause, it found cybersecurity-related data mixed into its general training data and its reinforcement learning environments. So for Kimi K3.1 Pro, which it will release as open weights, it found this data and removed it from both stages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Moonshot showed the effect with its internal benchmark, xdev-bench-hard. In this test, the model must write and run exploit code on tasks that reproduce real vulnerabilities in software such as the Linux kernel and Node.js. A model from the same pipeline, with the data left in, solved 90.5% of the problems. The public Kimi K3.1 Pro solved 81.0%. That is still far above the previous model, Kimi K3 (33.3%)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-24-kimi-k31-pro/1fcf488f8468fda5f3ddefd7.png",
+			"width": 2400,
+			"height": 1238,
+			"alt": "Results on Moonshot's internal benchmark xdev-bench-hard: the model trained with the cyber data left in solved 90.5%, the public Kimi K3.1 Pro 81.0% (Moonshot AI)",
+			"caption": [
+				{
+					"text": "Results on Moonshot's internal benchmark xdev-bench-hard: the model trained with the cyber data left in solved 90.5%, the public Kimi K3.1 Pro 81.0% (Moonshot AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Moonshot said it will not use open weights to push the frontier of cyber capability. On public benchmarks too, Kimi K3.1 Pro scores 74.7 on ExploitBench, below Opus 5.5 (91.0) and GPT-6 Astra (100). At the same time, Moonshot said it will gradually raise the cyber capability available in open weights. Its reasoning is that when more models can be run by teams themselves, more teams can examine older systems that are hard to get security reviews for."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This section also drew the longest discussion on Hacker News. Some comments pointed out that Moonshot had admitted to lowering the model's capability on purpose. Others said removing the cyber data was a loss."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running it yourself takes an entire GPU server.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Kimi K3.1 Pro weights have not been released yet. But since it is a post-trained version of Kimi K3, Kimi K3 gives a sense of its scale, assuming the architecture is the same. Kimi K3 is a mixture-of-experts (MoE) model with 2.8 trillion total parameters, of which only 104 billion are used per token. It was trained for 4-bit (MXFP4) from the SFT stage onward, and its released files come to about 1,561GB (1,454GiB)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "vLLM's guide says it needs eight or more GB300 GPUs. On AWS, the p6-b300.48xlarge, which combines eight B300 GPUs of the same generation, has 2,100GiB of GPU memory and costs $142.40 an hour on demand. Left running for a full month, that comes to about $102,500. How much of a 1-million-token context the roughly 650GiB left after loading the weights can handle will only be clear once someone actually runs it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are smaller versions too. Among Unsloth's quantized files of Kimi K3, the smallest 1-bit version is 466.4GB. UD-IQ1_S, which Unsloth recommends as a balance of quality and size, is 594GB. According to Unsloth's guide, you need about 610GB of RAM and VRAM combined. Quantized versions of Kimi K3.1 Pro are likely to appear after its weights are released."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But many of the numbers are Moonshot's own measurements.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some of the scores in the comparison table come from Moonshot's own runs, and internal benchmarks are mixed in. A note below the table says the Claude models may have had fallback responses on some tasks. On Terminal-Bench 4.0, Kimi was evaluated with the Claude Code harness. The hallucination rate, which Moonshot says fell from 23.4% for Kimi K3 to 8.3%, also comes from an internal Moonshot test. The blog post notes that it is not an error rate for everyday use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A user also complained on Hacker News that subscription plan usage limits are tight. On the $99 plan, a single session hit the 5-hour limit in 47 minutes. It is one person's experience, but it fits with this being a model that uses a lot of tokens."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the direction is clear. Moonshot has released a model at roughly the level of Opus 5.5 for half the price, and says it will release the weights too. A gap remains in coding. But in agent work, I think the gap between open models and the top models is nearly gone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.kimi.ai/blog/kimi-k3-1-pro",
+					"href": "https://www.kimi.ai/blog/kimi-k3-1-pro"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image from Moonshot's Kimi K3.1 Pro blog post, with the Kimi logo and model name over the main image (Moonshot AI)",
+			"url": "/blog/2026-10-24-kimi-k31-pro/d1c0131457feb05a10d2ad40.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Coding section of the Kimi K3.1 Pro comparison table, with the top score on each benchmark highlighted in yellow (Moonshot AI)",
+			"url": "/blog/2026-10-24-kimi-k31-pro/bc9265a0dabb46b7679bb266.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Results on Moonshot's internal benchmark xdev-bench-hard: the model trained with the cyber data left in solved 90.5%, the public Kimi K3.1 Pro 81.0% (Moonshot AI)",
+			"url": "/blog/2026-10-24-kimi-k31-pro/1fcf488f8468fda5f3ddefd7.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-24-kimi-k31-pro",
+	"sourceSha256": "79f6e2d52c9dfa98cdf7cf07079470f061fbf5bdcade4123c62be17c6d89f6d7",
+	"sourceUpdatedAt": "2026-10-24T04:04:41.072+00:00",
+	"translationPublishedAt": "2026-12-03T01:46:47.239Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:46:47.239Z"
+	}
+}

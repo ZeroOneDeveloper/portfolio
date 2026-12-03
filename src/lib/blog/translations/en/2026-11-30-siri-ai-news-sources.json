@@ -1,0 +1,106 @@
+{
+	"slug": "2026-11-30-siri-ai-news-sources",
+	"title": "The Chosun Ilbo and the BBC join Apple's list of Siri AI news partners",
+	"description": "Apple has partnered with the Chosun Ilbo, the BBC, AP and other outlets. When Siri AI draws on their articles, users can open the original story from its answer.",
+	"publishedAt": "2026-12-01T03:03:37.682Z",
+	"updatedAt": "2026-12-01T02:34:35.086809+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Apple logo (Apple)",
+			"caption": [
+				{
+					"text": "Apple logo ("
+				},
+				{
+					"text": "Apple",
+					"href": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+				},
+				{
+					"text": ")"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you ask about the news and Siri AI has drawn on an article, you can go straight from its answer to the original story on the publisher's site. Siri AI has been able to search the web for information to answer questions since "
+				},
+				{
+					"text": "it was unveiled in September",
+					"href": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Apple said on "
+				},
+				{
+					"text": "November 30",
+					"href": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+				},
+				{
+					"text": " that it has partnered with news outlets including the Chosun Ilbo, the BBC and AP. Siri AI now draws on these outlets' past articles as well as their latest reporting in its answers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Siri AI in Korean has been available in beta "
+				},
+				{
+					"text": "since October 26",
+					"href": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
+				},
+				{
+					"text": ". You can use it on an iPhone that supports Apple Intelligence, running iOS 27.2 or later, with the language set to Korean. Apple has not said when links to partner articles will start appearing in Korean answers."
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Apple logo (Apple)",
+			"url": "/blog/2026-11-30-siri-ai-news-sources/0bdbc48e0fe0ddbcada5a42e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-30-siri-ai-news-sources",
+	"sourceSha256": "944752c09fcbb3fd91c4756688f8ec619dbad2609268bb5a512e3447bb207554",
+	"sourceUpdatedAt": "2026-12-01T02:34:35.086809+00:00",
+	"translationPublishedAt": "2026-12-03T01:56:26.728Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:56:26.728Z"
+	}
+}

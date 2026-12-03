@@ -1,0 +1,308 @@
+{
+	"slug": "2026-10-19-anthropic-public-benefit-fund",
+	"title": "Why Anthropic is creating a public benefit fund with 5% of its equity",
+	"description": "A look at the public benefit fund Anthropic is creating with 5% of its equity: the jobs problem behind it, an equity structure tied to company value, and how it differs from the OpenAI Foundation.",
+	"publishedAt": "2026-10-22",
+	"updatedAt": "2026-10-20T02:32:26.639+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-19-anthropic-public-benefit-fund/39b5fb7d9c23d793a747e950.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-19-anthropic-public-benefit-fund/39b5fb7d9c23d793a747e950.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-anthropic-public-benefit-fund/39b5fb7d9c23d793a747e950.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "\n",
+			"caption": [
+				{
+					"text": "\n"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 18 (US time), Anthropic announced that it will create the Anthropic Public Benefit Fund from its own equity. Subject to shareholder approval, it will put in 5% of its equity. Each time the company's value rises 50% above a set benchmark, the board can decide to add up to 2% more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Anthropic raised funding in May this year, it was valued at $965 billion. At that valuation, 5% is about $48.2 billion. The announcement on X passed 4.83 million views within a day, and Elon Musk replied that the shares should be given directly to the public. Why would an AI company put such a large stake into a public benefit fund?"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-anthropic-public-benefit-fund/b7ffb1d073e867f80596b04d.png",
+			"width": 598,
+			"height": 909,
+			"alt": "Anthropic's public benefit fund announcement, posted on X on October 18 (US time). It had 4.83 million views as of October 19 (X @AnthropicAI).",
+			"caption": [
+				{
+					"text": "Anthropic's public benefit fund announcement, posted on X on October 18 (US time). It had 4.83 million views as of October 19 (X "
+				},
+				{
+					"text": "@AnthropicAI",
+					"href": "http://twitter.com/AnthropicAI"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: Anthropic wants the money for jobs that AI will disrupt to grow along with the company.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic is a public benefit corporation. So work where public benefit and business overlap already happens inside the company, such as safety research, biomedical research and Claude discounts for nonprofits. The new fund is meant for work outside that. The announcement gave examples such as large donations to traditional nonprofits and giving money directly to specific groups."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first problem it named was jobs. Anthropic wrote that AI could create enormous economic value but could also leave many workers insecure. It has already committed $200 million to this problem, but said the pace of AI progress may call for bolder approaches."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The $200 million is the Anthropic Economic Futures Research Fund, set up in July this year. Its research areas include modernizing income support for people who lose their jobs to AI, and giving workers a stake in AI-driven growth before disruption arrives. In effect, the research fund looks for the methods, and the equity fund is the vehicle for actually spending large sums."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In my October 14 post, "
+				},
+				{
+					"text": "“Far from replacing developers, AI is hiring them at ₩500 million a year”",
+					"href": "https://medium.com/@zeroone-dev/a999ffb6738a"
+				},
+				{
+					"text": ", I wrote about AI companies hiring FDEs for hundreds of millions of won. Here, a company that builds AI has in effect admitted that not every job will see its pay rise like that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The fund is built to grow as the company grows.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is also why Anthropic is putting in equity rather than cash. Cash is gone once it is spent, but equity grows with the company's value. On top of that, it added a mechanism to put in 2% more each time the value rises 50%. Anthropic is growing fast. In May, it said its annualized revenue had passed $47 billion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One sentence in the announcement stands out: “Tech companies often give executives compensation that grows in stages. We are directing that equity to the public benefit.” Granting more shares each time the company's value passes a target is a mechanism normally used for executive pay. Elon Musk's pay package, approved by Tesla shareholders in November 2025, works the same way: he receives more shares each time the market cap passes the next milestone. Anthropic has attached the same mechanism to a public benefit fund instead of to executives."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Add the co-founders' pledge at founding to donate 80% of their equity, and the equity donation matching that about half of employees take part in, and about 20% of Anthropic's equity is committed to the public benefit. At the May valuation, that is about $193 billion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is set up as a company (LLC), not a foundation, for a reason.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The fund will not be a US nonprofit foundation (501(c)(3)). It will be a limited liability company (LLC) wholly owned by Anthropic. Anthropic said this lets it move between different approaches, such as donations and direct distributions. It is the same choice Mark Zuckerberg and his wife made in 2015, when they set up the Chan Zuckerberg Initiative as an LLC instead of a foundation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic did say, however, that the Anthropic equity held by the fund will not be used for lobbying or political donations, in the US or abroad."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI took a similar path a year ago.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When OpenAI restructured in October 2025, it renamed its nonprofit the OpenAI Foundation and gave it equity in the for-profit company worth about $130 billion. It also added a mechanism for the foundation to receive more equity if the company's value passes a set threshold. As its first commitment, it pledged $25 billion to health and AI resilience."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The difference is who controls whom. The OpenAI Foundation is a nonprofit that controls the for-profit company. The Anthropic Public Benefit Fund is a subsidiary wholly owned by the company. At OpenAI, the foundation oversees the company. At Anthropic, the company owns the fund."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Musk said to give the shares directly to the public.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reactions were split. Elon Musk replied that he recommends distributing the shares directly to the public, then added that this is what he will do. His first reply got 33,000 likes, more than Anthropic's original post."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-anthropic-public-benefit-fund/d5419dd375edc13705c1881e.png",
+			"width": 598,
+			"height": 245,
+			"alt": "Elon Musk's reply to Anthropic's announcement. It had 1.67 million views as of October 19 (X @elonmusk).",
+			"caption": [
+				{
+					"text": "Elon Musk's reply to Anthropic's announcement. It had 1.67 million views as of October 19 (X "
+				},
+				{
+					"text": "@elonmusk",
+					"href": "http://twitter.com/elonmusk"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anduril founder Palmer Luckey criticized the plan. He said that by public benefit they mean helping everyone except Americans, and that it “smells like USAID 2.0.” Many replies also suspected the fund would flow to groups with a particular political leaning. Where and how the money will be spent has not been decided yet, so that suspicion was bound to come up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Much is still undecided.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 5% becomes final only after shareholder approval. Anthropic has not yet disclosed the company value that triggers the extra 2%, or who will run the fund and how. It said that within a few months it will set out the fund's structure, how it will operate and the value benchmarks for additional equity, and that it will also publish a public benefit report. It has not said when or how the equity will turn into actual money either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI companies are moving past the stage of only worrying about jobs. The scale has grown from a $200 million research fund to an equity fund worth tens of trillions of won. I think the bigger question from here will be who actually gets this money, and how."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://www.anthropic.com/news/public-benefit-fund",
+					"href": "https://www.anthropic.com/news/public-benefit-fund"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover: clay-colored shapes on an ivory background, the official Anthropic wordmark × public benefit fund",
+			"url": "/blog/2026-10-19-anthropic-public-benefit-fund/39b5fb7d9c23d793a747e950.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Anthropic's public benefit fund announcement, posted on X on October 18 (US time). It had 4.83 million views as of October 19 (X @AnthropicAI). Facebook photo 2, Threads post 1",
+			"url": "/blog/2026-10-19-anthropic-public-benefit-fund/b7ffb1d073e867f80596b04d.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Elon Musk's reply to Anthropic's announcement. It had 1.67 million views as of October 19 (X @elonmusk). Facebook photo 3, Threads post 4",
+			"url": "/blog/2026-10-19-anthropic-public-benefit-fund/d5419dd375edc13705c1881e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-19-anthropic-public-benefit-fund",
+	"sourceSha256": "52e3eb5a7eee4468e3aae18d9bccfd050215f65897cbf6b220c13b56edf38c22",
+	"sourceUpdatedAt": "2026-10-20T02:32:26.639+00:00",
+	"translationPublishedAt": "2026-12-03T01:42:15.335Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:42:15.335Z"
+	}
+}

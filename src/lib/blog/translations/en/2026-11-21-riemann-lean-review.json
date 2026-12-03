@@ -1,0 +1,229 @@
+{
+	"slug": "2026-11-21-riemann-lean-review",
+	"title": "Claude proves the Riemann hypothesis",
+	"description": "The joint Lean and Mathlib statement confirmed two checks on the Riemann hypothesis: the statement matched, and the proof passed a recheck. This post separates those checks from the early public CI.",
+	"publishedAt": "2026-11-22T10:04:17.602Z",
+	"updatedAt": "2026-11-22T10:04:08.397+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-21-riemann-lean-review/990a35af00510419c9073cb0.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-21-riemann-lean-review/990a35af00510419c9073cb0.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-21-riemann-lean-review/990a35af00510419c9073cb0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The Riemann hypothesis states that all nontrivial zeros have real part 1/2.",
+			"caption": [
+				{
+					"text": "The Riemann hypothesis states that all nontrivial zeros have real part 1/2."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are 25 primes below 100. There are 168 below 1,000. When the numbers get much larger and counting them one by one becomes hard, can we calculate roughly how many primes there are? Approximately, yes. The harder part is working out how far that estimate can be from the actual count."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 20 in the US, Levent Alpöge, a mathematician at Anthropic, said he had proved the Riemann hypothesis together with Claude in an "
+				},
+				{
+					"text": "announcement",
+					"href": "https://alpo.ge/remark.pdf"
+				},
+				{
+					"text": ". What he released was a four-page explanation and a Lean proof split into 14 files. He did not say which exact Claude model version he used. The next day, November 21, at 13:55 UTC (10:55 p.m. in Korea), "
+				},
+				{
+					"text": "the Lean and Mathlib communities",
+					"href": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+				},
+				{
+					"text": " said in a joint statement that they had confirmed both the statement and the proof of the Riemann hypothesis."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Primes are irregular, but their total count can be estimated.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers 101 and 103 are neighboring odd numbers, and both are prime. By contrast, there are no primes at all from 114 to 126. Up close, the gaps between primes vary widely. But over a large range, you can estimate roughly how many primes there will be."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Riemann hypothesis",
+					"href": "https://www.claymath.org/millennium/riemann-hypothesis/"
+				},
+				{
+					"text": ", if it holds, lets us set a tighter bound on how far that estimate can miss. It is not a formula that pinpoints where the next prime will appear. It is about how much you can trust the answer when you estimate the number of primes over a very large range."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The verification team wrote down the problem first, without the submitted code.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lean checks that each step of a proof follows logically from facts already established. But a correct solution to a different problem is not an answer to the original one. Without importing the submitted files, the verification team separately wrote out the statement to be checked, using only Mathlib, the standard math library. The ordinary Riemann hypothesis was already defined in Mathlib."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The early "
+				},
+				{
+					"text": "GitHub check",
+					"href": "https://github.com/Deicyde/riemann-hypothesis/actions/runs/44813916558"
+				},
+				{
+					"text": " only confirmed that the received files matched the public originals and that Lean could read the separately written problem. The joint statement later said that two tools, Comparator and con-leche, were used to check whether the submission proved exactly that Mathlib statement. Finding the file that contains the answer and confirming that the answer actually solves the problem are separate checks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The released proof code also passed other checkers.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Andrew Sutherland's MIT verification log",
+					"href": "https://math.mit.edu/~drew/grh/"
+				},
+				{
+					"text": " shows that all 175,187 modules built with Lean v4.33.1 and Mathlib v4.33.1. The separately written checkers nanoda and con-leche accepted the entire released proof code. In the public log, con-leche's comparison of five separately written target statements against the submission also passed. The module count reflects the scale of the work. It is not a score for how correct the proof is."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-21-riemann-lean-review/c7c3669f947755ab31fb360e.png",
+			"width": 1200,
+			"height": 620,
+			"alt": "Confirming the original files, matching the target statements and rechecking the proof are separate checks (Source).",
+			"caption": [
+				{
+					"text": "Confirming the original files, matching the target statements and rechecking the proof are separate checks (Source)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Those five statements include two formulations of the ordinary Riemann hypothesis and statements related to Dirichlet L-functions. This does not mean that broader classes of L-functions were checked. The explicit conclusion of the joint statement is the ordinary Riemann hypothesis. According to MIT's log from 1:35 p.m. Korea time on November 22, a separate tool, con-ron, also confirmed that the five target statements matched, and the Lean kernel rechecked all 175,187 modules. The MIT team's full Comparator run was still in progress at that point."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This time, the claim is a new proof, not a translation of an existing one.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Fermat's Last Theorem experiment run with Claude Fable 5.2",
+					"href": "https://zeroone-dev.medium.com/04c8608c9bff"
+				},
+				{
+					"text": " took what people had already proved and translated it into Lean. This time, Alpöge explained, he set the direction of the approach, and later in the work Claude proposed a way to connect an operation called the theta lift. The joint statement verified the result. It did not measure how much the human and the AI each contributed during the research."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The four pages Alpöge released describe that process. They are not the same as a proof paper written so that mathematicians can read it and follow why the method worked. The verification team confirmed that the Riemann hypothesis as we know it was proved in those exact files. Which of the ideas used there can be carried over to other problems is now for people to explain."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alpöge's original announcement",
+					"href": "https://alpo.ge/remark.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "The Riemann hypothesis states that all nontrivial zeros have real part 1/2.",
+			"url": "/blog/2026-11-21-riemann-lean-review/990a35af00510419c9073cb0.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Confirming the original files, matching the target statements and rechecking the proof are separate checks (Source).",
+			"url": "/blog/2026-11-21-riemann-lean-review/c7c3669f947755ab31fb360e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-21-riemann-lean-review",
+	"sourceSha256": "93d27295281617c2b7e3726a182e13c8d60e6c07d697ad198300c4d6aced39b4",
+	"sourceUpdatedAt": "2026-11-22T10:04:08.397+00:00",
+	"translationPublishedAt": "2026-12-03T01:56:21.285Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:56:21.285Z"
+	}
+}

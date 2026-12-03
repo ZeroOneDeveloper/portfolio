@@ -1,0 +1,423 @@
+{
+	"slug": "2026-10-08-openai-decisions-api",
+	"title": "OpenAI releases its own AI that doesn’t talk",
+	"description": "Last month, I introduced Jev, the “AI model that doesn’t talk”. Instead of writing sentences, it chose from a set of options and returned its answer with probabilities attached.",
+	"publishedAt": "2026-10-08T13:25:09+09:00",
+	"updatedAt": "2026-10-08T13:25:09+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"AI",
+		"ChatGPT",
+		"Jevai",
+		"Decisions Api"
+	],
+	"mediumId": "1941fde690da",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%A7%90%EC%9D%84-%EC%95%88-%ED%95%98%EB%8A%94-ai-%EC%9D%B4%EB%B2%88%EC%97%94-openai%EA%B0%80-%EB%83%88%EC%8A%B5%EB%8B%88%EB%8B%A4-1941fde690da",
+	"cover": {
+		"src": "/blog/2026-10-08-openai-decisions-api/1-vPGPyO1hjdktkiBq2XwecA.jpeg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-08-openai-decisions-api/1-vPGPyO1hjdktkiBq2XwecA.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last month, I introduced "
+				},
+				{
+					"text": "Jev, the “AI model that doesn’t talk”",
+					"href": "/blog/2026-09-19-jev-model-that-does-not-talk",
+					"bold": true
+				},
+				{
+					"text": ". Instead of writing sentences, it chose from a set of options and returned its answer with probabilities attached."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Three weeks later, "
+				},
+				{
+					"text": "OpenAI released something similar.",
+					"bold": true
+				},
+				{
+					"text": " On October 6 (US time), it opened "
+				},
+				{
+					"text": "Decisions API",
+					"bold": true
+				},
+				{
+					"text": " to all developers as a public beta. OpenAI had first shown the feature to a limited group at DevDay."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-vPGPyO1hjdktkiBq2XwecA.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": "",
+			"caption": [
+				{
+					"text": "https://openai.com/index/devday-2026-recap/",
+					"href": "https://openai.com/index/devday-2026-recap/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It does the same job as Jev.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Give it a question and a set of options, and "
+				},
+				{
+					"text": "it returns a value, not a sentence.",
+					"bold": true
+				},
+				{
+					"text": " There are three modes."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Yes/no: “Is the object in the photo dented anywhere?” → the probability that it is dented"
+					}
+				]
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-U5Witw8DZbCTuCD7XMW9RA.mp4",
+			"poster": "/blog/2026-10-08-openai-decisions-api/1-U5Witw8DZbCTuCD7XMW9RA.jpg",
+			"width": 720,
+			"height": 360,
+			"alt": "Each object’s probability of being dented: 0.00 for an intact water bottle, 0.86 for a slightly squashed container and 1.00 for a badly crushed can (example animation, OpenAI documentation)",
+			"caption": [
+				{
+					"text": "Each object’s probability of being dented: 0.00 for an intact water bottle, 0.86 for a slightly squashed container and 1.00 for a badly crushed can (example animation, OpenAI documentation)"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Choice: “Which team should handle this inquiry: billing, technical support or account?” → the chosen team and a probability for each option"
+					}
+				]
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-rvQZTAgeYZEBSGHpmP4-0Q.jpeg",
+			"width": 1360,
+			"height": 712,
+			"alt": "An inquiry saying “I was charged twice this month, please refund me” was routed to the billing team (1.00)",
+			"caption": [
+				{
+					"text": "An inquiry saying “I was charged twice this month, please refund me” was routed to the billing team (1.00)"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Score: “How damaged is this delivery box? (intact / slightly damaged / badly damaged)” → roughly which level it is at"
+					}
+				]
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-c7mi7duPRZaqLuISBF7FhA.jpeg",
+			"width": 1360,
+			"height": 771,
+			"alt": "A box with a crushed corner, rated 1 on a scale of 0 to 2, “slightly damaged”",
+			"caption": [
+				{
+					"text": "A box with a crushed corner, rated 1 on a scale of 0 to 2, “slightly damaged”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because the score blends the probabilities for each level, it can also return a value somewhere between “slightly damaged” and “badly damaged.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As with Jev, you can ask "
+				},
+				{
+					"text": "several questions at once",
+					"bold": true
+				},
+				{
+					"text": " about the same text or photo. And as the first example shows, you can include a photo."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-rT9zNluiSw6SrfNg3O1IEQ.jpeg",
+			"width": 1600,
+			"height": 841,
+			"alt": "The structure of a decision model, asking “Which team?” and “Is it urgent?” about one inquiry at the same time (Cloudflare)",
+			"caption": [
+				{
+					"text": "The structure of a decision model, asking “Which team?” and “Is it urgent?” about one inquiry at the same time (Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What differs is how it was built.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In my last post, I quoted one developer’s view."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "“It’s actually not much different from an ordinary LLM with structured output. But the interface is very good.”",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What OpenAI released has exactly that shape. It is not a separate new model. It is GPT-6 Luna, an ordinary model that normally writes text, with "
+				},
+				{
+					"text": "an extra “choose-only” entry point",
+					"bold": true
+				},
+				{
+					"text": " added on top."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That does not mean only the surface changed. It is reportedly "
+				},
+				{
+					"text": "about 10 times faster",
+					"bold": true
+				},
+				{
+					"text": " than calling the same Luna the usual way. So the same model gets that much faster when you have it choose instead of write."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-lWqdAokFSPIawqHSfGXACw.mp4",
+			"poster": "/blog/2026-10-08-openai-decisions-api/1-lWqdAokFSPIawqHSfGXACw.jpg",
+			"width": 626,
+			"height": 388,
+			"alt": "Every second, it looks at the road ahead and picks an unblocked lane, along with a probability (example animation, OpenAI documentation)",
+			"caption": [
+				{
+					"text": "Every second, it looks at the road ahead and picks an unblocked lane, along with a probability (example animation, OpenAI documentation)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jev is still cheaper.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI charges "
+				},
+				{
+					"text": "$0.10",
+					"bold": true
+				},
+				{
+					"text": " per million input tokens, and output is free. Jev charged $0.042, so it costs less than half as much."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But OpenAI is not Jev’s only competitor. On October 1, Cloudflare (Clef) and Amazon (Strands Decider 2B) also released similar models, and both "
+				},
+				{
+					"text": "let anyone download and use",
+					"bold": true
+				},
+				{
+					"text": " them."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-08-openai-decisions-api/1-ZtmzOMJW9tWgq0krv6ykcg.jpeg",
+			"width": 1600,
+			"height": 659,
+			"alt": "Model comparison: higher is more accurate, further right is slower. Clef’s scores were measured by Cloudflare itself (Cloudflare)",
+			"caption": [
+				{
+					"text": "Model comparison: higher is more accurate, further right is slower. Clef’s scores were measured by Cloudflare itself (Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same caveats apply.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jev claimed that “hallucination is mathematically impossible.” I pointed out that this means “the format can’t be wrong,” not “the judgment is right.” The same goes for OpenAI’s version. Because it only answers within the given options, it can’t make things up, but "
+				},
+				{
+					"text": "it can confidently pick the wrong option.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last time, I wrote that “you have to measure for yourself how often it is actually right on your own data.” OpenAI’s documentation says the same thing. To decide how much to handle automatically and where a person should take over, "
+				},
+				{
+					"text": "set the threshold yourself, using examples from your own service where you know the right answer",
+					"bold": true
+				},
+				{
+					"text": ", it says, weighing which costs you more: wrongly letting something through or wrongly filtering something out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the end, what remains is that threshold.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I ended my last post with the Jevons paradox. If a single decision becomes cheap enough, people will make far more of them. Within three weeks, OpenAI, Amazon and Cloudflare have all joined in, so decisions will keep getting cheaper and more common."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Decisions like which team our inquiry goes to, or whether a photo we upload has a flaw, will increasingly be made first by models like these. Only the cases where confidence falls below the threshold will be passed to a person. "
+				},
+				{
+					"text": "I think where we draw that line will decide how much humans still look at.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://developers.openai.com/api/docs/guides/decisions",
+					"href": "https://developers.openai.com/api/docs/guides/decisions"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #OpenAI #DecisionsAPI #Jev #LLM #Development"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-08-openai-decisions-api",
+	"sourceSha256": "2f30679809132b0121f8956de1525199b14a2fecbd365244b58f3113dd7bb78e",
+	"sourceUpdatedAt": "2026-10-08T13:25:09+09:00",
+	"translationPublishedAt": "2026-12-03T01:41:19.044Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:41:19.044Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

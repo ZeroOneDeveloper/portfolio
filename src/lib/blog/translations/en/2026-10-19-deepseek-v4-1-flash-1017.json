@@ -1,0 +1,324 @@
+{
+	"slug": "2026-10-19-deepseek-v4-1-flash-1017",
+	"title": "Did DeepSeek V4.1 Flash 1017 really beat Opus 5?",
+	"description": "On October 17, DeepSeek released V4.1 Flash 1017. DeepSeek itself called it a “minor update,” but the reaction was anything but minor. Within two days, the announcement post on its official X account passed 6.8 million views and 36,000 likes…",
+	"publishedAt": "2026-10-19T15:34:41+09:00",
+	"updatedAt": "2026-10-19T15:37:00+09:00",
+	"readingMinutes": 7,
+	"tags": [
+		"AI",
+		"Deepseek",
+		"LLM",
+		"Open Source",
+		"Machine Learning"
+	],
+	"mediumId": "5b4eb7ccf720",
+	"mediumUrl": "https://medium.com/@zeroone-dev/deepseek-v4-1-flash-1017%EC%9D%80-%EC%A0%95%EB%A7%90-opus-5%EB%A5%BC-%EC%9D%B4%EA%B2%BC%EC%9D%84%EA%B9%8C-5b4eb7ccf720",
+	"cover": {
+		"src": "/blog/2026-10-19-deepseek-v4-1-flash-1017/1-mi8dDj36IW-a6X_SeFHB3A.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-19-deepseek-v4-1-flash-1017/1-mi8dDj36IW-a6X_SeFHB3A.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-deepseek-v4-1-flash-1017/1-mi8dDj36IW-a6X_SeFHB3A.png",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 17, DeepSeek released V4.1 Flash 1017. DeepSeek itself called it a “minor update,” but the reaction was anything but minor. Within two days, the announcement post on its official X account passed 6.8 million views and 36,000 likes, and the model reached No. 1 among trending models on Hugging Face."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What drew attention was a single table in the model card. On DeepSWE, an evaluation of coding agents, it scored 77.0, ahead of Claude Opus 5 (74.0) and GPT-5.6 Sol (73.0)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-19-deepseek-v4-1-flash-1017/1-dTaKLONsoy4rfCh_FirT5w.png",
+			"width": 465,
+			"height": 735,
+			"alt": "Benchmark table from the DeepSeek V4.1 Flash 1017 model card, with the highest score in each evaluation highlighted in yellow (Hugging Face)",
+			"caption": [
+				{
+					"text": "Benchmark table from the DeepSeek V4.1 Flash 1017 model card, with the highest score in each evaluation highlighted in yellow (Hugging Face)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But something seems off. This is not a new model, just a “minor update.” How could it overtake Opus 5 in little more than a month?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: the model has not changed",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1017 is exactly the same size as V4.1 Flash, which came out on September 10. On Hugging Face, both models list 763,205,315,794 parameters, identical down to the last digit. The architecture is the same too. It is a mixture-of-experts (MoE) model with more than 760 billion parameters in total, but it actually uses only 8 billion to 16 billion of them to process each token. It reads up to 1 million tokens at a time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The size is the same, but the scores rose sharply. Compared with the earlier V4.1 Flash, its score on Terminal-Bench 4.0, an evaluation of terminal tasks, jumped from 31.2 to 42.3, and its ProgramBench score from 20.3 to 29.1. DeepSeek said it improved on both performance and cost: higher scores, shorter answers, and tasks finished faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What changed is the amount of practice",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek has not said exactly what it did for 1017. But the V4.1 Flash technical report offers a hint. It says post-training followed the standard sequence of SFT, reinforcement learning (RL), and on-policy distillation (OPD) with no changes to the algorithms, and that all the real changes were on the data side. Tasks for agents to solve, and environments to solve them in, were generated automatically at large scale, and the data, the tasks, and the number of attempts were steadily increased. This is exactly the approach I covered last month in "
+				},
+				{
+					"text": "“The training data must have run out, so why does AI keep getting better?”",
+					"href": "/blog/2026-09-07-why-ai-keeps-improving"
+				},
+				{
+					"text": ": mass-producing an endless supply of automatically graded tests for AI to practice on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Put simply, the same brain was given more workbooks to work through. Retraining a model from scratch takes months and enormous cost, but more practice can be added in a matter of weeks. 1017 came out just five weeks after V4.1 Flash."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Z.ai's GLM-5.3 also kept GLM-5.2 as its base model, but raised its score on its own evaluation by 50% by adding more practice environments. Model competition is now shifting from who builds a bigger new model to who builds more practice grounds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So did it really beat Opus 5?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Read the whole table, and the story changes a little. The model card compares it with Opus 5 on 11 evaluations, and 1017 wins 4 of them."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Wins: DeepSWE 77.0 vs. 74.0, Automation-Bench 60.5 vs. 50.3, Agents’ Last Exam 35.4 vs. 28.6, Apex Bench 72.1 vs. 65.8"
+					}
+				],
+				[
+					{
+						"text": "Clear losses: HLE (no tools) 42.6 vs. 56.3, Terminal-Bench 4.0 42.3 vs. 51.8, ProgramBench 29.1 vs. 37.0, NL2Repo-Bench 68.2 vs. 75.3"
+					}
+				],
+				[
+					{
+						"text": "It lost the remaining three image-understanding evaluations by 1 to 2 points."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It came out ahead on evaluations where the model works through multiple steps like an agent, but trailed by 9 to 14 points on reasoning through very hard problems (HLE) and on terminal tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "And one more thing. The comparison is with Opus 5. Anthropic released Opus 5.5 on September 22 and said it was a large improvement over Opus 5. There is no official table yet that puts 1017 side by side with Opus 5.5. So, strictly speaking, it is closer to “it beat Opus 5, a generation behind, on a few agent evaluations.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The real advantage is price",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, what excites people is the price more than the scores. On the DeepSeek API, 1017's output price is $1.20 per million tokens, or $0.60 during off-peak hours. Opus 5.5 costs $20, and Opus 5 costs $25. For output, that makes it about 17 times cheaper than Opus 5.5, and 33 times cheaper off-peak. Input is about 13 times cheaper too, at $0.30 versus $4."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is also the part that spread on X. One user had both models create the same rocket launch scene and compared the results: GPT-6.1 Sol took 5 minutes and cost $6.10, while 1017 took 3 minutes and cost $0.78. Far more of the reactions say “this good, at this price?” than “Opus 5-class.”"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-10-19-deepseek-v4-1-flash-1017/1-BW5m5g73alqeI4L_7tynsQ.mp4",
+			"poster": "/blog/2026-10-19-deepseek-v4-1-flash-1017/1-BW5m5g73alqeI4L_7tynsQ.jpg",
+			"width": 520,
+			"height": 520,
+			"alt": "Comparison of the same rocket launch scene: DeepSeek V4.1 Flash 1017 on the left ($0.78, 3 minutes), GPT-6.1 Sol on the right ($6.10, 5 minutes) (X @Bhavani_00007)",
+			"caption": [
+				{
+					"text": "Comparison of the same rocket launch scene: DeepSeek V4.1 Flash 1017 on the left ($0.78, 3 minutes), GPT-6.1 Sol on the right ($6.10, 5 minutes) (X "
+				},
+				{
+					"text": "@Bhavani_00007",
+					"href": "http://twitter.com/Bhavani_00007"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you use it in Korea, watch the time of day as well. DeepSeek charges double during weekday peak hours, which are 10 a.m. to 1 p.m. and 3 p.m. to 7 p.m. Korea time. Unfortunately, that overlaps heavily with working hours. Outside those hours you pay half, and weekends and Chinese public holidays are discounted all day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anyone can download and use it. But…",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The weights are released under the MIT license, so anyone can download them, modify them, and use them commercially. But running it yourself takes serious hardware. The download alone is 510GB."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running the original model as-is takes eight GPUs as a baseline. The inference code DeepSeek released splits the model across eight GPUs and runs the expert parts in 4-bit and the rest in 8-bit. With 80GB H100s, you need eight of them (640GB) to load the weights and still have room for context. Renting a server with eight H100s from a cloud provider such as AWS costs about $55 an hour, or about $40,000 if you keep it running for a full month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For personal hardware, a Mac Studio is the realistic option. The Japanese company Elvez ran a version reduced to 2-bit on a single Mac Studio (M3 Ultra) with 512GB of memory, at about 36 tokens per second. According to the company, its 196-billion-parameter memory table (Engram) reads only the rows it needs, when it needs them, so only about 152GiB stays loaded in memory. However, this file runs only on Elvez's engine. The M5 Ultra Mac Studio now on sale starts at ₩9,490,000 in Korea, and the 512GB memory option arrives in late October."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So in practice, most people will use it through the API. It also supports the Anthropic API format, so you can plug it straight into tools such as Claude Code as a backend. Claude Code was also the tool DeepSeek used to measure its Terminal-Bench scores. Services that called the existing deepseek-v4-flash name were switched to 1017 without any changes on their side."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "No more waiting for the next model",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Models used to get better only when the next version came out. Now the same model moves up a step within a few weeks, because all it takes is more practice grounds. So asking “Is it good enough, at this price, on the evaluations that fit my work?” now matters more than asking “Which model is No. 1?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+					"href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-19-deepseek-v4-1-flash-1017",
+	"sourceSha256": "f0e5944c73ae72deabe03ecbea8a11147763cc88dd42234086ea28ae353403db",
+	"sourceUpdatedAt": "2026-10-19T15:37:00+09:00",
+	"translationPublishedAt": "2026-12-03T01:43:14.709Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:43:14.709Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

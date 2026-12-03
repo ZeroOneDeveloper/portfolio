@@ -1,0 +1,168 @@
+{
+	"slug": "2026-09-13-gpt-live-1-api",
+	"title": "OpenAI releases GPT-Live-1 through its API",
+	"description": "On the 10th, OpenAI made GPT-Live-1 available through its API. It is the same model that first shipped in ChatGPT's voice mode, and now any developer can build it into their own app. After watching the announcement video on YouTube, I was left with one question: “So how is this different from the voice AI we've had until now…",
+	"publishedAt": "2026-09-13T19:04:34+09:00",
+	"updatedAt": "2026-09-14T10:05:53+09:00",
+	"readingMinutes": 4,
+	"tags": [
+		"Voice Assistant",
+		"ChatGPT",
+		"Tts",
+		"Stt"
+	],
+	"mediumId": "add9500adaaa",
+	"mediumUrl": "https://medium.com/@zeroone-dev/gpt-live-1-api-%EC%B6%9C%EC%8B%9C-add9500adaaa",
+	"cover": {
+		"src": "/blog/2026-09-13-gpt-live-1-api/1-UEoreN0jB1EljvNbZZyQMA.png",
+		"width": 1080,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-09-13-gpt-live-1-api/1-UEoreN0jB1EljvNbZZyQMA.thumb.jpg",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-09-13-gpt-live-1-api/1-UEoreN0jB1EljvNbZZyQMA.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "youtube",
+			"id": "OSaP6bJoU44",
+			"title": "YouTube video",
+			"thumbnail": {
+				"src": "/blog/2026-09-13-gpt-live-1-api/youtube-OSaP6bJoU44.jpg",
+				"width": 1280,
+				"height": 720
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the 10th, OpenAI made GPT-Live-1 available through its API. It is the same model that first shipped in ChatGPT's voice mode, and now any developer can build it into their own app. After watching the announcement video on YouTube, I was left with one question: “So how is this different from the voice AI we've had until now?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the key point of this announcement is that “the AI listens while it speaks.” Until now, voice AI has worked more like a walkie-talkie. One side has to finish talking before the other can speak. GPT-Live-1 works like a phone call. You can cut in while it is talking, say “uh-huh, right” along the way, or briefly talk to the person next to you, and the conversation does not break. (This is called “full duplex.”)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-13-gpt-live-1-api/1-5a1QdLypXyTzNU_xF8_JlQ.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "First, the whole architecture has changed. Earlier voice AI worked like a relay through three stages: “transcribe → think → read aloud.” Every handoff took time, and some of the timing and context of speech leaked out along the way. GPT-Live-1 handles both listening and speaking in one model. One customer says that switching to this architecture cut its code by 80%, and it deleted 23,000 lines."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, it separates the “mouth” from the “brain.” GPT-Live-1 handles the conversation. Complex judgment, booking, search and similar tasks are passed to a brain model attached behind it (such as GPT-6 Astra; models from other companies also work). The conversation continues while the brain is working. It is similar to a front-desk agent who keeps talking with a customer while handing the request to the right department. This is the opposite direction from the existing Realtime API, where one model did all the listening, thinking and speaking."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-13-gpt-live-1-api/1-1nsQ_MFydmbIH_m8136_NA.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-13-gpt-live-1-api/1-LS7JmrVydbU0aLP7_VVXKQ.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Third, the numbers show a better “conversational rhythm.” On Full Duplex Bench, an evaluation that measures how naturally a model handles interruptions, verbal acknowledgments and short pauses, it scored 30 percentage points higher than its predecessor, GPT-Realtime-2.1. In the language-learning app Speak, cases of the tutor cutting in while a learner is thinking dropped by about 80%. Yelp says the rate at which it handles phone reservations improved noticeably. One caveat: the “No. 1 in voice agent evaluations” result is for GPT-Live-1 paired with Astra, not for GPT-Live-1 on its own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fourth, the price is $0.05 per minute. That is about $3 an hour, but it covers only the “mouth.” The “brain” is billed separately. Total cost will vary widely depending on which brain you attach. Twelve new voices have been added, and it can connect directly to regular phone lines."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the end, I think the core of GPT-Live-1 is not that voice AI got smarter. It is that it can now keep up with the rhythm of human conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The standard for voice AI is also shifting. It is moving beyond “how accurately does it understand” to how naturally it can go back and forth, and how freely you can combine the mouth and the brain."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A limited-time demo is open on the announcement page, and OpenAI suggests deliberately trying it somewhere noisy, like a café or on the street."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I expect another big shift in the customer service market soon."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#OpenAI #GPTLive1 #VoiceAI #VoiceAgent"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-13-gpt-live-1-api",
+	"sourceSha256": "cc5444e7bacf552926a0f464b42a0d6b82388381c4c988a879989ccecc55e555",
+	"sourceUpdatedAt": "2026-09-14T10:05:53+09:00",
+	"translationPublishedAt": "2026-12-03T01:33:27.913Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:33:27.913Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

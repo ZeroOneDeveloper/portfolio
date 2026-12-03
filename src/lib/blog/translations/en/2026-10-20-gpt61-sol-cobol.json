@@ -1,0 +1,302 @@
+{
+	"slug": "2026-10-20-gpt61-sol-cobol",
+	"title": "OpenAI's GPT-6.1 Sol scores 97.9% on COBOL migration, but can it move bank systems?",
+	"description": "On October 19 (US time), OpenAI showed how much its models have improved in programming languages with little training data, such as COBOL, Fortran and Visual Basic. COBOL stands out most. In an evaluation that moves old COBOL programs…",
+	"publishedAt": "2026-10-21T12:32:14+09:00",
+	"updatedAt": "2026-10-21T12:32:14+09:00",
+	"readingMinutes": 7,
+	"tags": [
+		"AI",
+		"OpenAI",
+		"Cobol",
+		"Software Development",
+		"Legacy Modernization"
+	],
+	"mediumId": "fd5bcc129531",
+	"mediumUrl": "https://medium.com/@zeroone-dev/gpt-6-1-sol%EC%9D%B4%EB%A9%B4-%EC%9D%80%ED%96%89-cobol%EB%8F%84-%EC%98%AE%EA%B8%B8-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C-fd5bcc129531",
+	"cover": {
+		"src": "/blog/2026-10-20-gpt61-sol-cobol/1-KqR5zYJKBR-OgLpCIDHIsw.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-20-gpt61-sol-cobol/1-KqR5zYJKBR-OgLpCIDHIsw.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-gpt61-sol-cobol/1-KqR5zYJKBR-OgLpCIDHIsw.png",
+			"width": 1600,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 19 (US time), OpenAI showed how much its models have improved in programming languages with little training data, such as COBOL, Fortran and Visual Basic. COBOL stands out most. In an evaluation that moves old COBOL programs into other languages, GPT-6.1 Sol got 97.9% right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "COBOL was first designed in 1959, and it still sits deep inside bank systems. According to IBM figures that OpenAI cited, COBOL underpins more than 40% of online banking systems, 80% of in-person card payments and 95% of ATM transactions. OpenAI's announcement on X, posted on the morning of October 20 (Korea time), passed 460,000 views within five hours. Does this mean banks can now simply hand their COBOL to AI to migrate?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The short answer: the migration skill is nearly there.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's COBOL migration evaluation has a model move a COBOL program into one of C++, Java, Kotlin, Python or Rust, then grades it with hidden tests the model has not seen. The output must match the original program's down to the byte, and failing even one test counts as a failure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a reason the standard is strict. When a value has more decimal places than it can hold, COBOL simply drops the extra digits unless it is explicitly told to round. If a migration turns this into rounding, the program runs without errors, but the amounts come out different. OpenAI used this example too, explaining that business rules live in detailed behaviors such as rounding rules and how missing records are handled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By this standard, GPT-6.1 Sol scored 86.6% at low reasoning effort and 97.9% at high reasoning effort. The previous generation, GPT-5.6 Sol, scored 5.4% at the same low setting, and GPT-6.1 Sol used only 61% of its cost. OpenAI said the evaluation is nearly saturated."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-gpt61-sol-cobol/1-DcZlVOs0WQ79Ft2KdRSSMA.png",
+			"width": 620,
+			"height": 532,
+			"alt": "OpenAI's COBOL migration results. Points toward the top left are cheaper and more accurate, and GPT-6.1 Sol, the yellow dot, sits at the very top at about $1 (OpenAI).",
+			"caption": [
+				{
+					"text": "OpenAI's COBOL migration results. Points toward the top left are cheaper and more accurate, and GPT-6.1 Sol, the yellow dot, sits at the very top at about $1 (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is also worth noting. According to the chart, GPT-6.1 Sol spends about $1 per program to reach 97.9%. The top model, GPT-6 Astra, costs about $2 to $4.50 per program to reach 96 to 97%. GPT-6.1 Sol was released on September 29, and its API price is $2 per million input tokens and $10 per million output tokens."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "COBOL is still the hardest language for writing new code.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI released one more evaluation. MultiLangBench has models write, from scratch in 20 languages, a program that behaves exactly like the SQLite database. It is scored with SQLite's original tests, adapted for this setup, and the evaluation tools and tests are published on GitHub."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here, GPT-6 Astra passed 87.4% on average across the 20 languages. GPT-5.6 Sol scored 26.8%. Broken down by language, though, COBOL alone lags at 72.1%. The other 19 languages all scored above 83%. The low-cost GPT-6 Luna averaged 40.3% at $0.77 per problem, about 78% cheaper than GPT-5.6 Sol ($3.48)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-gpt61-sol-cobol/1-e00dMnnt5CAtwaRMW0h5Hw.png",
+			"width": 592,
+			"height": 950,
+			"alt": "Results by language for writing a program that behaves exactly like SQLite. The blue bars are GPT-6 Astra, and only COBOL, highlighted in yellow, is low at 72.1% (OpenAI).",
+			"caption": [
+				{
+					"text": "Results by language for writing a program that behaves exactly like SQLite. The blue bars are GPT-6 Astra, and only COBOL, highlighted in yellow, is low at 72.1% (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To sum up, moving existing COBOL into other languages is nearly solved, while writing large new programs in COBOL is not there yet. What banks need is the former."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The language is not where banks get stuck.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Among the replies to OpenAI's announcement, one that drew wide agreement read: “COBOL or any other language was never the problem. The problem is 40 years of business rules that were never documented, and the only person who knew why a field turns negative on certain days retired in 2009.” Another reply said that having AI write regression tests for a 40-year-old system before changing a single line of code could be as valuable as the migration itself."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-gpt61-sol-cobol/1-C8byjRe8_w1DwR-vvN0gNg.png",
+			"width": 598,
+			"height": 263,
+			"alt": "A reply to OpenAI's announcement arguing that the problem is not COBOL but undocumented business rules (X @pggalaviz).",
+			"caption": [
+				{
+					"text": "A reply to OpenAI's announcement arguing that the problem is not COBOL but undocumented business rules (X "
+				},
+				{
+					"text": "@pggalaviz",
+					"href": "http://twitter.com/pggalaviz"
+				},
+				{
+					"text": ")."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI says the same. It wrote that applying this to software running in production still requires expert review, plus tests based on the system's business rules and the systems connected to it. The 97.9% figure comes from problems where the answer-key tests were already in place. In a real bank, building those tests is a major job in itself. This is exactly what I described in "
+				},
+				{
+					"text": "“Far from being replaced by AI, developers are being hired at ₩500 million a year”",
+					"href": "/blog/2026-10-14-forward-deployed-engineers"
+				},
+				{
+					"text": ": the way of working that lives in the heads of the people in charge, not in documents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korea's KB Kookmin Bank is also moving COBOL to Java.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Banks in Korea have already started down this path. When KB Kookmin Bank issued the tender for phase two of its core banking modernization in March, it allocated ₩159.7 billion to the in-person segment and ₩110 billion to the non-face-to-face segment. The in-person segment's development scope includes converting COBOL to Java, and the bank decided to use AI-based code conversion tools as well. Even so, a bank official said some deposit, loan and foreign exchange operations will still run on the mainframe after the 20-month project ends."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In July, the bank also opened the KB AI Development Center. It uses AI coding agents such as Claude Code, with its own “harness” that automatically applies the bank's development standards and security policies. OpenAI is not the only company eyeing this market. In February, when Anthropic posted that Claude Code could analyze and modernize COBOL systems, shares of IBM, which sells the mainframes that bank COBOL runs on, fell 13% in a single day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These are in-house evaluations, and that deserves scrutiny.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI built both evaluations itself. MultiLangBench is public, but for the COBOL migration evaluation, OpenAI disclosed neither the number of tasks nor which programs were migrated."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Outside measurements tell a different story. Code Migration, from the AI evaluation company Vals AI, has models move 30 entire program repositories into other languages, and it includes a COBOL-to-Java task. As of October 18, GPT-6.1 Sol ranks fifth on this evaluation at 65.1%. First-place Claude Sonnet 5.5 at 69.8% and third-place GPT-6 Astra at 67.7% are ahead, but GPT-6.1 Sol costs $6.51 per test, less than a tenth of Claude Sonnet 5.5's $75.83."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-20-gpt61-sol-cobol/1-VlPTsEtI7oYxz7jly9nDwg.png",
+			"width": 1200,
+			"height": 354,
+			"alt": "Vals AI's Code Migration rankings. GPT-6.1 Sol, highlighted in yellow, ranks fifth but has the lowest cost per test among the top eight models (Vals AI).",
+			"caption": [
+				{
+					"text": "Vals AI's Code Migration rankings. GPT-6.1 Sol, highlighted in yellow, ranks fifth but has the lowest cost per test among the top eight models (Vals AI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because the task size and scoring differ, 97.9% and 65.1% cannot be compared directly. What it does show is that there is still a gap between moving a single program and moving an entire repository, and that the low cost holds up even when measured from outside."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost of moving one COBOL program with AI has dropped to the ₩1,000 range. From here, I think the cost will come from figuring out why that code behaves the way it does, and from showing that it still behaves the same after the move. In banks' next-generation core system projects, I expect the work people do to shift from writing code to pinning that behavior down in tests."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/low-resource-programming-languages/",
+					"href": "https://openai.com/index/low-resource-programming-languages/"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-20-gpt61-sol-cobol",
+	"sourceSha256": "c3ef90c5cbf5bcfdebec87414bff735f85100d771846e1e4b917e7c8ccf9211b",
+	"sourceUpdatedAt": "2026-10-21T12:32:14+09:00",
+	"translationPublishedAt": "2026-12-03T01:44:44.389Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:44:44.389Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

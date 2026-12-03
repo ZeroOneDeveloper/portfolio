@@ -1,0 +1,469 @@
+{
+	"slug": "2026-10-12-sovac-2026-social-innovation-ai",
+	"title": "Social ventures and nonprofits showed how they use AI on the ground at SOVAC 2026.",
+	"description": "SOVAC 2026 took place at COEX in Seoul on September 21–22. SOVAC brings together organizations that work on social problems, such as social enterprises, nonprofits and corporate foundations. This year it was held alongside the Korea Chamber of Commerce and Industry’s “Korea Social Value Festa,” and about 400…",
+	"publishedAt": "2026-10-12T15:55:46+09:00",
+	"updatedAt": "2026-10-12T15:55:46+09:00",
+	"readingMinutes": 8,
+	"tags": [
+		"AI",
+		"Sovac",
+		"Social Value Connect"
+	],
+	"mediumId": "274dd6a4265c",
+	"mediumUrl": "https://medium.com/@zeroone-dev/sovac-2026%EC%97%90-%EB%82%98%EC%98%A8-%EC%82%AC%ED%9A%8C%ED%98%81%EC%8B%A0-%ED%98%84%EC%9E%A5%EC%9D%98-ai-%EC%82%AC%EB%A1%80-274dd6a4265c",
+	"cover": {
+		"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-bMSGhnPNhRGgao-rx_SHOQ.jpeg",
+		"width": 900,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-bMSGhnPNhRGgao-rx_SHOQ.thumb.jpg",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-bMSGhnPNhRGgao-rx_SHOQ.jpeg",
+			"width": 900,
+			"height": 900,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SOVAC 2026 took place at COEX in Seoul on September 21–22. SOVAC brings together organizations that work on social problems, such as social enterprises, nonprofits and corporate foundations. This year it was held alongside the Korea Chamber of Commerce and Industry’s “Korea Social Value Festa,” and about 400 organizations took part."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI came up all over the event. Many of the stories came not from big tech companies but from organizations that meet people in the field and have tried AI themselves. Here are the cases that stood out."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-z74ChS1ihW2VdLUzCAnIog.jpeg",
+			"width": 800,
+			"height": 533,
+			"alt": "Na Seok-kwon, CEO of the Center for Social Value Enhancement Studies, introducing SEE SV on the SOVAC 2026 stage at COEX on September 22 (Center for Social Value Enhancement Studies)",
+			"caption": [
+				{
+					"text": "Na Seok-kwon, CEO of the Center for Social Value Enhancement Studies, introducing SEE SV on the SOVAC 2026 stage at COEX on September 22 (Center for Social Value Enhancement Studies)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI notices when an older rider falls.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The social venture Byeolttareogaja put sensors on the motorcycles of older residents in Yesan County, South Chungcheong Province. The sensors record only movement and impact, with no camera. AI reviews these records and tells risky riding apart from real accidents. When it judges that an accident has happened, it connects to 119 and 112, Korea’s emergency and police numbers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CEO Kim Kyung-mok focused on one problem: if an older person collapses after an accident with no one nearby, or with the phone out of reach, they cannot call for help. Speaking on stage at the opening ceremony, Kim said the service has so far "
+				},
+				{
+					"text": "saved 11 older people",
+					"bold": true
+				},
+				{
+					"text": ". Accidents that used to be discovered only about an hour later are now found within about a minute, Kim said."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to Kim, what the project needed before any technology was the trust of local residents. Building it took about two years. Money is also a problem. The project has saved 11 people, but its revenue was only about ₩100 million. Real-time response and ongoing checks on the AI, on the other hand, cost a lot. Still, Kim said, “I can’t stop. I can’t betray that trust.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI organizes pharmacists’ counseling records.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The nonprofit Neulpeum Gachi runs a “Visiting Medication Counseling Center,” where pharmacists go out into neighborhoods and counsel residents on how they take their medicines. Writing up the records after each session used to take a fair amount of time. Now the team uses Caring Note, which drafts the medication record from a recording of the session. It is a tool built together with IT developers, with support from the Kakao Impact Foundation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The time spent on records fell to "
+				},
+				{
+					"text": "one third",
+					"bold": true
+				},
+				{
+					"text": " of what it was. In the 18 months after the tool was introduced, counseling sessions grew from 10 to 53, residents met grew from "
+				},
+				{
+					"text": "120 to 437",
+					"bold": true
+				},
+				{
+					"text": ", and participating pharmacists grew from 6 to 30."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Since May this year, Neulpeum Gachi staff have been building the programs they need themselves with AI coding tools. Examples include a tool that turns handwritten notes into to-do lists and a program for scheduling counseling sessions with pharmacists. CEO Park Sang-won also built an app that sends reminders so the team does not miss grant application deadlines. Park said, “I often thought that if we couldn’t modify the tools IT developers built for us, they weren’t really ours.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There were obstacles in the field, too. In places with poor internet, recordings were sometimes lost. When the team met residents with disabilities, some of what came up was hard to fit into the existing forms. The team is now building a feature in which AI analyzes more than 500 accumulated counseling records and marks cases that need a closer look with traffic-light colors."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-sCuE3MPUPH_e_oLPFcJ1vw.jpeg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Kakao Impact Foundation presenting AI use cases from social innovation work on September 22 (Kakao)",
+			"caption": [
+				{
+					"text": "Kakao Impact Foundation presenting AI use cases from social innovation work on September 22 (Kakao)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kakao Impact Foundation also tried AI inside its own organization first. The share of staff who had changed the way they work with AI rose from 29% in April to "
+				},
+				{
+					"text": "65%",
+					"bold": true
+				},
+				{
+					"text": " by the end of August, and staff reported saving an average of "
+				},
+				{
+					"text": "107 minutes",
+					"bold": true
+				},
+				{
+					"text": " a day. The foundation also published a guide, open to anyone, that lays out this process of changing how work is done with AI, known as AX (AI transformation), in five stages. Chair Ryu Sukyoung said AI can speed up how nonprofits solve problems, adding, “The smaller the organization, the greater that potential.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI makes a check-in call every week.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The social enterprise AIWorks, through a Korea Hana Foundation program, places weekly AI check-in calls to about 200 North Korean defectors. The AI talks with them about seven topics: health, meals, sleep, medication, emotional well-being, daily life and safety. If it picks up a warning sign, it alerts the staff member in charge right away. It also asks follow-up questions based on earlier calls."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CareVia, run together with SKT, uses AI to automate behavior records at facilities that care for people with developmental disabilities. It is in use at 12 facilities and has reportedly cut "
+				},
+				{
+					"text": "up to 90%",
+					"bold": true
+				},
+				{
+					"text": " of the time spent on records."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-LbDiddGVj2pKQbf6ipOz5w.jpeg",
+			"width": 1190,
+			"height": 1328,
+			"alt": "AIWorks’ booth information card for SOVAC 2026 (AIWorks blog)",
+			"caption": [
+				{
+					"text": "AIWorks’ booth information card for SOVAC 2026 (AIWorks blog)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Users can now choose their voice.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NC Cultural Foundation distributes My AAC for free. The app lets people who have difficulty communicating through speech talk by pressing picture buttons. Team lead Noh Yu-ran, who gave the presentation, shared a story heard while meeting users during the app’s rebuild. A middle-aged man said that when he turned on AAC in a café, it spoke in a woman’s voice, and everyone around turned to look."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "“Buying a coffee shouldn’t draw stares. It was uncomfortable, and I didn’t want to use it anymore.”",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the foundation added AI voices, letting users pick the one closest to their own from voices of different ages and genders. In the two years since the new app was released, users have passed "
+				},
+				{
+					"text": "337,000",
+					"bold": true
+				},
+				{
+					"text": ", and the picture buttons have been pressed 5.4 million times."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-12-sovac-2026-social-innovation-ai/1-j0523_vHndF8B4ZVHjkbEg.jpeg",
+			"width": 1220,
+			"height": 1140,
+			"alt": "The My AAC App Store listing. The screen on the right lets users choose male or female AI voices for a child, a young adult or a middle-aged adult (NC Cultural Foundation)",
+			"caption": [
+				{
+					"text": "The My AAC App Store listing. The screen on the right lets users choose male or female AI voices for a child, a young adult or a middle-aged adult (NC Cultural Foundation)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI analyzed loan interview calls.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Social Solidarity Bank is a nonprofit that listens to people’s circumstances rather than relying on credit scores, and lends money without collateral. A KAIST research team transcribed its phone interviews with 375 applicants and classified them with AI. In "
+				},
+				{
+					"text": "43%",
+					"bold": true
+				},
+				{
+					"text": " of the calls, circumstances that were not in the application came up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, people make the decisions. The presentation made clear that the AI was used as an analysis tool for reviewing the screening process and “does not make judgments in place of the reviewers.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI drafts social impact evaluations, too.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Center for Social Value Enhancement Studies, founded by SK, unveiled SEE SV for the first time. It is an AI platform that measures the results of corporate social contribution programs. When users upload materials, the AI first proposes evidence and a draft judgment, and a person makes the final decision. Results that people revise and confirm are fed back to refine the AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Take a lunch-box program for children who go without meals. In the past, the evaluation stopped at “cost per lunch box × number of meals provided.” SEE SV also puts a money value on the effect of children not losing the chance to keep up with their schoolwork. The center plans to open a pilot version first at the end of this year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the same session, Choi Ye-suk of ChildFund Korea said, “Reaching people is not the same as changing things,” and Park Seong-jae of Hyundai Marine & Fire Insurance said, “The moment a metric becomes a target, it is no longer a good metric.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Hadong, a brewer built a bus app for ₩3 million.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before the main event, the SOVAC Salon “Local and AX,” held in Seongsu-dong on September 1, turned to local stories. Lee Kang-hee runs Dareun Pado, a traditional liquor brewery in Hadong, South Gyeongsang Province. Lee worked as an IT and game developer in Seoul for 10 years before moving back home. Lee also spoke on the main event stage."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Customers said the bus information was wrong. On Korean portal maps, a trip that takes 8 minutes was listed as 1 hour and 20 minutes. Lee spent three months riding the buses and timing them, then built a bus app. It cost "
+				},
+				{
+					"text": "₩3 million",
+					"bold": true
+				},
+				{
+					"text": ". The same year, South Gyeongsang Province spent "
+				},
+				{
+					"text": "₩3.4 billion",
+					"bold": true
+				},
+				{
+					"text": " to build a system that integrates bus data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But when Lee asked local grandmothers whether accurate bus times mattered to them, the answer was, “Not interested. What matters is sitting at the stop for an hour or two and chatting.” Lee said putting sunshades and air conditioning at bus stops might be the better policy, and put it this way:"
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "“The question we never asked was ‘Who rides the bus?’”",
+						"italic": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lee also talked about a frozen gimbap company Lee worked with for four years. After organizing 1,400 documents and 42,000 pieces of data, the company connected a publicly released AI model that anyone can use to its existing CCTV cameras, instead of buying a ₩6 million camera. Now it can track gimbap output in real time. Lee said, “There is no magic wand.” What was truly valuable, Lee said, was those four years of moving the data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Other presenters included Metacrowd, which showed Voice Shield, a tool that uses AI on the phone itself to analyze calls and catch voice phishing, and Ruffle, which presented AI media art made together with visually impaired artists."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI notices. People decide.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Put together, the cases share a pattern. AI took on recording, sorting and spotting risks early. Some groups, like Neulpeum Gachi, used the time saved to meet more people. Deciding what to do stayed with people to the end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://socialvalueconnect.com",
+					"href": "https://socialvalueconnect.com"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-10-12-sovac-2026-social-innovation-ai",
+	"sourceSha256": "a2419cf0b63ed52894d5a57e5b4107cbf1aa96c5b015de164e6119535803c8ed",
+	"sourceUpdatedAt": "2026-10-12T15:55:46+09:00",
+	"translationPublishedAt": "2026-12-03T01:41:50.959Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:41:50.959Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

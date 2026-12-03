@@ -1,0 +1,389 @@
+{
+	"slug": "2026-11-10-strands-decider",
+	"title": "Amazon replaced Claude Sonnet 4.6 in ticket classification and cut costs by 98%",
+	"description": "How Amazon moved its internal ticket classification from Claude Sonnet 4.6 to the decision model Strands Decider E4B, cutting costs to about 1/44, and where the approach falls short.",
+	"publishedAt": "2026-11-12T00:03:44.399Z",
+	"updatedAt": "2026-11-10T09:15:31.373+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-10-strands-decider/aa6f697942d0c41eacbf9ff6.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-10-strands-decider/aa6f697942d0c41eacbf9ff6.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-10-strands-decider/aa6f697942d0c41eacbf9ff6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover image made from the Claude Sonnet 4.6 and Strands Decider E4B logos (Amazon, Anthropic, Strands Agents)",
+			"caption": [
+				{
+					"text": "Cover image made from the Claude Sonnet 4.6 and Strands Decider E4B logos (Amazon, Anthropic, Strands Agents)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 9 (US time), two Amazon engineers published a post on the blog of Strands Agents, AWS's open-source agent project. They wrote that they had removed Claude Sonnet 4.6, which labeled tickets in an internal ticket system used by both Amazon and AWS teams, and replaced it with the decision model Strands Decider E4B. Costs fell by 98%, and they said the change saves millions of dollars in token costs a year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The post reached the front page of Hacker News on November 10, with 220 points and 72 comments. There are many cases of a small model replacing a large one, but this time the tickets are classified by a model that cannot write text at all."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The job was to pick one of 20 labels",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Work from all over the company comes into this ticket system as tickets, from customer escalations and capacity increase requests to automated alarms and security review findings. Sonnet 4.6's job was to give each incoming ticket one of 20 predefined types. Each ticket was sent with a long system prompt, and Sonnet 4.6 weighed the label list and returned its answer as JSON."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two engineers wrote that Sonnet 4.6 was a reasonable balance between intelligence and cost, and that it did the job well for a model that had been out for nine months. But this is one of the largest internal ticket systems in the world, so the number of calls was enormous."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Decision models don't write text",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A decision model takes a state, a question and a set of options, assigns a probability to each option, and returns them with a confidence score. Because the part that generates text has been removed, the answer always comes from the given options. In ticket classification, the ticket is the state and the label list is the set of options."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Strands Decider is an open-source decision model that AWS released on October 1. The first version, 2B, took Qwen3.5–2B, removed the part that generates text, and added a small head that scores the options. The announcement says models like this have been getting attention since TypeSafe AI released Jev. In September, in "
+				},
+				{
+					"text": "“An AI model that doesn't talk: Jev launches”",
+					"href": "https://medium.com/@zeroone-dev/%EB%A7%90%EC%9D%84-%EC%95%88-%ED%95%98%EB%8A%94-ai-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-18d4e29350a6"
+				},
+				{
+					"text": ", I covered this same approach, where the model returns a value instead of a sentence."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 15, four more versions based on Google's Gemma 4 were added: E2B, E4B, 12B and 26B-A4B. The Amazon team started with 2B, tested on their own tickets, confirmed that E4B was clearly better, and moved to it. They then tuned the confidence threshold for applying a label, and said E4B outperformed the Sonnet 4.6 setup in production on a held-out set of tickets."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-10-strands-decider/643b6554398f7c90ab4fa676.png",
+			"width": 2364,
+			"height": 756,
+			"alt": "Results of the four Gemma 4 models of Strands Decider on the 231 questions of JevBench v1, with the best value in each row highlighted in yellow (Strands Agents)",
+			"caption": [
+				{
+					"text": "Results of the four Gemma 4 models of Strands Decider on the 231 questions of JevBench v1, with the best value in each row highlighted in yellow (Strands Agents)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost is about 1/44",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here are the numbers measured on the same tickets. Per call, Sonnet 4.6 took 4,215ms on average and Strands Decider E4B took 897ms. Tokens per ticket fell 70%, from 6,724 to 2,010. Output tokens went from 170 to 1. That is because the model returns only the chosen option instead of a JSON answer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The input got smaller too. Strands Decider can read 4,096 tokens at a time, and the label descriptions used in production were longer than that on their own. So the team rewrote each of the 20 labels as a one- or two-sentence criterion, added a none-of-the-above option, and passed these in as the options. The ticket content was the same as what Sonnet 4.6 received. Only long tickets were trimmed to fit, starting with the oldest comments."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-10-strands-decider/8e0c86dc5ea13109bd5d3be6.png",
+			"width": 2364,
+			"height": 1166,
+			"alt": "Time, tokens and cost for the two models on the same tickets, with the better value in each row highlighted in yellow (Strands Agents)",
+			"caption": [
+				{
+					"text": "Time, tokens and cost for the two models on the same tickets, with the better value in each row highlighted in yellow (Strands Agents)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Costs were calculated at public list prices in us-east-1. Sonnet 4.6 costs $3 per million input tokens and $15 per million output tokens, which came to $0.0222 per ticket. Strands Decider E4B runs on a SageMaker ml.g5.xlarge instance at $1.408 an hour. Each request takes about 640ms, so one instance handles about 5,600 requests an hour."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With the instances fully used, 1 million tickets would cost $250, but the team said that leaving headroom for sudden spikes in requests brings the actual cost to about $500. Compared with about $22,200 for Sonnet 4.6, that is about 44 times cheaper. This calculation leaves out Lambda costs, and Lambda's run time per ticket also got shorter."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-10-strands-decider/3b955f3e9f283dfd4c10f441.png",
+			"width": 1544,
+			"height": 1334,
+			"alt": "Average Lambda execution time on the day Sonnet 4.6 was switched off, down 74% from 3,312ms to 748ms (Strands Agents)",
+			"caption": [
+				{
+					"text": "Average Lambda execution time on the day Sonnet 4.6 was switched off, down 74% from 3,312ms to 748ms (Strands Agents)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The graph from the day Sonnet 4.6 was switched off shows average Lambda execution time dropping 74%, from 3,312ms to 748ms. When a ticket comes in, an SQS queue triggers Lambda, and Lambda calls Strands Decider on a SageMaker endpoint. The engineers said that apart from the ticket API, everything is a standard AWS service, so other companies can build the same setup."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They ran both side by side instead of switching at once",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The most useful part of the post is not the model but how they made the switch. Each time the labeling Lambda processed a message, it read one of three settings from AWS AppConfig."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "BEDROCK: Only Sonnet 4.6 applies labels, and Strands Decider is not called."
+					}
+				],
+				[
+					{
+						"text": "DUAL: Both models are called at the same time. The ticket gets Sonnet 4.6's answer, and Strands Decider's answer is kept only for comparison."
+					}
+				],
+				[
+					{
+						"text": "DECIDER: Only Strands Decider applies labels, and Bedrock is not called."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two engineers wrote that running both models on real traffic and going through each ticket where their answers differed taught them more than any offline evaluation. They also named this switch as the part others can copy, whatever model they use. If something went wrong, a single setting could switch them back to Sonnet 4.6 within 45 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For an FDE who brings AI into client workflows, this sequence is also realistic. First, you launch quickly with a large model to get the work running. Then you validate a small model against the real requests that build up. Then you hand the work over while you can still roll back at any time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Changing only the JSON key order shifted the answers",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They also described one problem they did not expect. Sending the same content with only the JSON keys in a different order moved the probability for each option by as much as 0.19. They now sort the keys in every request before sending it. The lesson is that when you put a decision model behind an API and compare experiment results, you first need to fix the input order."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One GPU is enough to run it",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Strands Decider's code, adapters and decision heads are released under Apache 2.0, along with a list of the training data. For the Gemma 4 models, you get only the adapters and decision heads, and you download the underlying Gemma 4 weights separately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Amazon team ran E4B on an ml.g5.xlarge with a single 24GB NVIDIA A10G, and the model used about 19GiB. Keeping one instance running for a full month costs about $1,014. The first 2B model answered in a median of about 115ms on an RTX 3090, and in about 153ms on small tasks on an M3 MacBook. It is small enough to try out on a personal PC."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They did not publish accuracy numbers",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are shortcomings too. The post only says that E4B did as well as Sonnet 4.6 and outperformed it on held-out tickets. It does not give the accuracy as a percentage or say how many tickets were tested. The savings of millions of dollars also can't be checked independently, because the ticket volume isn't disclosed. One Hacker News commenter calculated that at about $21,700 saved per million tickets, saving $2 million would require handling more than 92 million tickets a year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is also worth noting that the comparison was against Sonnet 4.6, a nine-month-old model. They did not compare it with newer models. The two engineers were also clear about the conditions under which this approach worked: the task was choosing one item from a fixed list, the volume was high, and response speed mattered. They said a decision model would be hard to use as a replacement if each label needs a written explanation, if the label list changes every week, or if the needed information can't fit within a few thousand tokens."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Many said it had come full circle back to classifiers",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, a developer who built a ticket classifier with an SVM six years ago wrote that the move from classifiers to LLMs and back to fast, cheap classifiers is interesting. Another comment took the other side: in the past, most classification projects stalled at the training data and problem definition stage, but now you can run the work on an LLM first and move to a small model once it has been proven."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This case is closer to the second view. I think running the work on a large model first, then handing it to a small decision model once it settles into a fixed set of choices, could become the basic sequence for running agents. At that point, what you need is probably not a smarter model but a switch that lets you run both models side by side."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+					"href": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover image made from the Claude Sonnet 4.6 and Strands Decider E4B logos (Amazon, Anthropic, Strands Agents)",
+			"url": "/blog/2026-11-10-strands-decider/aa6f697942d0c41eacbf9ff6.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Results of the four Gemma 4 models of Strands Decider on the 231 questions of JevBench v1, with the best value in each row highlighted in yellow (Strands Agents)",
+			"url": "/blog/2026-11-10-strands-decider/643b6554398f7c90ab4fa676.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Time, tokens and cost for the two models on the same tickets, with the better value in each row highlighted in yellow (Strands Agents)",
+			"url": "/blog/2026-11-10-strands-decider/8e0c86dc5ea13109bd5d3be6.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Average Lambda execution time on the day Sonnet 4.6 was switched off, down 74% from 3,312ms to 748ms (Strands Agents)",
+			"url": "/blog/2026-11-10-strands-decider/3b955f3e9f283dfd4c10f441.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-10-strands-decider",
+	"sourceSha256": "ac9ac9ff771cac6e92e9f7b1663e674f30c124f9f647334f0780aab0261a4cb2",
+	"sourceUpdatedAt": "2026-11-10T09:15:31.373+00:00",
+	"translationPublishedAt": "2026-12-03T01:51:09.032Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:51:09.032Z"
+	}
+}

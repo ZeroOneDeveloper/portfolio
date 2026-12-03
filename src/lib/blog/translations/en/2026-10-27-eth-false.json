@@ -1,0 +1,327 @@
+{
+	"slug": "2026-10-27-eth-false",
+	"title": "OpenAI says it disproved the exponential time hypothesis, but who checks the proof?",
+	"description": "An internal OpenAI model disproved the exponential time hypothesis (ETH), and the proof passed a Lean check. This post covers what that actually means, where its limits are, and how the researchers who proposed the hypothesis were put in charge of verifying it.",
+	"publishedAt": "2026-10-27T13:02:34.336Z",
+	"updatedAt": "2026-10-27T00:16:55.732+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-10-27-eth-false/06d466edcffb67b5d26c305f.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-10-27-eth-false/06d466edcffb67b5d26c305f.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-eth-false/06d466edcffb67b5d26c305f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI and Lean, with the first page of the paper OpenAI released disproving the exponential time hypothesis (OpenAI GitHub)",
+			"caption": [
+				{
+					"text": "OpenAI and Lean, with the first page of the paper OpenAI released disproving the exponential time hypothesis (OpenAI GitHub)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On October 26 (US time), OpenAI released three research results from an internal model at once. In mathematics, it solved the Kakeya conjecture in all dimensions. In physics, it produced a proof that quantum chromodynamics (QCD) exists mathematically. And in computer science, it proved that the exponential time hypothesis (ETH), treated as settled for more than 25 years, is false. Dan Roberts's X post announcing the results drew 2,900 likes and passed 460,000 views. On Hacker News, the announcement scored about 240 points and the paper PDF 141."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All three results have reportedly been formalized in Lean, a proof-checking language. But this time OpenAI did not publish the results straight away as papers. It chose to hand verification to experts in each field. People can no longer check proofs as fast as AI produces them. This post focuses on the exponential time hypothesis, the result closest to developers' work."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-eth-false/b9ba571fe5fc9385f6b86b67.png",
+			"width": 900,
+			"height": 486,
+			"alt": "The exponential time hypothesis section of OpenAI's announcement, where Impagliazzo and Paturi, who proposed the hypothesis, and Williams of MIT take on verification (OpenAI)",
+			"caption": [
+				{
+					"text": "The exponential time hypothesis section of OpenAI's announcement, where Impagliazzo and Paturi, who proposed the hypothesis, and Williams of MIT take on verification (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In short, there is now an algorithm that solves 3-SAT faster than exponential time.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3-SAT asks whether some assignment makes a logical formula over n true/false variables true. Each extra variable doubles the number of combinations to check, so every algorithm until now took exponential time, something like 1.3^n. Schöning's 1999 algorithm brought it to (4/3)^n, Hertli reached 1.308^n in 2014, and a 2026 preprint by Jiang and Cai got it to 1.307^n. The contest was about shaving the base of the exponential at the third decimal place."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The exponential time hypothesis says that however far this base is shaved, the running time can never drop below c^n for some number c greater than 1. Russell Impagliazzo and Ramamohan Paturi proposed it in a 2001 paper and refined it with Francis Zane. It has never been proven, but hundreds of papers, in fields from graph theory to computational biology and databases, have assumed it to argue that a given problem cannot be solved any faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's paper presents a deterministic algorithm that counts exactly how many assignments satisfy a k-CNF formula with n variables and m clauses. It runs in roughly 2^(n/√log n) time and uses only polynomial memory. Because the n in the exponent is divided by the square root of log n, it grows more slowly than exponential time. And because it counts the solutions rather than only asking whether one exists, it refutes not only the exponential time hypothesis but also the stronger SETH and #ETH, the hypothesis for counting problems."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-eth-false/36c347cb7852aeec18d4d484.png",
+			"width": 1400,
+			"height": 750,
+			"alt": "A table of worst-case running times for 3-SAT algorithms, with the fastest as n grows highlighted in yellow (OpenAI paper)",
+			"caption": [
+				{
+					"text": "A table of worst-case running times for 3-SAT algorithms, with the fastest as n grows highlighted in yellow (OpenAI paper)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It does not mean P=NP.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The headline may make it look as if the P versus NP problem has been solved, but the paper states directly that it has not. Running times like 2^o(n) are not preserved under standard polynomial-time reductions, it explains, so this result does not mean every NP problem can now be solved faster than exponential time. It is still far from polynomial time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nor is it an algorithm you can use today. If you set all hidden constants to 1 and estimate roughly, at 1,000 variables the new algorithm's exponent is about 380, and that of 1.307^n is about 386, nearly the same. The real constants are likely larger, so at realistic sizes it is hard to call it faster than existing algorithms. SAT solvers used for chip verification or scheduling solve formulas with millions of variables by exploiting the structure of real problems, not the worst case, so nothing changes for them right away. OpenAI also wrote that turning this theoretical advance into practical improvements will take substantial further research."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The theoretical impact is still large. Lower-bound proofs that relied on SETH, such as the result that edit distance (a measure of how different two strings are) cannot be computed noticeably faster than n^2, have lost one of their foundations. According to the paper, some of these survive because they also hold under weaker assumptions such as the orthogonal vectors conjecture, but which results survive will have to be checked one by one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The people who proposed the hypothesis are verifying it.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI put together an outside group to verify and explain the result. It is led by Russell Impagliazzo and Ramamohan Paturi of UC San Diego and Ryan Williams of MIT. The first two originally proposed the exponential time hypothesis, and Williams refuted a variant of SETH in 2016. In effect, they are checking a proof that refutes their own hypothesis."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The group asked that all raw materials be made public so anyone can check them, and asked OpenAI to support an academic conference to examine what the result means. OpenAI agreed to both. The natural-language proof and the Lean proof are already on GitHub. The model reportedly found the natural-language proof on October 16 and finished the Lean formalization the very next day, October 17."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Each of the three results is being released in a different way. For the Kakeya conjecture, the outputs were published as they are and researchers were left to gather on their own. For quantum chromodynamics, a group led by David Gross, winner of the 2004 Nobel Prize in Physics, decided to hold back the materials and write the paper themselves. That proof includes an existence proof for Yang–Mills theory, one of the Clay Mathematics Institute's Millennium Prize Problems. OpenAI said it does not yet know which of the three approaches works best."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The collaboration came with four principles. Participants are not asked to sign nondisclosure agreements. OpenAI claims no academic credit. The groups that write the explanations and papers receive that credit. And participation is voluntary and unpaid."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A Lean check still leaves work for people.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lean formalization means a computer mechanically checks every step of a proof, which is far more reliable than people reading hundreds of pages. But Lean only confirms that the statement written in Lean is true. Whether that statement matches exactly what the paper claims is something a person has to check. In fact, according to the notes in OpenAI's repository, what was proved in Lean is a version with a slightly looser time bound than the paper's, and the faster bound exists only in the paper manuscript for now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's math repository now holds 721 manuscripts in 373 bundles. They came from giving the model about 4,000 problems, and each result reportedly used, on average, about as much compute as three hours of reasoning on ChatGPT Pro. About 42% of them have their core result formalized in Lean. Problems have already turned up in manuscripts that were not formalized. On October 7, OpenAI withdrew three manuscripts because of a sign error in one of them: that manuscript and two others built on it. It also corrected 14 other manuscripts."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-10-27-eth-false/1204cdd72aecac1448dbee0e.png",
+			"width": 880,
+			"height": 359,
+			"alt": "The October 7 change log of OpenAI's math repository, where a single sign error led to three manuscripts being withdrawn (OpenAI GitHub)",
+			"caption": [
+				{
+					"text": "The October 7 change log of OpenAI's math repository, where a single sign error led to three manuscripts being withdrawn (OpenAI GitHub)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This has the same structure as reviewing AI-generated code. Code can pass its tests, but a person still has to check whether those tests capture the original requirements. And the faster things get built, the more checking becomes the bottleneck. It is the same point I made in my September post "
+				},
+				{
+					"text": "“How should we review code in the AI era?”",
+					"href": "https://zeroone-dev.medium.com/ai-%EC%8B%9C%EB%8C%80-%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-cc19b677bf1b"
+				},
+				{
+					"text": ": code that passes its tests can still be subtly wrong, so machine checks and human review have to go together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reactions split between anticipation and unease.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Hacker News, some commenters asked whether the result shifts the weight toward P=NP, and others said they found it both scary and exciting. Others criticized OpenAI's $5 million in grant funding as enough to support only a few PhD students, saying it pushes the work of verifying a flood of AI-generated results onto academia. Some also pointed out that it skips peer review and shows the results first to only a small group of experts."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These criticisms have a point. Whoever leads a verification group shapes who understands the results first and who falls behind. OpenAI itself acknowledged that an information asymmetry arises the moment the first stewards are chosen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The result is not verified yet, though.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What is confirmed so far is the paper and Lean proof OpenAI released, and the fact that a verification group has been formed. Outside experts have not yet formally stated that the proof is correct, and the group's review is still to come. OpenAI also has not disclosed the name of the internal model that produced the result or when it will be released."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only a few years ago, AI solving math problems meant getting olympiad problems right. Now a single AI proof can shake a hypothesis that hundreds of papers relied on, and the bigger question has become how people will check that proof. I think researchers' work will shift away from solving problems and toward checking what is correct and explaining what it means."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+					"href": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "OpenAI and Lean, with the first page of the paper OpenAI released disproving the exponential time hypothesis (OpenAI GitHub)",
+			"url": "/blog/2026-10-27-eth-false/06d466edcffb67b5d26c305f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The exponential time hypothesis section of OpenAI's announcement, where Impagliazzo and Paturi, who proposed the hypothesis, and Williams of MIT take on verification (OpenAI)",
+			"url": "/blog/2026-10-27-eth-false/b9ba571fe5fc9385f6b86b67.png"
+		},
+		{
+			"kind": "image",
+			"caption": "A table of worst-case running times for 3-SAT algorithms, with the fastest as n grows highlighted in yellow (OpenAI paper)",
+			"url": "/blog/2026-10-27-eth-false/36c347cb7852aeec18d4d484.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The October 7 change log of OpenAI's math repository, where a single sign error led to three manuscripts being withdrawn (OpenAI GitHub)",
+			"url": "/blog/2026-10-27-eth-false/1204cdd72aecac1448dbee0e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-10-27-eth-false",
+	"sourceSha256": "c6531b1998e9616ea096204ef1fefb32427e25d388290954f731b51940400785",
+	"sourceUpdatedAt": "2026-10-27T00:16:55.732+00:00",
+	"translationPublishedAt": "2026-12-03T01:48:40.668Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:48:40.668Z"
+	}
+}

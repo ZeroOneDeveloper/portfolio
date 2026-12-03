@@ -1,0 +1,341 @@
+{
+	"slug": "2026-11-18-harness-cost",
+	"title": "Runta finds the same model can cost up to 5 times as much depending on the harness",
+	"description": "In FrontierHarness Eval v1.1, per-task cost for the same model differed by 1.8 to 5.0 times across harnesses. What drove cost was the number of steps, not prompt size.",
+	"publishedAt": "2026-11-19T11:02:59.896Z",
+	"updatedAt": "2026-11-18T05:10:33.277+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-18-harness-cost/ef03f4041506dfcb53b962b1.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-18-harness-cost/ef03f4041506dfcb53b962b1.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-harness-cost/ef03f4041506dfcb53b962b1.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cover made from the logos of the harnesses included in FrontierHarness Eval v1.1 (Runta)",
+			"caption": [
+				{
+					"text": "Cover made from the logos of the harnesses included in FrontierHarness Eval v1.1 (Runta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 17 (US time), Runta, which builds runtime environments for agents, released FrontierHarness Eval v1.1 together with Baseten. The benchmark pairs 22 harness configurations with five open models and runs 62 terminal tasks four times each, for 27,280 runs in total. It used 83 billion tokens."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A harness is the program that wraps a model and handles tool calls, context management and repeated execution. Tools such as Codex CLI, Claude Code and OpenCode fall into this group. In the results, on DeepSeek V4.1 Flash 1017, Cline CLI cost 5.0 times as much as OpenCode v1 but had a pass rate only 2.0 points higher. Runta's post drew 344 points and 120 comments on Hacker News."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Switch models, and the best-value harness changes too.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Runta picked the harness with the lowest cost per pass. But if another harness cost no more than 30% extra and had a pass rate at least 5 points higher, it picked that one instead. By this rule, the top harness was different for every model."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "GLM-5.3: Codex CLI"
+					}
+				],
+				[
+					{
+						"text": "GLM-5.3 Flash: Pi"
+					}
+				],
+				[
+					{
+						"text": "DeepSeek V4.1 Flash 1017: ZCode"
+					}
+				],
+				[
+					{
+						"text": "Muse Spark: Oh My Pi"
+					}
+				],
+				[
+					{
+						"text": "Kimi-K3: Alma"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Per-task cost rankings also shift a lot. Codex CLI ranked 1st on GLM-5.3 but 16th on Kimi-K3, and Claude Code moved between 13th and 22nd. When the model changed, the rankings of the 22 harnesses moved by a median of 11 places."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-harness-cost/5db2d1dafd3e53cde1b0b8b8.png",
+			"width": 1600,
+			"height": 640,
+			"alt": "Average cost per task by model for six harnesses. Yellow marks the lowest value among the six shown, and the numbers below are ranks among all 22. $1 is about ₩1,336 (made with Runta data)",
+			"caption": [
+				{
+					"text": "Average cost per task by model for six harnesses. Yellow marks the lowest value among the six shown, and the numbers below are ranks among all 22. $1 is about ₩1,336 (made with Runta data)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This was not chance. When the attempts were split in half and ranked separately, the rank correlation was 0.71 within the same model and 0.26 between different models. But how stable the top spot is varies by model. When the tasks were resampled 4,000 times, Codex CLI on GLM-5.3 stayed first 99.6% of the time. Oh My Pi on Muse Spark did so 53% of the time, ZCode on DeepSeek 47%, Pi on GLM-5.3 Flash 42% and Alma on Kimi-K3 25%. The other four are best read as the harness most likely to be first among several similar candidates."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most of the cost difference still comes from the model.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The harness is not everything. Splitting the variance in per-task cost by model and harness, the model accounted for 92.8%, a harness effect common to all models for 2.3%, and the model-harness combination for 4.9%. That is because model list prices differ by 20 times or more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, even within the same model, the most expensive harness cost 1.8 to 5.0 times as much as the cheapest. On DeepSeek V4.1 Flash 1017, OpenCode v1 cost $0.108 per task and Cline CLI cost $0.545. The level expected by chance, calculated by randomly shuffling runs, was 1.2 to 1.8 times. All five actual ratios exceeded the results of all 300 shuffles (p = 0.003)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-harness-cost/4cb831ad6a29332efc532f66.png",
+			"width": 1600,
+			"height": 760,
+			"alt": "The harnesses with the lowest and highest average cost per task for each model. Costs are inference cost estimates at list prices (made with Runta data)",
+			"caption": [
+				{
+					"text": "The harnesses with the lowest and highest average cost per task for each model. Costs are inference cost estimates at list prices (made with Runta data)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Spending more did not raise pass rates.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For each model, the rank correlation between harnesses' per-task cost and pass rate was between -0.39 and +0.22. The harness with the highest pass rate ranked anywhere from 5th to 20th of 22 on cost. In four of the five models, the harness with the highest cost per pass also had a lower pass rate than the one with the lowest."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-18-harness-cost/7b796dbe7430dd8a6bb36ffb.png",
+			"width": 1024,
+			"height": 832,
+			"alt": "Cost per task and pass rate by harness, with all five models combined. The orange line connects the harnesses that no other harness beats on both cost and pass rate (Runta)",
+			"caption": [
+				{
+					"text": "Cost per task and pass rate by harness, with all five models combined. The orange line connects the harnesses that no other harness beats on both cost and pass rate (Runta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With all five models combined, OpenCode v2 had the lowest cost at $0.561 per task, and ZCode had the highest pass rate at 61.9%. Claude Code was the most expensive of the 22 at $0.915. However, this evaluation included no Claude models. These are results from running open models on Baseten, so they should not be read as the cost of using Claude Code with Claude models. The 95% intervals for pass rates are also about ±10 points, so a gap of a few points is effectively a tie."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The more steps it took to pass a task, the higher the cost tended to be.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lighter harnesses did not tend to come out cheaper. In rank correlation with cost per pass, steps per pass came in at +0.51 (p = 0.015). First-request token count, number of tools and cache hit rate fell between -0.03 and +0.02 (p ≥ 0.88), showing almost no relationship."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Resending the full context at every step may be one reason for this result. Per-harness averages ranged from 2 million to 4.8 million input tokens per attempt, yet even the largest first request, at 21,365 tokens, was less than 1% of that. mini-SWE-agent, with the smallest first request at 882 tokens, took 38 steps per pass and ranked 17th of 22 on cost per pass."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "64.5% of the cost went to runs that did not pass.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Failed runs accounted for 52.7% and timeouts for 11.8%. For the five best-value harnesses, about three-quarters of failed attempts did not hit the time limit but ended with a final answer. The figure was 68% for Pi and 82% for Codex CLI. Few of these attempts said the work was unfinished. One published case shows Codex CLI replying that it had even checked the tests, while the grader judged the attempt a failure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Runta thinks a single check before stopping could save some of this cost, but said it did not actually test this. In grading, 216 attempts flagged as cheating were scored as zero, and 163 of them involved looking up answers online."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The five best-value harnesses rarely used subagents. Each used them at most six times, too few to judge whether they help. "
+				},
+				{
+					"text": "“Is it really better to run multiple agents?”",
+					"href": "https://zeroone-dev.medium.com/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EC%97%AC%EB%9F%AC-%EA%B0%9C-%EB%9D%84%EC%9A%B0%EB%A9%B4-%EC%A0%95%EB%A7%90-%EB%8D%94-%EC%A2%8B%EC%9D%84%EA%B9%8C-718d0ef67d0c"
+				},
+				{
+					"text": " is a question I covered earlier, and this evaluation does not answer it either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you switch models, I think you need to measure each harness's performance and cost again.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As an FDE who deploys agents at client companies, I find these results quite practical. If you switch models by comparing only their prices, it is easy to miss the differences that come from how a model pairs with a harness. Before switching, run the candidate harnesses alongside it on real work tasks. Look at steps per completed task and the cost spent on failed runs before you look at prompt length."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The limits are also clear. The five open models were run through a single provider, and the harnesses used default settings. Rankings may change with providers that differ in caching and pricing. It is also an evaluation that Runta, which sells an agent runtime, ran on its own runtime. Runta said it plans to add closed models such as Claude Opus 5.5, GPT-6 Astra and Gemini 4 Carbon next."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As model prices fall, I think the differences that harnesses make will become easier to see. Work on cutting agent costs will likely shift from trimming prompts to reducing steps and failures."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/",
+					"href": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Cover made from the logos of the harnesses included in FrontierHarness Eval v1.1 (Runta)",
+			"url": "/blog/2026-11-18-harness-cost/ef03f4041506dfcb53b962b1.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Average cost per task by model for six harnesses. Yellow marks the lowest value among the six shown, and the numbers below are ranks among all 22. $1 is about ₩1,336 (made with Runta data)",
+			"url": "/blog/2026-11-18-harness-cost/5db2d1dafd3e53cde1b0b8b8.png"
+		},
+		{
+			"kind": "image",
+			"caption": "The harnesses with the lowest and highest average cost per task for each model. Costs are inference cost estimates at list prices (made with Runta data)",
+			"url": "/blog/2026-11-18-harness-cost/4cb831ad6a29332efc532f66.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Cost per task and pass rate by harness, with all five models combined. The orange line connects the harnesses that no other harness beats on both cost and pass rate (Runta)",
+			"url": "/blog/2026-11-18-harness-cost/7b796dbe7430dd8a6bb36ffb.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-18-harness-cost",
+	"sourceSha256": "debe1b59a4fef561f442df94f8377a611697eaa3adfda1e365bc0e0ca857fed0",
+	"sourceUpdatedAt": "2026-11-18T05:10:33.277+00:00",
+	"translationPublishedAt": "2026-12-03T01:54:50.567Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:54:50.567Z"
+	}
+}

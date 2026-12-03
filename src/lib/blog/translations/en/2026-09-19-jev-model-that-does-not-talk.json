@@ -1,0 +1,519 @@
+{
+	"slug": "2026-09-19-jev-model-that-does-not-talk",
+	"title": "TypeSafe AI launches Jev, an AI model that doesn't talk",
+	"description": "Most AI news lately has pointed in a similar direction. Make it smarter, make it think longer, make it better at conversation. GPT-6 Astra and Fable 5.1 followed the same path.",
+	"publishedAt": "2026-09-19T08:01:01+09:00",
+	"updatedAt": "2026-09-20T18:19:30+09:00",
+	"readingMinutes": 5,
+	"tags": [
+		"AI",
+		"Jev",
+		"Decision Making"
+	],
+	"mediumId": "18d4e29350a6",
+	"mediumUrl": "https://medium.com/@zeroone-dev/%EB%A7%90%EC%9D%84-%EC%95%88-%ED%95%98%EB%8A%94-ai-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-18d4e29350a6",
+	"cover": {
+		"src": "/blog/2026-09-19-jev-model-that-does-not-talk/1-4QW7tgxZjfkOhcptH-Rm2A.png",
+		"width": 1080,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-09-19-jev-model-that-does-not-talk/1-4QW7tgxZjfkOhcptH-Rm2A.thumb.jpg",
+			"width": 720,
+			"height": 720
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most AI news lately has pointed in a similar direction. Make it smarter, make it think longer, make it better at conversation. GPT-6 Astra and Fable 5.1 followed the same path."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But on September 15, the exact opposite came out: "
+				},
+				{
+					"text": "a model that does not talk at all",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is called "
+				},
+				{
+					"text": "Jev",
+					"bold": true
+				},
+				{
+					"text": ", and it comes from a startup called TypeSafe AI. The company had released nothing for two years, and this is its first launch. The founder is a researcher who worked on ChatGPT at OpenAI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is what that means.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AI we know builds sentences by adding one character after another. Ask it “Who created Python?” and it writes, character by character, “Python was created by Guido van Rossum, a programmer from the Netherlands. — ”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jev does not do that. "
+				},
+				{
+					"text": "Give it a set of options, and it picks one and returns it with a probability attached.",
+					"bold": true
+				},
+				{
+					"text": " That is all."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, when a customer inquiry comes in, you can ask, “Is this a refund inquiry, a shipping inquiry, or a complaint?” You get a value like "
+				},
+				{
+					"text": "“refund inquiry, confidence 0.91”",
+					"bold": true
+				},
+				{
+					"text": " as the answer. A value, not a sentence."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-19-jev-model-that-does-not-talk/1-4QW7tgxZjfkOhcptH-Rm2A.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also handles multiple questions "
+				},
+				{
+					"text": "all at once",
+					"bold": true
+				},
+				{
+					"text": " rather than one by one in sequence."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The names carry two ideas.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The company calls this class of models "
+				},
+				{
+					"text": "“System 1 models”",
+					"bold": true
+				},
+				{
+					"text": ". The term comes from Daniel Kahneman's book Thinking, Fast and Slow, which divides human thinking into two modes. System 1 is fast, intuitive judgment. System 2 is slow, careful reasoning. If the AI race so far has been about System 2, this one is aimed at the other side."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-19-jev-model-that-does-not-talk/1-T95tZlv3_2ywBS-P7aQBUg.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model name Jev comes from the economist "
+				},
+				{
+					"text": "Jevons",
+					"bold": true
+				},
+				{
+					"text": ". He is known for the “Jevons paradox”: "
+				},
+				{
+					"text": "when efficiency improves, total consumption actually goes up",
+					"bold": true
+				},
+				{
+					"text": ". The idea came from the observation that once coal-saving engines appeared, more coal was used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The name points to the company's intent. "
+				},
+				{
+					"text": "If a single judgment becomes cheap enough, people will make far more of them.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers back that up.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On similar tasks it is "
+				},
+				{
+					"text": "40 to 200 times faster",
+					"bold": true
+				},
+				{
+					"text": ", and it costs "
+				},
+				{
+					"text": "$0.042",
+					"bold": true
+				},
+				{
+					"text": " per million input tokens. Output is free. By the company's own comparison, Claude Fable 5.1's base input price is $10 per million tokens, which puts Jev at about "
+				},
+				{
+					"text": "1/238",
+					"bold": true
+				},
+				{
+					"text": " of that."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-19-jev-model-that-does-not-talk/1-eNB1fBNAQyoVwZL3ggwDpA.png",
+			"width": 1080,
+			"height": 1080,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The launch demo showed it "
+				},
+				{
+					"text": "playing the game Doom",
+					"bold": true
+				},
+				{
+					"text": " as well, since the game calls for one quick decision after another."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-09-19-jev-model-that-does-not-talk/0-bqr2j7DGtkSnLvQ_.jpeg",
+			"width": 960,
+			"height": 548,
+			"alt": ""
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Then there is the claim that drew the most attention.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "“Hallucination is mathematically impossible.”",
+						"bold": true
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is worth being precise about what this means. The sentence is very easy to misread."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jev "
+				},
+				{
+					"text": "does not generate text.",
+					"bold": true
+				},
+				{
+					"text": " So it cannot invent a legal precedent that does not exist, or make up a plausible-looking function name that is not real. Its output format cannot break either. All it does is pick from the options you give it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But it can pick the wrong option.",
+					"bold": true
+				},
+				{
+					"text": " And it can do so with confidence."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In other words, "
+				},
+				{
+					"text": "it means “the format cannot be wrong,” not “the judgment is right.”",
+					"bold": true
+				},
+				{
+					"text": " Miss that distinction, and you will take it for a completely different product."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So what is it meant for?",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The company gives these examples: classifying incoming requests, scoring data, and "
+				},
+				{
+					"text": "checking the output of other AI systems",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The last one caught my eye. Earlier, when I wrote about how to review code written by AI, I said: "
+				},
+				{
+					"text": "“A machine is more reliable than the human eye. Put in a gate that cannot be fooled.”",
+					"bold": true
+				},
+				{
+					"text": " This is, in effect, an offer to make that gate very cheap."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If checking every incoming request and verifying everything an AI produces used to be ruled out by cost, that changes at 1/238 of the price."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The company also suggests how to use the confidence score. If confidence is high, process it automatically. If it is borderline, ask for confirmation. If it is uncertain, hand it to a person."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, a lot remains undisclosed.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The company calls its training method RLCD, but "
+				},
+				{
+					"text": "it has only described what the method is meant to do, not enough for anyone to evaluate it.",
+					"bold": true
+				},
+				{
+					"text": " It has not disclosed the reward function, the architecture, the training procedure, or how the confidence score is calculated."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The confidence number itself also needs care. The method treats a probability distribution concentrated on one side as high confidence, but "
+				},
+				{
+					"text": "concentration alone is not evidence that the judgment can be trusted.",
+					"bold": true
+				},
+				{
+					"text": " You have to measure for yourself how often it is actually right on your own data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One developer put it this way: "
+				},
+				{
+					"text": "“In fact, it is not much different from an ordinary LLM using structured output. But the interface is very good.”",
+					"bold": true
+				},
+				{
+					"text": " In that view, the point is not new technology but "
+				},
+				{
+					"text": "making it easy to use",
+					"bold": true
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is also not yet known whether the speed holds up under load, or whether the current price will last. For now, it is in early access."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the direction is interesting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "While everyone else builds AI that is smarter and talks better, this company has set out to build a different kind of model: "
+				},
+				{
+					"text": "one that makes, on our behalf, the judgments no human will read",
+					"bold": true
+				},
+				{
+					"text": ". It also looks like part of a shift in AI, from a tool that converses with people to a component built into software."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If the Jevons paradox holds, lower prices will mean we ask AI far more often. Whether that is a good thing is another question."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AI #Jev #TypeSafe #LLM #Development"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-09-19-jev-model-that-does-not-talk",
+	"sourceSha256": "927b28ddf833adf14be3f486e037a02dc9934a5dfe2b610a4e33da417f894b3d",
+	"sourceUpdatedAt": "2026-09-20T18:19:30+09:00",
+	"translationPublishedAt": "2026-12-03T01:37:26.319Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:37:26.319Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

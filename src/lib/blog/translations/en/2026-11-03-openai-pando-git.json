@@ -1,0 +1,427 @@
+{
+	"slug": "2026-11-03-openai-pando-git",
+	"title": "OpenAI also unveils its own Git server, Pando",
+	"description": "OpenAI built Pando, a Git-compatible backend, to handle the surge in commits from Codex. This post covers how, along with a case where bugs found by LLMs delayed the PostgreSQL 19 release.",
+	"publishedAt": "2026-11-03T11:18:22.754Z",
+	"updatedAt": "2026-11-03T04:17:16.862+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-11-03-openai-pando-git/7c272e5aabf8ab87c56a15fd.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-11-03-openai-pando-git/7c272e5aabf8ab87c56a15fd.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-openai-pando-git/7c272e5aabf8ab87c56a15fd.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI has built Pando, a new Git-compatible repository backend. Git logo by Jason Long, Wikimedia Commons (CC BY 3.0), recolored white (OpenAI, Git).",
+			"caption": [
+				{
+					"text": "OpenAI has built Pando, a new Git-compatible repository backend. Git logo by Jason Long, "
+				},
+				{
+					"text": "Wikimedia Commons",
+					"href": "https://commons.wikimedia.org/wiki/File:Git-logo.svg"
+				},
+				{
+					"text": " ("
+				},
+				{
+					"text": "CC BY 3.0",
+					"href": "https://creativecommons.org/licenses/by/3.0"
+				},
+				{
+					"text": "), recolored white (OpenAI, Git)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last month, in "
+				},
+				{
+					"text": "“Why did Anthropic drop Git and build Scion?”",
+					"href": "https://www.zero0ne.dev/blog/2026-10-24-anthropic-scion"
+				},
+				{
+					"text": ", I covered how Anthropic moved its monorepo from Git to Scion, its own version control system. This time, OpenAI has unveiled its own Git server. Both companies said their existing source control infrastructure hit its limits as agents wrote more and more code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 2 (US time), OpenAI published a post titled “Scaling Git at OpenAI” on its engineering blog. It explains that commits to the OpenAI monorepo (a single repository holding most of the company's code) grew so much after Codex that they became hard to handle. So OpenAI built Pando, a new Git-compatible repository backend. According to OpenAI, all development on the monorepo now runs on Pando, median push latency has dropped by about 80%, and it serves close to 1 PB of Git data a day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement post from the OpenAI Developers account has passed 480,000 views and 3,500 likes. Greg Brockman wrote that choosing the harder path of staying with Git let them put Pando in place without changing the developer experience. He added that they are also considering offering it to other companies."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-openai-pando-git/6f834e43ff63d9a34746cf55.png",
+			"width": 780,
+			"height": 523,
+			"alt": "Commits to the master branch of OpenAI's monorepo compared with Q1 2024. Q4 2026 is a projection (OpenAI).",
+			"caption": [
+				{
+					"text": "Commits to the master branch of OpenAI's monorepo compared with Q1 2024. Q4 2026 is a projection (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Commits grew about 15-fold in two and a half years.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The chart OpenAI published compares commits to the master branch with Q1 2024. Through Q4 2025 the growth was gradual, at +264%. In 2026 it got steeper: +432% in Q1, +683% in Q2 and +1,378% in Q3. That means Q3 saw about 15 times as many commits as Q1 2024. The Q4 projection is +2,442%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI pointed to Codex as the cause. A single engineer sends several changes to CI at once, and one push kicks off several jobs that fetch the same commit again. Branches, pushes and merges grew, and so did fetches and clones from development environments, research jobs and CI. OpenAI wrote that from late 2025, fetches and pushes slowed down, merges failed, and at times stability fell below 90%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They kept Git and changed only the server.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI did not drop Git. This is where it differs most from "
+				},
+				{
+					"text": "Anthropic",
+					"href": "https://www.anthropic.com/research/redesigning-source-control"
+				},
+				{
+					"text": ", which replaced Git with Scion, a system with its own client and protocol. OpenAI left the Git clients and workflows that engineers and agents use as they were, and redesigned the server architecture behind them. It changed two things."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "Instead of keeping a single order for the whole repository, it keeps a separate order for each branch. Pushes to different branches do not wait for each other. They only conflict when they go to the same branch at the same time."
+					}
+				],
+				[
+					{
+						"text": "It keeps the packfiles received with each push as they are, and serves them again when someone else fetches the same branch. Because it does not compute a new pack for each recipient, the server does almost no computation and simply serves from cache."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a trade-off. Anything that reads several branches at once may see each branch at a different point in time. OpenAI explained that this is not a problem, because both people and agents rely on the order of their own single branch, not the order of the whole repository. It also reduced the branches the server shows during a push to just trunk, because with millions of branches that list alone can exceed 100 MiB. With this design, the median push pack was under 20 KiB, and even the top 1% stayed under 3 MiB."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-openai-pando-git/bf73164b18e9c19b1c096912.png",
+			"width": 897,
+			"height": 533,
+			"alt": "How Pando receives and serves branches. Packs received by push are stored in blob storage, and branch versions are recorded in a metadata service. On fetch, the caching service Express selects the needed packs and serves them (OpenAI).",
+			"caption": [
+				{
+					"text": "How Pando receives and serves branches. Packs received by push are stored in blob storage, and branch versions are recorded in a metadata service. On fetch, the caching service Express selects the needed packs and serves them (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Push latency fell by about 80%.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After the move to Pando, median push latency fell by about 80%, and merge stability improved. In the published graph of 37 days, there was a day before the switch when the merge success rate fell into the 87% range. After the switch, it stayed close to 100%, and post-merge stability was 99.99%. OpenAI said it once served more than 57 TB of Git data in a single hour, with over 99% of it coming from local disk caches. It also said it confirmed that clone and fetch could saturate a 10 Gbps link using only ordinary cloud virtual machines."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-openai-pando-git/3615a1ef3ca6fd5258b66ad0.png",
+			"width": 980,
+			"height": 512,
+			"alt": "Merge infrastructure success rate over 37 weekdays. The area right of the dotted line is after the switch to Pando (OpenAI).",
+			"caption": [
+				{
+					"text": "Merge infrastructure success rate over 37 weekdays. The area right of the dotted line is after the switch to Pando (OpenAI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pando was also built by agents.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The most striking part of the post is how Pando was built. OpenAI said it built Pando with Codex and took 10 weeks from start to production. One engineer did the core design, a team of agents handled the implementation, and a few engineers handled the rollout. Pando began taking real traffic in April 2026."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The post also describes the safeguards used to trust code written by agents."
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "It was written from scratch in Rust, without existing dependencies."
+					}
+				],
+				[
+					{
+						"text": "They built conformance tests that compare against standard Git behavior, so code changed by agents could be tested right away."
+					}
+				],
+				[
+					{
+						"text": "Simulation tests that can rerun the exact same conditions found subtle bugs such as race conditions and regressions."
+					}
+				],
+				[
+					{
+						"text": "Agents using GPT-6 Astra described Pando's behavior mathematically in Lean and TLA+. They used this to find and fix bugs in the implementation and to prove properties of the system. These sessions ran for hundreds of hours."
+					}
+				],
+				[
+					{
+						"text": "Even now, agents spend all day looking for security weaknesses in Git and Pando."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Codex also helped with the migration. OpenAI turned the steps for preparing existing repositories and using the new system into skills, so developers only had to ask Codex to move their development environments and services. At first, Pando was placed in front of the existing system and passed all reads and writes through to it, which let traffic move over without downtime. Bugs and improvements found in Git itself were sent back to the Git project, and OpenAI said some have already been merged."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same thing is happening on the bug-finding side.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Just as faster code writing made the repository a bottleneck, faster bug finding has made human review a bottleneck in some places. PostgreSQL committer Robert Haas wrote on his blog on October 30 (US time) that AI is the reason the PostgreSQL 19 release is late. Over the past 10 years, PostgreSQL major versions have shipped between mid-September and mid-October, but this time the release is likely to slip into November. Between August 27 and September 15, three large features, including SQL/PGQ, were pulled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The numbers Haas cited are commit counts. From April 8, the feature freeze date, to September 25, commits to the version branch being prepared for release rose by more than 60%, from 724 in 2025 to 1,169 in 2026. Commits that also fixed earlier versions rose by more than 74%, from 248 to 433. In contrast, commits that went only into master actually fell slightly. His explanation is that many people are using LLMs to find and report PostgreSQL bugs, and committers have been busy fixing them."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-11-03-openai-pando-git/34b5b565fff3e53b4b493516.png",
+			"width": 1168,
+			"height": 615,
+			"alt": "PostgreSQL commit counts reported by Robert Haas, arranged as a table. Master-only commits are calculated as all master commits minus the release branch commits, and the larger value in each row is highlighted in yellow (Robert Haas's blog).",
+			"caption": [
+				{
+					"text": "PostgreSQL commit counts reported by Robert Haas, arranged as a table. Master-only commits are calculated as all master commits minus the release branch commits, and the larger value in each row is highlighted in yellow (Robert Haas's blog)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "LLMs can draft fixes, but those drafts are not always correct or up to the project's standards, so in the end a person has to review and commit them. Haas noted that those people did not get any smarter between 2025 and 2026. In September, in "
+				},
+				{
+					"text": "“How should we do code review in the age of AI?”",
+					"href": "https://www.zero0ne.dev/blog/2026-09-14-code-review-in-the-ai-era"
+				},
+				{
+					"text": ", I wrote about the widening gap between how fast code is made and how fast it is reviewed. Here, that gap shows up in the release schedule of an open-source database."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some points call for caution.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "ol",
+			"items": [
+				[
+					{
+						"text": "The commit growth chart shows only percentages relative to Q1 2024. OpenAI did not disclose actual commit counts or the number of engineers, and it did not show separately whether all of the growth in commits came from Codex."
+					}
+				],
+				[
+					{
+						"text": "The performance figures were measured by OpenAI on its own monorepo. OpenAI itself notes that the simulation in the post comparing three approaches is an illustrative model, not a production benchmark."
+					}
+				],
+				[
+					{
+						"text": "Pando is not yet available outside OpenAI. OpenAI only said it is looking for ways to share the technology with users."
+					}
+				],
+				[
+					{
+						"text": "That LLMs caused the rise in PostgreSQL commits is Haas's interpretation. It is not based on a count of who found each bug, and how, commit by commit."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Adding agents moves the bottleneck elsewhere.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From the perspective of an FDE who puts agents to work inside companies, these two posts tell the same story. The speed at which agents write code rises quickly, but the repositories, CI, review and release processes that code has to pass through were built for human speed. OpenAI removed this bottleneck by rebuilding its repository, while PostgreSQL chose to delay its release. If your team runs several agents, look first at whether the repository and review queue behind them can hold up, rather than at how many agents you have."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Haas wrote that every feature written from now on will be reviewed by AI, and that problems that once would have stayed buried forever will surface within hours. As the cost of producing code falls, I think the cost and design of the side that takes in and checks that code will matter more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "https://openai.com/index/scaling-git-at-openai/",
+					"href": "https://openai.com/index/scaling-git-at-openai/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "OpenAI has built Pando, a new Git-compatible repository backend. Git logo by Jason Long, Wikimedia Commons (CC BY 3.0), recolored white (OpenAI, Git).",
+			"url": "/blog/2026-11-03-openai-pando-git/7c272e5aabf8ab87c56a15fd.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Commits to the master branch of OpenAI's monorepo compared with Q1 2024. Q4 2026 is a projection (OpenAI).",
+			"url": "/blog/2026-11-03-openai-pando-git/6f834e43ff63d9a34746cf55.png"
+		},
+		{
+			"kind": "image",
+			"caption": "How Pando receives and serves branches. Packs received by push are stored in blob storage, and branch versions are recorded in a metadata service. On fetch, the caching service Express selects the needed packs and serves them (OpenAI).",
+			"url": "/blog/2026-11-03-openai-pando-git/bf73164b18e9c19b1c096912.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Merge infrastructure success rate over 37 weekdays. The area right of the dotted line is after the switch to Pando (OpenAI).",
+			"url": "/blog/2026-11-03-openai-pando-git/3615a1ef3ca6fd5258b66ad0.png"
+		},
+		{
+			"kind": "image",
+			"caption": "PostgreSQL commit counts reported by Robert Haas, arranged as a table. Master-only commits are calculated as all master commits minus the release branch commits, and the larger value in each row is highlighted in yellow (Robert Haas's blog).",
+			"url": "/blog/2026-11-03-openai-pando-git/34b5b565fff3e53b4b493516.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-03-openai-pando-git",
+	"sourceSha256": "d5e7ba9b688160fdd93dcb75f567e712375afbd6c421b044666118cbd428ecdf",
+	"sourceUpdatedAt": "2026-11-03T04:17:16.862+00:00",
+	"translationPublishedAt": "2026-12-03T01:50:33.251Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:50:33.251Z"
+	}
+}

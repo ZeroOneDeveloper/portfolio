@@ -1,0 +1,168 @@
+{
+	"slug": "2026-07-29-ax-outcomes-are-workflows",
+	"title": "The output of AX is a way of working and a revenue structure, not a screen",
+	"description": "I recently had a coffee chat with someone who leads AX in the beauty industry.",
+	"publishedAt": "2026-07-29T21:00:15+09:00",
+	"updatedAt": "2026-09-08T18:49:31+09:00",
+	"readingMinutes": 3,
+	"tags": [
+		"Axit",
+		"Ai Transformation"
+	],
+	"mediumId": "2c8437e2e360",
+	"mediumUrl": "https://medium.com/@zeroone-dev/ax%EC%9D%98-%EA%B2%B0%EA%B3%BC%EB%AC%BC%EC%9D%80-%ED%99%94%EB%A9%B4%EC%9D%B4-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D-%EB%A7%A4%EC%B6%9C-%EA%B5%AC%EC%A1%B0%EC%9E%85%EB%8B%88%EB%8B%A4-2c8437e2e360",
+	"cover": {
+		"src": "/blog/2026-07-29-ax-outcomes-are-workflows/cover.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-07-29-ax-outcomes-are-workflows/cover.thumb.jpg",
+			"width": 720,
+			"height": 406
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I recently had a coffee chat with someone who leads AX in the beauty industry."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stayed with me longest was this. Quite a few department store counters still manage customer information by writing it down on paper by hand. Brands, product cycles and marketing all move fast in this industry, yet the way work gets done still relies on people, they said."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What I found truly regrettable was what came next."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, companies that take on AX reportedly spend no small sum on system integration (SI) firms to build systems. Yet what they receive a few months later, I was told, is usually closer to a “company-wide integrated dashboard.” The numbers are well collected and the screens are clean, but that did not change the way people work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think this ties into how SI projects are structured. A project runs by defining “deliverables” and handing them over, and the easiest thing to define as a deliverable is, in the end, a screen. The person I met was wrestling with exactly that point. They already knew clearly what was needed, but said they were at a loss about where to begin. That has stayed with me for a long time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I see a dashboard as a tool that shows what has already happened, and a workflow as a tool that creates what happens next. That is why I believe the output of AX should be “the way work runs,” not “a screen.”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These days, making things has become almost absurdly fast. If you need a customer management screen, it is no longer a months-long project or something to outsource. It gets built on the spot, in the same conversation where someone says it is needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I don't think the starting point is technology. Before deciding which tools to adopt and how, the first task is to find what the real problem is within our own domain. Once that one problem becomes clear, the building follows naturally."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why I think the people leading AX need to sit inside the domain. Only those who do the work every day know what is truly inconvenient. The same goes for developers. How broadly they can understand and embrace a domain is now valued as greater expertise than development itself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Moving handwritten customer information onto a screen is only the start of AX. I think AX also covers what comes after: thinking about how the next action gets created once that information starts to build up, then quickly building it yourself and testing it in real work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the question I get asked most often these days: “Should our organization build a platform like AXIT ourselves, or use one?”"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is hard to give a single right answer. Every company has different resources, its data has built up in a different shape, and its people work in different ways. So rather than telling you which side is right, I recommend weighing the opportunity cost carefully."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To weigh opportunity cost, you first need clear criteria for the decision, and setting those criteria is actually the hardest part. If you ever want to talk that through, feel free to reach out. I would like to help you move toward the most reasonable choice for your situation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Whichever path you choose, I think simply starting to think it through means you have already taken a step forward."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I am rooting for your AXIT. Thank you."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "#AXIT #AI #AX"
+				}
+			]
+		}
+	],
+	"language": "en",
+	"translationOf": "2026-07-29-ax-outcomes-are-workflows",
+	"sourceSha256": "7cf2f3eb3b2fb6a40fad5062c95df8a40c41b6c0e9fd52988e9b6ea7c7d398d0",
+	"sourceUpdatedAt": "2026-09-08T18:49:31+09:00",
+	"translationPublishedAt": "2026-12-03T01:31:54.168Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:31:54.168Z"
+	},
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	}
+}

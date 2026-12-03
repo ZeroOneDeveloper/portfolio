@@ -1,0 +1,122 @@
+{
+	"slug": "2026-11-25-higgsfield-gpu-harness",
+	"title": "Higgsfield GPU Harness lets you rent a computer with Blender installed only when you need it",
+	"description": "How to run Blender on a cloud computer rented from Claude or ChatGPT, and what the GPUs cost, with the official short video.",
+	"publishedAt": "2026-11-25T08:01:49.381Z",
+	"updatedAt": "2026-11-25T08:01:49.381Z",
+	"readingMinutes": 2,
+	"tags": [],
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Higgsfield released GPU Harness on November 13. If you ask in Claude or ChatGPT, you can render a scene with Blender on a cloud computer that Higgsfield rents to you. You don't need to install Blender on your own computer or add a high-end graphics card."
+				}
+			]
+		},
+		{
+			"type": "bookmark",
+			"href": "https://www.youtube.com/shorts/UAwuVrrd4Xo",
+			"title": "Official GPU Harness demo (Higgsfield)"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Higgsfield released this video on November 21. The uses it presents are 3D rendering, running open-weight models, and LoRA training."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Personally, I thought this ad was very well made."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You hand off work in chat and can open the screen in a browser.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Say you are making a video that shows a product from several angles. You can rent a computer with Blender installed, have Claude handle the rendering, and open that computer's screen in a browser to edit the scene yourself. Higgsfield says you don't just get the rendered video. You can also keep an editable Blender file."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not every program comes preinstalled. Blender Studio and ArtCraft start with the app ready to use. For Unreal Engine or Houdini, you rent a standard desktop and the agent installs the software."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPUs cost 71 to 197 credits an hour, and billing is actually per second.",
+					"bold": true
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The conversion rate Higgsfield gives as an example in its official guide is 1,000 credits for $49. At that rate, one GPU for one hour costs 71 credits, or $3.48, for an L40S (48GB), and 197 credits, or $9.65, for a B300 (288GB). Billing runs per second from the moment the computer is ready. Under the default settings, the computer stops after 10 minutes without use. The workspace is kept, so you can pick up where you left off later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the Blender demo Higgsfield released, a single L40S rendered 62 frames of 1080p animation. Rendering took about 7 minutes, and the full rental, including setup and testing, took about 14 minutes. The total came to 16.79 credits (about $0.82)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These prices alone don't tell you what a single render will cost. The same scene takes a different amount of time on each GPU, and adding CPU or memory also changes the cost. This video demonstrates how the service is used. It is not a comparison of speed and cost from running the same project on several GPUs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Higgsfield official guide: supported apps and pricing",
+					"href": "https://higgsfield.ai/blog/higgsfield-gpu-harness"
+				}
+			]
+		}
+	],
+	"media": [],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-11-25-higgsfield-gpu-harness",
+	"sourceSha256": "cb1cced82030cfb9dfb104cf9f88df38d828eff49f2e6b4eaafc50b2437fe153",
+	"sourceUpdatedAt": "2026-11-25T08:01:49.381Z",
+	"translationPublishedAt": "2026-12-03T01:55:23.484Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:55:23.484Z"
+	}
+}
