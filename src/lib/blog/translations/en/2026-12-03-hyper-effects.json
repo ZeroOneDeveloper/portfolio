@@ -1,0 +1,163 @@
+{
+	"slug": "2026-12-03-hyper-effects",
+	"title": "HeyGen HyperFrames launches Hyper Effects, which applies more than 100 short-form editing effects to your own videos",
+	"description": "HyperFrames, HeyGen's video editing tool, has launched Hyper Effects. You pick an effect and upload a video, and AI edits it in that style.",
+	"publishedAt": "2026-12-03T10:31:46.801Z",
+	"updatedAt": "2026-12-03T06:11:09.746+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-hyper-effects/c65007b47939f26033fe6940.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-hyper-effects/c65007b47939f26033fe6940.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-hyper-effects/7fe8334c90310ffbfaef8cc3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From the official Hyper Effects video (HyperFrames)",
+			"caption": [
+				{
+					"text": "From the official Hyper Effects video (HyperFrames)"
+				}
+			],
+			"poster": "/blog/2026-12-03-hyper-effects/c65007b47939f26033fe6940.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pick an editing effect you have seen in popular short-form videos, upload your own video, and AI edits it in that style."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "HyperFrames, the video editing tool from HeyGen, a company known for AI avatars, launched Hyper Effects on December 3. The team says it took apart hundreds of viral videos and rebuilt the edits that worked as effects. The official video shows more than 100 effects."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, large text sits behind a person who is speaking, or the screen turns into a black-and-white comic panel for a moment."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-hyper-effects/0043742088be4f503821d760.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Four Hyper Effects effects (HyperFrames)",
+			"caption": [
+				{
+					"text": "Four Hyper Effects effects (HyperFrames)"
+				}
+			],
+			"poster": "/blog/2026-12-03-hyper-effects/8415eb308f2d5f853f2078e7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The attached video shows four official effects: yarn lettering, a comic panel, walking between letters, and a sticker outline."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To do this yourself in an editing program, you would have to cut out the person separately and layer the text in front and behind. In Hyper Effects, you pick an effect, drag and drop your video, and describe in text what you want to change."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available on the web and as a desktop app (Mac, Windows, Linux). There is a free plan, and Pro is $25 a month. The pricing page does not yet say how many effects you can use for free."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All the text in the official demos is in English. I think I would have to try it myself to know whether Korean captions come out in the same style."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As the technical barrier to editing gets lower, I think a sense for which effect to use in which scene becomes more important."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "HyperFrames official X account",
+					"href": "https://x.com/HyperFrames_/status/2128183062358028359"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "HyperFrames Studio",
+					"href": "https://hyperframes.studio/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Pricing page",
+					"href": "https://hyperframes.studio/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "From the official Hyper Effects video (HyperFrames)",
+			"url": "/blog/2026-12-03-hyper-effects/c65007b47939f26033fe6940.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Four Hyper Effects effects (HyperFrames)",
+			"url": "/blog/2026-12-03-hyper-effects/8415eb308f2d5f853f2078e7.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-hyper-effects",
+	"sourceSha256": "4b6cf64f518cf166a1c126e963cfa22963877f0b2baab5f7bd91fbebaeb76e3a",
+	"sourceUpdatedAt": "2026-12-03T06:11:09.746+00:00",
+	"translationPublishedAt": "2026-12-03T10:35:03.253Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T10:35:03.253Z"
+	}
+}
