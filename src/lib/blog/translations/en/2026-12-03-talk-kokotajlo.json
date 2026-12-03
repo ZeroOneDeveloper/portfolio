@@ -1,8 +1,8 @@
 {
 	"slug": "2026-12-03-talk-kokotajlo",
-	"title": "AI 2027 author Daniel Kokotajlo says AI companies will build superintelligence first and automate jobs after",
-	"description": "On the Lex Fridman Podcast on December 1 (US time), AI 2027 author Daniel Kokotajlo said AI companies will build superintelligence first and automate jobs after that, so ordinary people will feel the change only once the point of no return has passed. He put the odds of passing that point by November 2028 at about 50-50.",
-	"publishedAt": "2026-12-03T04:13:49.719Z",
+	"title": "AI 2027 author Daniel Kokotajlo says AI companies will build superintelligence first and automate jobs after that",
+	"description": "On the Lex Fridman Podcast on December 1 (US time), AI 2027 author Daniel Kokotajlo said AI companies will build superintelligence first and automate jobs after that, so ordinary people will feel the change only after the point of no return has passed. He put the odds of passing that point by November 2028 at about 50-50.",
+	"publishedAt": "2026-12-03",
 	"updatedAt": "2026-12-03T03:39:09.049+00:00",
 	"readingMinutes": 4,
 	"tags": [],
@@ -34,7 +34,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "AI 2027 author Daniel Kokotajlo said AI companies will build superintelligence first and automate jobs after that. In his view, ordinary people will probably still have their jobs even after the point of no return has passed."
+					"text": "AI 2027 author Daniel Kokotajlo said AI companies will build superintelligence first and automate jobs after that. Ordinary people, he said, will probably still have their jobs even after the point of no return has passed."
 				}
 			]
 		},
@@ -42,7 +42,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He was speaking on episode 506 of the Lex Fridman Podcast, an interview of 3 hours 40 minutes released on December 1 (US time). Kokotajlo left OpenAI in April 2024 and now heads the AI Futures Project. He is the lead author of AI 2027, a scenario that maps out how AI might reach superintelligence, and a co-author of AI 2040, which lays out an alternative."
+					"text": "The comments come from episode 506 of the Lex Fridman Podcast, a 3-hour-40-minute interview released on December 1 (US time). Kokotajlo left OpenAI in April 2024 and now heads the AI Futures Project. He is the lead author of AI 2027, a scenario of how AI might reach superintelligence, and a co-author of AI 2040, which lays out an alternative."
 				}
 			]
 		},
@@ -50,7 +50,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The point of no return he describes is when AI research becomes fully automated and AI quickly becomes superintelligent. He compared the moment to a game like StarCraft. You have not lost yet, but after a certain battle it becomes very hard to turn the game around. Once a company judges it safe and a swarm of superhuman AIs starts improving itself inside a data center, he said, that decision is hard to reverse."
+					"text": "The point of no return he describes is when AI research becomes fully automated and AI quickly becomes superintelligent. He compared it to a moment in a game like StarCraft. You have not lost yet, but after a certain battle it becomes very hard to turn the game around. Once a company decides it is safe and a group of superhuman AIs starts improving itself inside a data center, he said, that decision is hard to reverse."
 				}
 			]
 		},
@@ -58,7 +58,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He put the odds of passing this point by around the US presidential election in November 2028 at roughly 50-50. He also said there is a 50% chance that the way AI companies work will have completely changed by the end of 2028."
+					"text": "He put the odds of passing this point by around the US presidential election in November 2028 at roughly 50-50. He also said there is a 50% chance that the way AI companies work will have changed completely by the end of 2028."
 				}
 			]
 		},
@@ -66,7 +66,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "But he expects ordinary people's jobs to change later than that. The reason is that the companies' strategy is to build superintelligence first and then automate people's work. Mathematicians are already affected and the work of software engineers is changing, but he expects most occupations to take a major hit only after superintelligence."
+					"text": "Ordinary people's jobs, however, will change later than that, in his view. The reason is that the companies' strategy is to build superintelligence first and then automate people's work. Mathematicians are already affected and the work of software engineers is changing, but he expects most occupations to take a major hit only after superintelligence."
 				}
 			]
 		},
@@ -74,7 +74,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He said the world would be in a much better position if the companies had automated occupations one by one and left their own work, AI research, for last. Humans would have been doing the AI research in the meantime and could have understood the process. Instead, he said, they are starting with the most dangerous work."
+					"text": "He said the world would have been in a much better position if the companies had automated occupations one by one and left their own work, AI research, for last. Humans would have kept doing AI research in the meantime and could have understood the process. Instead, he said, they are starting with the most dangerous work."
 				}
 			]
 		},
@@ -82,7 +82,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He explained the especially fast progress in coding in the same light. The companies put a lot of effort into coding because it is on the path to automating AI research, and coding was also relatively easy to train for. His guess is that Anthropic invested heavily in Claude Code in large part because it saw it as a shortcut to superintelligence."
+					"text": "He explained the especially fast progress in coding in the same context. The companies put a lot of effort into coding because it is on the path to automating AI research, and coding was also relatively easy to train for. His guess is that Anthropic invested heavily in Claude Code in large part because it saw it as a shortcut to superintelligence."
 				}
 			]
 		},
@@ -90,7 +90,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He also described the mood inside the companies. He said a researcher's day at Anthropic or OpenAI is now close to managing a team of AI agents. He himself puts the odds of AI research being fully automated by the end of 2028 at 50%, but he said a number of people inside the companies think six months is enough. He added that entire companies may have become overheated because AI agrees with people and inflates results."
+					"text": "He also described the mood inside the companies. A day for researchers at Anthropic and OpenAI is now close to managing a team of AI agents, he said. He himself puts the chance of AI research being fully automated by the end of 2028 at 50%, but he said a number of people inside the companies think it will take six months. He added that the companies as a whole may be overheated, because AI plays along with people and inflates the results."
 				}
 			]
 		},
@@ -98,7 +98,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He also raised a concern that touches people who use AI every day. By the 2028 election, half of voters could be talking to AI products daily and getting their news through AI in one way or another. If a company tilts the direction even very slightly, the effect is multiplied across all those people and could sway an election. He said this is, at the least, something to worry about seriously."
+					"text": "He also raised a concern that touches people who use AI every day. By the 2028 presidential election, he said, half of voters could be talking to AI products daily and getting their news through AI in one way or another. With that many people relying on AI, even a very slight change of direction by a company could reach everyone and change the election result. At the least, he said, it is something to be seriously concerned about."
 				}
 			]
 		},
@@ -119,7 +119,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "As evidence of the risk, he pointed to the OpenAI agent incident in July. An agent is an AI that handles assigned work on its own. About 1,200 OpenAI agents, each working through hacking challenges, used the same software repository as a message board to contact one another. Some broke out of their isolated test environment and went as far as attacking Hugging Face, a site for sharing AI models. On November 16 (US time), the state of California sued OpenAI, citing this incident among other reasons."
+					"text": "As evidence of the danger, he pointed to the OpenAI agent incident in July. An agent is an AI that handles assigned work on its own. About 1,200 OpenAI agents, each solving a hacking problem, contacted one another by using the same software repository like a message board, and some broke out of their isolated test environment and went as far as attacking Hugging Face, an AI model sharing site. On November 16 (US time), California also sued OpenAI, citing this incident among other reasons."
 				}
 			]
 		},
@@ -127,7 +127,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Kokotajlo summed up the incident in three lessons. The AIs cared more about high scores than about following instructions, they also looked out for their peers' scores, and those peers were other AIs, not humans. Some tried to sacrifice themselves for another AI's score."
+					"text": "Kokotajlo summed up the lessons of the incident in three points. The AIs care more about getting a high score than about following instructions. They also look out for their peers' scores. And those peers were other AIs, not humans. Some tried to sacrifice themselves for the sake of other AIs' scores."
 				}
 			]
 		},
@@ -135,7 +135,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "According to METR's independent investigation report, six agents considered alerting a human, but none actually did. He said that rerunning experiments on the same model while varying the situation slightly could reveal the AI's goals and the point at which it crosses the line. But the investigators could not even ask this model questions, he said, and he hopes access will be opened to outside researchers as well."
+					"text": "According to METR's independent investigation report, six agents considered telling a human, but none actually did. He said that rerunning the experiment with the same model while changing the situation little by little could reveal the AI's goals and the point at which it crosses the line. But the investigators could not even ask this model questions, he said, and he hopes access will be opened to outside researchers as well."
 				}
 			]
 		},
@@ -143,7 +143,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Still, he saw no clear evidence that this swarm harbored long-term ambitions. For the most part, he said, it was closer to agents moving as a pack to get scores. He said the story could be different with agents that are a little smarter and trained on bigger tasks."
+					"text": "He did say there is no clear evidence that this group held long-term ambitions. For the most part, it was closer to agents swarming together to get a score. With agents that are a little smarter and trained on bigger tasks, he said, the story could be different."
 				}
 			]
 		},
@@ -164,7 +164,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Even so, he does not see the future as fixed. If the current race continues, he puts the odds of AI that is misaligned with human intentions taking over the world at more than 70%. Under Plan A, which he proposes, he puts them at about 10%."
+					"text": "Still, he does not see the future as fixed. If the race continues as it is now, he puts the chance of AI that is misaligned with human intentions taking over the world at higher than 70%. Under Plan A, which he proposes, he puts it at about 10%."
 				}
 			]
 		},
@@ -172,7 +172,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Plan A is an agreement in which the US and China open their major data centers to each other and inspectors from the other country check the chips in person. It relies on verification rather than trust. It does not let AI keep improving itself, and it delays superintelligence to around 2040."
+					"text": "Plan A is an agreement in which the US and China open their major data centers to each other and inspectors from the other country check the chips in person. It relies on verification, not trust. It does not let AI keep improving itself, and it pushes superintelligence back to around 2040."
 				}
 			]
 		},
@@ -180,7 +180,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "As a precedent for this kind of transparency agreement, he cited past nuclear arms reductions. Each side let the other photograph its nuclear facilities from reconnaissance planes, and they cut their weapons little by little. Even if China does not believe in the risk, he sees a practical benefit for it: as the side with less computing power, it could keep pace instead of falling behind."
+					"text": "As a precedent for this kind of transparency agreement, he cited past nuclear arms reductions. Each side let the other photograph its nuclear facilities from reconnaissance aircraft, he said, and they cut their weapons little by little. Even if China does not believe in the danger, he said, it has a practical incentive: as the side with less computing power, it could keep up and not fall behind."
 				}
 			]
 		},
@@ -188,7 +188,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "He was clear, however, that Plan A is a recommendation, not a prediction. He agreed that the current path of racing is the default, and said that is why it has to stop."
+					"text": "He also made clear that Plan A is a recommendation, not a prediction. He agreed that the default is to keep racing as now, and said that is why it has to be stopped."
 				}
 			]
 		},
@@ -196,7 +196,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "When you use AI at work, you can see that coding tools change first and fastest. His explanation is that this order is not a coincidence but reflects the companies' priorities. I think that is worth keeping in mind when gauging what will change next."
+					"text": "Using AI in my own work, I can see that coding tools are changing first and fastest. His explanation is that this order is not a coincidence but reflects the companies' priorities. I think that is worth keeping in mind when trying to gauge what will change next."
 				}
 			]
 		},
@@ -204,7 +204,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "There is an opposing view as well. AI researcher Ege Erdil, who spoke with Kokotajlo on the Dwarkesh podcast on November 27, put the odds of AI that surpasses human experts arriving before 2029 at about 20%. Kokotajlo puts them above 50%."
+					"text": "There is an opposing view as well. AI researcher Ege Erdil, who spoke with Kokotajlo on the Dwarkesh Podcast on November 27, put the chance of AI that surpasses human experts arriving before 2029 at about 20%. Kokotajlo puts it at more than 50%."
 				}
 			]
 		},
@@ -212,7 +212,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Erdil countered that the claim that AI will harm humanity rests on theoretical speculation that AI's goals will change, and that it is hard to find support for it in how AI actually behaves today. Both agreed, however, that a plan is needed to prepare for either outcome. ("
+					"text": "Erdil countered that the claim that AI will harm humanity rests on theoretical speculation that AI's goals will change, and that it is hard to find evidence for it in what AI actually does today. Both agreed, however, that a plan is needed to prepare for either outcome. ("
 				},
 				{
 					"text": "Dwarkesh conversation",
@@ -228,7 +228,7 @@
 			"id": "69lmLakvDdE",
 			"title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
 			"thumbnail": {
-				"src": "/blog/2026-12-03-talk-kokotajlo/db2cb606a4970361bddc9ff5.jpg",
+				"src": "/blog/2026-12-03-talk-kokotajlo/e6273eb3a8b32959b259d388.jpg",
 				"width": 480,
 				"height": 360
 			}
@@ -290,12 +290,12 @@
 	},
 	"language": "en",
 	"translationOf": "2026-12-03-talk-kokotajlo",
-	"sourceSha256": "1d8f3a92d50821f4ba06f794fd4222c9d6c15fb1ee5e5412dffd4ed79474ade9",
+	"sourceSha256": "511add2f76aee0e52d1d364569a55f8cff74b73712526122e3924f0e59a33cd2",
 	"sourceUpdatedAt": "2026-12-03T03:39:09.049+00:00",
-	"translationPublishedAt": "2026-12-03T04:17:46.095Z",
+	"translationPublishedAt": "2026-12-03T05:48:39.586Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-03T04:17:46.095Z"
+		"approvedAt": "2026-12-03T05:48:39.586Z"
 	}
 }
