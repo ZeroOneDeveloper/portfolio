@@ -1,0 +1,238 @@
+{
+	"slug": "2026-12-03-chatgpt-dots-plus",
+	"title": "OpenAI, 먼저 말을 거는 ChatGPT 비서 dot을 월 2만 9,000원 Plus까지 확대했습니다",
+	"description": "OpenAI가 대화가 끝난 뒤에도 일을 이어 가는 AI 비서 dot을 전 세계 ChatGPT Plus로 확대했습니다. Pro는 월 15만 9,000원부터, Plus는 월 2만 9,000원입니다.",
+	"publishedAt": "2026-12-03T00:49:28.604Z",
+	"updatedAt": "2026-12-02T22:18:21.17+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/6f67c5896ab441c9206d1edb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "TV 차액 환불을 챙기는 dot (OpenAI)",
+			"caption": [
+				{
+					"text": "TV 차액 환불을 챙기는 dot (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "월 15만 9,000원부터였던 ChatGPT의 AI 비서를 이제 월 2만 9,000원 요금제에서도 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 2일 'dot'을 전 세계 ChatGPT Plus로 확대했습니다. 대화가 끝난 뒤에도 일을 이어 가고, 필요하면 먼저 말을 거는 비서입니다. 11월 19일 공지까지만 해도 개인 요금제에서는 Pro 사용자용이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 지난주에 산 TV가 300달러(약 40만 원) 싸진 걸 알아내고, 허락을 받아 차액을 돌려 달라는 메일을 보냅니다. 영상은 OpenAI가 만든 활용 예시입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "만 18세 이상이 대상이고, 순차적으로 적용되고 있어 아직 안 보일 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/be9545a75e4b860c4936b7dd.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "집을 찾고 방문을 잡는 dot (OpenAI)",
+			"caption": [
+				{
+					"text": "집을 찾고 방문을 잡는 dot (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/56a8fd428071b31c4a25b69c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot은 클라우드에 자기 컴퓨터와 브라우저를 갖고 있습니다. 그래서 내 컴퓨터가 꺼져 있어도 일을 계속합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 조건에 맞는 집을 찾아 알려 주고, 집을 보러 가겠다는 메일을 쓴 뒤 허락을 받아 보냅니다. 방문이 확정되자 캘린더에도 넣습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "메일과 캘린더는 Google, Microsoft, iCloud를 연결할 수 있습니다. 중요한 조치를 하기 전에는 사용자에게 확인을 구합니다. 다만 OpenAI 도움말에도 dot이 실수할 수 있으니 결과를 검토하라고 적혀 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/9b024441cbfbe4ad42948fd2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "청구서와 견적서를 챙기는 dot (OpenAI)",
+			"caption": [
+				{
+					"text": "청구서와 견적서를 챙기는 dot (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/5c299676274c117a70318ee6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일은 전화로도 맡길 수 있습니다. ChatGPT 앱이나 Apple CarPlay에서 dot에게 전화를 걸고, Slack에서도 대화할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 속 조경 일을 하는 사장님은 아침 브리핑으로 밀린 청구서를 확인하고, 작업을 마친 뒤 차에서 전화로 견적서를 맡깁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아직 한국에서 안 되는 기능도 있습니다. 결제를 대신하는 ChatGPT 월렛은 미국의 Plus와 Pro 사용자용입니다. 문자로 대화하는 기능은 미국, 캐나다, 멕시코의 일부 Pro 사용자에게 베타로 제공됩니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/b1fd169e44a140072e7c8433.mp4",
+			"width": 720,
+			"height": 900,
+			"alt": "ChatGPT 새 모바일 화면 (OpenAI)",
+			"caption": [
+				{
+					"text": "ChatGPT 새 모바일 화면 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/3d68ac63ac95f49a38ebfe0d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모바일 앱 화면도 바뀝니다. 자주 쓰는 기능을 하단 탭에 고정할 수 있고, Plus, Pro, Business에 차례로 적용됩니다. 11월 19일 첫 배포 때는 한국이 빠졌는데, 12월 2일 공지에는 제외 국가가 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot의 하루 작업 한도는 한시적으로 늘려 둔 상태라 나중에 줄어들 수 있습니다. dot이 ChatGPT Work나 Codex에서 시작한 작업은 기존 사용 한도에서 차감됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이제는 AI에게 무엇을 물을지보다, 어디까지 맡길지를 정하는 일이 더 중요해질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+				},
+				{
+					"text": ", 이용 조건: "
+				},
+				{
+					"text": "dot 도움말",
+					"href": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT 릴리스 노트",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "ChatGPT 요금제",
+					"href": "https://chatgpt.com/ko-KR/pricing/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "TV 차액 환불을 챙기는 dot (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "집을 찾고 방문을 잡는 dot (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/56a8fd428071b31c4a25b69c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "청구서와 견적서를 챙기는 dot (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/5c299676274c117a70318ee6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "ChatGPT 새 모바일 화면 (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/3d68ac63ac95f49a38ebfe0d.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-03-chatgpt-dots-plus",
+		"bodySha256": "41c592649fd9daa7f261bb4c0994b35d1660432271bf5c4c38203851dcc74565",
+		"source": "dashboard",
+		"savedAt": "2026-12-02T22:18:21.17+00:00"
+	}
+}
