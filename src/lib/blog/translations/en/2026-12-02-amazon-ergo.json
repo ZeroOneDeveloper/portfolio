@@ -1,0 +1,156 @@
+{
+	"slug": "2026-12-02-amazon-ergo",
+	"title": "Amazon releases Ergo, its first open-source AI model: 3x faster than Claude Opus 5.5 at a quarter of the price or less",
+	"description": "Amazon has released its first open-source model, Ergo. It is more than 3x faster than Claude Opus 5.5 and costs a quarter as much or less, but its score on hard coding tasks is still about half of Opus 5.5's.",
+	"publishedAt": "2026-12-02T03:04:53.675Z",
+	"updatedAt": "2026-12-02T02:28:06.242+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-02-amazon-ergo/bc1b5edd5f3566cbd213dc70.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A program Ergo built from a single prompt, running (Amazon)",
+			"caption": [
+				{
+					"text": "A program Ergo built from a single prompt, running (Amazon)"
+				}
+			],
+			"poster": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon has released an open-source AI model for the first time. It is called Ergo, and it is built for coding and work automation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was unveiled on December 1 at AWS re:Invent. The model files can be downloaded from Hugging Face, so companies can run it directly on their own servers. Amazon released it under its own custom license, which allows commercial use, and there are no usage fees. The video shows Ergo output published by Amazon, run as is. It is a program built from a single prompt, with no human help."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-amazon-ergo/93a240b0b38d18ccf1222efd.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Ergo's speed and price compared with Claude Opus 5.5 (Amazon, Anthropic)",
+			"caption": [
+				{
+					"text": "Ergo's speed and price compared with Claude Opus 5.5 (Amazon, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ergo's strengths are speed and price. On Amazon's cloud, it outputs more than 400 tokens per second. According to Artificial Analysis measurements cited by Amazon, Claude Opus 5.5 (max reasoning) runs at 115 tokens per second, so Ergo is more than 3x faster. A turbo mode, opening first to some customers, reaches up to 2,200 tokens per second."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It costs $1 per million input tokens and $3 per million output tokens. Compared with Claude Opus 5.5 at $4 for input and $20 for output, that is between a quarter and a seventh of the price. Besides Amazon's cloud, you can also try it right away on OpenRouter and in Kiro, Amazon's coding tool. To run it yourself, even the smallest model file is 626GB, so I think most people will use it through the cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, its overall intelligence is not at Opus level. Even in Amazon's own table, it scores 31.5 on hard coding tasks (FrontierSWE v2), about half of Opus 5.5's 62.3, and it cannot read images. Even among open-source models, Kimi K3.1 Pro from China's Moonshot comes out ahead on more of the tests. Someone also posted a comparison video on X in which the two models were given the same request to build a 3D scene. The cost was $1.35 for Ergo and $1.78 for Kimi."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-amazon-ergo/4f8ba62d614b6d9d4e5f98f3.jpg",
+			"width": 1080,
+			"height": 1779,
+			"alt": "3D scenes made by Ergo and Kimi K3.1 from the same prompt (X @dadtheebuilder)",
+			"caption": [
+				{
+					"text": "3D scenes made by Ergo and Kimi K3.1 from the same prompt (X @dadtheebuilder)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So I think this model is aimed at companies that were looking less for \"the smartest AI\" and more for \"AI that is fast, cheap, and runs on our own servers.\" Usable US-made open-source models have been rare, so I think it will be a welcome option for companies that find it hard to use Chinese models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Introducing Amazon Ergo (Amazon)",
+					"href": "https://www.aboutamazon.com/amazon-ergo"
+				},
+				{
+					"text": ", model card: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/Amazon-FMR/Ergo"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A program Ergo built from a single prompt, running (Amazon)",
+			"url": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Ergo's speed and price compared with Claude Opus 5.5 (Amazon, Anthropic)",
+			"url": "/blog/2026-12-02-amazon-ergo/93a240b0b38d18ccf1222efd.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "3D scenes made by Ergo and Kimi K3.1 from the same prompt (X @dadtheebuilder)",
+			"url": "/blog/2026-12-02-amazon-ergo/4f8ba62d614b6d9d4e5f98f3.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-02-amazon-ergo",
+	"sourceSha256": "656c9786a3cbe4f4265d7b00b5208e759c08b805b149741dbfb8e5bec3379854",
+	"sourceUpdatedAt": "2026-12-02T02:28:06.242+00:00",
+	"translationPublishedAt": "2026-12-03T01:10:49.799Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:10:49.799Z"
+	}
+}

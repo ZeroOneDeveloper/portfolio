@@ -1,0 +1,128 @@
+{
+	"slug": "2026-12-02-claude-apple-watch",
+	"title": "Anthropic brings Claude to Apple Watch, with voice chats from the wrist on the free plan too",
+	"description": "Anthropic has released a Claude app for Apple Watch. On every plan, including the free plan, you can hold voice conversations from your wrist, and after setup it works without an iPhone.",
+	"publishedAt": "2026-12-02",
+	"updatedAt": "2026-12-02T14:04:51.864569+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude app screen on Apple Watch (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude app screen on Apple Watch (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can now raise your wrist and ask Claude questions out loud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic released the Claude app for Apple Watch on December 1. It is available on every plan: Free, Pro, Max, Ultra, Team and Enterprise. When you start a new conversation on the watch, you can talk by voice right away. You can also pick a recent conversation and continue it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After an initial setup next to your iPhone, it works over Wi-Fi or cellular without the iPhone. However, you need to sign in again near your iPhone about once every 14 days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During a conversation you can change the voice, language, speaking speed and model. With your permission, it can also read your location, calendar and reminders. For example, if you ask \"What time is my afternoon meeting again?\" while walking, it checks your calendar and answers. It cannot create or edit events or reminders."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It requires watchOS 26 or later and the latest Claude iPhone app. On Enterprise plans it is off by default, so an admin has to turn it on. Voice conversations also count toward your plan's usage limits. 9to5Mac noted that with this launch, Anthropic reached Apple Watch ahead of OpenAI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI assistants seem to be shifting from a tool you use at a desk while looking at a screen to one you call up by voice while walking. I think quite a few people will start calling on Claude instead of Siri from their wrist."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Guide: "
+				},
+				{
+					"text": "Use Claude for Apple Watch (Claude Help Center)",
+					"href": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Release notes",
+					"href": "https://support.claude.com/en/articles/12138966-release-notes"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Claude app screen on Apple Watch (Anthropic)",
+			"url": "/blog/2026-12-02-claude-apple-watch/b51bce630222536b4f63ace8.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-02-claude-apple-watch",
+	"sourceSha256": "ccc686ab30324d8068b383f8ecd3c34a13cf3303f0ed989f79efb6e3257ccc60",
+	"sourceUpdatedAt": "2026-12-02T14:04:51.864569+00:00",
+	"translationPublishedAt": "2026-12-03T01:11:08.363Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:11:08.363Z"
+	}
+}

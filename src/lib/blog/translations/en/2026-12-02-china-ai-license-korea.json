@@ -1,0 +1,402 @@
+{
+	"slug": "2026-12-02-china-ai-license-korea",
+	"title": "Qwen, DeepSeek, GLM and Kimi's latest open-source models have no Korea restrictions in their licenses",
+	"description": "I checked the original texts of the latest licenses for Qwen, DeepSeek, GLM and Kimi, the Chinese open-source models Korean developers use most. None of the four has a regional clause, and all four can be used commercially. The Chinese government's draft export rules from October also said open-source releases would get automatic approval.",
+	"publishedAt": "2026-12-02",
+	"updatedAt": "2026-12-02T14:58:31.043895+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-china-ai-license-korea/7ad077c83ae8640e48f090f2.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-china-ai-license-korea/7ad077c83ae8640e48f090f2.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-china-ai-license-korea/7ad077c83ae8640e48f090f2.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Licenses of Qwen, DeepSeek, GLM and Kimi, and of the models that exclude Korea (original license texts)",
+			"caption": [
+				{
+					"text": "Licenses of Qwen, DeepSeek, GLM and Kimi, and of the models that exclude Korea (original license texts)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the story about Chinese AI blocking Korea, the models that actually matter are Qwen, DeepSeek, GLM and Kimi. If you build something on a Chinese model in Korea, it is most likely one of these four."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 2, I checked the original license texts for the latest open-source models from the four companies. None had a clause excluding a particular country, Korea included. DeepSeek V4.1 Flash is under the MIT license, so it can be used commercially with no fee. Qwen3.8, GLM-5.3 and Kimi K3.1 Pro can also be used commercially without fees. Only some cases, such as a business selling the model through an API, need separate permission."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a Rockbridge Network Korea report, 46.8% of the models Korean accounts newly uploaded in 2026 to Hugging Face, the AI model sharing site, were based on Qwen. Models based on DeepSeek made up 1.0%."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The original license texts of the four models"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen released its Qwen3.8 series in August. Qwen3.8-27B is under the Apache 2.0 license, so it can be used commercially with no fee. Qwen3.8-Flash-Next carries the newly created Qwen Community License 1.0. It allows commercial use, but companies in the business of offering the model through an API, or of coding or office AI tools, must first get a separate license from Qwen. For Qwen3.8-2.4T-A95B (Qwen3.8 Max), which has 2.4 trillion parameters, companies in those same businesses need a separate license only if their revenue over the past 12 months, including affiliates, exceeds $50 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek uploaded DeepSeek V4.1 Flash to Hugging Face on September 10, and V4.1 Flash 1017, an update to it, on October 17. Both are under the MIT license, so they can be used commercially with no fee and no added conditions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Zhipu (Z.ai), which makes GLM, released GLM-5.3 on August 25 under its own license. It can be used commercially with no fee. Only companies offering the model through an API whose revenue over the past 12 months, including affiliates, exceeds $10 billion must first pass a Z.ai security review. GLM-5.3 Flash, released the same day, and GLM-5.2 from June are under the MIT license."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Moonshot AI, which makes Kimi, released the model files for Kimi K3.1 Pro on November 4. This license also allows commercial use and charges no fee. Companies offering the model through an API whose revenue over the past 12 months, including affiliates, exceeds $20 million must sign a separate agreement with Moonshot AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What is worth watching is the direction of change. Through the first half of this year, Qwen3.5 and Qwen3.6 were under Apache 2.0, GLM-5.2 was under MIT, and Kimi K2.6 was under a modified MIT license whose only added condition was attribution. This year, all three companies started attaching conditions through their own licenses with some new models. The conditions concerned the size and type of business, and none singled out countries. Qwen also moved its image model Qwen-Image to a license for research or evaluation use only, starting with version 2.1 in September, but that license has no regional clause either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the four, Qwen carries the most weight in Korea. A report Rockbridge Network Korea released on October 16 found that 49.3% of the models Korean accounts newly published on Hugging Face in 2026 were based on Chinese models, ahead of those based on US models (35.9%). The report wrote that 'the spread was driven not by DeepSeek (1.0%) but by Alibaba's Qwen (46.8%).' According to Herald Business, the figures come from a count of 1,845 models from January to August. The report summary does not list GLM- or Kimi-based shares separately, and all Chinese models other than Qwen and DeepSeek add up to 1.5%."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Will Chinese government rules block open source?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There were warning signs. On July 21, the Financial Times reported that China's Ministry of Commerce had met with Alibaba, ByteDance, Zhipu and others to discuss ways to stop overseas users from downloading model files (as cited by News1). It also reported that access to the models and services would continue to be allowed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Then on October 16, China's Ministry of Commerce and Ministry of Science and Technology released a draft amendment adding 23 AI technologies to the list of technologies prohibited or restricted from export. Reuters reported that the draft identifies covered models by three criteria: training compute of 10^26, 2 trillion parameters, and a place in the global top 10 on performance and similar measures. The comment period ended on November 15. As of December 2, I could not find an announcement of the final version."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But on the same day, a Ministry of Commerce spokesperson said technologies already made public as open source or in papers would not be subject to controls. The spokesperson said future open-source releases of AI technology would also get automatic approval, so that they 'can be exported as soon as they are filed,' and that serving overseas users through APIs, apps, the web or SaaS falls outside the scope of controls. The spokesperson added that the amendment does not target any particular country or region (Xinhua)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What has actually happened fits this explanation. On October 22, the Chinese state media account Yuyuan Tantian said DeepSeek and MiniMax had completed registration and finished the approval process for open-source release and overseas use (as cited by Yicai). DeepSeek V4.1 Flash 1017 was released on October 17, the day after the draft rules came out, and Kimi K3.1 Pro on November 4, both without regional clauses. Kimi K3.1 Pro has 2.8 trillion parameters, which is above the threshold Reuters reported."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the announcements and reports I checked, Alibaba, DeepSeek, Zhipu and Moonshot AI have not made any separate statement about regions or about Korea."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Why did Baidu, Tencent and MiniMax exclude Korea?"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is true that some models from Baidu, Tencent and MiniMax exclude Korea in their licenses. These are Baidu's ERNIE 5.5 Flash Base (November 5), MiniMax H3 (August) and H3-Image (November 10), plus a clause Tencent has included from HunyuanVideo in December 2024 through Hy3 preview. But none of them blocked only Korea. All of them also excluded the EU and the UK. Only MiniMax gave a reason. It said video generation models face a more complex regulatory environment than text or code models, citing the EU AI Act taking effect, regulatory uncertainty over AI-generated content in the UK and Korea, and copyright lawsuits over video AI in the US. It described its position as 'not yet' rather than 'no.' Baidu and Tencent put the same clause in their text models too, but their license texts give no reason."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-china-ai-license-korea/f691bf2cbf5582e7cea1a701.png",
+			"width": 2400,
+			"height": 1310,
+			"alt": "Section 1.11 of the ERNIE 5.5 Flash Base license (Baidu)",
+			"caption": [
+				{
+					"text": "Section 1.11 of the ERNIE 5.5 Flash Base license (Baidu)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The situation on the Korean side is also worth a look. Korea put its AI Basic Act into effect on January 22, 2026. Edaily reported speculation that Baidu's clause was meant to avoid regulatory burdens such as the EU AI Act and Korea's AI Basic Act, but it also wrote that the actual reason had not been confirmed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek's own decision in February 2025 to suspend new downloads of its app in Korea was a different matter. That was a privacy issue: the app had passed user information to an overseas company. When Korea's Personal Information Protection Commission released its inspection results in April, it said it had not yet examined cases where the model is used in open-source form."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On CBS Radio on November 27, Ha Jung-woo, standing vice chair of Korea's National AI Strategy Committee, cited the Baidu case and said, \"If at some point they change the license to say 'don't use it' or 'we are changing our pricing policy,' that could become a very serious problem.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Based on the license texts and announcements available so far, none of Qwen, DeepSeek, GLM or Kimi blocks Korea, and the Chinese government's draft also leaves open-source releases open through automatic approval. Still, three of the companies have been changing their terms with new models this year. Until now, building a service on a Chinese open-source model meant weighing security, performance and cost. Going forward, it seems we will also need to check the regional clauses in model licenses."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "License texts: "
+				},
+				{
+					"text": "Qwen3.8-27B",
+					"href": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Qwen3.8-Flash-Next",
+					"href": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Qwen3.8-2.4T-A95B",
+					"href": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "DeepSeek V4.1 Flash 1017",
+					"href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GLM-5.3",
+					"href": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Kimi K3.1 Pro",
+					"href": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Baidu ERNIE 5.5 Flash Base",
+					"href": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/blob/main/LICENSE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "MiniMax H3 license FAQ",
+					"href": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tencent Hy3 preview",
+					"href": "https://huggingface.co/tencent/Hy3-preview/blob/main/LICENSE"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Chinese government: "
+				},
+				{
+					"text": "Ministry of Commerce Announcement No. 48 of 2026",
+					"href": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ministry of Commerce spokesperson's remarks (Xinhua)",
+					"href": "https://www.news.cn/fortune/20261017/1f4b116e36124e2bb9c3c15e26bc86cb/c.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Reuters (via The Standard)",
+					"href": "https://www.thestandard.com.hk/china/article/346746/Chinas-new-export-curbs-draw-a-line-around-its-AI-crown-jewels"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Yicai",
+					"href": "https://finance.eastmoney.com/a/202610223904619165.html"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reports and coverage: "
+				},
+				{
+					"text": "Rockbridge Network Korea",
+					"href": "https://rbnkorea.org/insight/?bmode=view&idx=175120449"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Herald Business",
+					"href": "https://biz.heraldcorp.com/article/10955107"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Herald Business (Ha Jung-woo interview)",
+					"href": "https://biz.heraldcorp.com/article/10951212"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Edaily",
+					"href": "https://en.edaily.co.kr/news/eda202611265458/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "News1 (citing the FT)",
+					"href": "https://v.daum.net/v/20260721161253649"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechNode",
+					"href": "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Korea Policy Briefing (PIPC)",
+					"href": "https://www.korea.kr/news/policyNewsView.do?newsId=156686001"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Licenses of Qwen, DeepSeek, GLM and Kimi, and of the models that exclude Korea (original license texts)",
+			"url": "/blog/2026-12-02-china-ai-license-korea/7ad077c83ae8640e48f090f2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Section 1.11 of the ERNIE 5.5 Flash Base license (Baidu)",
+			"url": "/blog/2026-12-02-china-ai-license-korea/f691bf2cbf5582e7cea1a701.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-02-china-ai-license-korea",
+	"sourceSha256": "b8b17576207392f7d2891ccc4989924c0af081e09ccef30442e72108802e6586",
+	"sourceUpdatedAt": "2026-12-02T14:58:31.043895+00:00",
+	"translationPublishedAt": "2026-12-03T01:11:39.177Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:11:39.177Z"
+	}
+}

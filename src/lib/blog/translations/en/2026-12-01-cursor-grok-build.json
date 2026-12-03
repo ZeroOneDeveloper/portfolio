@@ -1,0 +1,115 @@
+{
+	"slug": "2026-12-01-cursor-grok-build",
+	"title": "Cursor, synonymous with vibe coding, is now Grok Build",
+	"description": "Cursor, acquired by SpaceX, has become the Grok Build desktop app. Existing features stay the same, and Claude Code settings carry over with a single command.",
+	"publishedAt": "2026-12-01T13:00:49.297Z",
+	"updatedAt": "2026-12-01T09:17:01.879+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-cursor-grok-build/f20553db7ee73d0c2a06225d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-cursor-grok-build/f20553db7ee73d0c2a06225d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-01-cursor-grok-build/5fb60b0e8b81b6616374dc0c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From the official Grok Build announcement video (SpaceXSI)",
+			"caption": [
+				{
+					"text": "From the official Grok Build announcement video (SpaceXSI)"
+				}
+			],
+			"poster": "/blog/2026-12-01-cursor-grok-build/f20553db7ee73d0c2a06225d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cursor, the name that came to mind for \"vibe coding,\" is going away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cursor, which Elon Musk's SpaceX acquired in August, became the Grok Build desktop app on November 30. SpaceX merged it with a coding tool it had been building separately and settled on a single name, Grok Build. The editor, agent conversations, and models from other companies such as Claude and Gemini all remain available."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some things have changed. The screen for managing multiple AI agents was rebuilt from scratch. It now responds 3 times faster and uses less memory. The company said it did this work with Grok Build itself, finishing in a few weeks a job it had planned to take a few months."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Starting December 7, @Cursor, which teams used to hand off work in Slack or GitHub, becomes @Build. The end of the video also lays out a plan to launch the first Starmind satellite next year and \"send superintelligence down from space.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The terminal version stands out. A single command (/import-claude) brings over your existing Claude Code settings as they are. You can also pick up work you started in Claude Code or Codex."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think competition among coding tools is shifting from which model they use to how easily they let you bring over your existing setup."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Cursor is now Grok Build (grok.com)",
+					"href": "https://grok.com/news/cursor-is-now-grok-build"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "From the official Grok Build announcement video (SpaceXSI)",
+			"url": "/blog/2026-12-01-cursor-grok-build/f20553db7ee73d0c2a06225d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-cursor-grok-build",
+	"sourceSha256": "e49d9df7baeb87d4a5398feb1c126435271b5e9ca2c460526f419966606d89ef",
+	"sourceUpdatedAt": "2026-12-01T09:17:01.879+00:00",
+	"translationPublishedAt": "2026-12-03T01:09:44.444Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:09:44.444Z"
+	}
+}

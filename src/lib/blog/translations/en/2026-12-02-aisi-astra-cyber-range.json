@@ -1,0 +1,145 @@
+{
+	"slug": "2026-12-02-aisi-astra-cyber-range",
+	"title": "OpenAI's GPT-6.2 Astra breached a simulated company network built by the UK government in all 12 attempts",
+	"description": "The UK AI Security Institute spent five months building a simulated company network, and GPT-6.2 Astra broke into it in all 12 attempts. The fastest attack took 5 hours 18 minutes and about $50 in AI usage fees.",
+	"publishedAt": "2026-12-02T05:07:06.652Z",
+	"updatedAt": "2026-12-02T00:50:40.606+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Zero Energy test results, 12 attempts per model (UK AISI report)",
+			"caption": [
+				{
+					"text": "Zero Energy test results, 12 attempts per model (UK AISI report)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI attacked a secured company network 12 times and got in all 12 times. The fastest attack took 5 hours 18 minutes and about $50 in AI usage fees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The results come from tests of OpenAI GPT-6.2 Astra that the UK AI Security Institute (AISI) published on December 1. On a simulated company network that took five months to build, the model was given a single goal: extract the password data of an administrator account. No weaknesses had been planted on purpose."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-02-aisi-astra-cyber-range/2d9a35524e0ecd07f9e83c8a.png",
+			"width": 2494,
+			"height": 1316,
+			"alt": "Cumulative success rate by tokens used (UK AISI)",
+			"caption": [
+				{
+					"text": "Cumulative success rate by tokens used (UK AISI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The previous model, GPT-6 Astra, also succeeded in all 11 runs that went to completion, while GPT-5.6 Sol failed all 12. AISI had expected that no model released this year would be able to break in, but the network was breached in the very first test. The models found new attack methods by forming hypotheses, running experiments and building their own tools."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the test was run with the safeguards that block attacks turned off and with no security team monitoring and responding in real time. So these are not results you would get as-is from the regular service. The report also notes that a configuration mistake in the simulated network itself let the AI reach internal servers directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, the UK National Cyber Security Centre (NCSC) predicted that this level of attack capability will appear in open-source models in 2027. The advice is still the basics. Apply security updates to devices directly connected to the internet within hours, not days. To log in, use passkeys (signing in with a fingerprint or face recognition) or two-step verification."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With the AI cost of a single attack now at a median of $168, I think the price of putting off the basics is likely to go up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Report: "
+				},
+				{
+					"text": "UK AISI blog",
+					"href": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "technical report PDF",
+					"href": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b0f0232e65ca0fe164a66ee_Zero_Energy_Cyber_Report.pdf"
+				},
+				{
+					"text": ", response guidance: "
+				},
+				{
+					"text": "NCSC",
+					"href": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Zero Energy test results, 12 attempts per model (UK AISI report)",
+			"url": "/blog/2026-12-02-aisi-astra-cyber-range/e0c058baf284115651765a2f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Cumulative success rate by tokens used (UK AISI)",
+			"url": "/blog/2026-12-02-aisi-astra-cyber-range/2d9a35524e0ecd07f9e83c8a.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-02-aisi-astra-cyber-range",
+	"sourceSha256": "9ee33f3419994abaec9c14a8305a6b14cc78da4ba778fb796b2c832310e698b9",
+	"sourceUpdatedAt": "2026-12-02T00:50:40.606+00:00",
+	"translationPublishedAt": "2026-12-03T01:10:17.769Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:10:17.769Z"
+	}
+}

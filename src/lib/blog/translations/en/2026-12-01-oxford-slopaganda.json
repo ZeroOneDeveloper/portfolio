@@ -1,0 +1,148 @@
+{
+	"slug": "2026-12-01-oxford-slopaganda",
+	"title": "Oxford picks 'slopaganda', propaganda churned out with AI, as its word of the year",
+	"description": "Oxford Dictionaries has chosen 'slopaganda', meaning low-quality AI propaganda, as its 2026 Word of the Year.",
+	"publishedAt": "2026-12-02T08:25:47.719Z",
+	"updatedAt": "2026-12-01T10:20:24.698+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+		"width": 900,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+			"width": 900,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png",
+			"width": 900,
+			"height": 900,
+			"alt": "2026 Word of the Year illustration (Oxford University Press)",
+			"caption": [
+				{
+					"text": "2026 Word of the Year illustration (Oxford University Press)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Oxford Dictionaries' 2026 Word of the Year is 'slopaganda'."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It combines 'slop', meaning low-quality content churned out with AI, and 'propaganda'. Oxford defines it as low-quality propaganda made with generative AI and spread widely online, especially on social media. Its usage rose 1,300% from last year."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-oxford-slopaganda/6987ba8ce48fcc91d12a97f7.png",
+			"width": 1600,
+			"height": 1337,
+			"alt": "Usage of 'slopaganda' per million words (Oxford University Press)",
+			"caption": [
+				{
+					"text": "Usage of 'slopaganda' per million words (Oxford University Press)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The other shortlisted words were doomerism (extreme pessimism that AI or the climate crisis will bring an unavoidable catastrophe), microdrama (very short dramas made for vertical smartphone screens) and post-literate (an era in which reading matters far less than it used to)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After 'brain rot' in 2024 and 'rage bait' in 2025, this is the third year in a row that the chosen word takes aim at online content."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-oxford-slopaganda/1d5ce37520bbec9341e67c63.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Year-over-year growth in usage for each shortlisted word (as reported by Oxford University Press)",
+			"caption": [
+				{
+					"text": "Year-over-year growth in usage for each shortlisted word (as reported by Oxford University Press)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI now makes it quick to produce text or images. So what you made matters less than who refined it, and how much. Even with the same AI, work that someone has selected, revised and checked does not become slop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think there is only a fine line between one-click output and slop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Oxford University Press",
+					"href": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "2026 Word of the Year illustration (Oxford University Press)",
+			"url": "/blog/2026-12-01-oxford-slopaganda/7c793b42c0af42d12948205f.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Usage of 'slopaganda' per million words (Oxford University Press)",
+			"url": "/blog/2026-12-01-oxford-slopaganda/6987ba8ce48fcc91d12a97f7.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Year-over-year growth in usage for each shortlisted word (as reported by Oxford University Press)",
+			"url": "/blog/2026-12-01-oxford-slopaganda/1d5ce37520bbec9341e67c63.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-oxford-slopaganda",
+	"sourceSha256": "9405e6b8d7365da1c04e981da9225c102c2dbc1a7aec79af548819065b59f681",
+	"sourceUpdatedAt": "2026-12-01T10:20:24.698+00:00",
+	"translationPublishedAt": "2026-12-03T01:10:14.756Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:10:14.756Z"
+	}
+}

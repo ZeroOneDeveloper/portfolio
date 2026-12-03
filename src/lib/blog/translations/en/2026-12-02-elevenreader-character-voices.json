@@ -1,0 +1,122 @@
+{
+	"slug": "2026-12-02-elevenreader-character-voices",
+	"title": "ElevenLabs' ElevenReader now reads novels with a different voice for each character",
+	"description": "ElevenLabs has launched Character Voices in ElevenReader. It gives each character in a novel a different voice and reads the story like an audio drama.",
+	"publishedAt": "2026-12-02T14:05:08.098Z",
+	"updatedAt": "2026-12-02T14:04:51.864569+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-02-elevenreader-character-voices/9f2ffcfcb63b9d872d58555a.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Character Voices introduction video (ElevenReader)",
+			"caption": [
+				{
+					"text": "Character Voices introduction video (ElevenReader)"
+				}
+			],
+			"poster": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you load a novel file, each character gets a different voice, so it sounds like an audio drama."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI voice company ElevenLabs launched a feature called Character Voices in ElevenReader, its book-reading app, on December 1. The app finds the characters in a story on its own and gives each one a different voice. A separate narrator reads the narration."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, in the official video, two characters in a fantasy novel argue in different voices, and Scrooge and his nephew from “A Christmas Carol” trade lines, each in their own voice. If you don't like a voice, you can adjust it with buttons such as “a bit older” or “softer,” or replace it with a different voice entirely."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can upload EPUB, PDF, Word or text files, or paste a web link. The company said it also works for web novels, fan fiction, scripts and stories you write yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can try it for free first on iOS, Android and the web. The full feature set comes with ElevenReader Ultra, the paid plan, which costs $11 a month or $99 a year. The app reads more than 90 languages, but the announcement did not say whether Character Voices works with Korean-language novels."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Audio dramas with several voice actors are expensive to make, so only a few popular titles got them. Now you can listen to any file you have that way. I think this could change quite a bit how people enjoy web novels."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "ElevenReader (X)",
+					"href": "https://x.com/elevenreader/status/2127772958441476558"
+				},
+				{
+					"text": ", introduction: "
+				},
+				{
+					"text": "Character Voices (elevenreader.io)",
+					"href": "https://elevenreader.io/character-voices"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Character Voices introduction video (ElevenReader)",
+			"url": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-02-elevenreader-character-voices",
+	"sourceSha256": "366724c0fdf886330b2e0304ab4bd33abdfed309fdcab13ce3bb569310a8941f",
+	"sourceUpdatedAt": "2026-12-02T14:04:51.864569+00:00",
+	"translationPublishedAt": "2026-12-03T01:11:06.569Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:11:06.569Z"
+	}
+}

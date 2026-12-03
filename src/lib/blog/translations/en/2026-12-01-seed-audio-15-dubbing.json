@@ -1,0 +1,107 @@
+{
+	"slug": "2026-12-01-seed-audio-15-dubbing",
+	"title": "ByteDance's Seed Audio 1.5 dubs soccer commentary into five languages in the same voice",
+	"description": "ByteDance has released Seed Audio 1.5. Give it a video, and it adds dialogue, sound effects and music, then dubs it into more than 30 languages.",
+	"publishedAt": "2026-12-01T08:31:28.242Z",
+	"updatedAt": "2026-12-01T08:28:06.992+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-01-seed-audio-15-dubbing/d438340f0eac8c3c4b70612f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Seed Audio 1.5 multilingual dubbing demo (ByteDance)",
+			"caption": [
+				{
+					"text": "Seed Audio 1.5 multilingual dubbing demo (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A single piece of soccer commentary was turned into five languages, all in the same voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a demo of Seed Audio 1.5, an audio AI model ByteDance released on November 30. The English commentary becomes Spanish, Russian, German and Chinese, while the commentator's voice and excited tone stay the same. It supports more than 30 languages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Give it just a video, and it adds the sound on its own. It watches lip movements to time the dialogue, and adds sound effects when it sees objects collide. Dialogue, sound effects and background sound can each be output separately, and it generates up to six minutes at a time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available now in Dreamina, CapCut's AI creation tool."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you are a YouTuber or an ad agency aiming at overseas viewers, it is time to work out how much of your outsourced dubbing you can cut."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Official ByteDance Seed announcement",
+					"href": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Seed Audio 1.5 multilingual dubbing demo (ByteDance)",
+			"url": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-seed-audio-15-dubbing",
+	"sourceSha256": "3c30b71bbf92b393d0c5456461f2dc46293f669a63ee8767fd264e761b52480b",
+	"sourceUpdatedAt": "2026-12-01T08:28:06.992+00:00",
+	"translationPublishedAt": "2026-12-03T01:10:06.913Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:10:06.913Z"
+	}
+}

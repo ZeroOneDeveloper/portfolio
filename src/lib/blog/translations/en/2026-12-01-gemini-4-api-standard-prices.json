@@ -1,0 +1,163 @@
+{
+	"slug": "2026-12-01-gemini-4-api-standard-prices",
+	"title": "Google doubles API token prices for Gemini 4 Argon and Gemini 4 Carbon from December 1",
+	"description": "Standard API token rates for Gemini 4 Argon and Gemini 4 Carbon doubled on December 1. A job that uses the same number of tokens now costs twice as much in tokens.",
+	"publishedAt": "2026-12-01T05:03:02.787Z",
+	"updatedAt": "2026-12-01T05:02:04.295+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-gemini-4-api-standard-prices/cf8bf434206a2591cce98577.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-gemini-4-api-standard-prices/cf8bf434206a2591cce98577.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-gemini-4-api-standard-prices/cf8bf434206a2591cce98577.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini 4 Argon and Gemini 4 Carbon, whose standard API prices changed on December 1 (Source)",
+			"caption": [
+				{
+					"text": "Gemini 4 Argon and Gemini 4 Carbon, whose standard API prices changed on December 1 ("
+				},
+				{
+					"text": "Source",
+					"href": "https://aistudio.google.com/docs/pricing"
+				},
+				{
+					"text": ")"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's introductory API discount for Gemini 4 Argon and Gemini 4 Carbon ended on November 30. According to the "
+				},
+				{
+					"text": "Gemini API pricing page",
+					"href": "https://aistudio.google.com/docs/pricing#gemini-4-argon"
+				},
+				{
+					"text": ", paid standard token rates for both models are double as of December 1."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The new rates apply not only to input but also to the tokens the model spends thinking"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Per 1 million tokens, regular input went from $2 to $4, and output went from $10 to $20. Output covers not only the answer you see on screen but also the thinking tokens the model used to produce it. Cache reads, which are input reused automatically, also rose from $0.10 to $0.20."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-gemini-4-api-standard-prices/904cb72d47e28eb600c78535.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Standard Gemini API pricing, where output includes thinking tokens (Source)",
+			"caption": [
+				{
+					"text": "Standard Gemini API pricing, where output includes thinking tokens ("
+				},
+				{
+					"text": "Source",
+					"href": "https://aistudio.google.com/docs/pricing#gemini-4-carbon"
+				},
+				{
+					"text": ")"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "For the same tokens, Gemini 4 Neon is now cheaper"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Assume 1 million tokens of regular input and 200,000 tokens of billed output, with no caching or search tools. The token cost for either model goes from $4 to $8. If you run the same tokens through "
+				},
+				{
+					"text": "Gemini 4 Neon",
+					"href": "https://aistudio.google.com/docs/pricing#gemini-4-neon"
+				},
+				{
+					"text": ", the cost is $6. In effect, the end of the discount has reversed the order of the standard rates. The actual cost of a given task depends on how long the model thinks and how often it reuses the same input. In the Korean edition, I converted to won at the "
+				},
+				{
+					"text": "base exchange rate published on November 30",
+					"href": "https://statnorth.kr/exchange-rates"
+				},
+				{
+					"text": ", ₩1,341.10 per dollar."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This does not mean that the cost of calling Google Search or the Gemini app subscription fee has doubled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's Gemini API pricing page",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "Gemini 4 Argon and Gemini 4 Carbon, whose standard API prices changed on December 1 (Source)",
+			"url": "/blog/2026-12-01-gemini-4-api-standard-prices/cf8bf434206a2591cce98577.png"
+		},
+		{
+			"kind": "image",
+			"caption": "Standard Gemini API pricing, where output includes thinking tokens (Source)",
+			"url": "/blog/2026-12-01-gemini-4-api-standard-prices/904cb72d47e28eb600c78535.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-gemini-4-api-standard-prices",
+	"sourceSha256": "53e3af29bf1262b28c86169acdb7caae20796ca4088f3aa48c9ee50dccaf0950",
+	"sourceUpdatedAt": "2026-12-01T05:02:04.295+00:00",
+	"translationPublishedAt": "2026-12-03T01:10:43.640Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:10:43.640Z"
+	}
+}

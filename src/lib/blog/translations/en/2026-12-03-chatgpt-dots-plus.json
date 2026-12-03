@@ -1,0 +1,246 @@
+{
+	"slug": "2026-12-03-chatgpt-dots-plus",
+	"title": "OpenAI expands dot, the ChatGPT assistant that reaches out first, to Plus at ₩29,000 a month",
+	"description": "OpenAI has expanded dot, an AI assistant that keeps working after a conversation ends, to ChatGPT Plus worldwide. Pro starts at ₩159,000 a month, and Plus costs ₩29,000 a month.",
+	"publishedAt": "2026-12-03T00:49:28.604Z",
+	"updatedAt": "2026-12-02T22:18:21.17+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/6f67c5896ab441c9206d1edb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "dot handling a TV price-drop refund (OpenAI)",
+			"caption": [
+				{
+					"text": "dot handling a TV price-drop refund (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT's AI assistant used to start at ₩159,000 a month. It is now available on the plan that costs ₩29,000 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 2, OpenAI expanded 'dot' to ChatGPT Plus worldwide. It is an assistant that keeps working after a conversation ends and reaches out first when needed. Before that, as of the November 19 announcement, it was available only to Pro users among the individual plans."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, it notices that a TV you bought last week is now $300 cheaper. With your permission, it then sends an email asking for the difference back. The video is an example use case made by OpenAI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available to users aged 18 and older. It is rolling out gradually, so you may not see it yet."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/be9545a75e4b860c4936b7dd.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "dot finding a home and booking a viewing (OpenAI)",
+			"caption": [
+				{
+					"text": "dot finding a home and booking a viewing (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/56a8fd428071b31c4a25b69c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot has its own computer and browser in the cloud. So it keeps working even when your computer is off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, it finds homes that match your criteria and tells you about them. It writes an email asking to see a place and sends it once you give permission. When the viewing is confirmed, it also adds it to your calendar."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For email and calendar, you can connect Google, Microsoft or iCloud. It asks for your confirmation before taking important actions. Still, OpenAI's help article also says dot can make mistakes and that you should review its results."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/9b024441cbfbe4ad42948fd2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "dot keeping track of invoices and quotes (OpenAI)",
+			"caption": [
+				{
+					"text": "dot keeping track of invoices and quotes (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/5c299676274c117a70318ee6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also hand off tasks by phone. You can call dot from the ChatGPT app or Apple CarPlay, and you can also talk to it in Slack."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, the owner of a landscaping business checks outstanding invoices in a morning briefing. After finishing a job, they call dot from the car and hand off a quote."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some features are not yet available in Korea. ChatGPT Wallet, which makes payments on your behalf, is for Plus and Pro users in the US. Chatting by text message is offered as a beta to some Pro users in the US, Canada and Mexico."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/b1fd169e44a140072e7c8433.mp4",
+			"width": 720,
+			"height": 900,
+			"alt": "The new ChatGPT mobile screen (OpenAI)",
+			"caption": [
+				{
+					"text": "The new ChatGPT mobile screen (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/3d68ac63ac95f49a38ebfe0d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The mobile app's layout is also changing. You can pin frequently used features to the bottom tabs. The change is rolling out to Plus, Pro and Business in turn. Korea was left out of the first rollout on November 19, but the December 2 announcement lists no excluded countries."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot's daily task limit has been raised for a limited time, so it may be lowered later. Tasks that dot starts in ChatGPT Work or Codex count against your existing usage limits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think deciding how much to hand over to AI will soon matter more than deciding what to ask it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+				},
+				{
+					"text": ", availability: "
+				},
+				{
+					"text": "dot help article",
+					"href": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT release notes",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "ChatGPT plans",
+					"href": "https://chatgpt.com/ko-KR/pricing/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "dot handling a TV price-drop refund (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "dot finding a home and booking a viewing (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/56a8fd428071b31c4a25b69c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "dot keeping track of invoices and quotes (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/5c299676274c117a70318ee6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The new ChatGPT mobile screen (OpenAI)",
+			"url": "/blog/2026-12-03-chatgpt-dots-plus/3d68ac63ac95f49a38ebfe0d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-chatgpt-dots-plus",
+	"sourceSha256": "0af1c4e4810fa69cd23d8b6bea6fd8fb16c57df5e8a1b61b93e8fe94aafbc9de",
+	"sourceUpdatedAt": "2026-12-02T22:18:21.17+00:00",
+	"translationPublishedAt": "2026-12-03T01:09:17.174Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:09:17.174Z"
+	}
+}

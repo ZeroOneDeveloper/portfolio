@@ -1,0 +1,122 @@
+{
+	"slug": "2026-12-01-embo-cortex",
+	"title": "Embo's robot handles dishes from cupboard to dishwasher on its own, with its AI running in the cloud",
+	"description": "Embo has unveiled Cortex, an AI that controls robots. It handles household chores such as putting away dishes, one task after another, with no human at the controls.",
+	"publishedAt": "2026-12-02",
+	"updatedAt": "2026-12-02T14:14:00.728289+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-01-embo-cortex/5f3c3cdef28d09cade7ebac5.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Cortex demo at 4x speed (Embo)",
+			"caption": [
+				{
+					"text": "Cortex demo at 4x speed (Embo)"
+				}
+			],
+			"poster": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The robot takes bowls out of the cupboard and sets them on the table. It loads them into the dishwasher, then takes them out again and puts them away. No one controlled it at any point."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a demo of a robot run by Cortex, an AI that robotics startup Embo unveiled on November 30. The video here plays at 4x speed. The original is an unedited, real-time clip that runs 2 minutes 38 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cortex performs more than 40 different actions with a single AI model of 35 billion parameters. It first learned from internet videos, then was refined with data from real robots in motion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This AI runs in the cloud, not inside the robot. It makes decisions 30 times per second and sends them to the robot. A separate controller called System 0 keeps the robot balanced so it doesn't fall over. Embo is led by Danijar Hafner, who worked at Google DeepMind for 10 years. On November 23, the company raised $110 million in a round led by Andreessen Horowitz."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, these are still Embo's own test results. Success rates also vary widely by task. According to international media reports, setting bowls on the table succeeded 100% of the time, while taking them out of the dishwasher succeeded 24% of the time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, I think it matters that robots, too, showed success rates rising steadily as training increases. Household robots may arrive in our homes sooner than expected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Introducing Cortex (Embo)",
+					"href": "https://embo.com/cortex"
+				},
+				{
+					"text": ", success rates: "
+				},
+				{
+					"text": "Interesting Engineering",
+					"href": "https://interestingengineering.com/ai-robotics/new-humanoid-brain-with-35-billion-parameters"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Cortex demo at 4x speed (Embo)",
+			"url": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-embo-cortex",
+	"sourceSha256": "9d580a978f1ae46a1271f0512857529e8a6af485c7cbdf089660f6ac8f4f26e1",
+	"sourceUpdatedAt": "2026-12-02T14:14:00.728289+00:00",
+	"translationPublishedAt": "2026-12-03T01:09:47.716Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:09:47.716Z"
+	}
+}

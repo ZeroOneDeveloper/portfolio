@@ -1,0 +1,272 @@
+{
+	"slug": "2026-12-03-gemini-4-live",
+	"title": "Google releases Gemini 4 Live, which answers in 0.39 seconds and starts interpreting within 2 seconds",
+	"description": "Google has released Gemini 4 Live and Gemini 4 Live Translate. Time to first response is down to 0.39 seconds, and time to start interpreting is down to 1.83 seconds. But the model ranks 19th in Artificial Analysis's blind preference ranking.",
+	"publishedAt": "2026-12-02T17:29:31.309Z",
+	"updatedAt": "2026-12-02T17:27:24.814+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/e26be54c4074ea7133e197ad.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Aira prototype pointing out a dropped cloth and the color of clothes (Google)",
+			"caption": [
+				{
+					"text": "Aira prototype pointing out a dropped cloth and the color of clothes (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's new voice AI starts answering in 0.39 seconds. That is three times faster than the previous model, Gemini 3.8 Live (1.18 seconds)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 2, Google released Gemini 4 Live and Gemini 4 Live Translate, a real-time interpretation model. Interpretation supports more than 70 languages, and the time it takes to start has dropped from 3.20 seconds to 1.83 seconds (all figures from Google's announcement)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 4 Live is available in the Gemini app, and interpretation is rolling out gradually to the Google Translate app. API pricing is the same as for the previous model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a prototype being tested by Aira, a service that helps visually impaired people. When a dropped cloth comes into the camera's view, the AI tells the user where it is."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/560fa8d92737850b0f38d8e0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Live interpretation on smart glasses (Google)",
+			"caption": [
+				{
+					"text": "Live interpretation on smart glasses (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/961e95d442c6359b5444b93d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Interpretation is available worldwide in the Google Translate app (Android, iOS). Connect any earphones, and you can hear the other person's speech as interpreted audio."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 10, it will also come to the smart glasses Google made with Samsung, Gentle Monster and others. Interpretation on the glasses launches first in the US and Korea, and Gentle Monster's glasses start at $449. The video shows those glasses."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The translation quality score rose from 0.54 to 0.64. However, latency during continuous speech increased slightly, from 4.00 seconds to 4.81 seconds (Google's own tests)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-gemini-4-live/fe37efa9eb6d8be93e02092b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini 4 Live speed and ratings (Google, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Gemini 4 Live speed and ratings (Google, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Tau Voice v2, which tests phone customer-service tasks, it scored 79.6%. Gemini 3.8 Live Extended Thinking scored 65.1%, GPT-Live-1 Astra scored 80.4%, and the top model, Phonic 1.1, scored 87.1% (from Google's announcement)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the speed chart from the same announcement, only one model is faster than Gemini 4 Live: Raon SpeechChat (0.04 seconds) from Krafton, a Korean company."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the overall index from the independent evaluator Artificial Analysis, it scores 83.4 and ranks 4th out of 22 (checked December 3). But in the preference ranking, where people talk to models without knowing which one they are using and then pick one, it scores 945 and ranks 19th. That is lower than Gemini 3.8 Live (1,081, 4th)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/8f551d0876dc5ad2cbf48a9c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Proactive video giving directions from a drawing (Google)",
+			"caption": [
+				{
+					"text": "Proactive video giving directions from a drawing (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/836578711d2776899b2bcb78.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also added \"proactive video\". With the camera on, the AI watches the screen and speaks up first when needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, someone draws Big Ben and the London Eye on paper. The AI recognizes them and, without being asked again, gives directions by public transit or on foot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now, it is a developer feature. You can turn it on in Google AI Studio, and it is available as a preview in the API. Gemini 4 Live's API pricing per minute of audio is $0.005 for input and $0.018 for output."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-03-gemini-4-live/dcddc60b8e57d44c7978e3f4.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "New voices in the Gemini app (Google)",
+			"caption": [
+				{
+					"text": "New voices in the Gemini app (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-03-gemini-4-live/9f9f156737272b55d2e12b8c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Gemini app also has new voices with regional accents. Alongside voices for the US, the UK, India, Indonesia and Brazil, there is a Korean voice called \"Saembyeol\"."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because the awkward wait for a reply is shorter, I think using AI for interpretation or phone support will become noticeably easier. Still, the preference ranking suggests that speed alone does not make a conversation feel more comfortable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "Gemini API",
+					"href": "https://ai.google.dev/gemini-api/docs/pricing"
+				},
+				{
+					"text": ", independent evaluation: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/speech-to-speech/arena"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Aira prototype pointing out a dropped cloth and the color of clothes (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Live interpretation on smart glasses (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/961e95d442c6359b5444b93d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini 4 Live speed and ratings (Google, Artificial Analysis)",
+			"url": "/blog/2026-12-03-gemini-4-live/fe37efa9eb6d8be93e02092b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Proactive video giving directions from a drawing (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/836578711d2776899b2bcb78.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "New voices in the Gemini app (Google)",
+			"url": "/blog/2026-12-03-gemini-4-live/9f9f156737272b55d2e12b8c.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-gemini-4-live",
+	"sourceSha256": "b486ad6baa8295374718cf6faed4e06a909b3e5b8d85eaac011ce52e79dcba52",
+	"sourceUpdatedAt": "2026-12-02T17:27:24.814+00:00",
+	"translationPublishedAt": "2026-12-03T01:11:28.033Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:11:28.033Z"
+	}
+}

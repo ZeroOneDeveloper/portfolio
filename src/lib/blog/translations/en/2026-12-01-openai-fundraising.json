@@ -1,0 +1,120 @@
+{
+	"slug": "2026-12-01-openai-fundraising",
+	"title": "Even OpenAI is finding it hard to raise money, cutting its target from $30 billion to $20 billion",
+	"description": "OpenAI lowered its fundraising target from $30 billion to $20 billion but still had not closed the round by December 1, the FT reported.",
+	"publishedAt": "2026-12-02T00:06:17.153Z",
+	"updatedAt": "2026-12-01T23:40:19.147+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How OpenAI's fundraising target changed (FT)",
+			"caption": [
+				{
+					"text": "How OpenAI's fundraising target changed (FT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI, the maker of ChatGPT, is having a hard time raising money."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the Financial Times, OpenAI set out in September to raise $30 billion at a valuation of more than $1.4 trillion. At the end of October, it lowered the target to $20 billion at a valuation of $1.25 trillion. It still had not closed the round by December 1, so it extended the deadline for investment commitments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One investor who has backed both companies told the FT, \"The biggest loser from Anthropic's IPO is OpenAI.\" Anthropic went public last month at a valuation of $1.5 trillion. OpenAI's IPO is expected in the first half of 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI pushed back, saying its annualized revenue grew more than 70% in the third quarter and its revenue from business customers doubled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the way people value AI companies is shifting. The question used to be 'how impressive a model can you build.' Now it is 'how much can you earn to keep going.'"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reference: "
+				},
+				{
+					"text": "Techzine",
+					"href": "https://techzine.eu/news/applications/146178/openai-is-struggling-to-raise-new-capital"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CNBC",
+					"href": "https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "StockAnalysis",
+					"href": "https://stockanalysis.com/news/openai-struggles-to-close-20b-funding-round/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "How OpenAI's fundraising target changed (FT)",
+			"url": "/blog/2026-12-01-openai-fundraising/d2436ebe4d336b1a783a905a.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-openai-fundraising",
+	"sourceSha256": "e14228a534ca7afebeef024e6c3bf3fd9d582f3084e81d40534bdcd0bd72008c",
+	"sourceUpdatedAt": "2026-12-01T23:40:19.147+00:00",
+	"translationPublishedAt": "2026-12-03T01:09:46.328Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:09:46.328Z"
+	}
+}

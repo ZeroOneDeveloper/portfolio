@@ -1,0 +1,129 @@
+{
+	"slug": "2026-12-02-baidu-unlimited-svg",
+	"title": "Baidu releases a free AI that turns a single photo into a layered SVG",
+	"description": "Baidu released Unlimited SVG, an AI that redraws a photo as an SVG split into layers, under the MIT license on December 1.",
+	"publishedAt": "2026-12-02T09:09:19.317Z",
+	"updatedAt": "2026-12-02T01:01:29.973+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-02-baidu-unlimited-svg/da8f1d4a00630234cb404422.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Unlimited SVG sample output with layers turned off one at a time (Baidu ERNIE)",
+			"caption": [
+				{
+					"text": "Unlimited SVG sample output with layers turned off one at a time (Baidu ERNIE)"
+				}
+			],
+			"poster": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A single photo of a city went in, and an SVG split into 12 layers came out: buildings, roads, cars and light streaks. Turn off the car layer, and the road the cars were hiding has been drawn in too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is Unlimited SVG, an AI that Baidu released for free on December 1. It redraws photos as SVGs. The video shows Baidu's official sample output with the layers turned off one by one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Baidu says it does not trace outlines along the pixels. Instead, it separates what is in front from what is behind, infers even the hidden parts, and redraws the image layer by layer. That is why, when you turn off the building layers on either side, the high-rises standing behind them have been drawn separately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Baidu said it has done with a small model, about 500 million parameters of which are actually used in computation, what until now only top models such as GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Argon could do. It has not yet published comparison scores, however."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because it is under the MIT license, you can use it for free in your work too. You can also try it right away on its Hugging Face demo page, with nothing to install."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is fairly common to need to edit and reuse a logo or illustration when only an image is left and the original file is gone. Since the output is an SVG split into layers, you can change just the parts you need in Figma or Illustrator. I think it may be even more useful for people who are not designers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Unlimited SVG Works (Baidu ERNIE)",
+					"href": "https://unlimited-svg.github.io/"
+				},
+				{
+					"text": ", code: "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/baidu/Unlimited-SVG"
+				},
+				{
+					"text": ", demo: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Unlimited SVG sample output with layers turned off one at a time (Baidu ERNIE)",
+			"url": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-02-baidu-unlimited-svg",
+	"sourceSha256": "471fabebb20cbf71e12e9591410686d04cebd5146da2e52375165b76cbcba6b1",
+	"sourceUpdatedAt": "2026-12-02T01:01:29.973+00:00",
+	"translationPublishedAt": "2026-12-03T01:10:43.967Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:10:43.967Z"
+	}
+}

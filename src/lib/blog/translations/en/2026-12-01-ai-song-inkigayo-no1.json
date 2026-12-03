@@ -1,0 +1,138 @@
+{
+	"slug": "2026-12-01-ai-song-inkigayo-no1",
+	"title": "An AI song topped Inkigayo, but it was not made in one click",
+	"description": "An AI song reached No. 1 on Inkigayo. Behind it were five months of people planning, choosing and refining it.",
+	"publishedAt": "2026-12-01T11:06:45.389Z",
+	"updatedAt": "2026-12-01T09:05:36.325+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "SBS Inkigayo scores for November 29 (as reported by Herald Economy and Metro Seoul)",
+			"caption": [
+				{
+					"text": "SBS Inkigayo scores for November 29 (as reported by Herald Economy and Metro Seoul)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI song took No. 1 on SBS Inkigayo. But AI did not make this song on its own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MEOMURU's \"The Adult I Dreamed Of\" was made by Glorywave, the producing team of composers Lee Yong-seok and Choi Sung-hyuk. People handled the concept and the lyrics. The melody, arrangement and vocals were generated with the music AI Suno, then went through post-production, and the song was released on June 23. For almost five months it spread as background music for Reels and Shorts. Then it reached No. 1 on Melon on November 13 and on Inkigayo on November 29."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "GxChUrrY4bc",
+			"title": "MEOMURU, The Adult I Dreamed Of (꿈꾸던 어른이 되었나요?)",
+			"thumbnail": {
+				"src": "/blog/2026-12-01-ai-song-inkigayo-no1/5bbdbab50b667608b1383d81.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The broadcast ended with no performance and no encore, just \"Well then, shall we say our goodbyes here?\" Of the 4,997 total points, 4,883 came from the digital music score. Social media, album sales and live voting all scored 0."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The discussion that followed turned to whether AI music should be recognized the same way as music made by people. That question came up five and ten years ago too, so I want to talk about something a little different."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seen this way, it looks as if AI decided \"Let me make a song like this\" and made it on its own. But there is far more human work behind the result. Whether it is composing, development or marketing, getting a result out of AI comes with endless choosing, fixing and asking again. Often it feels like doing it by hand would be faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI did make it, but the result did not come out of nowhere. I don't think one-click results exist, even in the age of AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Herald Economy",
+					"href": "https://mbiz.heraldcorp.com/article/10953957"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Metro Seoul",
+					"href": "https://www.metroseoul.co.kr/article/20261130500073"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newswa",
+					"href": "https://www.news-wa.com/article/entertainment/broadcast/2026/11/29/20261129500065"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "image",
+			"caption": "SBS Inkigayo scores for November 29 (as reported by Herald Economy and Metro Seoul)",
+			"url": "/blog/2026-12-01-ai-song-inkigayo-no1/9ff60cddc7e7441f9f907822.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-01-ai-song-inkigayo-no1",
+	"sourceSha256": "355f4c43dc677c8fb26dcb674b5d6b9bd77432a1e25c432441a407caef3b4c24",
+	"sourceUpdatedAt": "2026-12-01T09:05:36.325+00:00",
+	"translationPublishedAt": "2026-12-03T01:12:38.758Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-03T01:12:38.758Z"
+	}
+}
