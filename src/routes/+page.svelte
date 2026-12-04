@@ -36,4 +36,4 @@
 </svelte:head>
 
 <!-- Cards: who he is, AXIT, his newest posts, Threads and papers; then 작업, 경력과 기사 -->
-<Bento recent={data.recent} />
+<Bento recent={data.recent} activity={data.activity} last30={data.last30} />

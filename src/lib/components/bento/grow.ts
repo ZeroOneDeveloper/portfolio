@@ -1,8 +1,10 @@
-// Hold the pointer on a card of the first page and it grows to fill most of the screen:
-// a bar fills along its top edge for DWELL ms, then a copy of the card glides to the middle
-// and scales up. Moving the pointer into the enlarged card and out again, a click outside
-// it or Escape puts it back. The Threads card ([data-panel]) unfolds instead into the
-// panel of his newest posts (.thx). Pointer devices only: on touch, cards stay links.
+// Hold the pointer on a card of the first page and it opens: a bar fills along its top edge
+// for DWELL ms, then the card unfolds from where it is into a large panel in the middle of
+// the screen with more of the same thing (its [data-panel] names a [data-xp] panel: the
+// blog's posts with covers, AXIT's screens, the papers, a project's repository, ODS live,
+// his Threads posts...). A card without one is copied and scaled up instead. Moving the
+// pointer into the panel and out again, a click outside it or Escape closes it. Pointer
+// devices only: on touch, cards stay links.
 const DWELL = 700;
 const MOVE = 550;
 const MAX_SCALE = 2;
@@ -16,7 +18,7 @@ interface Open {
 	off?: () => void;
 }
 
-export function growOnHold(root: HTMLElement, onPanel: () => void): () => void {
+export function growOnHold(root: HTMLElement, onPanel: (id: string) => void): () => void {
 	if (!matchMedia('(hover: hover) and (pointer: fine)').matches) return () => {};
 
 	let current: Open | null = null;
@@ -29,7 +31,7 @@ export function growOnHold(root: HTMLElement, onPanel: () => void): () => void {
 	};
 	const under = (element: Element) => element.contains(document.elementFromPoint(px, py));
 
-	// Count only a real move into the enlarged card once it has settled; leaving it then closes.
+	// Count only a real move into the panel once it has settled; leaving it then closes.
 	function closeOnLeave(element: HTMLElement): () => void {
 		const settled = performance.now() + MOVE + 50;
 		let inside = false;
@@ -75,17 +77,18 @@ export function growOnHold(root: HTMLElement, onPanel: () => void): () => void {
 			clone?.remove();
 			if (panel) {
 				panel.classList.remove('open', 'anim');
-				panel.style.left = '-2000px';
+				panel.style.left = '-4000px';
+				panel.setAttribute('aria-hidden', 'true');
 			}
 			card.style.visibility = '';
 		}, MOVE);
 	}
 
 	function openPanel(card: HTMLElement, panel: HTMLElement) {
-		onPanel();
+		onPanel(panel.dataset.xp ?? '');
 		const r = card.getBoundingClientRect();
-		const width = Math.min(620, innerWidth * 0.94);
-		const height = Math.min(innerHeight * 0.9, 980);
+		const width = Math.min(Number(panel.dataset.w) || 900, innerWidth * 0.94);
+		const height = Math.min(Number(panel.dataset.h) || 900, innerHeight * 0.9);
 		const from = {
 			left: `${r.left}px`,
 			top: `${r.top}px`,
@@ -108,26 +111,15 @@ export function growOnHold(root: HTMLElement, onPanel: () => void): () => void {
 			width: `${width}px`,
 			height: `${height}px`
 		});
-		const off = closeOnLeave(panel);
-		current = {
-			overlay: shade,
-			card,
-			panel,
-			from,
-			off: () => {
-				off();
-				panel.setAttribute('aria-hidden', 'true');
-			}
-		};
+		current = { overlay: shade, card, panel, from, off: closeOnLeave(panel) };
 	}
 
 	function open(card: HTMLElement) {
 		if (current) return;
 		card.classList.remove('arming');
-		if (card.hasAttribute('data-panel')) {
-			const panel = root.querySelector<HTMLElement>('.thx');
-			if (panel) return openPanel(card, panel);
-		}
+		const id = card.dataset.panel;
+		const panel = id ? root.querySelector<HTMLElement>(`[data-xp="${id}"]`) : null;
+		if (panel) return openPanel(card, panel);
 		const r = card.getBoundingClientRect();
 		const scale = Math.min(
 			(innerWidth * 0.86) / r.width,

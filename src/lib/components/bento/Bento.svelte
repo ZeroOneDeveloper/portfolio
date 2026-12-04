@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { icons } from './brand-icons';
 	import { growOnHold } from './grow';
+	import Panels from './Panels.svelte';
 	import {
 		avatar,
 		axit,
@@ -15,7 +16,21 @@
 		threads
 	} from '$lib/content';
 
-	let { recent }: { recent: { slug: string; title: string; publishedAt: string }[] } = $props();
+	interface Recent {
+		slug: string;
+		title: string;
+		description: string;
+		publishedAt: string;
+		cover: { src: string; width: number; height: number } | null;
+	}
+	let {
+		recent,
+		activity,
+		last30
+	}: { recent: Recent[]; activity: { date: string; count: number }[]; last30: number } = $props();
+	// The grid of the Threads card: eight weeks, one column a week, darker for busier days.
+	const weeks = Array.from({ length: 8 }, (_, w) => activity.slice(w * 7, w * 7 + 7));
+	const shade = (count: number) => (count === 0 ? 0 : count < 3 ? 1 : count < 6 ? 2 : 3);
 
 	const code01 = projectById('code01');
 	const neulbom = projectById('neulbom');
@@ -34,35 +49,18 @@
 	const appStore = axit.stores.find((store) => store.label === 'App Store');
 	const googlePlay = axit.stores.find((store) => store.label === 'Google Play');
 	const shortDate = (iso: string) => iso.slice(5, 10).replace('-', '.');
-	const embedOf = (url: string) => url.replace(/\/$/, '') + '/embed';
 	const out = { target: '_blank', rel: 'noopener' } as const;
 
 	let root: HTMLElement;
-	let feed: HTMLElement;
-	let showFeed = $state(false);
+	let opened = $state<Record<string, boolean>>({});
 
-	onMount(() => {
-		// Threads' embed pages post their height; each frame takes the one it sent.
-		const onMessage = (event: MessageEvent) => {
-			if (!/^https:\/\/www\.threads\.(com|net)$/.test(event.origin)) return;
-			const height = Number(event.data);
-			if (!Number.isFinite(height) || height <= 0) return;
-			for (const frame of feed?.querySelectorAll('iframe') ?? [])
-				if (frame.contentWindow === event.source) frame.style.height = `${height}px`;
-		};
-		window.addEventListener('message', onMessage);
-		const stop = growOnHold(root, () => (showFeed = true));
-		return () => {
-			window.removeEventListener('message', onMessage);
-			stop();
-		};
-	});
+	onMount(() => growOnHold(root, (id) => (opened[id] = true)));
 </script>
 
 <div class="bento page" bind:this={root}>
 	<!-- The first screen: who he is, what he is building, what he writes and what he has published -->
 	<section id="now" class="first grid" aria-label="소개">
-		<div class="c me">
+		<div class="c me" data-panel="me">
 			<img
 				class="avatar"
 				src={avatar.src}
@@ -79,7 +77,7 @@
 			</ul>
 		</div>
 
-		<div class="c axit" id="axit">
+		<div class="c axit" id="axit" data-panel="axit">
 			<p class="k">지금 만드는 것</p>
 			<div class="brand">
 				<img src={axit.icon.src} width="60" height="60" alt={axit.icon.alt} />
@@ -115,10 +113,10 @@
 			</figure>
 		</div>
 
-		<div class="c posts">
+		<div class="c posts" data-panel="posts">
 			<p class="k">최근 글</p>
 			<ul>
-				{#each recent as post (post.slug)}
+				{#each recent.slice(0, 4) as post (post.slug)}
 					<li>
 						<a href="{blog.path}/{post.slug}"
 							><span>{shortDate(post.publishedAt)}</span><em>{post.title}</em></a
@@ -129,15 +127,31 @@
 			<a class="more" href={blog.path}>블로그 전체 보기 →</a>
 		</div>
 
-		<div class="c th" data-panel>
-			<svg class="tl" viewBox="0 0 24 24" role="img" aria-label="Threads"
-				><path fill="currentColor" d={icons.threads} /></svg
-			>
+		<div class="c th" data-panel="threads">
+			<div class="th-top">
+				<svg class="tl" viewBox="0 0 24 24" role="img" aria-label="Threads"
+					><path fill="currentColor" d={icons.threads} /></svg
+				>
+				<span>데일리 AI 뉴스</span>
+			</div>
+			<div class="th-mid">
+				<div class="dots" role="img" aria-label="최근 8주 동안 날마다 올린 글 수">
+					{#each weeks as week, w (w)}
+						<div class="wk">
+							{#each week as day (day.date)}<i
+									class="l{shade(day.count)}"
+									title="{day.date} {day.count}편"
+								></i>{/each}
+						</div>
+					{/each}
+				</div>
+				<p class="stat"><b>{last30}</b><span>최근 30일<br />올린 글</span></p>
+			</div>
 			<b>{threads.handle}</b>
 			<a class="pill" href={threads.href} {...out}>팔로우 ↗</a>
 		</div>
 
-		<div class="c rs" id="research">
+		<div class="c rs" id="research" data-panel="research">
 			<p class="k">연구</p>
 			<p class="big">국제 저널 논문 {journals.length}편</p>
 			<ul>
@@ -156,7 +170,7 @@
 	<section id="projects" class="sec" aria-labelledby="projects-title">
 		<h3 id="projects-title">작업</h3>
 		<div class="grid">
-			<div class="c w code">
+			<div class="c w code" data-panel="code01">
 				<p class="k">{code01.year} · {code01.role}</p>
 				<h4>{code01.name}</h4>
 				<p>{code01.card}</p>
@@ -176,7 +190,7 @@
 				</p>
 			</div>
 
-			<div class="c w nb">
+			<div class="c w nb" data-panel="neulbom">
 				<p class="k">{neulbom.year} · {neulbom.role}</p>
 				{#if neulbom.media?.kind === 'logo'}
 					<img
@@ -195,7 +209,7 @@
 				</p>
 			</div>
 
-			<div class="c w zc">
+			<div class="c w zc" data-panel="zerocut">
 				<p class="k">{zerocut.year} · {zerocut.role}</p>
 				{#if zerocut.media?.kind === 'print'}
 					<div class="fr">
@@ -220,7 +234,7 @@
 				</p>
 			</div>
 
-			<div class="c w ods">
+			<div class="c w ods" data-panel="ods">
 				<div class="t">
 					<p class="k">{ods.year} · {ods.role}</p>
 					<h4>{ods.name}</h4>
@@ -241,7 +255,7 @@
 				{/if}
 			</div>
 
-			<div class="c w uc">
+			<div class="c w uc" data-panel="uniquecode">
 				<p class="k">{early[0].year} · 디스코드 봇 팀</p>
 				<ul>
 					{#each early as project (project.id)}
@@ -259,7 +273,7 @@
 	<section class="sec" aria-labelledby="career-title">
 		<h3 id="career-title">경력과 기사</h3>
 		<div class="grid">
-			<div class="c cr" id="career">
+			<div class="c cr" id="career" data-panel="career">
 				<p class="k">경력</p>
 				<ul>
 					{#each careerRows as entry (entry.title)}
@@ -268,7 +282,7 @@
 				</ul>
 			</div>
 
-			<div class="c pr" id="news">
+			<div class="c pr" id="news" data-panel="press">
 				<p class="k">기사</p>
 				<a class="quote" href={talk.href} {...out}>
 					<blockquote>“{quote}”</blockquote>
@@ -281,25 +295,7 @@
 		</div>
 	</section>
 
-	<!-- The Threads card unfolds into this: his newest posts, as Threads shows them -->
-	<div class="thx" bind:this={feed} aria-hidden="true">
-		<div class="thx-in">
-			<div class="thx-head">
-				<svg class="tl" viewBox="0 0 24 24" aria-hidden="true"
-					><path fill="currentColor" d={icons.threads} /></svg
-				>
-				<b>{threads.handle}</b>
-				<a class="pill" href={threads.href} {...out}>Threads에서 보기 ↗</a>
-			</div>
-			<div class="thx-feed">
-				{#if showFeed}
-					{#each threads.recent as url (url)}
-						<iframe src={embedOf(url)} title="Threads 글" loading="lazy" scrolling="no"></iframe>
-					{/each}
-				{/if}
-			</div>
-		</div>
-	</div>
+	<Panels {recent} {opened} />
 </div>
 
 <style>
@@ -543,7 +539,61 @@
 		height: 40px;
 		flex: none;
 	}
-	.th b {
+	.th-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+	.th-top span {
+		font-size: 13px;
+		font-weight: 700;
+		color: #8a8a8a;
+	}
+	.th-mid {
+		display: flex;
+		align-items: flex-end;
+		gap: 18px;
+		margin-top: 18px;
+	}
+	.dots {
+		display: flex;
+		gap: 3px;
+	}
+	.wk {
+		display: flex;
+		flex-direction: column;
+		gap: 3px;
+	}
+	.wk i {
+		width: 10px;
+		height: 10px;
+		border-radius: 2.5px;
+		background: #262626;
+	}
+	.wk i.l1 {
+		background: #5c5c5c;
+	}
+	.wk i.l2 {
+		background: #a3a3a3;
+	}
+	.wk i.l3 {
+		background: #ffffff;
+	}
+	.stat b {
+		display: block;
+		font-size: 34px;
+		font-weight: 800;
+		letter-spacing: -0.04em;
+		line-height: 1;
+	}
+	.stat span {
+		display: block;
+		font-size: 12px;
+		color: #9a9a9a;
+		margin-top: 6px;
+		line-height: 1.4;
+	}
+	.th > b {
 		margin-top: auto;
 		font-size: 28px;
 		font-weight: 800;
@@ -830,82 +880,6 @@
 	:global(html.bento-lock) {
 		overflow: hidden;
 	}
-	.thx {
-		position: fixed;
-		left: -2000px;
-		top: 0;
-		width: 300px;
-		height: 300px;
-		z-index: 51;
-		background: #0b0b0b;
-		border-radius: 24px;
-		overflow: hidden;
-		visibility: hidden;
-		box-shadow: 0 40px 120px rgba(0, 0, 0, 0.4);
-	}
-	.thx:global(.anim) {
-		transition:
-			left 0.55s cubic-bezier(0.2, 0.8, 0.2, 1),
-			top 0.55s cubic-bezier(0.2, 0.8, 0.2, 1),
-			width 0.55s cubic-bezier(0.2, 0.8, 0.2, 1),
-			height 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
-	}
-	.thx:global(.open) {
-		visibility: visible;
-	}
-	.thx-in {
-		width: 620px;
-		height: 100%;
-		display: flex;
-		flex-direction: column;
-		opacity: 0;
-		transition: opacity 0.3s;
-	}
-	.thx:global(.open.shown) .thx-in {
-		opacity: 1;
-		transition-delay: 0.18s;
-	}
-	.thx-head {
-		display: flex;
-		align-items: center;
-		gap: 12px;
-		padding: 22px 28px 18px;
-		color: #fff;
-	}
-	.thx-head .tl {
-		width: 30px;
-		height: 30px;
-	}
-	.thx-head b {
-		font-size: 20px;
-		font-weight: 800;
-		letter-spacing: -0.02em;
-	}
-	.thx-head .pill {
-		margin-left: auto;
-		background: #fff;
-		color: #0b0b0b;
-	}
-	.thx-feed {
-		flex: 1;
-		overflow-y: auto;
-		overscroll-behavior: contain;
-		padding: 0 28px 28px;
-		display: flex;
-		flex-direction: column;
-		gap: 12px;
-		scrollbar-width: thin;
-		scrollbar-color: #444 transparent;
-	}
-	.thx-feed iframe {
-		flex-shrink: 0;
-		width: 100%;
-		height: 420px;
-		border: 0;
-		border-radius: 16px;
-		background: #fff;
-	}
-
 	@media (max-width: 1100px) {
 		.shot {
 			width: 300px;
@@ -983,9 +957,11 @@
 		.th .tl {
 			width: 36px;
 			height: 36px;
-			margin-bottom: 28px;
 		}
-		.th b {
+		.th-mid {
+			margin: 22px 0 24px;
+		}
+		.th > b {
 			font-size: 24px;
 		}
 		.posts .more {
