@@ -1,0 +1,162 @@
+{
+	"slug": "2026-12-04-lumine2-cyberpunk",
+	"title": "An AI finished Cyberpunk 2077 on its own in 23.7 hours, watching only the screen and using a keyboard and mouse",
+	"description": "Lumine 2, an open-source AI released by a team of 17 researchers, finished the main story of Cyberpunk 2077 on its own in 23.7 hours. It looked only at the screen and played with a keyboard and mouse.",
+	"publishedAt": "2026-12-04T01:50:58.834Z",
+	"updatedAt": "2026-12-03T22:30:54.611+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/81852d2ba2215994f9caf1c3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Cyberpunk 2077 and Spider-Man 2, finished by the AI itself (Lumine 2)",
+			"caption": [
+				{
+					"text": "Cyberpunk 2077 and Spider-Man 2, finished by the AI itself (Lumine 2)"
+				}
+			],
+			"poster": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI played the main story of Cyberpunk 2077 from start to finish on its own. It took 23.7 hours. That is nearly four hours faster than the average player (27.3 hours), according to the game-length site HowLongToBeat."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AI is Lumine 2. It was released on December 1 by 17 researchers from Singapore's Nanyang Technological University, the National University of Singapore, Shanghai Jiao Tong University and other institutions. It looks only at the game screen and works the keyboard and mouse directly, as a person would. It stops to think separately only when it needs to."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It finished Marvel's Spider-Man 2 in 23.1 hours without skipping any of the 33 main missions. That one took longer than average (17.3 hours). In Genshin Impact, it completed the Mondstadt story on a new account in 14.3 hours."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stands out is the games it was never trained on. It also reached the end of the main story in Phantom Liberty, the Cyberpunk expansion that was not in its training data. Of the 35 games tested, 14 were games it had never seen."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/2d3645b54b2805fc5bfe4d88.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A full day of play on a single RTX 5090 (Lumine 2)",
+			"caption": [
+				{
+					"text": "A full day of play on a single RTX 5090 (Lumine 2)"
+				}
+			],
+			"poster": "/blog/2026-12-04-lumine2-cyberpunk/685af873f0212dfc0c2325f9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lumine 2 is built on Qwen3.5-9B, Alibaba's open-source model. It was trained on more than 10,000 hours of gameplay video collected from 134 games. A single RTX 5090 graphics card runs both the game and the AI, and each control decision takes less than 0.2 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The team released everything: the model, the training data and the training method. The model is under the Apache 2.0 license, so commercial use is allowed and there is no fee. That said, Cyberpunk was played on Easy difficulty, and the AI died 24 times along the way. In Phantom Liberty, a person helped with installing some of the cyberware."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Looking at a screen and acting through a keyboard and mouse is the same work an AI agent does when it uses a computer for you. The researchers also concluded that control itself is no longer the main problem. The next challenge, they say, is the ability to remember over long periods and to learn on the spot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Lumine 2 project page",
+					"href": "https://www.lumine2-ai.org/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Technical report (arXiv)",
+					"href": "https://arxiv.org/abs/2612.02332"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/LumineResearch/Lumine2"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Official video",
+					"href": "https://www.youtube.com/watch?v=Ia0O38GPhPM"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Cyberpunk 2077 and Spider-Man 2, finished by the AI itself (Lumine 2)",
+			"url": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A full day of play on a single RTX 5090 (Lumine 2)",
+			"url": "/blog/2026-12-04-lumine2-cyberpunk/685af873f0212dfc0c2325f9.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-lumine2-cyberpunk",
+	"sourceSha256": "cf95132aec127fb4b1a9d3cef97c11189d1ce85f0d634702ca754762c56f599a",
+	"sourceUpdatedAt": "2026-12-03T22:30:54.611+00:00",
+	"translationPublishedAt": "2026-12-04T01:54:58.326Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T01:54:58.326Z"
+	}
+}
