@@ -414,6 +414,16 @@
 		<div class="xp-body">
 			{#each namedArticles as article (article.href)}
 				<a class="article" href={article.href} {...out}>
+					{#if article.photo}<figure>
+							<img
+								src={article.photo.src}
+								width={article.photo.width}
+								height={article.photo.height}
+								alt={article.photo.alt}
+								loading="lazy"
+							/>
+							<figcaption>사진: {article.photo.credit}</figcaption>
+						</figure>{/if}
 					<p class="meta">{article.outlet} · {article.date}</p>
 					{#if article.quote}<blockquote>“{article.quote.text}”</blockquote>{/if}
 					<b>{article.headline}</b>
@@ -575,7 +585,7 @@
 		gap: 14px;
 		padding: 24px 32px 18px;
 	}
-	.xp-head > :last-child {
+	.xp-head > :last-child:not(:first-child) {
 		margin-left: auto;
 	}
 	.xp-head .pills {
@@ -952,6 +962,22 @@
 	}
 	.article:first-child {
 		padding-top: 4px;
+	}
+	.article figure {
+		margin: 0 0 14px;
+	}
+	.article figure img {
+		display: block;
+		width: 100%;
+		height: auto;
+		max-height: 360px;
+		object-fit: cover;
+		border-radius: 14px;
+	}
+	.article figcaption {
+		font-size: 12px;
+		color: var(--muted);
+		margin-top: 6px;
 	}
 	.article blockquote {
 		margin: 10px 0 0;

@@ -283,14 +283,24 @@
 			</div>
 
 			<div class="c pr" id="news" data-panel="press">
-				<p class="k">기사</p>
-				<a class="quote" href={talk.href} {...out}>
-					<blockquote>“{quote}”</blockquote>
-					<p class="src">{talk.outlet} · {talk.date} · {talk.card}</p>
-				</a>
-				<a class="row2" href={preview.href} {...out}
-					><small>{preview.outlet} · {preview.date}</small>{preview.card}</a
-				>
+				<div class="t">
+					<p class="k">기사</p>
+					<a class="quote" href={talk.href} {...out}>
+						<blockquote>“{quote}”</blockquote>
+						<p class="src">{talk.outlet} · {talk.date} · {talk.card}</p>
+					</a>
+					<a class="row2" href={preview.href} {...out}
+						><small>{preview.outlet} · {preview.date}</small>{preview.card}</a
+					>
+				</div>
+				{#if talk.photo}<img
+						class="photo"
+						src={talk.photo.src}
+						width={talk.photo.width}
+						height={talk.photo.height}
+						alt={talk.photo.alt}
+						loading="lazy"
+					/>{/if}
 			</div>
 		</div>
 	</section>
@@ -785,7 +795,22 @@
 	.cr li.now span {
 		color: #1d4ed8;
 	}
+	.pr .t {
+		display: flex;
+		flex-direction: column;
+		flex: 1;
+		min-width: 0;
+	}
+	.pr .photo {
+		width: 42%;
+		height: calc(100% + 52px);
+		margin: -26px -28px -26px 0;
+		object-fit: cover;
+		flex: none;
+	}
 	.pr {
+		flex-direction: row;
+		gap: 24px;
 		grid-column: span 6;
 		grid-row: span 3;
 	}
@@ -997,6 +1022,14 @@
 		}
 		.pr blockquote {
 			font-size: 18px;
+		}
+		.pr {
+			flex-direction: column-reverse;
+		}
+		.pr .photo {
+			width: calc(100% + 44px);
+			height: auto;
+			margin: -22px -22px 6px;
 		}
 	}
 </style>

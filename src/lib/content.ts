@@ -662,6 +662,8 @@ export interface Article {
 	quote?: { text: string; speaker: string };
 	/** What it is about, in a few words, for the press card. */
 	card?: string;
+	/** The article's own picture, with whom the article credits for it. */
+	photo?: Shot & { credit: string };
 }
 
 // The two articles that name him, newest first.
@@ -674,6 +676,13 @@ export const namedArticles: Article[] = [
 			'『나노벤처』 북토크에서 합류 직후 AI 에이전트를 활용해 8년 동안 앱으로 운영된 게임 서비스의 웹 버전을 사흘 만에 개발한 경험을 발표했습니다.',
 		tag: '발표',
 		card: '『나노벤처』 북토크 발표',
+		photo: {
+			src: '/press/booktalk-2026-10-07.webp',
+			width: 600,
+			height: 399,
+			alt: '『나노벤처』 북토크 현장. 무대 위 세 사람이 이야기하고 객석에 청중이 앉아 있습니다.',
+			credit: '유쾌한반란'
+		},
 		href: 'https://www.apnews.kr/news/articleView.html?idxno=3051891',
 		quote: {
 			text: '처음엔 ‘어떡하지’보다 ‘해볼 만하다’는 생각이 먼저 들었다. 제가 잘해서라기보다 회사가 쌓아온 기술과 인프라가 있었기에 가능했다.',
@@ -688,6 +697,13 @@ export const namedArticles: Article[] = [
 			'AI 에이전트 조직 시스템 ‘AXIT’ 도입 과정에서의 시행착오와 업무 방식의 변화를 전할 발표자로 소개됐습니다.',
 		tag: '발표',
 		card: 'AXIT 도입 과정을 전할 발표자로 소개',
+		photo: {
+			src: '/press/nanoventure-booktalk-poster.webp',
+			width: 765,
+			height: 495,
+			alt: '『나노벤처』 북토크 포스터: Nano Team, Giant Impact. 58명에서 7명으로, AI로 다시 세운 회사의 이야기.',
+			credit: '경제타임스'
+		},
 		href: 'https://www.ket.kr/news/article.html?no=41104'
 	}
 ];
