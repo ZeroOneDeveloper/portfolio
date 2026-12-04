@@ -27,7 +27,10 @@ export const profile = {
 	name: '송찬우',
 	familyName: '송',
 	givenName: '찬우',
-	nameEn: 'Chanwoo Song',
+	/** He goes by Leo; his papers, ORCID and Scholar carry Chanwoo Song, so both show. */
+	nameEn: 'Leo (Chanwoo) Song',
+	/** The English names search engines should tie to him (src/lib/seo.ts). */
+	namesEn: ['Chanwoo Song', 'Leo Song'],
 	handle: 'ZerOne',
 	role: '개발팀장',
 	url: 'https://www.zero0ne.dev/',
@@ -76,14 +79,14 @@ export const avatar = {
  * card image (static/og.png, drawn in the site's style with his name, role and portrait).
  */
 export const meta = {
-	title: `${profile.name} (${profile.nameEn}) · ${profile.handle}`,
+	title: `${profile.name} ${profile.nameEn} · ${profile.handle}`,
 	description:
-		'유니크굿컴퍼니 개발팀장 송찬우(Chanwoo Song)의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄합니다.',
+		'유니크굿컴퍼니 개발팀장 송찬우 Leo (Chanwoo) Song의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄합니다.',
 	image: {
 		src: '/og.png',
 		width: 1200,
 		height: 630,
-		alt: '송찬우 Chanwoo Song. 유니크굿컴퍼니 개발팀장 · AXIT 개발 총괄. 오른쪽에 프로필 사진, 배경에 옅은 0과 1 무늬.'
+		alt: '송찬우 Leo (Chanwoo) Song. 유니크굿컴퍼니 개발팀장 · AXIT 개발 총괄. 오른쪽에 프로필 사진, 배경에 옅은 0과 1 무늬.'
 	} satisfies Shot
 };
 
@@ -97,8 +100,8 @@ export const blog = {
 	/** In the header, beside the sections of the home page, and as the list's title. */
 	label: '블로그',
 	name: `${profile.name} 블로그`,
-	title: `블로그 · ${profile.name} (${profile.nameEn})`,
-	description: `${profile.name}(${profile.nameEn})의 블로그. AI 모델과 AI 에이전트, 개발과 AX에 관한 글을 씁니다.`
+	title: `블로그 · ${profile.name} ${profile.nameEn}`,
+	description: `${profile.name} ${profile.nameEn}의 블로그. AI 모델과 AI 에이전트, 개발과 AX를 다룹니다.`
 };
 
 /** Where his work lives: under the introduction, and again in the footer. */
@@ -509,7 +512,7 @@ export interface Paper {
 }
 
 /** How his name is printed in author lists, so it can be emphasised. */
-export const selfNames = [profile.name, profile.nameEn];
+export const selfNames = [profile.name, ...profile.namesEn, profile.nameEn];
 
 export const papers: Paper[] = [
 	{

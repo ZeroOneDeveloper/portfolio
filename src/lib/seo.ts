@@ -32,7 +32,7 @@ const person = {
 	'@type': 'Person',
 	...node('person'),
 	name: profile.name,
-	alternateName: [profile.nameEn, profile.handle],
+	alternateName: [profile.nameEn, ...profile.namesEn, profile.handle],
 	familyName: profile.familyName,
 	givenName: profile.givenName,
 	url: site,

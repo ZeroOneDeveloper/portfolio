@@ -34,11 +34,11 @@ const body = [
 	...publicEnglishPosts.map((post) =>
 		item(post.title, absolute(postPath(post.slug, 'en')), post.description)
 	),
-	`# ${profile.name} (${profile.nameEn})`,
+	`# ${profile.name} · ${profile.nameEn}`,
 	'',
 	`> ${hero.intro.join(' ')}`,
 	'',
-	`- 이름: ${profile.name} (${profile.nameEn}), 활동명 ${profile.handle}`,
+	`- 이름: ${profile.name}, ${profile.nameEn}, 활동명 ${profile.handle}`,
 	`- 소속: ${profile.company.name} ${profile.role}, AXIT 개발 총괄 (${profile.company.url})`,
 	`- 학교: ${profile.school.name} ${profile.school.department} ${profile.school.cohort}`,
 	`- 고등학교: ${profile.highSchool.name} ${profile.highSchool.cohort}`,
