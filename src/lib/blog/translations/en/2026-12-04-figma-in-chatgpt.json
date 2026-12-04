@@ -1,0 +1,154 @@
+{
+	"slug": "2026-12-04-figma-in-chatgpt",
+	"title": "Figma lets users open design files inside ChatGPT and edit them with teammates",
+	"description": "Figma has updated its plugin for ChatGPT, so you can now open a Figma design canvas inside ChatGPT and edit it with teammates in real time.",
+	"publishedAt": "2026-12-04T02:27:43.529Z",
+	"updatedAt": "2026-12-04T02:21:05.373+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-figma-in-chatgpt/d84f85ebb92a38b08eca936e.jpg",
+		"width": 1486,
+		"height": 942,
+		"thumb": {
+			"src": "/blog/2026-12-04-figma-in-chatgpt/d84f85ebb92a38b08eca936e.jpg",
+			"width": 1486,
+			"height": 942
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-figma-in-chatgpt/291788239ac373a364306ceb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Demo of designing together in Figma inside ChatGPT (Figma)",
+			"caption": [
+				{
+					"text": "Demo of designing together in Figma inside ChatGPT (Figma)"
+				}
+			],
+			"poster": "/blog/2026-12-04-figma-in-chatgpt/d84f85ebb92a38b08eca936e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can now edit Figma design files with teammates without leaving the ChatGPT window."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 3 (local time), Figma updated its Figma plugin for ChatGPT. Paste a Figma file link into the chat and ask ChatGPT to open it. The design canvas then opens inside ChatGPT, and you can see your teammates' edits in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, ChatGPT could mostly make FigJam diagrams (since October 2025) and slides and promotional images (since December 2025). This time, the entire design workspace opens inside ChatGPT."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the official video, a museum tour app mockup made by ChatGPT is opened in Figma and refined with teammates. When a user selected one card and said \"make it smaller,\" ChatGPT changed it to a horizontal layout. When they selected three revised screens and asked ChatGPT to update the mockup, the changes were applied directly to the app mockup."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-figma-in-chatgpt/e1bf36617c29ac776f21887f.png",
+			"width": 1486,
+			"height": 942,
+			"alt": "24 icons ChatGPT created in a Figma file (Figma)",
+			"caption": [
+				{
+					"text": "24 icons ChatGPT created in a Figma file (Figma)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Figma's help article also shows a screen where ChatGPT, asked to \"make an icon set,\" created 24 editable icons directly in a Figma file."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To use it, install the Figma plugin in ChatGPT, then ask it to open Figma Design and include the file link. Tasks you give ChatGPT count toward your OpenAI usage. Tasks you give the Figma agent inside the canvas use Figma AI credits. Editing code layers and setting file sharing permissions still work only in the Figma app or a browser. The help article does not yet say which plans include the feature."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Drafting in ChatGPT and then moving to Figma to refine the work with the team used to be two steps. Now they happen in one window. I think it will become much more natural for planners to refine AI-made mockups together with designers right away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Figma Design in ChatGPT (Figma help article)",
+					"href": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Figma release notes",
+					"href": "https://www.figma.com/release-notes/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Figma's official X account",
+					"href": "https://x.com/figma/status/2128584174324031709"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Demo of designing together in Figma inside ChatGPT (Figma)",
+			"url": "/blog/2026-12-04-figma-in-chatgpt/d84f85ebb92a38b08eca936e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "24 icons ChatGPT created in a Figma file (Figma)",
+			"url": "/blog/2026-12-04-figma-in-chatgpt/e1bf36617c29ac776f21887f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-figma-in-chatgpt",
+	"sourceSha256": "6a3d1eac64b207a71ffbbe1fa5718b8c4f29932e4af231fb2c01cb61104a3f1c",
+	"sourceUpdatedAt": "2026-12-04T02:21:05.373+00:00",
+	"translationPublishedAt": "2026-12-04T02:31:39.420Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T02:31:39.420Z"
+	}
+}
