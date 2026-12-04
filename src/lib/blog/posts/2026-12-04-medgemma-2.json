@@ -1,0 +1,302 @@
+{
+	"slug": "2026-12-04-medgemma-2",
+	"title": "Google이 공개한 오픈소스 의료 AI MedGemma 2, 환자 기록을 직접 찾아보고 작은 모델은 휴대폰에서 인터넷 없이 돌아갑니다",
+	"description": "Google이 12월 3일 Gemma 4 기반 오픈소스 의료 AI MedGemma 2를 공개했습니다. 환자 기록 조회(FHIR, SQL), 임상 계산 코드 작성, 지침 인용 같은 도구 호출을 하고, 26B MoE(병원 서버)와 E4B(휴대폰, 오프라인) 두 크기로 나왔습니다.",
+	"publishedAt": "2026-12-04T07:20:12.632Z",
+	"updatedAt": "2026-12-04T07:09:25.751+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg",
+		"width": 1999,
+		"height": 902,
+		"thumb": {
+			"src": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg",
+			"width": 1999,
+			"height": 902
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-medgemma-2/37bda9f87151f91f9b71af7d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "MedGemma 2 소개 영상, 도구 호출 부분 (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2 소개 영상, 도구 호출 부분 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "환자 기록을 직접 찾아보고, 계산은 코드로 돌리는 오픈소스 의료 AI가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 3일(현지 시각) MedGemma 2를 공개했습니다. Gemma 4에 의료 지식을 더 학습시킨 모델로, 질문에 답만 하던 이전 버전과 달리 정보가 더 필요하면 스스로 도구를 불러 씁니다. 병원 서버용 26B와 휴대폰에서도 돌아가는 E4B, 두 가지 크기로 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Google 소개 영상에서 도구 호출 부분을 잘라 한국어 자막을 넣은 것입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/824a13a165469e726b276b69.png",
+			"width": 1999,
+			"height": 902,
+			"alt": "MedGemma 2가 다루는 이미지, 음성, 텍스트, 도구 호출 (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2가 다루는 이미지, 음성, 텍스트, 도구 호출 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 크게 세 가지 활용 사례를 들었습니다. 첫째, 전자의무기록에서 환자의 과거 기록을 찾아옵니다. 병원 시스템끼리 의료 기록을 주고받는 표준 형식(FHIR)이나 SQL로 직접 조회합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "둘째, 진료 지침에 있는 점수나 수치를 계산하는 코드를 만듭니다. 셋째, 병원 자체 지침이나 PubMed 같은 의학 논문을 찾아 근거 문장을 함께 보여 줘서, 의사가 답을 원문과 맞춰 볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 밖에 병리, 피부과, 안과, 영상의학 이미지도 읽습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/03321a4024823c42a92db82a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "MedGemma 2가 신장 기능 수치를 계산하는 과정 (Google 예시)",
+			"caption": [
+				{
+					"text": "MedGemma 2가 신장 기능 수치를 계산하는 과정 (Google 예시)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 보여 준 예시에서는 49세 여성 환자의 키, 몸무게, 크레아티닌 수치를 주고 신장 기능 지표인 크레아티닌 청소율을 구하게 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MedGemma 2(26B)는 BMI가 25 이상이라 보정 체중을 써야 한다고 판단한 뒤 계산 코드를 작성했고, 이 코드를 격리된 환경에서 돌려 41.0mL/min이 나왔습니다. 정답 범위(38.9~43.0) 안입니다. 계산을 코드로 남기기 때문에 개발자가 쓰기 전에 검증할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/6ec28f4ed25427db33a916b2.png",
+			"width": 1999,
+			"height": 1383,
+			"alt": "MedGemma 2와 Gemma 4의 벤치마크 점수 (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2와 Gemma 4의 벤치마크 점수 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 크기의 Gemma 4와 비교하면 Google이 공개한 4개 벤치마크에서 모두 앞섰습니다. 차이가 가장 큰 건 임상 계산(MedCalc-Bench-Verified)으로, 휴대폰용 E4B가 37.9점에서 59.1점으로 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가상 전자의무기록에서 환자 기록을 찾고 처방까지 하는 과제(MedAgentBench)는 26B가 86.3점으로 Gemma 4(81.3점)보다 5점 높았습니다. 다만 모두 Google의 자체 테스트 결과입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-medgemma-2/3038a9b41ddfab7cd728106b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "MedGemma 2의 두 가지 크기, 병원 서버용과 휴대폰용 (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2의 두 가지 크기, 병원 서버용과 휴대폰용 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-04-medgemma-2/051516455b0c2858ae62b822.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "26B는 전체 260억 개 파라미터 중 답할 때 40억 개만 쓰는 구조라 큰 모델치고 빠릅니다. 80GB GPU 한 장(H100, A100 등)에 들어가서 병원 서버나 병원 전용 클라우드에 둘 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "E4B는 24GB GPU나 메모리 24GB 이상 MacBook Pro에서 돌아가고, 4비트로 양자화하면 Pixel 11 Pro, Galaxy S26 같은 휴대폰에서도 돌아갑니다(메모리 약 4~5GB). 인터넷이 없는 진료소에서도 쓸 수 있게 만든 크기입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "MedGemma 2 (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2025년에 나온 첫 MedGemma는 1,000만 번 넘게 다운로드됐고, 이를 고쳐 만든 모델이 1,000개가 넘습니다. 선행 연구는 국제 의학 학술지 Nature Medicine에 실렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "탄자니아에서는 Jacaranda Health가 MedGemma를 현지 언어에 맞게 고쳐, 임산부가 문자로 증상을 보내면 간호사가 확인한 안내를 받는 서비스(PROMPTS)에 쓰고 있습니다. 인도 뉴델리의 AIIMS(전인도의학연구소)는 외래 환자 분류와 피부 질환 선별용 앱을 만들어 시험하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hugging Face에서 내려받을 수 있고 Ollama, llama.cpp, MLX에서도 바로 돌릴 수 있습니다. Google Cloud에서도 바로 배포할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 따로 만든 의료 AI 이용 약관으로 공개해 사용료 없이 고치고 배포할 수 있지만, 진료에 쓰는 제품으로 내려면 각 나라 보건 당국의 허가가 필요합니다. Google도 진단이나 치료 결정에 바로 쓰는 모델이 아니라, 개발자가 검증하고 고쳐 쓰는 출발점이라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "환자 기록을 병원 밖으로 보내지 않고 병원 서버나 휴대폰 안에서 돌릴 수 있다는 점이 의료 쪽에서는 가장 큰 변화인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing MedGemma 2 (Google 블로그)",
+					"href": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+				},
+				{
+					"text": ", 기술 설명: "
+				},
+				{
+					"text": "Google Research 블로그",
+					"href": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "Introducing MedGemma 2 (YouTube)",
+					"href": "https://www.youtube.com/watch?v=aZBP6Ay8YX4"
+				},
+				{
+					"text": ", 모델: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/collections/google/medgemma-2"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "MedGemma 2 소개 영상, 도구 호출 부분 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "MedGemma 2가 다루는 이미지, 음성, 텍스트, 도구 호출 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/824a13a165469e726b276b69.png"
+		},
+		{
+			"kind": "png",
+			"caption": "MedGemma 2가 신장 기능 수치를 계산하는 과정 (Google 예시)",
+			"url": "/blog/2026-12-04-medgemma-2/03321a4024823c42a92db82a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "MedGemma 2와 Gemma 4의 벤치마크 점수 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/6ec28f4ed25427db33a916b2.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "MedGemma 2의 두 가지 크기, 병원 서버용과 휴대폰용 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/051516455b0c2858ae62b822.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "MedGemma 2 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-medgemma-2",
+		"bodySha256": "82e22242828edd0babb0c6a5fb093dd1afbb87b27572c9680df89b0061865916",
+		"source": "dashboard",
+		"savedAt": "2026-12-04T07:09:25.751+00:00"
+	}
+}
