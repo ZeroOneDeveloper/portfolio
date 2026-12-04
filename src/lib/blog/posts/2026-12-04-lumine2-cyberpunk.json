@@ -1,0 +1,154 @@
+{
+	"slug": "2026-12-04-lumine2-cyberpunk",
+	"title": "사이버펑크 2077을 AI가 혼자 23.7시간 만에 깼습니다, 화면만 보고 키보드와 마우스로",
+	"description": "연구진 17명이 공개한 오픈소스 AI Lumine 2가 화면만 보고 키보드와 마우스로 사이버펑크 2077 메인 스토리를 23.7시간 만에 혼자 깼습니다.",
+	"publishedAt": "2026-12-04T01:50:58.834Z",
+	"updatedAt": "2026-12-03T22:30:54.611+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/81852d2ba2215994f9caf1c3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "AI가 직접 깬 사이버펑크 2077과 스파이더맨 2 (Lumine 2)",
+			"caption": [
+				{
+					"text": "AI가 직접 깬 사이버펑크 2077과 스파이더맨 2 (Lumine 2)"
+				}
+			],
+			"poster": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사이버펑크 2077 메인 스토리를 AI가 처음부터 끝까지 혼자 깼습니다. 걸린 시간은 23.7시간으로, 게임 기록 사이트 HowLongToBeat 기준 평균 플레이어(27.3시간)보다 4시간 가까이 빨랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "싱가포르 난양공대와 싱가포르국립대, 상하이교통대 등의 연구진 17명이 12월 1일 공개한 AI 'Lumine 2'입니다. 게임 화면만 보고 사람처럼 키보드와 마우스를 직접 조작하고 필요할 때만 따로 생각합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "마블 스파이더맨 2는 메인 미션 33개를 하나도 건너뛰지 않고 23.1시간 만에 깼습니다. 이쪽은 평균(17.3시간)보다 오래 걸렸습니다. 원신은 새 계정으로 몬드 스토리를 14.3시간에 끝냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "눈에 띄는 건 배운 적 없는 게임입니다. 학습 데이터에 없던 사이버펑크 확장팩 '팬텀 리버티'의 메인 스토리도 끝까지 갔고 시험한 35개 게임 중 14개가 처음 보는 게임이었습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/2d3645b54b2805fc5bfe4d88.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "RTX 5090 한 장으로 하루 꼬박 플레이 (Lumine 2)",
+			"caption": [
+				{
+					"text": "RTX 5090 한 장으로 하루 꼬박 플레이 (Lumine 2)"
+				}
+			],
+			"poster": "/blog/2026-12-04-lumine2-cyberpunk/685af873f0212dfc0c2325f9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lumine 2는 알리바바의 오픈소스 모델 Qwen3.5-9B를 바탕으로, 게임 134개에서 모은 1만 시간 넘는 플레이 영상으로 학습했습니다. RTX 5090 그래픽카드 한 장으로 게임과 AI를 함께 돌리고 한 번 조작을 판단하는 데 0.2초가 채 걸리지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델과 학습 데이터, 학습 방법까지 모두 공개했습니다. 모델은 Apache 2.0 라이선스라 상업적으로 써도 되고 사용료도 없습니다. 다만 사이버펑크는 쉬움 난이도였고 그사이 24번 죽었습니다. 팬텀 리버티에서는 사람이 사이버웨어 장착을 일부 도왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "화면을 보고 키보드와 마우스로 움직이는 건 컴퓨터를 대신 써 주는 AI 에이전트가 하는 일과 같습니다. 연구진도 조작 자체는 더 이상 큰 문제가 아니고 오래 기억하고 그 자리에서 배우는 능력이 다음 과제라고 정리했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Lumine 2 프로젝트 페이지",
+					"href": "https://www.lumine2-ai.org/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "기술 보고서 (arXiv)",
+					"href": "https://arxiv.org/abs/2612.02332"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/LumineResearch/Lumine2"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "공식 영상",
+					"href": "https://www.youtube.com/watch?v=Ia0O38GPhPM"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "AI가 직접 깬 사이버펑크 2077과 스파이더맨 2 (Lumine 2)",
+			"url": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "RTX 5090 한 장으로 하루 꼬박 플레이 (Lumine 2)",
+			"url": "/blog/2026-12-04-lumine2-cyberpunk/685af873f0212dfc0c2325f9.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-lumine2-cyberpunk",
+		"bodySha256": "3b941f259a8d8dbba59e7efd8126202acf9a98bc8630570cfb1de0fdbfd84d7d",
+		"source": "dashboard",
+		"savedAt": "2026-12-03T22:30:54.611+00:00"
+	}
+}
