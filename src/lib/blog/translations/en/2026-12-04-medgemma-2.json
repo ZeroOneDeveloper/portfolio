@@ -1,0 +1,343 @@
+{
+	"slug": "2026-12-04-medgemma-2",
+	"title": "Google releases MedGemma 2, an open-source medical AI that looks up patient records on its own, with a small model that runs offline on phones",
+	"description": "On December 3, Google released MedGemma 2, an open-source medical AI built on Gemma 4. It calls tools to look up patient records (FHIR, SQL), write clinical calculation code and cite guidelines. It comes in two sizes: 26B MoE (hospital servers) and E4B (phones, offline).",
+	"publishedAt": "2026-12-04T07:20:12.632Z",
+	"updatedAt": "2026-12-04T07:09:25.751+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg",
+		"width": 1999,
+		"height": 902,
+		"thumb": {
+			"src": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg",
+			"width": 1999,
+			"height": 902
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-medgemma-2/37bda9f87151f91f9b71af7d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "MedGemma 2 introduction video, tool-calling section (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2 introduction video, tool-calling section (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An open-source medical AI is out that looks up patient records on its own and runs its calculations as code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 3 (local time), Google released MedGemma 2. It is Gemma 4 with additional training on medical knowledge. The previous version only answered questions. This one calls tools on its own when it needs more information. It comes in two sizes: 26B for hospital servers and E4B, which also runs on phones."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is the tool-calling section cut from Google's introduction video, with Korean subtitles added."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/824a13a165469e726b276b69.png",
+			"width": 1999,
+			"height": 902,
+			"alt": "Images, speech, text and tool calling handled by MedGemma 2 (Google)",
+			"caption": [
+				{
+					"text": "Images, speech, text and tool calling handled by MedGemma 2 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google gave three main use cases. First, it retrieves a patient's past records from electronic health records. It queries them directly using SQL or FHIR, the standard format hospital systems use to exchange medical records."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, it writes code to calculate the scores and values found in clinical guidelines. Third, it searches the hospital's own guidelines or medical literature such as PubMed and shows the supporting sentences alongside its answer, so doctors can check the answer against the source."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also reads pathology, dermatology, ophthalmology and radiology images."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/f484af25de3295f80f21e695-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "MedGemma 2 calculating a kidney function value (Google example)",
+			"caption": [
+				{
+					"text": "MedGemma 2 calculating a kidney function value (Google example)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Google's example, the model was given a 49-year-old female patient's height, weight and creatinine level and asked to calculate creatinine clearance, a measure of kidney function."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MedGemma 2 (26B) determined that it should use adjusted body weight because the BMI was 25 or higher, then wrote the calculation code. It ran this code in an isolated environment and got 41.0 mL/min. That is within the correct range (38.9–43.0). Because the calculation is kept as code, developers can verify it before using it."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/6ec28f4ed25427db33a916b2.png",
+			"width": 1999,
+			"height": 1383,
+			"alt": "Benchmark scores for MedGemma 2 and Gemma 4 (Google)",
+			"caption": [
+				{
+					"text": "Benchmark scores for MedGemma 2 and Gemma 4 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compared with Gemma 4 models of the same size, it scored higher on all four benchmarks Google published. The largest gap was in clinical calculation (MedCalc-Bench-Verified), where the phone-sized E4B rose from 37.9 to 59.1."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On a task that involves finding patient records and going as far as prescribing in a simulated electronic health record (MedAgentBench), the 26B scored 86.3, 5 points higher than Gemma 4 (81.3). However, all of these are results from Google's own testing."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-medgemma-2/3038a9b41ddfab7cd728106b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The two sizes of MedGemma 2, for hospital servers and for phones (Google)",
+			"caption": [
+				{
+					"text": "The two sizes of MedGemma 2, for hospital servers and for phones (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-04-medgemma-2/051516455b0c2858ae62b822.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 26B has 26 billion parameters in total but uses only 4 billion of them when answering, so it is fast for a large model. It fits on a single 80GB GPU (H100, A100 and similar), so it can run on a hospital server or in a hospital-dedicated cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The E4B runs on a 24GB GPU or a MacBook Pro with 24GB or more of memory. Quantized to 4 bits, it also runs on phones such as the Pixel 11 Pro and Galaxy S26 (about 4–5GB of memory). This size is designed to be usable even in clinics without internet access."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "MedGemma 2 (Google)",
+			"caption": [
+				{
+					"text": "MedGemma 2 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first MedGemma, released in 2025, has been downloaded more than 10 million times, and more than 1,000 models have been built by modifying it. The earlier research was published in the international medical journal Nature Medicine."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Tanzania, Jacaranda Health adapted MedGemma to local languages and uses it in PROMPTS, a service where pregnant women text their symptoms and receive guidance checked by a nurse. In New Delhi, India, AIIMS (All India Institute of Medical Sciences) has built apps for outpatient triage and skin disease screening and is testing them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It can be downloaded from Hugging Face and run right away in Ollama, llama.cpp and MLX. It can also be deployed directly on Google Cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is released under health AI terms of use that Google wrote separately, so it can be modified and distributed without fees. To ship it as a product used in patient care, however, approval from each country's health authorities is required. Google also said it is not a model for direct use in diagnosis or treatment decisions, but a starting point for developers to validate and adapt."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the biggest change for healthcare is that it can run on a hospital server or a phone without patient records ever leaving the hospital."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Introducing MedGemma 2 (Google blog)",
+					"href": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+				},
+				{
+					"text": ", technical details: "
+				},
+				{
+					"text": "Google Research blog",
+					"href": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+				},
+				{
+					"text": ", video: "
+				},
+				{
+					"text": "Introducing MedGemma 2 (YouTube)",
+					"href": "https://www.youtube.com/watch?v=aZBP6Ay8YX4"
+				},
+				{
+					"text": ", model: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/collections/google/medgemma-2"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "MedGemma 2 introduction video, tool-calling section (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/da65a9f151132f76b8c5eaf4.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Images, speech, text and tool calling handled by MedGemma 2 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/824a13a165469e726b276b69.png"
+		},
+		{
+			"kind": "png",
+			"caption": "MedGemma 2 calculating a kidney function value (Google example)",
+			"url": "/blog/2026-12-04-medgemma-2/03321a4024823c42a92db82a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Benchmark scores for MedGemma 2 and Gemma 4 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/6ec28f4ed25427db33a916b2.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The two sizes of MedGemma 2, for hospital servers and for phones (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/051516455b0c2858ae62b822.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "MedGemma 2 (Google)",
+			"url": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-medgemma-2",
+	"sourceSha256": "560299c3c1a7cc90381f45d9b68cf62f885663d38538d4db58c5cf74152496e7",
+	"sourceUpdatedAt": "2026-12-04T07:09:25.751+00:00",
+	"translationPublishedAt": "2026-12-04T07:24:23.706Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T07:24:23.706Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T07:24:24.180Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-medgemma-2/824a13a165469e726b276b69.png",
+				"translated": "/blog/2026-12-04-medgemma-2/824a13a165469e726b276b69.png",
+				"sourceSha256": "824a13a165469e726b276b69cea323f59eb5e6d61f917d90ddf009318c2c5bd9",
+				"translatedSha256": "824a13a165469e726b276b69cea323f59eb5e6d61f917d90ddf009318c2c5bd9"
+			},
+			{
+				"source": "/blog/2026-12-04-medgemma-2/03321a4024823c42a92db82a.png",
+				"translated": "/blog/2026-12-04-medgemma-2/f484af25de3295f80f21e695-en.png",
+				"sourceSha256": "03321a4024823c42a92db82a63824e61de3a9fbe7d59c8a366d0c076f97769ae",
+				"translatedSha256": "f484af25de3295f80f21e695c604d25e00f22b522e7e48c9935d014ca99cc442"
+			},
+			{
+				"source": "/blog/2026-12-04-medgemma-2/6ec28f4ed25427db33a916b2.png",
+				"translated": "/blog/2026-12-04-medgemma-2/6ec28f4ed25427db33a916b2.png",
+				"sourceSha256": "6ec28f4ed25427db33a916b2764a90ba23d153eab302bc5e10ffcf257a74893b",
+				"translatedSha256": "6ec28f4ed25427db33a916b2764a90ba23d153eab302bc5e10ffcf257a74893b"
+			},
+			{
+				"source": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg",
+				"translated": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg",
+				"sourceSha256": "3df59f7c7caa939eeab0a8e9591c2e391c976e91d6320b959bf399e355da3f7f",
+				"translatedSha256": "3df59f7c7caa939eeab0a8e9591c2e391c976e91d6320b959bf399e355da3f7f"
+			}
+		]
+	}
+}
