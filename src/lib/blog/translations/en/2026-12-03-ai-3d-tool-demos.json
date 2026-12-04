@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-03-ai-3d-tool-demos",
 	"title": "I collected 7 demos of AI working directly in 3D tools, starting with Claude, GPT and Gemini compared in Blender",
-	"description": "A roundup of 7 demos on X in which AI worked directly in Blender and Unreal Engine, including a comparison where Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each operated Blender to build a rainy Kyoto alley from the same one-line request. ZerOne adds his view that next year it will be 3D, not AI models, that leads ordinary people to buy GPUs.",
+	"description": "A roundup of 7 demos on X in which AI worked directly in Blender and Unreal Engine, including a comparison where Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each operated Blender to build a rainy Kyoto alley from the same one-line request. It closes with the view that next year it will be 3D, not AI models, that leads ordinary people to buy GPUs.",
 	"publishedAt": "2026-12-03",
 	"updatedAt": "2026-12-03T05:20:00.099+00:00",
 	"readingMinutes": 6,
@@ -519,7 +519,7 @@
 	},
 	"language": "en",
 	"translationOf": "2026-12-03-ai-3d-tool-demos",
-	"sourceSha256": "9149ef09500d59049cb8d041f70fedb7c9598570aa23669123303dbaf9bc4dbc",
+	"sourceSha256": "6870a600969c4108cf366fe7a085bf70e43bf33dcb8481d8d85f987118a1cba4",
 	"sourceUpdatedAt": "2026-12-03T05:20:00.099+00:00",
 	"translationPublishedAt": "2026-12-03T06:01:31.816Z",
 	"review": {
