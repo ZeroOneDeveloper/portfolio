@@ -1,0 +1,190 @@
+{
+	"slug": "2026-12-04-openai-revenue-stall",
+	"title": "OpenAI 매출이 두 달째 멈췄다는 보도에 코스피 5.01%, 코스닥 5.92% 급락했습니다",
+	"description": "OpenAI의 11월 말 연환산 매출이 500억 달러로 두 달 전과 비슷했고 4분기 내부 전망보다 20% 가까이 낮다는 WSJ 보도 뒤, 12월 4일 코스피는 5.01%, 코스닥은 5.92% 내렸고 양대 시장에 매도 사이드카가 걸렸습니다.",
+	"publishedAt": "2026-12-04T06:44:07.951Z",
+	"updatedAt": "2026-12-04T06:41:24.514+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI 연환산 매출 추이 (언론 보도 기준)",
+			"caption": [
+				{
+					"text": "OpenAI 연환산 매출 추이 (언론 보도 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT를 만든 OpenAI의 매출이 두 달째 제자리라는 보도가 나온 12월 4일, 코스피는 5.01%, 코스닥은 5.92% 내렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 경제지 Wall Street Journal(WSJ)은 12월 3일(현지 시간) OpenAI의 11월 말 연환산 매출이 500억 달러(약 66조 원)로 두 달 전과 비슷했다고 보도했습니다. 연환산 매출은 한 달 매출을 1년치로 환산한 값입니다. 통신사 Reuters가 전한 WSJ 보도로는 4분기 내부 전망보다 20% 가까이 낮은 수치입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코스피는 1.83% 오른 5619.51로 출발했다가 오후에 하락으로 돌아서 5241.55로 마감했습니다. 코스닥은 711.39입니다. 오후 2시 13분 코스닥에, 2시 43분 코스피에 매도 사이드카가 걸렸습니다. 선물 가격이 급락할 때 프로그램 매도 주문을 5분간 멈추는 장치입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "삼성전자는 6.07%, SK하이닉스는 6.28% 내렸고, 외국인은 코스피에서 9,579억 원어치를 팔았습니다(브릿지경제)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시장에서는 이 보도가 AI 산업의 수익성과 투자가 계속될지에 대한 불안을 키웠다고 분석했습니다. 대신증권 이경민 연구원은 OpenAI의 매출 둔화가 오라클, 소프트뱅크로 이어지는 AI 인프라 투자와 자금 조달 전반의 불확실성을 키운다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-openai-revenue-stall/65e35cb5db7623eda7217ef5.png",
+			"width": 680,
+			"height": 242,
+			"alt": "12월 3일 WSJ 단독 보도 (Wall Street Journal)",
+			"caption": [
+				{
+					"text": "12월 3일 WSJ 단독 보도 (Wall Street Journal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "WSJ는 3분기가 끝난 뒤 매출이 잘 늘지 않은 큰 이유로 최신 모델 GPT-6.2의 반응이 미지근했던 것을 꼽았습니다. Reuters가 입장을 물었지만 OpenAI는 바로 답하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 IT 매체 The Information에 따르면 OpenAI의 연환산 매출은 2025년 말 214억 달러(약 28조 원), 2026년 2월 말 250억 달러(약 33조 원) 이상이었습니다. Reuters는 9월에 약 500억 달러였다고 전했습니다. 2월 말부터 9월까지 두 배 가까이 늘었다가 그 뒤로 멈췄습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 1일 "
+				},
+				{
+					"text": "지난 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-01-openai-fundraising"
+				},
+				{
+					"text": "에서는 OpenAI가 투자 유치 목표를 300억 달러(약 39조 원)에서 200억 달러(약 26조 원)로 낮추고도 마감하지 못했다는 Financial Times 보도를 다뤘는데요. 이번에는 매출 숫자가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "WSJ는 상장을 앞둔 OpenAI가 재무를 개선해야 한다는 압박이 더 커졌다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새 모델이 나와도 매출이 그대로라는 건, 이제 사람들이 버전 숫자보다 내 일에 실제로 더 나은지를 보고 돈을 낸다는 뜻인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보도: "
+				},
+				{
+					"text": "Wall Street Journal",
+					"href": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+				},
+				{
+					"text": ", 국내 증시: "
+				},
+				{
+					"text": "12월 4일 마감시황 (브릿지경제)",
+					"href": "https://www.viva100.com/article/20261204500703"
+				},
+				{
+					"text": " (요약: "
+				},
+				{
+					"text": "Reuters",
+					"href": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bloomberg",
+					"href": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+				},
+				{
+					"text": "), 이전 수치: "
+				},
+				{
+					"text": "The Information (Reuters 인용)",
+					"href": "https://rte.ie/news/business/2026/0305/1561832-openai-tops-25-billion-in-annualised-revenue-report/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "OpenAI 연환산 매출 추이 (언론 보도 기준)",
+			"url": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png"
+		},
+		{
+			"kind": "png",
+			"caption": "12월 3일 WSJ 단독 보도 (Wall Street Journal)",
+			"url": "/blog/2026-12-04-openai-revenue-stall/65e35cb5db7623eda7217ef5.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-openai-revenue-stall",
+		"bodySha256": "be4902fc9deb581e0cd26a598522d522231f74934092fe2294814877201d8ee4",
+		"source": "dashboard",
+		"savedAt": "2026-12-04T06:41:24.514+00:00"
+	}
+}
