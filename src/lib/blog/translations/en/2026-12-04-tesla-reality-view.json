@@ -1,0 +1,210 @@
+{
+	"slug": "2026-12-04-tesla-reality-view",
+	"title": "Musk explains how Tesla's Reality View stays clear in heavy rain",
+	"description": "Reality View, the new screen in Tesla FSD v15, draws the car's surroundings clearly even in heavy rain. Musk explained that a 1-billion-parameter diffusion model takes in camera information and draws the view in real time.",
+	"publishedAt": "2026-12-04T03:33:47.369Z",
+	"updatedAt": "2026-12-04T02:54:15.694+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-tesla-reality-view/f13cd1826cd12a1d5a1dcd00.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "FSD v15 screen in heavy rain (Video: X @Rustavi, Instagram @flyrodu)",
+			"caption": [
+				{
+					"text": "FSD v15 screen in heavy rain (Video: X @Rustavi, Instagram @flyrodu)"
+				}
+			],
+			"poster": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Heavy rain has turned the windshield into a sheet of water, yet the Tesla screen clearly shows the surrounding cars and the path ahead. This is Reality View, the new screen in FSD v15, which Tesla began rolling out on November 21 (local time)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 26, Elon Musk quoted this video on X and said, \"Tesla has superhuman vision.\" It sounds as if he is telling other carmakers to match this screen if they can."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-tesla-reality-view/c6383993da49515f6e4c97de.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "FSD v15 Reality View (official Tesla video)",
+			"caption": [
+				{
+					"text": "FSD v15 Reality View (official Tesla video)"
+				}
+			],
+			"poster": "/blog/2026-12-04-tesla-reality-view/9d16af0cc13f54a5fbcfee07.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reality View does not simply show the camera feed. AI first understands what the car's cameras see. It then redraws the scene, moment by moment, as seen from a virtual camera that follows the car. Musk explained that the AI generates the video in real time, without a game engine."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tesla says the screen lets you see where FSD intends to go and adjust it. Musk said it is especially useful for tapping the screen to pick the exact spot to be dropped off or to park."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-tesla-reality-view/85f6bcbdda10d258679abff0-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How Reality View is drawn, illustrated with scenes from Tesla's official video (the noise and the 8 frames are examples for clarity; based on Elon Musk's X posts)",
+			"caption": [
+				{
+					"text": "How Reality View is drawn, illustrated with scenes from Tesla's official video (the noise and the 8 frames are examples for clarity; based on Elon Musk's X posts)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Musk shared how it works on X himself. A separate diffusion model of about 1 billion parameters draws the screen. It takes in the same visual input that feeds the roughly 3-billion-parameter model that does the driving. Like an image-generation AI, it takes the last frame it drew, adds noise, then removes the noise to match the new camera information. It does not make just one frame at a time. It generates 8 frames covering roughly the next 0.2 seconds in one pass and strings them together (36 frames per second)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This runs on half of one AI accelerator (TRIP) on the car's AI4 chip. Tesla's head of AI, Ashok Elluswamy, said it actually takes less compute than the previous screen. Musk also acknowledged that compute is still tight, which causes some latency, and said there is a way to cut that by about 35%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, the screen is a picture redrawn from what the AI understands its surroundings to be. The car in the rain video was still showing a \"camera visibility limited\" warning."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reality View went out first on November 21 to early access users whose cars have the AI4 chip. Musk said FSD v15 will roll out widely with the December holiday update."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I have recently seen many people build similar real-time generated views on their own hardware, such as MacBooks, but none as clean as Reality View. I came away impressed by the data and environment Tesla used for training, and by the engineering it takes to split this into 0.2-second chunks and process it on the chip inside the car."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Musk's explanation of how it works (X)",
+					"href": "https://x.com/elonmusk/status/2124458557525397780"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tesla FSD v15 announcement (X)",
+					"href": "https://x.com/Tesla/status/2124222447855743019"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Heavy rain video (X @Rustavi)",
+					"href": "https://x.com/Rustavi/status/2125662404541337779"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Musk on \"superhuman vision\" (X)",
+					"href": "https://x.com/elonmusk/status/2125867631546712066"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "FSD v15 screen in heavy rain (Video: X @Rustavi, Instagram @flyrodu)",
+			"url": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "FSD v15 Reality View (official Tesla video)",
+			"url": "/blog/2026-12-04-tesla-reality-view/9d16af0cc13f54a5fbcfee07.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How Reality View is drawn, illustrated with scenes from Tesla's official video (the noise and the 8 frames are examples for clarity; based on Elon Musk's X posts)",
+			"url": "/blog/2026-12-04-tesla-reality-view/92ae6221e22a3ed72979dc0f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-tesla-reality-view",
+	"sourceSha256": "a9fff33775a253b958aa8d9091c5d1a5fb546055cdfa68711e69b73625d95383",
+	"sourceUpdatedAt": "2026-12-04T02:54:15.694+00:00",
+	"translationPublishedAt": "2026-12-04T03:37:58.998Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T03:37:58.998Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T03:37:59.381Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-tesla-reality-view/92ae6221e22a3ed72979dc0f.png",
+				"translated": "/blog/2026-12-04-tesla-reality-view/85f6bcbdda10d258679abff0-en.png",
+				"sourceSha256": "92ae6221e22a3ed72979dc0f99bbe2c85e6478a695baaa850d8d61cf59d9e825",
+				"translatedSha256": "85f6bcbdda10d258679abff0b9a3642f26fb3525c59bdbdb6f5f6af04c538b31"
+			}
+		]
+	}
+}
