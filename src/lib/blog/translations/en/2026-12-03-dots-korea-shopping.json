@@ -1,0 +1,257 @@
+{
+	"slug": "2026-12-03-dots-korea-shopping",
+	"title": "OpenAI connects ChatGPT dot to eight Korean services, including Olive Young, Musinsa and Kurly",
+	"description": "ChatGPT's AI assistant dot is being connected to eight Korean services, including Olive Young, Musinsa, Gmarket and Kurly. Coupang will restrict access by unapproved outside AI starting December 4.",
+	"publishedAt": "2026-12-04T00:05:48.392Z",
+	"updatedAt": "2026-12-03T10:11:55.283+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-03-dots-korea-shopping/f5869779e05fd8db262146ab.png",
+		"width": 1600,
+		"height": 1091,
+		"thumb": {
+			"src": "/blog/2026-12-03-dots-korea-shopping/f5869779e05fd8db262146ab.png",
+			"width": 1600,
+			"height": 1091
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-dots-korea-shopping/f5869779e05fd8db262146ab.png",
+			"width": 1600,
+			"height": 1091,
+			"alt": "Musinsa integration example (OpenAI)",
+			"caption": [
+				{
+					"text": "Musinsa integration example (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You will be able to leave everything to ChatGPT, from choosing products on Olive Young to adding them to your cart."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 3, OpenAI announced that it is connecting dot (닷츠 in Korean), ChatGPT's AI assistant, to eight Korean services. They are Olive Young, Musinsa, Gmarket, Kurly, Yogiyo, Kyobo Book Centre, NOL and Hanatour."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, if you say \"Find me a wedding guest outfit on Musinsa,\" it picks a top that goes well with it and checks product pages using the size of the slacks you bought last time. The images are examples provided by OpenAI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is also rolling out gradually to ChatGPT Plus (₩29,000 a month)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-dots-korea-shopping/b8260e0d6cde3fe3f253b291.png",
+			"width": 1112,
+			"height": 1180,
+			"alt": "dot adding items to an Olive Young cart (OpenAI)",
+			"caption": [
+				{
+					"text": "dot adding items to an Olive Young cart (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the Olive Young example images give a much clearer picture of how dot works."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the user says their skin feels dry and dull, it picks three products. It then says it needs to log in to add them to the cart and asks for permission first. Once it has permission, it adds the three products and logs out. It did not make a payment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Whether it can add items to a cart depends on the platform. Users decide which apps and sites it can use."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-03-dots-korea-shopping/12f3f2a67b0a66219ee54c22-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The eight Korean services connected to dot (OpenAI)",
+			"caption": [
+				{
+					"text": "The eight Korean services connected to dot (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kurly finds ingredients for the dish you want to cook. Yogiyo finds delivery food that suits the number of people and your mood. Kyobo Book Centre recommends books and checks in-store stock. NOL and Hanatour find accommodation and package tours that fit your schedule and budget."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Payment is described a little differently. Financial News reported that users must complete the final purchase and payment themselves on each platform. Gmarket said that when a user asks to buy something, it checks the saved shipping address and payment method and goes as far as the payment process (Digital Daily)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some platforms are restricting outside AI. Starting December 4, Coupang restricts access by AI agents unless they have prior written approval or use a method it has separately allowed (BusinessPost). Naver blocked logins by AI agents such as Pickle from the afternoon of December 2 (Byline Network)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As AI traffic pours in, some platforms will block AI agent access and crawling more tightly. But I think a great many more companies will partner with global AI companies as a strategy to bring in more traffic and users."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "AI Times (press release)",
+					"href": "https://www.aitimes.com/news/articleView.html?idxno=218051"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+				},
+				{
+					"text": ", coverage: "
+				},
+				{
+					"text": "TechSuda",
+					"href": "https://www.techsuda.com/openai-chatgpt-dots-korea-shopping-plus/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Financial News",
+					"href": "https://fnnews.com/news/202612031141305725"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Digital Daily",
+					"href": "https://www.ddaily.co.kr/page/view/2026120309132270054"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "BusinessPost",
+					"href": "https://www.businesspost.co.kr/BP?command=article_view&num=453305"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Byline Network",
+					"href": "https://byline.network/2026/12/03_3918374/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Musinsa integration example (OpenAI)",
+			"url": "/blog/2026-12-03-dots-korea-shopping/f5869779e05fd8db262146ab.png"
+		},
+		{
+			"kind": "png",
+			"caption": "dot adding items to an Olive Young cart (OpenAI)",
+			"url": "/blog/2026-12-03-dots-korea-shopping/b8260e0d6cde3fe3f253b291.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The eight Korean services connected to dot (OpenAI)",
+			"url": "/blog/2026-12-03-dots-korea-shopping/9fa3b8b07f16167b1403aed7.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-03-dots-korea-shopping",
+	"sourceSha256": "6173255cef869fdb9a85f41e2d9371bdc9c4d6f551726f32533ed1d730231b77",
+	"sourceUpdatedAt": "2026-12-03T10:11:55.283+00:00",
+	"translationPublishedAt": "2026-12-04T00:09:27.520Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T00:09:27.520Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T00:09:27.828Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-03-dots-korea-shopping/f5869779e05fd8db262146ab.png",
+				"translated": "/blog/2026-12-03-dots-korea-shopping/f5869779e05fd8db262146ab.png",
+				"sourceSha256": "f5869779e05fd8db262146ab8856369eb69d510baa1d13bb766f8652b8e9ecf3",
+				"translatedSha256": "f5869779e05fd8db262146ab8856369eb69d510baa1d13bb766f8652b8e9ecf3"
+			},
+			{
+				"source": "/blog/2026-12-03-dots-korea-shopping/b8260e0d6cde3fe3f253b291.png",
+				"translated": "/blog/2026-12-03-dots-korea-shopping/b8260e0d6cde3fe3f253b291.png",
+				"sourceSha256": "b8260e0d6cde3fe3f253b2913a5fa77abe31bf1667e40f30abf2b44cd933905d",
+				"translatedSha256": "b8260e0d6cde3fe3f253b2913a5fa77abe31bf1667e40f30abf2b44cd933905d"
+			},
+			{
+				"source": "/blog/2026-12-03-dots-korea-shopping/9fa3b8b07f16167b1403aed7.png",
+				"translated": "/blog/2026-12-03-dots-korea-shopping/12f3f2a67b0a66219ee54c22-en.png",
+				"sourceSha256": "9fa3b8b07f16167b1403aed7061c2f46a194d63caa85187782d043f8d32dbfa6",
+				"translatedSha256": "12f3f2a67b0a66219ee54c22fe362016ea28ad705cfb41babaf8a8c321e4818a"
+			}
+		]
+	}
+}
