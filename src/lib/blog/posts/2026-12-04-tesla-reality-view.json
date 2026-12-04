@@ -1,0 +1,187 @@
+{
+	"slug": "2026-12-04-tesla-reality-view",
+	"title": "폭우 속에서도 또렷한 테슬라 Reality View, 머스크가 직접 설명한 원리",
+	"description": "테슬라 FSD v15의 새 화면 Reality View는 폭우 속에서도 주변을 또렷하게 그려 냅니다. 머스크는 카메라 정보를 받아 10억 파라미터 디퓨전 모델이 실시간으로 그리는 구조라고 설명했습니다.",
+	"publishedAt": "2026-12-04T03:33:47.369Z",
+	"updatedAt": "2026-12-04T02:54:15.694+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-tesla-reality-view/f13cd1826cd12a1d5a1dcd00.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "폭우 속 FSD v15 화면 (영상: X @Rustavi, Instagram @flyrodu)",
+			"caption": [
+				{
+					"text": "폭우 속 FSD v15 화면 (영상: X @Rustavi, Instagram @flyrodu)"
+				}
+			],
+			"poster": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "폭우로 앞유리가 물바다인데, 테슬라 화면에는 주변 차와 가야 할 길이 또렷하게 그려집니다. 테슬라가 11월 21일(현지 시간)부터 배포하기 시작한 FSD v15의 새 화면 Reality View입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일론 머스크는 11월 26일 X에 이 영상을 인용하며 '테슬라는 초인적인 시력을 가졌다'고 했습니다. 다른 자동차 회사들에게 이 정도 화면, 따라 할 수 있으면 해 보라고 하는 것처럼 들립니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-tesla-reality-view/c6383993da49515f6e4c97de.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "FSD v15 Reality View (테슬라 공식 영상)",
+			"caption": [
+				{
+					"text": "FSD v15 Reality View (테슬라 공식 영상)"
+				}
+			],
+			"poster": "/blog/2026-12-04-tesla-reality-view/9d16af0cc13f54a5fbcfee07.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reality View는 카메라 영상을 그대로 보여 주는 화면이 아닙니다. 차에 달린 카메라들이 본 것을 AI가 이해한 뒤, 차를 따라가는 가상의 카메라에서 본 장면으로 매 순간 새로 그립니다. 머스크는 '게임 엔진 없이 AI가 실시간으로 영상을 만들어 낸다'고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테슬라는 이 화면으로 FSD가 어디로 가려는지 보고 조정할 수 있다고 설명합니다. 머스크는 화면에서 내릴 곳이나 주차할 자리를 정확히 눌러 고를 때 특히 쓸모 있다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-tesla-reality-view/92ae6221e22a3ed72979dc0f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Reality View가 그려지는 구조를 테슬라 공식 영상 장면으로 옮긴 그림 (노이즈와 8장은 이해를 돕기 위한 예시, 일론 머스크 X 게시물 기준)",
+			"caption": [
+				{
+					"text": "Reality View가 그려지는 구조를 테슬라 공식 영상 장면으로 옮긴 그림 (노이즈와 8장은 이해를 돕기 위한 예시, 일론 머스크 X 게시물 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원리는 머스크가 X에 직접 공유했습니다. 운전을 맡는 약 30억 파라미터 모델에 들어가는 시각 정보를 함께 받아, 약 10억 파라미터짜리 별도 디퓨전 모델이 화면을 그립니다. 이미지 생성 AI처럼 직전에 그린 화면 한 장에 노이즈를 섞은 뒤, 새 카메라 정보에 맞춰 걷어 냅니다. 이때 한 장이 아니라 앞으로 약 0.2초 동안 보여 줄 화면 8장을 한 번에 만들어 이어 붙입니다(초당 36장)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 작업은 차에 들어간 AI4 칩의 AI 가속기(TRIP) 반 개로 돌아갑니다. 테슬라 AI 총괄 Ashok Elluswamy는 예전 화면보다 계산이 오히려 덜 든다고 했습니다. 머스크도 아직은 연산이 빠듯해 지연이 조금 있다고 인정했고, 이를 35% 정도 줄일 방법이 있다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 화면은 AI가 '주변이 이렇다'고 이해한 걸 다시 그린 그림입니다. 비 영상 속 차에도 '카메라 시야 제한' 경고는 떠 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reality View는 11월 21일부터 AI4 칩이 들어간 차의 얼리 액세스 사용자에게 먼저 풀렸고, 머스크는 12월 홀리데이 업데이트 때 FSD v15를 넓게 배포한다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "최근 맥북 같은 개인 장비로 비슷한 실시간 생성 화면을 직접 구현한 사례를 많이 봤는데, Reality View만큼 깨끗하게 나오는 건 보지 못했습니다. 그만큼 테슬라가 학습에 쓴 데이터와 환경, 그리고 이걸 0.2초 단위로 쪼개 차 안의 칩에서 처리해 내는 기술력이 대단하다고 느꼈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "머스크의 원리 설명 (X)",
+					"href": "https://x.com/elonmusk/status/2124458557525397780"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "테슬라 FSD v15 발표 (X)",
+					"href": "https://x.com/Tesla/status/2124222447855743019"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "폭우 영상 (X @Rustavi)",
+					"href": "https://x.com/Rustavi/status/2125662404541337779"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "머스크 '초인적인 시력' (X)",
+					"href": "https://x.com/elonmusk/status/2125867631546712066"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "폭우 속 FSD v15 화면 (영상: X @Rustavi, Instagram @flyrodu)",
+			"url": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "FSD v15 Reality View (테슬라 공식 영상)",
+			"url": "/blog/2026-12-04-tesla-reality-view/9d16af0cc13f54a5fbcfee07.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Reality View가 그려지는 구조를 테슬라 공식 영상 장면으로 옮긴 그림 (노이즈와 8장은 이해를 돕기 위한 예시, 일론 머스크 X 게시물 기준)",
+			"url": "/blog/2026-12-04-tesla-reality-view/92ae6221e22a3ed72979dc0f.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-tesla-reality-view",
+		"bodySha256": "2261baac6c71ccf1f2a9a1012287483591b1bf067e57e8228bc4a842b1658127",
+		"source": "dashboard",
+		"savedAt": "2026-12-04T02:54:15.694+00:00"
+	}
+}
