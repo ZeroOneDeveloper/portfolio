@@ -1,0 +1,284 @@
+{
+	"slug": "2026-12-04-qwen4-35b-a3b",
+	"title": "Alibaba가 공개한 오픈소스 Qwen4-35B-A3B, 양자화하면 GPU 한 장으로 돌아가고 점수는 3배 넘게 큰 모델과 비슷합니다",
+	"description": "Alibaba Qwen 팀이 12월 4일 Qwen4-35B-A3B(전체 35B, 활성 3B)를 Apache 2.0 오픈소스로 공개했습니다. Qwen 발표 기준 3배 넘게 큰 Qwen3.8-Flash-Next와 12개 벤치마크 중 6개씩 앞섰고, Artificial Analysis 지능 지수는 25점입니다.",
+	"publishedAt": "2026-12-04T02:56:17.613Z",
+	"updatedAt": "2026-12-04T02:28:12.185+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/68df0981b1d35ab23dece140.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Qwen4-35B-A3B가 만든 산과 구름 위 비행 장면 (Hugging Face)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B가 만든 산과 구름 위 비행 장면 (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "양자화하면 GPU 한 장으로 돌아가는 Qwen4가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba의 Qwen 팀이 12월 4일 Qwen4-35B-A3B를 오픈소스로 공개했습니다. 매개변수 350억 개 가운데 답할 때는 30억 개만 쓰는 모델인데, Qwen 발표 기준으로 3배 넘게 큰 Qwen3.8-Flash-Next와 비슷한 점수를 냅니다. 글과 이미지, 영상을 읽고, 한 번에 100만 토큰까지 넣을 수 있습니다. Apache 2.0 라이선스라 상업적으로 써도 되고 사용료도 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Hugging Face가 이 모델에 산과 구름 위를 나는 영화 같은 비행 장면을 실시간으로 그려 달라고 해서 나온 결과물입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/a6a737b9377109bd5411697d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Qwen4-35B-A3B 벤치마크 점수, 전작들과 비교 (Qwen)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B 벤치마크 점수, 전작들과 비교 (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen이 발표한 12개 벤치마크에서 Qwen4-35B-A3B는 전작 Qwen3.8-27B보다 10개에서 높았고, 1개는 같았고, 대학원 수준 과학 문제(GPQA) 1개에서만 낮았습니다. 터미널에서 명령어로 일을 처리하는 Terminal Bench 4.1은 21.2점으로 Qwen3.8-27B(5.6점)의 3배가 넘습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen3.8-Flash-Next와는 12개 중 6개씩 서로 앞섰습니다. 실제 코딩 과제(DeepSWE v1.1)는 61.8점 대 58.7점으로 앞섰지만, 어려운 코딩 문제(FrontierCode-AA 2.0)는 16.1점 대 27.1점으로 차이가 컸습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/462cd7d2ecf922b632c093be.jpg",
+			"width": 2700,
+			"height": 1800,
+			"alt": "Qwen이 공개한 벤치마크 12개 (Qwen)",
+			"caption": [
+				{
+					"text": "Qwen이 공개한 벤치마크 12개 (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen은 Thinking Machines의 Inkling 2 Mini와도 비교했습니다. 12개 중 11개에서 Qwen4-35B-A3B가 높았고, GPQA는 86.9점으로 같았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis의 지능 지수로는 12월 4일 기준 25점입니다. Qwen3.8-Flash-Next(28점)보다 3점 낮고, Inkling 2 Mini(20점)보다 5점 높습니다. 1위 Claude Fable 5.2(Max)는 65점, 오픈소스 1위 Kimi K3.1 Pro는 47점이라 최상위 모델과는 아직 거리가 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/431ca2528531a8271c8d7b7a.jpg",
+			"width": 1100,
+			"height": 1060,
+			"alt": "Qwen4-35B-A3B 공개 글 (X @Alibaba_Qwen)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B 공개 글 (X @Alibaba_Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen은 양자화하면 GPU 한 장으로 돌아간다고 설명했습니다. 양자화 버전을 만들어 배포하는 Unsloth는 메모리 24GB 기기라면 4비트 버전부터 써 보라고 안내합니다. Mac(Apple Silicon)에서도 돌릴 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen은 긴 문서 분석, 사내 지식 검색, 기기 안에서 돌리는 용도에 특히 강하다고 설명했습니다. 회사 문서를 밖으로 보내지 않고 AI에 맡기고 싶은 곳이라면 먼저 시험해 볼 만한 모델인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 16일 Qwen4-Max를 공개할 때 Qwen 팀은 "
+				},
+				{
+					"text": "작은 Qwen4 모델들도 오픈소스로 내겠다고 했고",
+					"href": "https://qwen.ai/blog?id=qwen4-max"
+				},
+				{
+					"text": ", 18일 만에 그중 하나를 공개했습니다. Qwen4-Max는 모델 파일을 공개하지 않았지만, 이번 모델은 파일을 내려받아 내 컴퓨터나 회사 서버에서 직접 돌릴 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/84bee63e884a91f6b2e432fc.mp4",
+			"width": 1920,
+			"height": 1076,
+			"alt": "Qwen4-35B-A3B가 만든 llama.cpp 설명 슬라이드 (Hugging Face)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B가 만든 llama.cpp 설명 슬라이드 (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/7e65bda387f0e1a8f7044746.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hugging Face는 이 모델을 코딩 에이전트 Pi에 연결해 데모를 만들었습니다. 'llama 앱과 llama.cpp의 관계를 설명하는 교육용 슬라이드를 웹사이트 브랜딩에 맞춰 만들어 달라'고 하자, 모델이 먼저 정보 밀도와 대상 청중을 되물었습니다. 개발자용으로 촘촘하게 만들어 달라고 답하자 나온 슬라이드가 영상 속 13장입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/15dc5141db42b5c3b14f2813.mp4",
+			"width": 1920,
+			"height": 962,
+			"alt": "Qwen4-35B-A3B가 만든 벤치마크 도구 소개 영상 (Hugging Face)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B가 만든 벤치마크 도구 소개 영상 (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/a3d8f2638c5812915d71830f.jpg"
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/49b065921271bd675cf7b098.mp4",
+			"width": 1410,
+			"height": 1080,
+			"alt": "같은 요청으로 만든 다른 버전의 소개 영상 (Hugging Face)",
+			"caption": [
+				{
+					"text": "같은 요청으로 만든 다른 버전의 소개 영상 (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/dbb636a11ef4c3e3d6deaebc.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소개 영상도 만들었습니다. Hugging Face가 직접 만든 벤치마크 도구의 소개 영상을 요청하자, 모델이 Google의 프런트엔드 디자인 스킬과 Vercel의 웹 애니메이션 스킬을 스스로 골라 써서 영상 속 애니메이션을 만들었습니다. 스킬은 AI에게 특정 작업 요령을 알려 주는 지침 파일입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델은 Hugging Face와 ModelScope에서 내려받을 수 있습니다. API는 Qwen Cloud에 곧 열릴 예정이고, 가격은 아직 공지에 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델 카드: "
+				},
+				{
+					"text": "Qwen4-35B-A3B (Hugging Face)",
+					"href": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+				},
+				{
+					"text": ", 데모: "
+				},
+				{
+					"text": "Welcome Qwen 4 (Hugging Face 블로그)",
+					"href": "https://huggingface.co/blog/qwen4"
+				},
+				{
+					"text": ", 독립 평가: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/leaderboards/models"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Qwen4-35B-A3B가 만든 산과 구름 위 비행 장면 (Hugging Face)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Qwen4-35B-A3B 벤치마크 점수, 전작들과 비교 (Qwen)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/a6a737b9377109bd5411697d.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Qwen이 공개한 벤치마크 12개 (Qwen)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/462cd7d2ecf922b632c093be.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Qwen4-35B-A3B 공개 글 (X @Alibaba_Qwen)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/431ca2528531a8271c8d7b7a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Qwen4-35B-A3B가 만든 llama.cpp 설명 슬라이드 (Hugging Face)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/7e65bda387f0e1a8f7044746.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Qwen4-35B-A3B가 만든 벤치마크 도구 소개 영상 (Hugging Face)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/a3d8f2638c5812915d71830f.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-qwen4-35b-a3b",
+		"bodySha256": "571646669c6606611b8eaf1ec11d2572eb9a8bd1d43e5cfabaf438a5b8da7b75",
+		"source": "dashboard",
+		"savedAt": "2026-12-04T02:28:12.185+00:00"
+	}
+}
