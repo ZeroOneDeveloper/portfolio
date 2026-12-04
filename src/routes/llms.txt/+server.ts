@@ -23,7 +23,11 @@ const item = (label: string, href: string | undefined, note: string) =>
 	`- ${href ? `[${label}](${href})` : label}: ${note}`;
 
 const article = (entry: Article) =>
-	item(entry.headline, entry.href, `${entry.outlet}, ${entry.date}. ${entry.summary}`);
+	item(
+		entry.headline,
+		entry.href,
+		`${entry.outlet}, ${entry.date}.${entry.summary ? ` ${entry.summary}` : ''}`
+	);
 
 const body = [
 	'English blog: ' +

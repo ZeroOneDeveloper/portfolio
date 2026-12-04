@@ -394,7 +394,14 @@
 </div>
 
 <!-- 경력: the whole line -->
-<div class="xp" data-xp="career" data-w="780" data-h="720" style="--w:780px" aria-hidden="true">
+<div
+	class="xp career"
+	data-xp="career"
+	data-w="660"
+	data-h="650"
+	style="--w:660px"
+	aria-hidden="true"
+>
 	<div class="xp-in">
 		<header class="xp-head"><p class="k">경력</p></header>
 		<div class="xp-body">
@@ -935,9 +942,14 @@
 
 	/* 경력 */
 	/* a vertical line down the middle, a dot at each entry, the current one in blue */
+	.career .xp-head,
+	.career .xp-body {
+		padding-left: 56px;
+		padding-right: 56px;
+	}
 	.timeline li {
 		display: grid;
-		grid-template-columns: 96px 32px 1fr;
+		grid-template-columns: 92px 40px 1fr;
 	}
 	.timeline span {
 		font-size: 14px;
@@ -986,7 +998,7 @@
 		box-shadow: 0 0 0 5px rgba(29, 78, 216, 0.14);
 	}
 	.timeline li > div {
-		padding: 14px 0 20px;
+		padding: 14px 0 20px 10px;
 	}
 	.timeline b {
 		font-size: 18px;

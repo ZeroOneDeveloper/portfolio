@@ -1,0 +1,50 @@
+[
+	{
+		"headline": "AI와 오목 두고 휴머노이드 체험…23∼24일 서울숲서 AI 축제",
+		"outlet": "파이낸셜뉴스",
+		"date": "2026.10.08",
+		"summary": "서울시평생교육진흥원의 ‘AI 평생학습 러닝 그라운드’에서 리얼월드 성수와 협업한 미션형 AI 학습 체험 ‘AI 배움의 숲: 미래인재 시크릿 코드’를 운영합니다.",
+		"tag": "파트너십",
+		"href": "https://www.fnnews.com/news/202610080601109381"
+	},
+	{
+		"headline": "산업단지 인공지능 대전환 관심 ‘후끈’…산단공, 제조AI 청사진 제시",
+		"outlet": "머니투데이",
+		"date": "2026.09.17",
+		"summary": "이은영 대표가 ‘산업단지 M.AX 혁신 서밋’에서 ‘1명이 1만 명의 AI 동료를 이끄는 시대’를 주제로, 소수 인력이 다수의 AI와 일하는 조직 운영 사례를 발표했습니다.",
+		"tag": "AI",
+		"href": "https://www.mt.co.kr/economy/2026/09/17/2026091710315156116"
+	},
+	{
+		"headline": "송인혁 유니크굿컴퍼니 대표가 설계하는 피지털 상호작용의 미래",
+		"outlet": "벤처스퀘어",
+		"date": "2026.01.18",
+		"summary": "AI가 검증된 콘텐츠 원형을 제안하고 사람이 맥락을 더하는 ‘Real World AI Studio’로, 콘텐츠 제작 기간을 수일에서 수분으로 줄였다고 소개했습니다.",
+		"tag": "제품",
+		"href": "https://www.venturesquare.net/1031902"
+	},
+	{
+		"headline": "유니크굿컴퍼니, 두바이 ScaleX 100대 글로벌 테크 스케일업 기업 선정",
+		"outlet": "벤처스퀘어",
+		"date": "2025.09.24",
+		"summary": "두바이 Expand North Star의 ScaleX 100에 선정됐습니다. AI 기반 체험 콘텐츠 플랫폼 리얼월드의 경쟁력이 선정 이유로 꼽혔습니다.",
+		"tag": "글로벌",
+		"href": "https://www.venturesquare.net/1006251/"
+	},
+	{
+		"headline": "리얼월드 AI 베타 공개…코딩 없이 AI로 인터랙티브 콘텐츠 만든다",
+		"outlet": "데일리시큐",
+		"date": "2025.09.08",
+		"summary": "테마와 분위기만 정하면 스토리 초안, 이미지, 배경음악을 수 분 안에 생성하는 저작도구 ‘리얼월드 스튜디오’ 베타를 공개했습니다.",
+		"tag": "AI",
+		"href": "https://www.dailysecu.com/news/articleView.html?idxno=200158"
+	},
+	{
+		"headline": "유니크굿컴퍼니, 싱가포르에 조인트벤처 설립",
+		"outlet": "벤처스퀘어",
+		"date": "2025.02.26",
+		"summary": "싱가포르 DAS Universe와 합작법인을 세워, 싱가포르·말레이시아에서 디지털 스토리텔링과 물리 공간을 결합한 몰입형 테마파크를 추진합니다.",
+		"tag": "글로벌",
+		"href": "https://www.venturesquare.net/959056/"
+	}
+]
