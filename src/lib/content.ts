@@ -28,7 +28,7 @@ export const profile = {
 	familyName: '송',
 	givenName: '찬우',
 	/** He goes by Leo; his papers, ORCID and Scholar carry Chanwoo Song, so both show. */
-	nameEn: 'Leo (Chanwoo) Song',
+	nameEn: 'Leo Chanwoo Song',
 	/** The English names search engines should tie to him (src/lib/seo.ts). */
 	namesEn: ['Chanwoo Song', 'Leo Song'],
 	handle: 'ZerOne',
@@ -81,12 +81,12 @@ export const avatar = {
 export const meta = {
 	title: `${profile.name} ${profile.nameEn} · ${profile.handle}`,
 	description:
-		'유니크굿컴퍼니 개발팀장 송찬우 Leo (Chanwoo) Song의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄합니다.',
+		'유니크굿컴퍼니 개발팀장 송찬우 Leo Chanwoo Song의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄합니다.',
 	image: {
 		src: '/og.png',
 		width: 1200,
 		height: 630,
-		alt: '송찬우 Leo (Chanwoo) Song. 유니크굿컴퍼니 개발팀장 · AXIT 개발 총괄. 오른쪽에 프로필 사진, 배경에 옅은 0과 1 무늬.'
+		alt: '송찬우 Leo Chanwoo Song. 유니크굿컴퍼니 개발팀장 · AXIT 개발 총괄. 오른쪽에 프로필 사진, 배경에 옅은 0과 1 무늬.'
 	} satisfies Shot
 };
 

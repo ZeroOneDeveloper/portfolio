@@ -92,6 +92,6 @@
 </main>
 
 {#if language === 'en'}<footer class="page mt-28 flex justify-between py-12">
-		<p>© 2026 Leo (Chanwoo) Song</p>
+		<p>© 2026 Leo Chanwoo Song</p>
 		<a href="#main">Back to top</a>
 	</footer>{:else}<SiteFooter />{/if}
