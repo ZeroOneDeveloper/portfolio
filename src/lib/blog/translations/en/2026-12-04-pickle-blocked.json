@@ -1,0 +1,255 @@
+{
+	"slug": "2026-12-04-pickle-blocked",
+	"title": "Coupang, Naver and Musinsa block AI assistant Pickle, and Korea's science ministry convenes the industry for the first time",
+	"description": "Between December 1 and 4, Coupang, Naver and Musinsa each restricted AI that logs in with a user's account on their behalf, such as the AI assistant Pickle. On December 4, Korea's Ministry of Science and ICT brought OpenAI, Google, Pickle, Naver, Kakao and the three telecom carriers together for the first time.",
+	"publishedAt": "2026-12-04T14:29:35.448Z",
+	"updatedAt": "2026-12-04T12:24:50.98+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+		"width": 1440,
+		"height": 1200,
+		"thumb": {
+			"src": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+			"width": 1440,
+			"height": 1200
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+			"width": 1440,
+			"height": 1200,
+			"alt": "Pickle's App Store listing (Pickle)",
+			"caption": [
+				{
+					"text": "Pickle's App Store listing (Pickle)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Within four days, Coupang, Naver and Musinsa each blocked AI assistants that log in with your ID and shop for you."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From December 1, Musinsa restricted proxy customer inquiries and proxy reviews by external AI, as well as proxy activity where the user's identity cannot be verified. On the afternoon of December 2, Naver blocked logins by AI agents including Pickle (Byline Network). From December 4, Coupang banned access through AI agents without prior written approval, including for orders and payments (Yonhap News)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-pickle-blocked/9f82b11e66b023f473229415.png",
+			"width": 960,
+			"height": 557,
+			"alt": "Notice restricting proxy activity by AI (Musinsa)",
+			"caption": [
+				{
+					"text": "Notice restricting proxy activity by AI (Musinsa)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pickle is an AI assistant app started in the US by a team of Korean founders. Its App Store listing says it places orders and pays on your behalf at shopping sites such as Coupang and Daiso Mall. According to Mobileindex, it had 577,000 monthly users in November, about 17 times the October figure (Seoul Economic Daily)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-pickle-blocked/db23b6f9473b24545b7b32cd-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI agent restrictions by platform, December 1–4 (notices, press releases, news reports)",
+			"caption": [
+				{
+					"text": "AI agent restrictions by platform, December 1–4 (notices, press releases, news reports)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 4, the Ministry of Science and ICT brought together OpenAI, Google and Pickle, along with Naver, Kakao, Baemin, Nol Universe and the three telecom carriers, at the Korea Chamber of Commerce and Industry. It was the first such meeting. Coupang and Musinsa were not on the list of attendees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The issues are how to verify that an AI is really acting for the user, how to protect personal data, and who is responsible when something goes wrong. Attendees agreed that solutions should come from cooperation among companies rather than new regulation. The ministry will keep the council running and review overseas cases alongside conditions in Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pickle CEO Park Chae-geun said, \"Since the service is at an early stage, our own shortcomings are the biggest part of this\" (Digital Daily). The company says it is also preparing a way to verify identity online, so platforms can tell an AI a user has entrusted apart from an unauthorized bot (Newsis)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Musinsa, along with Gmarket, Olive Young and Kurly, is one of the eight services OpenAI announced on December 3 as integrated with dot, the AI assistant in ChatGPT."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Platforms accept AI that connects in a way they define themselves, and block AI that takes your password and logs in as if it were you. I covered the dot integration on December 4 in my "
+				},
+				{
+					"text": "previous post",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-dots-korea-shopping"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For an AI assistant to work on your behalf, it ultimately needs a way to prove to the platform that it really represents you. Until that method is settled, I think AI shopping will take hold first on services with official partnerships."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Ministry of Science and ICT press release (December 4)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Musinsa notice (December 1)",
+					"href": "https://www.musinsa.com/cs/notice/store/49872"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Pickle App Store listing",
+					"href": "https://apps.apple.com/kr/app/id6795790129"
+				},
+				{
+					"text": ", Reports: "
+				},
+				{
+					"text": "Yonhap News",
+					"href": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446908"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Byline Network",
+					"href": "https://byline.network/2026/12/03_3918374/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Seoul Economic Daily",
+					"href": "https://www.sedaily.com/article/20122613"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261203_0003895018"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Digital Daily",
+					"href": "https://m.ddaily.co.kr/page/view/2026120416112558291"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Pickle's App Store listing (Pickle)",
+			"url": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Notice restricting proxy activity by AI (Musinsa)",
+			"url": "/blog/2026-12-04-pickle-blocked/9f82b11e66b023f473229415.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI agent restrictions by platform, December 1–4 (notices, press releases, news reports)",
+			"url": "/blog/2026-12-04-pickle-blocked/845d5c1680955ac5258c339b.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-pickle-blocked",
+	"sourceSha256": "494ef7cd05dd4bd0e43021406056e7c180fca8c2291a69f3c66ca2186fdce674",
+	"sourceUpdatedAt": "2026-12-04T12:24:50.98+00:00",
+	"translationPublishedAt": "2026-12-04T14:33:10.014Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T14:33:10.014Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T14:33:10.460Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+				"translated": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+				"sourceSha256": "f810eeab1cfc18f7d83c95471e37a5274d8d7ea47e9b1f58ac2024eb70bc2826",
+				"translatedSha256": "f810eeab1cfc18f7d83c95471e37a5274d8d7ea47e9b1f58ac2024eb70bc2826"
+			},
+			{
+				"source": "/blog/2026-12-04-pickle-blocked/9f82b11e66b023f473229415.png",
+				"translated": "/blog/2026-12-04-pickle-blocked/9f82b11e66b023f473229415.png",
+				"sourceSha256": "9f82b11e66b023f473229415a578a21b6564af420096c8f80f990d0a078d872f",
+				"translatedSha256": "9f82b11e66b023f473229415a578a21b6564af420096c8f80f990d0a078d872f"
+			},
+			{
+				"source": "/blog/2026-12-04-pickle-blocked/845d5c1680955ac5258c339b.png",
+				"translated": "/blog/2026-12-04-pickle-blocked/db23b6f9473b24545b7b32cd-en.png",
+				"sourceSha256": "845d5c1680955ac5258c339bff230c57585e2e7c7fa7944ed060267129157b2d",
+				"translatedSha256": "db23b6f9473b24545b7b32cd7dbeb4c30ed2d2d911ef22ec197fc3f54967090f"
+			}
+		]
+	}
+}
