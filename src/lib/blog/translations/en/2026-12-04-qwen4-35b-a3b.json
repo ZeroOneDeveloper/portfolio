@@ -1,0 +1,319 @@
+{
+	"slug": "2026-12-04-qwen4-35b-a3b",
+	"title": "Alibaba releases open-source Qwen4-35B-A3B, which runs on a single GPU when quantized and scores close to a model more than three times larger",
+	"description": "Alibaba's Qwen team released Qwen4-35B-A3B (35B total, 3B active) as open source under Apache 2.0 on December 4. In Qwen's own comparison, it and Qwen3.8-Flash-Next, a model more than three times larger, each came out ahead on 6 of 12 benchmarks. Its Artificial Analysis Intelligence Index score is 25.",
+	"publishedAt": "2026-12-04T02:56:17.613Z",
+	"updatedAt": "2026-12-04T02:28:12.185+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/68df0981b1d35ab23dece140.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Flight scene over mountains and clouds, made by Qwen4-35B-A3B (Hugging Face)",
+			"caption": [
+				{
+					"text": "Flight scene over mountains and clouds, made by Qwen4-35B-A3B (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen4 now comes in a version that runs on a single GPU when quantized."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba's Qwen team released Qwen4-35B-A3B as open source on December 4. The model has 35 billion parameters but uses only 3 billion of them when it answers. By Qwen's figures, it scores close to Qwen3.8-Flash-Next, a model more than three times larger. It reads text, images and video, and it accepts up to 1 million tokens at once. It is licensed under Apache 2.0, so commercial use is allowed and there is no usage fee."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows what came out when Hugging Face asked the model to draw a cinematic flight over mountains and clouds in real time."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/40b78300c54e6dad11398a73-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Qwen4-35B-A3B benchmark scores compared with its predecessors (Qwen)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B benchmark scores compared with its predecessors (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Across the 12 benchmarks Qwen published, Qwen4-35B-A3B scored higher than its predecessor Qwen3.8-27B on 10, tied on 1, and scored lower on only 1: graduate-level science questions (GPQA). On Terminal Bench 4.1, which tests handling tasks with commands in a terminal, it scored 21.2. That is more than three times Qwen3.8-27B's score of 5.6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Against Qwen3.8-Flash-Next, each model came out ahead on 6 of the 12. Qwen4-35B-A3B led on real-world coding tasks (DeepSWE v1.1), 61.8 to 58.7. On hard coding problems (FrontierCode-AA 2.0), it fell well behind, 16.1 to 27.1."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/462cd7d2ecf922b632c093be.jpg",
+			"width": 2700,
+			"height": 1800,
+			"alt": "The 12 benchmarks Qwen published (Qwen)",
+			"caption": [
+				{
+					"text": "The 12 benchmarks Qwen published (Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen also compared it with Thinking Machines' Inkling 2 Mini. Qwen4-35B-A3B scored higher on 11 of the 12, and the two tied on GPQA at 86.9."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Intelligence Index from Artificial Analysis, an independent evaluator, it scores 25 as of December 4. That is 3 points below Qwen3.8-Flash-Next (28) and 5 points above Inkling 2 Mini (20). The top model, Claude Fable 5.2 (Max), scores 65, and the top open-source model, Kimi K3.1 Pro, scores 47. So it is still some distance from the leading models."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/431ca2528531a8271c8d7b7a.jpg",
+			"width": 1100,
+			"height": 1060,
+			"alt": "Qwen4-35B-A3B announcement post (X @Alibaba_Qwen)",
+			"caption": [
+				{
+					"text": "Qwen4-35B-A3B announcement post (X @Alibaba_Qwen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen says the model runs on a single GPU when quantized. Unsloth, which builds and distributes quantized versions, suggests starting with the 4-bit version on devices with 24GB of memory. It can also run on a Mac (Apple Silicon)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen says the model is especially strong at long-document analysis, internal knowledge search and on-device use. For organizations that want AI to handle company documents without sending them outside, I think it is a model worth testing first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When it released Qwen4-Max on November 16, the Qwen team "
+				},
+				{
+					"text": "said it would also release smaller Qwen4 models as open source",
+					"href": "https://qwen.ai/blog?id=qwen4-max"
+				},
+				{
+					"text": ", and 18 days later it released one of them. Qwen4-Max's model files were not made public. This model's files, by contrast, can be downloaded and run directly on your own computer or your company's servers."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/84bee63e884a91f6b2e432fc.mp4",
+			"width": 1920,
+			"height": 1076,
+			"alt": "Slides explaining llama.cpp, made by Qwen4-35B-A3B (Hugging Face)",
+			"caption": [
+				{
+					"text": "Slides explaining llama.cpp, made by Qwen4-35B-A3B (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/7e65bda387f0e1a8f7044746.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hugging Face built a demo by connecting the model to Pi, a coding agent. They asked it to 'make educational slides explaining the relationship between the llama app and llama.cpp, matching the website's branding.' The model first asked back about information density and the target audience. When told to make them dense and aimed at developers, it produced the 13 slides shown in the video."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/15dc5141db42b5c3b14f2813.mp4",
+			"width": 1920,
+			"height": 962,
+			"alt": "Intro video for a benchmark tool, made by Qwen4-35B-A3B (Hugging Face)",
+			"caption": [
+				{
+					"text": "Intro video for a benchmark tool, made by Qwen4-35B-A3B (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/a3d8f2638c5812915d71830f.jpg"
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-04-qwen4-35b-a3b/49b065921271bd675cf7b098.mp4",
+			"width": 1410,
+			"height": 1080,
+			"alt": "Another version of the intro video, made from the same request (Hugging Face)",
+			"caption": [
+				{
+					"text": "Another version of the intro video, made from the same request (Hugging Face)"
+				}
+			],
+			"poster": "/blog/2026-12-04-qwen4-35b-a3b/dbb636a11ef4c3e3d6deaebc.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also made intro videos. Hugging Face asked for an intro video for a benchmark tool it had built itself. The model chose on its own to use Google's frontend design skill and Vercel's web animation skill, and created the animation in the video. A skill is an instruction file that tells an AI how to do a specific task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model can be downloaded from Hugging Face and ModelScope. API access is coming soon on Qwen Cloud, and pricing has not been announced yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Model card: "
+				},
+				{
+					"text": "Qwen4-35B-A3B (Hugging Face)",
+					"href": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+				},
+				{
+					"text": ", demo: "
+				},
+				{
+					"text": "Welcome Qwen 4 (Hugging Face blog)",
+					"href": "https://huggingface.co/blog/qwen4"
+				},
+				{
+					"text": ", independent evaluation: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/leaderboards/models"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Flight scene over mountains and clouds, made by Qwen4-35B-A3B (Hugging Face)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/bff70ef3e14e6fdbb0f4e395.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Qwen4-35B-A3B benchmark scores compared with its predecessors (Qwen)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/a6a737b9377109bd5411697d.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The 12 benchmarks Qwen published (Qwen)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/462cd7d2ecf922b632c093be.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Qwen4-35B-A3B announcement post (X @Alibaba_Qwen)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/431ca2528531a8271c8d7b7a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Slides explaining llama.cpp, made by Qwen4-35B-A3B (Hugging Face)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/7e65bda387f0e1a8f7044746.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Intro video for a benchmark tool, made by Qwen4-35B-A3B (Hugging Face)",
+			"url": "/blog/2026-12-04-qwen4-35b-a3b/a3d8f2638c5812915d71830f.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-qwen4-35b-a3b",
+	"sourceSha256": "f6965a69a823a3a7fbfacaf3d07797fc9120790a1b9a2601bd110e584a7fdf22",
+	"sourceUpdatedAt": "2026-12-04T02:28:12.185+00:00",
+	"translationPublishedAt": "2026-12-04T03:01:04.929Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T03:01:04.929Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T03:01:05.202Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-qwen4-35b-a3b/a6a737b9377109bd5411697d.png",
+				"translated": "/blog/2026-12-04-qwen4-35b-a3b/40b78300c54e6dad11398a73-en.png",
+				"sourceSha256": "a6a737b9377109bd5411697da287e69b9c6cc2e830adb7e0d5d390dd05d3535c",
+				"translatedSha256": "40b78300c54e6dad11398a73cc79762926f84701a2cb29dc3169fd02e369b807"
+			},
+			{
+				"source": "/blog/2026-12-04-qwen4-35b-a3b/462cd7d2ecf922b632c093be.jpg",
+				"translated": "/blog/2026-12-04-qwen4-35b-a3b/462cd7d2ecf922b632c093be.jpg",
+				"sourceSha256": "462cd7d2ecf922b632c093beb571b755efaac921572d9612ad953e2232c63467",
+				"translatedSha256": "462cd7d2ecf922b632c093beb571b755efaac921572d9612ad953e2232c63467"
+			},
+			{
+				"source": "/blog/2026-12-04-qwen4-35b-a3b/431ca2528531a8271c8d7b7a.jpg",
+				"translated": "/blog/2026-12-04-qwen4-35b-a3b/431ca2528531a8271c8d7b7a.jpg",
+				"sourceSha256": "431ca2528531a8271c8d7b7ae1c763f703562153d653b0d570fa68c5ad989761",
+				"translatedSha256": "431ca2528531a8271c8d7b7ae1c763f703562153d653b0d570fa68c5ad989761"
+			}
+		]
+	}
+}
