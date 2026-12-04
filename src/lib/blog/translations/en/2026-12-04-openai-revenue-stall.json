@@ -1,0 +1,220 @@
+{
+	"slug": "2026-12-04-openai-revenue-stall",
+	"title": "Korea's KOSPI falls 5.01% and KOSDAQ 5.92% after a report that OpenAI's revenue stalled for two months",
+	"description": "The WSJ reported that OpenAI's annualized revenue at the end of November was $50 billion, about the same as two months earlier and nearly 20% below its internal fourth-quarter forecast. After the report, on December 4, Korea's KOSPI fell 5.01% and the KOSDAQ fell 5.92%, and sell-side sidecars were triggered in both markets.",
+	"publishedAt": "2026-12-04T06:44:07.951Z",
+	"updatedAt": "2026-12-04T06:41:24.514+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-openai-revenue-stall/a47b789e7b47d4277261f32e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI's annualized revenue over time (based on media reports)",
+			"caption": [
+				{
+					"text": "OpenAI's annualized revenue over time (based on media reports)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 4, the day a report said that revenue at OpenAI, the company behind ChatGPT, had been flat for two months, Korea's KOSPI fell 5.01% and the KOSDAQ fell 5.92%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Wall Street Journal (WSJ), a US business newspaper, reported on December 3 (local time) that OpenAI's annualized revenue at the end of November was $50 billion, about the same as two months earlier. Annualized revenue is one month's revenue scaled up to a full year. According to the WSJ report as cited by the news agency Reuters, that is nearly 20% below the company's internal fourth-quarter forecast."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The KOSPI opened 1.83% higher at 5,619.51, turned lower in the afternoon, and closed at 5,241.55. The KOSDAQ closed at 711.39. Sell-side sidecars were triggered on the KOSDAQ at 2:13 p.m. and on the KOSPI at 2:43 p.m. A sidecar halts program sell orders for five minutes when futures prices fall sharply."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Samsung Electronics fell 6.07% and SK hynix fell 6.28%. Foreign investors sold ₩957.9 billion worth of shares on the KOSPI (Bridge Economy)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Market watchers said the report deepened worries about the AI industry's profitability and about whether investment will continue. Lee Kyung-min, an analyst at Daishin Securities, said the slowdown in OpenAI's revenue raises uncertainty across AI infrastructure investment and financing as a whole, a chain that runs through Oracle and SoftBank."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-openai-revenue-stall/65e35cb5db7623eda7217ef5.png",
+			"width": 680,
+			"height": 242,
+			"alt": "The WSJ's December 3 exclusive (Wall Street Journal)",
+			"caption": [
+				{
+					"text": "The WSJ's December 3 exclusive (Wall Street Journal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The WSJ said a major reason revenue grew little after the third quarter ended was the lukewarm response to GPT-6.2, OpenAI's latest model. Reuters asked OpenAI for comment, but the company did not immediately respond."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to The Information, a US tech outlet, OpenAI's annualized revenue was $21.4 billion at the end of 2025 and more than $25 billion at the end of February 2026. Reuters reported that it was about $50 billion in September. It nearly doubled between the end of February and September, then stalled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In my December 1 "
+				},
+				{
+					"text": "post",
+					"href": "https://www.zero0ne.dev/blog/2026-12-01-openai-fundraising"
+				},
+				{
+					"text": ", I covered a Financial Times report that OpenAI had lowered its fundraising target from $30 billion to $20 billion and still had not closed the round. This time, the revenue numbers are out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The WSJ said OpenAI, which is preparing to go public, is under growing pressure to improve its finances."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If revenue stays flat even when a new model comes out, I think it means people now pay based on whether a tool actually does their work better, not on the version number."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Report: "
+				},
+				{
+					"text": "Wall Street Journal",
+					"href": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+				},
+				{
+					"text": ", Korean stock market: "
+				},
+				{
+					"text": "December 4 market close (Bridge Economy)",
+					"href": "https://www.viva100.com/article/20261204500703"
+				},
+				{
+					"text": " (summary: "
+				},
+				{
+					"text": "Reuters",
+					"href": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bloomberg",
+					"href": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+				},
+				{
+					"text": "), earlier figures: "
+				},
+				{
+					"text": "The Information (via Reuters)",
+					"href": "https://rte.ie/news/business/2026/0305/1561832-openai-tops-25-billion-in-annualised-revenue-report/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "OpenAI's annualized revenue over time (based on media reports)",
+			"url": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The WSJ's December 3 exclusive (Wall Street Journal)",
+			"url": "/blog/2026-12-04-openai-revenue-stall/65e35cb5db7623eda7217ef5.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-openai-revenue-stall",
+	"sourceSha256": "b531b5d276709e6efb035b1ea10f4894a78953895d459c711fdfc3ac1763fa08",
+	"sourceUpdatedAt": "2026-12-04T06:41:24.514+00:00",
+	"translationPublishedAt": "2026-12-04T06:47:45.544Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T06:47:45.544Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T06:47:45.994Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-openai-revenue-stall/4f3be2ddbd0af0faac153c88.png",
+				"translated": "/blog/2026-12-04-openai-revenue-stall/a47b789e7b47d4277261f32e-en.png",
+				"sourceSha256": "4f3be2ddbd0af0faac153c882503133727e934fdd7d6a88d6fbc68d2c3dec03d",
+				"translatedSha256": "a47b789e7b47d4277261f32eb06b3d64f476fc0ddf3e5054d9bfeace130ce710"
+			},
+			{
+				"source": "/blog/2026-12-04-openai-revenue-stall/65e35cb5db7623eda7217ef5.png",
+				"translated": "/blog/2026-12-04-openai-revenue-stall/65e35cb5db7623eda7217ef5.png",
+				"sourceSha256": "65e35cb5db7623eda7217ef5efdaf8161646df68b2d0228dd275e71ebc2a867b",
+				"translatedSha256": "65e35cb5db7623eda7217ef5efdaf8161646df68b2d0228dd275e71ebc2a867b"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
