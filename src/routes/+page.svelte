@@ -1,12 +1,10 @@
 <script lang="ts">
-	import Hero from '$lib/components/Hero.svelte';
-	import Work from '$lib/components/Work.svelte';
-	import Career from '$lib/components/Career.svelte';
-	import Research from '$lib/components/Research.svelte';
-	import Press from '$lib/components/Press.svelte';
+	import Bento from '$lib/components/bento/Bento.svelte';
 
 	import { meta, profile } from '$lib/content';
 	import { absolute, jsonLd } from '$lib/seo';
+
+	let { data } = $props();
 
 	// Inside a script element, "<" is escaped so no string can ever close it early.
 	const structuredData = JSON.stringify(jsonLd).replaceAll('<', '\\u003c');
@@ -33,20 +31,10 @@
 	<meta name="twitter:card" content="summary_large_image" />
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 	{@html '<script type="application/ld+json">' + structuredData + '</' + 'script>'}
+	<!-- The first page sits on a pale grey, so its white cards stand out. -->
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html '<style>body{background:#f2f2f4}</style>'}
 </svelte:head>
 
-<!-- His name, who he is in three sentences, and the portrait, over a field of 0s and 1s
-     that parts around him -->
-<Hero />
-
-<!-- 작업: AXIT, his lead project, then selected work -->
-<Work />
-
-<!-- 경력: what he works on, then one list from 현재 back to 2020 -->
-<Career />
-
-<!-- 연구: papers and high-school explorations -->
-<Research />
-
-<!-- 기사: the two articles that name him, then company coverage -->
-<Press />
+<!-- Cards: who he is, AXIT, his newest posts, Threads and papers; then 작업, 경력과 기사 -->
+<Bento recent={data.recent} />

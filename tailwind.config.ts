@@ -22,6 +22,8 @@ export default {
 			transparent: 'transparent',
 			current: 'currentColor',
 			paper: '#ffffff',
+			// The pale grey the first page sits on, under its white cards.
+			mist: '#f2f2f4',
 			ink: '#0b0b0b',
 			// Secondary text: summaries and descriptions (8.9:1 on paper).
 			soft: '#4a4a4a',

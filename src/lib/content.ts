@@ -1,6 +1,8 @@
 // Everything the page says lives here, so updating the portfolio means editing data,
 // not markup. Keep entries factual and linkable.
 
+import recentThreads from './threads-recent.json';
+
 export interface Link {
 	label: string;
 	href: string;
@@ -59,7 +61,15 @@ export const profile = {
 } as const;
 
 /** Size and alt text of the portrait, used only when profile.photo is set. */
-export const portrait = { width: 900, height: 1157, alt: `${profile.name} 프로필 사진` };
+export const portrait = { width: 900, height: 1200, alt: `${profile.name} 프로필 사진` };
+
+/** The small round photo on the first card (a square crop of the same portrait, hair included). */
+export const avatar = {
+	src: '/profile/chanwoo-song-avatar.webp',
+	width: 320,
+	height: 320,
+	alt: `${profile.name} 프로필 사진`
+};
 
 /**
  * What a search result or a shared link shows: the page's title and description, and the
@@ -68,12 +78,12 @@ export const portrait = { width: 900, height: 1157, alt: `${profile.name} 프로
 export const meta = {
 	title: `${profile.name} (${profile.nameEn}) · ${profile.handle}`,
 	description:
-		'유니크굿컴퍼니 개발팀장 송찬우(Chanwoo Song)의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄하고, 강원대학교 원주캠퍼스 컴퓨터공학과에서 국민건강보험 코호트 데이터 연구에 참여합니다.',
+		'유니크굿컴퍼니 개발팀장 송찬우(Chanwoo Song)의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄하고, 국제 저널 논문 2편에 공동 저자로 참여했습니다.',
 	image: {
 		src: '/og.png',
 		width: 1200,
 		height: 630,
-		alt: '송찬우 Chanwoo Song. 유니크굿컴퍼니 개발팀장 · AXIT 개발 총괄. 강원대학교 원주캠퍼스 컴퓨터공학과. 오른쪽에 프로필 사진, 배경에 옅은 0과 1 무늬.'
+		alt: '송찬우 Chanwoo Song. 유니크굿컴퍼니 개발팀장 · AXIT 개발 총괄. 국제 저널 논문 2편 공동 저자. 오른쪽에 프로필 사진, 배경에 옅은 0과 1 무늬.'
 	} satisfies Shot
 };
 
@@ -109,6 +119,27 @@ export const otherProfiles: string[] = [
 	'https://www.facebook.com/profile.php?id=100010888537979',
 	'https://www.threads.com/@zerone.ed'
 ];
+
+/** The links on the first card, under his name and role. */
+export const cardLinks: Link[] = [
+	{ label: 'GitHub', href: profile.github },
+	{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/chanwoo-song-785727392' },
+	{ label: 'Threads', href: 'https://www.threads.com/@zerone.ed' },
+	{ label: 'Scholar', href: 'https://scholar.google.com/citations?user=9rZcbucAAAAJ' }
+];
+
+/**
+ * His Threads account, where he posts AI news every day. Held under the pointer, its card
+ * opens these posts as Threads' own embeds: Threads does not let its profile page be shown
+ * inside another site, but each post has an embeddable page. The four newest, from
+ * threads-recent.json, which the publisher rewrites after each post (zerone-dash
+ * scripts/publish-english.mjs).
+ */
+export const threads = {
+	handle: '@zerone.ed',
+	href: 'https://www.threads.com/@zerone.ed',
+	recent: recentThreads as string[]
+};
 
 export const scholarLinks: Link[] = profileLinks.filter((link) =>
 	['ORCID', 'Google Scholar', 'DBpia'].includes(link.label)
@@ -177,7 +208,23 @@ export interface Shot {
 // 경제타임스 reported them, and appear only with that attribution.
 export const axit = {
 	name: 'AXIT',
-	tagline: '대화가 곧 실행이 되는 AI 협업 공간',
+	tagline: '사람과 AI가 한 팀으로 일하는 업무 공간',
+	/** Its own site. */
+	website: { label: 'axit.team', href: 'https://axit.team' } satisfies Link,
+	/** The App Store icon (2026.12): a white AX with a purple arrow on black. */
+	icon: {
+		src: '/work/axit-icon.webp',
+		width: 256,
+		height: 256,
+		alt: 'AXIT 앱 아이콘'
+	} satisfies Shot,
+	/** A readable crop of the App Store iPhone screenshot (2026.12): a channel asking AXIT for work. */
+	chat: {
+		src: '/work/axit-chat.webp',
+		width: 926,
+		height: 1257,
+		alt: 'AXIT 채팅 화면. 제품 기획 채널에서 서연이 @AXIT에게 경쟁사 3곳 요금을 조사해 비교표를 만들고 요금 페이지 개선안까지 정리해 달라고 하자, AXIT가 경쟁사 요금표 모으기, 기능과 가격 비교표 만들기, 요금 페이지 개선안 쓰기, 팀에 요약 공유하기의 작업 계획을 세우고 세 번째 단계를 진행하고 있습니다.'
+	} satisfies Shot,
 	summary:
 		'AXIT는 팀 채팅, 워크스페이스, AI 에이전트 실행을 하나로 연결합니다. 채널에서 AXIT를 불러 업무를 요청하면 대화의 맥락을 바탕으로 실행 계획을 세우고 필요한 에이전트와 함께 작업을 진행합니다.',
 	/** His part in it, in the wording he confirmed. */
@@ -240,6 +287,8 @@ export interface Project {
 	year: string;
 	role: string;
 	summary: string;
+	/** One short line for its card on the first page. */
+	card?: string;
 	stack: string;
 	links: Link[];
 	/** Main projects only; the early ones are a list of text. */
@@ -249,6 +298,7 @@ export interface Project {
 export const projects: Project[] = [
 	{
 		id: 'code01',
+		card: '대학 프로그래밍 수업을 위한 온라인 저지.',
 		name: 'Code01',
 		year: '2025–2026',
 		role: '풀스택',
@@ -270,6 +320,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'neulbom',
+		card: '학교 커뮤니티 앱',
 		name: '늘봄 NeulBom',
 		year: '2023–2024',
 		role: '팀 리더',
@@ -289,6 +340,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'zerocut',
+		card: '네 컷 사진 Python 라이브러리',
 		name: 'ZeroCut',
 		year: '2025',
 		role: '오픈소스',
@@ -321,6 +373,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'ods',
+		card: '자원봉사자가 TED 영상을 더빙하는 플랫폼.',
 		name: 'ODS',
 		year: '2023',
 		role: '공동 개발',
@@ -346,6 +399,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'uniquecode',
+		card: '창업 · 대표',
 		name: 'UniqueCode',
 		year: '2020–2022',
 		role: '대표',
@@ -356,6 +410,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'uniquebots',
+		card: '디스코드 봇 리스트 사이트',
 		name: 'UniqueBots',
 		year: '2020–2021',
 		role: 'UniqueCode',
@@ -366,6 +421,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'freeai',
+		card: '공동 제작',
 		name: 'FreeAI',
 		year: '2020',
 		role: '공동 제작',
@@ -447,6 +503,8 @@ export interface Paper {
 	kind: '저널' | '학술대회';
 	/** Not shown: the rows carry title, authors and venue only. */
 	summary: string;
+	/** A short Korean title for the research card. */
+	short?: string;
 	href: string;
 }
 
@@ -458,6 +516,7 @@ export const papers: Paper[] = [
 		title:
 			'Risk of arrhythmia following ankylosing spondylitis, 2012–2023: a nationwide cohort study',
 		authors: ['Seung Won Lee', 'Chanwoo Song', 'Minyoung Kim', 'Hohyun Jung', 'Youngoh Bae'],
+		short: '강직성 척추염 환자의 부정맥 위험',
 		venue: 'Clinical Rheumatology',
 		locator: '45(8), 4947–4958',
 		date: '2026.08',
@@ -470,6 +529,7 @@ export const papers: Paper[] = [
 		title:
 			'Risk of somatoform and sleep-related disorders in Parkinson’s disease: A nationwide matched cohort study',
 		authors: ['Youngoh Bae', 'Chanwoo Song', 'Seoyeon Kim', 'Seung Won Lee', 'Hohyun Jung'],
+		short: '파킨슨병 환자의 신체형 장애와 수면 장애',
 		venue: 'Sleep Medicine',
 		locator: 'vol. 142, 108881',
 		date: '2026.06',
@@ -594,6 +654,8 @@ export interface Article {
 	href: string;
 	/** A line he is quoted saying in the article. */
 	quote?: { text: string; speaker: string };
+	/** What it is about, in a few words, for the press card. */
+	card?: string;
 }
 
 // The two articles that name him, newest first.
@@ -605,6 +667,7 @@ export const namedArticles: Article[] = [
 		summary:
 			'『나노벤처』 북토크에서 합류 직후 AI 에이전트를 활용해 8년 동안 앱으로 운영된 게임 서비스의 웹 버전을 사흘 만에 개발한 경험을 발표했습니다.',
 		tag: '발표',
+		card: '『나노벤처』 북토크 발표',
 		href: 'https://www.apnews.kr/news/articleView.html?idxno=3051891',
 		quote: {
 			text: '처음엔 ‘어떡하지’보다 ‘해볼 만하다’는 생각이 먼저 들었다. 제가 잘해서라기보다 회사가 쌓아온 기술과 인프라가 있었기에 가능했다.',
@@ -618,6 +681,7 @@ export const namedArticles: Article[] = [
 		summary:
 			'AI 에이전트 조직 시스템 ‘AXIT’ 도입 과정에서의 시행착오와 업무 방식의 변화를 전할 발표자로 소개됐습니다.',
 		tag: '발표',
+		card: 'AXIT 도입 과정을 전할 발표자로 소개',
 		href: 'https://www.ket.kr/news/article.html?no=41104'
 	}
 ];

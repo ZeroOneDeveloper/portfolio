@@ -29,9 +29,9 @@
 <svelte:window bind:scrollY />
 
 <header
-	class="sticky top-0 z-40 border-b bg-paper transition-colors duration-200 {scrolled
-		? 'border-line'
-		: 'border-transparent'}"
+	class="sticky top-0 z-40 border-b {home
+		? 'bg-mist'
+		: 'bg-paper'} transition-colors duration-200 {scrolled ? 'border-line' : 'border-transparent'}"
 >
 	<div class="page flex h-14 items-center justify-between gap-4 sm:h-16">
 		<a href={home ? '#now' : '/'} class="group flex shrink-0 items-center gap-2.5">
