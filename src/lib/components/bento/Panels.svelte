@@ -40,6 +40,9 @@
 		(entry) =>
 			!entry.title.includes(profile.school.name) && !entry.title.includes(profile.highSchool.name)
 	);
+	// Details that name a school stay off the line too.
+	const schoolFree = (detail: string) =>
+		![profile.school.name, profile.highSchool.name].some((name) => detail.includes(name));
 	const scholar = profileLinks.filter((link) => ['ORCID', 'DBpia'].includes(link.label));
 	const appStore = axit.stores.find((store) => store.label === 'App Store');
 	const googlePlay = axit.stores.find((store) => store.label === 'Google Play');
@@ -399,7 +402,10 @@
 				{#each careerRows as entry (entry.title)}
 					<li class:now={entry.current}>
 						<span>{entry.year}</span>
-						<div><b>{entry.title}</b><small>{entry.detail.join(' · ')}</small></div>
+						<i class="rail" aria-hidden="true"></i>
+						<div>
+							<b>{entry.title}</b><small>{entry.detail.filter(schoolFree).join(' · ')}</small>
+						</div>
 					</li>
 				{/each}
 			</ul>
@@ -928,20 +934,59 @@
 	}
 
 	/* 경력 */
+	/* a vertical line down the middle, a dot at each entry, the current one in blue */
 	.timeline li {
 		display: grid;
-		grid-template-columns: 110px 1fr;
-		padding: 14px 0;
-		border-bottom: 1px solid var(--line);
+		grid-template-columns: 96px 32px 1fr;
 	}
 	.timeline span {
 		font-size: 14px;
 		color: var(--muted);
 		font-weight: 600;
-		padding-top: 2px;
+		padding-top: 18px;
 	}
 	.timeline li.now span {
 		color: #1d4ed8;
+	}
+	.rail {
+		position: relative;
+	}
+	.rail::before {
+		content: '';
+		position: absolute;
+		left: 50%;
+		top: 0;
+		bottom: 0;
+		width: 2px;
+		margin-left: -1px;
+		background: #e4e4ea;
+	}
+	.timeline li:first-child .rail::before {
+		top: 28px;
+	}
+	.timeline li:last-child .rail::before {
+		bottom: auto;
+		height: 28px;
+	}
+	.rail::after {
+		content: '';
+		position: absolute;
+		left: 50%;
+		top: 22px;
+		width: 12px;
+		height: 12px;
+		margin-left: -6px;
+		border-radius: 50%;
+		background: #fff;
+		border: 2px solid var(--ink);
+	}
+	.timeline li.now .rail::after {
+		background: #1d4ed8;
+		border-color: #1d4ed8;
+		box-shadow: 0 0 0 5px rgba(29, 78, 216, 0.14);
+	}
+	.timeline li > div {
+		padding: 14px 0 20px;
 	}
 	.timeline b {
 		font-size: 18px;
