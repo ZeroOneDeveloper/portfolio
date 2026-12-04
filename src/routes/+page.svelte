@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Bento from '$lib/components/bento/Bento.svelte';
 
-	import { meta, profile } from '$lib/content';
+	import { meta, profile, siteName } from '$lib/content';
 	import { absolute, jsonLd } from '$lib/seo';
 
 	let { data } = $props();
@@ -17,7 +17,7 @@
 	<link rel="canonical" href={profile.url} />
 	<meta property="og:type" content="profile" />
 	<meta property="og:locale" content="ko_KR" />
-	<meta property="og:site_name" content={profile.handle} />
+	<meta property="og:site_name" content={siteName} />
 	<meta property="og:title" content={meta.title} />
 	<meta property="og:description" content={meta.description} />
 	<meta property="og:url" content={profile.url} />
@@ -27,7 +27,6 @@
 	<meta property="og:image:alt" content={meta.image.alt} />
 	<meta property="profile:first_name" content={profile.givenName} />
 	<meta property="profile:last_name" content={profile.familyName} />
-	<meta property="profile:username" content={profile.handle} />
 	<meta name="twitter:card" content="summary_large_image" />
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 	{@html '<script type="application/ld+json">' + structuredData + '</' + 'script>'}

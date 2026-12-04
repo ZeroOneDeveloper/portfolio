@@ -1,7 +1,6 @@
 <script lang="ts">
-	import LogoMark from './LogoMark.svelte';
 	import { type Language } from '$lib/blog/locale';
-	import { profile } from '$lib/content';
+	import { avatar, profile } from '$lib/content';
 
 	let {
 		language,
@@ -22,7 +21,13 @@
 			aria-label={language === 'ko' ? `${profile.name} 홈` : `${profile.nameEn} home`}
 			class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2.5 text-small font-semibold"
 		>
-			<LogoMark class="h-7" />
+			<img
+				src={avatar.src}
+				alt=""
+				width="28"
+				height="28"
+				class="size-7 rounded-full object-cover"
+			/>
 			<span class="hidden sm:inline">{language === 'ko' ? profile.name : profile.nameEn}</span>
 		</a>
 		<a

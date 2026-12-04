@@ -5,7 +5,7 @@
 	import Icon from '$lib/components/Icon.svelte';
 
 	import { blogPath, labels, type Language } from '$lib/blog/locale';
-	import { blog, meta, profile } from '$lib/content';
+	import { blog, meta, profile, siteName } from '$lib/content';
 	import { REDUCED_MOTION } from '$lib/media';
 	import { absolute, displayDate, postImage, postJsonLd, postPath, scriptJson } from '$lib/seo';
 
@@ -79,7 +79,7 @@
 	{/if}
 	<meta property="og:type" content="article" />
 	<meta property="og:locale" content={language === 'en' ? 'en_US' : 'ko_KR'} />
-	<meta property="og:site_name" content={profile.handle} />
+	<meta property="og:site_name" content={siteName} />
 	<meta property="og:title" content={post.title} />
 	<meta property="og:description" content={post.description} />
 	<meta property="og:url" content={url} />
@@ -87,7 +87,7 @@
 	<meta property="og:image:width" content={String(image.width)} />
 	<meta property="og:image:height" content={String(image.height)} />
 	{#if !post.cover}
-		<meta property="og:image:alt" content={language === 'en' ? 'ZerOne' : meta.image.alt} />
+		<meta property="og:image:alt" content={language === 'en' ? profile.nameEn : meta.image.alt} />
 	{/if}
 	<meta property="article:published_time" content={post.publishedAt} />
 	<meta property="article:modified_time" content={post.updatedAt} />

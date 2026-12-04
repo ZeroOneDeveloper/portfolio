@@ -2,7 +2,7 @@
 	import BlogNotice from './BlogNotice.svelte';
 	import type { listData } from '$lib/server/blog-pages';
 	import { blogPath, labels, type Language } from '$lib/blog/locale';
-	import { blog, meta, profile } from '$lib/content';
+	import { blog, meta, profile, siteName } from '$lib/content';
 	import { absolute, blogJsonLd, displayDate, postPath, scriptJson } from '$lib/seo';
 
 	let { data }: { data: ReturnType<typeof listData> } = $props();
@@ -26,14 +26,14 @@
 	{/if}
 	<meta property="og:type" content="website" />
 	<meta property="og:locale" content={language === 'en' ? 'en_US' : 'ko_KR'} />
-	<meta property="og:site_name" content={profile.handle} />
+	<meta property="og:site_name" content={siteName} />
 	<meta property="og:title" content={language === 'en' ? ui.title : blog.title} />
 	<meta property="og:description" content={language === 'en' ? ui.description : blog.description} />
 	<meta property="og:url" content={url} />
 	<meta property="og:image" content={absolute(meta.image.src)} />
 	<meta property="og:image:width" content={String(meta.image.width)} />
 	<meta property="og:image:height" content={String(meta.image.height)} />
-	<meta property="og:image:alt" content={language === 'en' ? 'ZerOne' : meta.image.alt} />
+	<meta property="og:image:alt" content={language === 'en' ? profile.nameEn : meta.image.alt} />
 	<meta name="twitter:card" content="summary_large_image" />
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 	{@html structuredData}

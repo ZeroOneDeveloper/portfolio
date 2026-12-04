@@ -5,8 +5,8 @@ export const blogPath = (language: Language = 'ko') => (language === 'en' ? '/en
 export const labels = {
 	ko: {
 		blog: '블로그',
-		title: 'ZerOne 블로그',
-		description: 'ZerOne의 글',
+		title: '송찬우 블로그',
+		description: '송찬우의 글',
 		count: '편',
 		reading: '분 분량',
 		others: '다른 글',
@@ -16,8 +16,8 @@ export const labels = {
 	},
 	en: {
 		blog: 'Blog',
-		title: 'ZerOne Blog',
-		description: 'Articles by ZerOne',
+		title: "Leo Chanwoo Song's Blog",
+		description: 'Articles by Leo Chanwoo Song',
 		count: 'articles',
 		reading: 'min read',
 		others: 'More articles',

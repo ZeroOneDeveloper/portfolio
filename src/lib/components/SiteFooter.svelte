@@ -1,10 +1,9 @@
 <script lang="ts">
 	import ArrowLink from './ArrowLink.svelte';
 	import Icon from './Icon.svelte';
-	import LogoMark from './LogoMark.svelte';
 
 	import { page } from '$app/state';
-	import { footerLinks, profile } from '$lib/content';
+	import { avatar, footerLinks, profile } from '$lib/content';
 
 	// The opening (#now) is on the home page; elsewhere the top is where the content starts.
 	const top = $derived(page.url.pathname === '/' ? '#now' : '#main');
@@ -21,10 +20,17 @@
 	>
 		<div class="grid gap-y-8 lg:grid-cols-12 lg:items-center lg:gap-x-6" data-reveal="rise">
 			<p class="flex items-center gap-3 lg:col-span-3">
-				<LogoMark class="h-8" alt="ZerOne 로고" loading="lazy" />
+				<img
+					src={avatar.src}
+					alt=""
+					width="32"
+					height="32"
+					loading="lazy"
+					class="size-8 rounded-full object-cover"
+				/>
 				<span class="text-small">
-					<span class="font-semibold">{profile.handle}</span>
-					<span class="text-muted">· {profile.name} <span lang="en">{profile.nameEn}</span></span>
+					<span class="font-semibold">{profile.name}</span>
+					<span class="text-muted" lang="en">{profile.nameEn}</span>
 				</span>
 			</p>
 

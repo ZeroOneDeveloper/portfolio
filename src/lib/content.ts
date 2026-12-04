@@ -78,8 +78,11 @@ export const avatar = {
  * What a search result or a shared link shows: the page's title and description, and the
  * card image (static/og.png, drawn in the site's style with his name, role and portrait).
  */
+/** The site's name: his names, Korean and English (the ZerOne handle was dropped on 2026-12-04). */
+export const siteName = `${profile.name} ${profile.nameEn}`;
+
 export const meta = {
-	title: `${profile.name} ${profile.nameEn} · ${profile.handle}`,
+	title: siteName,
 	description:
 		'유니크굿컴퍼니 개발팀장 송찬우 Leo Chanwoo Song의 프로젝트와 논문. AI 에이전트 협업 공간 AXIT 개발을 총괄합니다.',
 	image: {

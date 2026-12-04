@@ -1,10 +1,8 @@
 <script lang="ts">
-	import LogoMark from './LogoMark.svelte';
-
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { active, trackActiveSection } from '$lib/active-section.svelte';
-	import { blog, nav, profile } from '$lib/content';
+	import { avatar, blog, nav, profile } from '$lib/content';
 
 	let scrollY = $state(0);
 
@@ -35,7 +33,13 @@
 >
 	<div class="page flex h-14 items-center justify-between gap-4 sm:h-16">
 		<a href={home ? '#now' : '/'} class="group flex shrink-0 items-center gap-2.5">
-			<LogoMark class="h-7" />
+			<img
+				src={avatar.src}
+				alt=""
+				width="28"
+				height="28"
+				class="size-7 rounded-full object-cover"
+			/>
 			<span class="underline-target text-small font-semibold">
 				{profile.name}
 			</span>

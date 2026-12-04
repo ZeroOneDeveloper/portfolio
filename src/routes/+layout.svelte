@@ -71,7 +71,7 @@
 	<link
 		rel="alternate"
 		type="application/rss+xml"
-		title={language === 'en' ? 'ZerOne Blog (English)' : blog.name}
+		title={language === 'en' ? "Leo Chanwoo Song's Blog (English)" : blog.name}
 		href="{blogPath(language)}/rss.xml"
 	/>
 </svelte:head>

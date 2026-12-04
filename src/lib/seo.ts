@@ -32,7 +32,7 @@ const person = {
 	'@type': 'Person',
 	...node('person'),
 	name: profile.name,
-	alternateName: [profile.nameEn, ...profile.namesEn, profile.handle],
+	alternateName: [profile.nameEn, ...profile.namesEn],
 	familyName: profile.familyName,
 	givenName: profile.givenName,
 	url: site,
@@ -102,7 +102,7 @@ export const jsonLd = {
 			'@type': 'WebSite',
 			...node('website'),
 			url: site,
-			name: profile.handle,
+			name: `${profile.name} ${profile.nameEn}`,
 			alternateName: [profile.name, new URL(site).hostname.replace(/^www\./, '')],
 			inLanguage: 'ko-KR',
 			publisher: node('person')
