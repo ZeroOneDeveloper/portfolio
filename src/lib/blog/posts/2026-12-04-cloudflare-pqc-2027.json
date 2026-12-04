@@ -1,0 +1,171 @@
+{
+	"slug": "2026-12-04-cloudflare-pqc-2027",
+	"title": "OpenAI와 Anthropic의 발견이 미국 암호 경보를 불렀다는 FT 보도, Cloudflare는 암호 교체를 2년 앞당겼습니다",
+	"description": "영국 경제지 Financial Times는 미국 NSA의 암호 경보를 부른 발견이 OpenAI와 Anthropic에서 나왔다고 보도했습니다. 같은 날 Cloudflare는 양자내성암호 전환 완료를 2029년에서 2027년으로 앞당겼습니다.",
+	"publishedAt": "2026-12-04T01:35:01.732Z",
+	"updatedAt": "2026-12-03T22:30:54.582+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cloudflare 양자내성암호 전환 일정 (Cloudflare)",
+			"caption": [
+				{
+					"text": "Cloudflare 양자내성암호 전환 일정 (Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 2일 미국 국가안보국(NSA)이 양자내성암호(양자컴퓨터로도 풀기 어렵게 만든 새 암호)로 '즉시 전환'하라고 권고한 계기는 OpenAI와 Anthropic의 발견이었다고 영국 경제지 Financial Times가 12월 3일(현지 시간) 보도했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사가 찾은 내용을 미국 정부에 비공개로 알렸고 이후 정부와 함께 대응해 왔다는 내용입니다. Apple, Amazon, Microsoft, Google, Cloudflare, Oracle도 브리핑을 받았다고 합니다. 무엇을 찾았는지는 공개되지 않았고 두 회사의 공식 확인도 아직 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "FT가 인용한 관계자들에 따르면 웹사이트, 온라인 뱅킹, 이메일을 지키는 RSA-2048 암호가 뚫린 건 아닙니다. 11월 30일 Anthropic이 공개한 암호 논문과도 별개의 발견이라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지난 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-pqc-joint-statement"
+				},
+				{
+					"text": "을 쓸 때는 정부 발표에 회사 이름이 없었는데, 이번 보도로 이름이 먼저 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-cloudflare-pqc-2027/bc63ec3955e3b25ecb4d4b7a.png",
+			"width": 860,
+			"height": 513,
+			"alt": "12월 3일 블로그 원문 (Cloudflare)",
+			"caption": [
+				{
+					"text": "12월 3일 블로그 원문 (Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 웹사이트 접속을 중계하고 보호하는 Cloudflare는 회사 전체를 양자내성암호로 바꾸는 시한을 2029년에서 2027년으로 2년 앞당겼습니다. 2016년 전환을 시작한 이유는 양자컴퓨터였지만, 이제는 AI가 가속한 연구가 두 번째 이유이자 더 서둘러야 할 이유가 됐다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그동안 Cloudflare는 오가는 내용을 잠그는 암호화부터 바꾸고 상대가 진짜인지 확인하는 인증은 나중에 바꿔도 된다고 봤습니다. 이 순서를 뒤집은 것도 AI로 빨라진 연구라고 합니다. 장애가 났을 때처럼 회사의 모든 팀이 이번 전환에 투입됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개인이 따로 바꿀 설정은 여전히 없습니다. 새 암호는 브라우저와 앱 업데이트로 들어오니 업데이트를 미루지 않는 정도면 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 회사의 발견이 국가 안보 경보로 이어지고 인터넷 인프라 회사가 일정을 2년이나 당기는 걸 보면 AI가 얼마나 강해졌는지는 이제 벤치마크 점수보다 이런 변화에서 먼저 드러나는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Cloudflare 블로그",
+					"href": "https://blog.cloudflare.com/project-quantum-leap/"
+				},
+				{
+					"text": ", 보도: "
+				},
+				{
+					"text": "Financial Times",
+					"href": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39"
+				},
+				{
+					"text": " (인용: "
+				},
+				{
+					"text": "Investing.com",
+					"href": "https://za.investing.com/news/stock-market-news/more-details-emerge-on-ai-encryption-discoveries-behind-nsa-warning-4609589"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Crypto Briefing",
+					"href": "https://cryptobriefing.com/openai-anthropic-rsa-2048-encryption-secure/"
+				},
+				{
+					"text": "), 미국 정부 발표: "
+				},
+				{
+					"text": "NSA",
+					"href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Cloudflare 양자내성암호 전환 일정 (Cloudflare)",
+			"url": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png"
+		},
+		{
+			"kind": "png",
+			"caption": "12월 3일 블로그 원문 (Cloudflare)",
+			"url": "/blog/2026-12-04-cloudflare-pqc-2027/bc63ec3955e3b25ecb4d4b7a.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-cloudflare-pqc-2027",
+		"bodySha256": "c7a2e6686bdeca8d5e0852d5373cba664aeb3342380b5f4fbb3a5746bdb3d147",
+		"source": "dashboard",
+		"savedAt": "2026-12-03T22:30:54.582+00:00"
+	}
+}
