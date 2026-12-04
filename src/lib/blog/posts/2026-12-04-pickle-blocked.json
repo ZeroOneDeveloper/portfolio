@@ -1,0 +1,220 @@
+{
+	"slug": "2026-12-04-pickle-blocked",
+	"title": "쿠팡, 네이버, 무신사가 막은 AI 비서 피클, 과기정통부가 업계를 처음 한자리에 모았습니다",
+	"description": "쿠팡, 네이버, 무신사가 12월 1일부터 4일 사이 AI 비서 피클처럼 이용자 계정으로 대신 접속하는 AI를 잇달아 제한했고, 과기정통부는 12월 4일 OpenAI, 구글, 피클, 네이버, 카카오, 통신 3사를 처음 한자리에 모았습니다.",
+	"publishedAt": "2026-12-04T14:29:35.448Z",
+	"updatedAt": "2026-12-04T12:24:50.98+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+		"width": 1440,
+		"height": 1200,
+		"thumb": {
+			"src": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+			"width": 1440,
+			"height": 1200
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png",
+			"width": 1440,
+			"height": 1200,
+			"alt": "피클 앱스토어 소개 화면 (Pickle)",
+			"caption": [
+				{
+					"text": "피클 앱스토어 소개 화면 (Pickle)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "내 아이디로 대신 로그인해 쇼핑하는 AI 비서를 쿠팡, 네이버, 무신사가 나흘 사이 잇달아 막았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무신사는 12월 1일부터 외부 AI의 대리 상담, 대리 후기, 본인 확인이 안 되는 대리 활동을 제한했습니다. 네이버는 12월 2일 오후 피클 등 AI 에이전트의 로그인을 막았고(바이라인네트워크), 쿠팡은 12월 4일부터 주문과 결제를 포함해, 사전 서면 승인 없이 AI 에이전트로 접속하는 것을 금지했습니다(연합뉴스)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-pickle-blocked/9f82b11e66b023f473229415.png",
+			"width": 960,
+			"height": 557,
+			"alt": "AI 대리 활동 제한 공지 (무신사)",
+			"caption": [
+				{
+					"text": "AI 대리 활동 제한 공지 (무신사)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "피클은 한국인 창업팀이 미국에서 세운 AI 비서 앱입니다. 앱스토어 소개에서 쿠팡, 다이소몰 같은 쇼핑몰에서 대신 주문하고 결제한다고 설명합니다. 모바일인덱스 집계로 11월 월간 이용자는 57만 7,000명, 10월의 약 17배입니다(서울경제)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-pickle-blocked/845d5c1680955ac5258c339b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "플랫폼별 AI 에이전트 제한, 12월 1~4일 (공지, 보도자료, 언론 보도)",
+			"caption": [
+				{
+					"text": "플랫폼별 AI 에이전트 제한, 12월 1~4일 (공지, 보도자료, 언론 보도)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "과기정통부는 12월 4일 대한상공회의소에서 OpenAI, 구글, 피클과 네이버, 카카오, 배달의민족, 놀유니버스, 통신 3사를 처음 한자리에 모았습니다. 쿠팡과 무신사는 참석자 명단에 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "쟁점은 AI가 정말 본인을 대신하는지 확인하는 방법, 개인정보 보호, 사고가 나면 누가 책임지는지입니다. 참석자들은 새 규제보다 사업자 간 협력으로 해법을 찾자는 데 공감했고, 과기정통부는 협의체를 계속 운영하며 해외 사례와 국내 실태를 함께 살펴보기로 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "박채근 피클 대표는 \"서비스가 초기인 만큼 저희가 부족한 점이 가장 크다\"고 말했습니다(디지털데일리). 이용자가 맡긴 AI와 무단 봇을 플랫폼이 구분할 수 있게 온라인 신원 증명 방법도 준비하고 있다고 합니다(뉴시스)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무신사는 12월 3일 OpenAI가 발표한 ChatGPT의 AI 비서 dot 연동 서비스 8곳에 G마켓, 올리브영, 컬리와 함께 들어 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "플랫폼이 연결 방식을 직접 정한 AI는 받아들이고, 내 비밀번호를 받아 사람처럼 접속하는 AI는 막고 있습니다. dot 연동은 12월 4일 "
+				},
+				{
+					"text": "지난 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-dots-korea-shopping"
+				},
+				{
+					"text": "에서 정리했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 비서가 대신 일하려면 결국 이 AI가 정말 나를 대신한다는 걸 플랫폼에 증명할 방법이 필요합니다. 그 방법이 정해지기 전까지는 공식 제휴가 있는 서비스에서 AI 쇼핑이 먼저 자리 잡을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "과기정통부 보도자료 (12월 4일)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188049"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "무신사 공지 (12월 1일)",
+					"href": "https://www.musinsa.com/cs/notice/store/49872"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "피클 앱스토어 소개",
+					"href": "https://apps.apple.com/kr/app/id6795790129"
+				},
+				{
+					"text": ", 보도: "
+				},
+				{
+					"text": "연합뉴스",
+					"href": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446908"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "바이라인네트워크",
+					"href": "https://byline.network/2026/12/03_3918374/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "서울경제",
+					"href": "https://www.sedaily.com/article/20122613"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴시스",
+					"href": "https://www.newsis.com/view/NISX20261203_0003895018"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "디지털데일리",
+					"href": "https://m.ddaily.co.kr/page/view/2026120416112558291"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "피클 앱스토어 소개 화면 (Pickle)",
+			"url": "/blog/2026-12-04-pickle-blocked/f810eeab1cfc18f7d83c9547.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 대리 활동 제한 공지 (무신사)",
+			"url": "/blog/2026-12-04-pickle-blocked/9f82b11e66b023f473229415.png"
+		},
+		{
+			"kind": "png",
+			"caption": "플랫폼별 AI 에이전트 제한, 12월 1~4일 (공지, 보도자료, 언론 보도)",
+			"url": "/blog/2026-12-04-pickle-blocked/845d5c1680955ac5258c339b.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-04-pickle-blocked",
+		"bodySha256": "18a2769832cc5b49a50ddb6aca9257e9c878d2169844d209638b3a4881e23f99",
+		"source": "dashboard",
+		"savedAt": "2026-12-04T12:24:50.98+00:00"
+	}
+}
