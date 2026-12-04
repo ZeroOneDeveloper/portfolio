@@ -1,0 +1,201 @@
+{
+	"slug": "2026-12-04-cloudflare-pqc-2027",
+	"title": "FT reports OpenAI and Anthropic findings triggered a US encryption alert; Cloudflare brings its encryption switch forward two years",
+	"description": "The Financial Times, the British business daily, reported that the findings behind the US NSA's encryption alert came from OpenAI and Anthropic. On the same day, Cloudflare moved its target for completing the switch to post-quantum cryptography from 2029 to 2027.",
+	"publishedAt": "2026-12-04T01:35:01.732Z",
+	"updatedAt": "2026-12-03T22:30:54.582+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-cloudflare-pqc-2027/88f7755d579b47bc6c45bdbd-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cloudflare's post-quantum cryptography transition timeline (Cloudflare)",
+			"caption": [
+				{
+					"text": "Cloudflare's post-quantum cryptography transition timeline (Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 2, the US National Security Agency (NSA) advised an \"immediate transition\" to post-quantum cryptography (new encryption built to be hard to break even with a quantum computer). The Financial Times, the British business daily, reported on December 3 (local time) that findings by OpenAI and Anthropic were what prompted it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the report, the two companies privately told the US government what they had found and have since been working with it on a response. Apple, Amazon, Microsoft, Google, Cloudflare and Oracle were also reportedly briefed. What they found has not been made public, and neither company has officially confirmed it yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources cited by the FT say the RSA-2048 encryption that protects websites, online banking and email has not been broken. They also say this is a separate finding from the cryptography paper Anthropic published on November 30."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "My last post",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-pqc-joint-statement"
+				},
+				{
+					"text": " was written when the government announcement named no companies. With this report, the names have come out first."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-04-cloudflare-pqc-2027/bc63ec3955e3b25ecb4d4b7a.png",
+			"width": 860,
+			"height": 513,
+			"alt": "Original December 3 blog post (Cloudflare)",
+			"caption": [
+				{
+					"text": "Original December 3 blog post (Cloudflare)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, Cloudflare, which relays and protects traffic to websites, moved its deadline for switching the whole company to post-quantum cryptography from 2029 to 2027, two years earlier. It said it started the transition in 2016 because of quantum computers, but AI-accelerated research has now become a second reason, and the reason to move faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, Cloudflare had taken the view that encryption, which locks the data being exchanged, should be changed first, while authentication, which confirms the other side is genuine, could be changed later. It says AI-accelerated research is also what reversed that order. Every team in the company is being put on the transition, as during an outage."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is still no setting individuals need to change. The new encryption arrives through browser and app updates, so it is enough not to put those updates off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI company's findings led to a national security alert, and an internet infrastructure company moved its schedule up by a full two years. I think how powerful AI has become now shows up in changes like these before it shows up in benchmark scores."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Cloudflare blog",
+					"href": "https://blog.cloudflare.com/project-quantum-leap/"
+				},
+				{
+					"text": ", Report: "
+				},
+				{
+					"text": "Financial Times",
+					"href": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39"
+				},
+				{
+					"text": " (via "
+				},
+				{
+					"text": "Investing.com",
+					"href": "https://za.investing.com/news/stock-market-news/more-details-emerge-on-ai-encryption-discoveries-behind-nsa-warning-4609589"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Crypto Briefing",
+					"href": "https://cryptobriefing.com/openai-anthropic-rsa-2048-encryption-secure/"
+				},
+				{
+					"text": "), US government announcement: "
+				},
+				{
+					"text": "NSA",
+					"href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Cloudflare's post-quantum cryptography transition timeline (Cloudflare)",
+			"url": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Original December 3 blog post (Cloudflare)",
+			"url": "/blog/2026-12-04-cloudflare-pqc-2027/bc63ec3955e3b25ecb4d4b7a.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-04-cloudflare-pqc-2027",
+	"sourceSha256": "849fcf422e6482c5f5d97ec8143d93f8bd5ae8685722775ea0fa5037251dc55e",
+	"sourceUpdatedAt": "2026-12-03T22:30:54.582+00:00",
+	"translationPublishedAt": "2026-12-04T01:38:41.245Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-04T01:38:41.245Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-04T01:38:41.494Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-cloudflare-pqc-2027/ff4cc98234783e60426799eb.png",
+				"translated": "/blog/2026-12-04-cloudflare-pqc-2027/88f7755d579b47bc6c45bdbd-en.png",
+				"sourceSha256": "ff4cc98234783e60426799ebb4ef2e6130d7a866df42a1abdc7e8497dac465c4",
+				"translatedSha256": "88f7755d579b47bc6c45bdbd3f6d739c5d4e71b21b4be7f752be17e83e49a639"
+			},
+			{
+				"source": "/blog/2026-12-04-cloudflare-pqc-2027/bc63ec3955e3b25ecb4d4b7a.png",
+				"translated": "/blog/2026-12-04-cloudflare-pqc-2027/bc63ec3955e3b25ecb4d4b7a.png",
+				"sourceSha256": "bc63ec3955e3b25ecb4d4b7a22dbd26ac47b8046bd572794d9e8ec95b9e8adc0",
+				"translatedSha256": "bc63ec3955e3b25ecb4d4b7a22dbd26ac47b8046bd572794d9e8ec95b9e8adc0"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
