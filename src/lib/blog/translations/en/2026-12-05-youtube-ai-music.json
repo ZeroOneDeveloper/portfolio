@@ -1,0 +1,198 @@
+{
+	"slug": "2026-12-05-youtube-ai-music",
+	"title": "YouTube stops sharing music subscription revenue with fully AI-made songs",
+	"description": "On December 4, YouTube announced that songs made entirely with AI will no longer earn music subscription revenue. It also said it has started rolling out a tool that finds AI content imitating singers' voices.",
+	"publishedAt": "2026-12-05T03:01:48.751Z",
+	"updatedAt": "2026-12-05T02:52:37.311+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-05-youtube-ai-music/9cfa7590582ed0b84d86faf0.png",
+		"width": 1600,
+		"height": 935,
+		"thumb": {
+			"src": "/blog/2026-12-05-youtube-ai-music/9cfa7590582ed0b84d86faf0.png",
+			"width": 1600,
+			"height": 935
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-05-youtube-ai-music/baf4cfd73cb3be6fea9dae68.png",
+			"width": 1600,
+			"height": 935,
+			"alt": "AI music policy announcement (YouTube)",
+			"caption": [
+				{
+					"text": "AI music policy announcement (YouTube)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you generate a song with AI from just a prompt and upload it to YouTube, it will no longer get a share of subscription fees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a post on its official blog on December 4, YouTube said it is changing its rules so that songs made entirely with AI do not receive music subscription revenue. The aim is to send more of the subscription money fans pay to human artists."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement says nothing about taking songs down. Citing the entertainment outlet Variety, the US tech outlet Engadget reported that these songs can still earn ad revenue if they meet the other monetization requirements."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-05-youtube-ai-music/44c2a828e73de529ec31ba38-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "YouTube's three levels of AI use, with examples (YouTube help article)",
+			"caption": [
+				{
+					"text": "YouTube's three levels of AI use, with examples (YouTube help article)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "YouTube's help article for music partners gives examples of what counts as \"fully AI.\" For example, if you type \"city pop for a rainy day\" into Suno and upload the resulting song as it was downloaded, it is fully AI. The same applies if the composition, performance and vocals are all made with AI, even if you refined the song by changing the prompt many times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If only the bass or string parts were made with AI and you recorded the vocals and instruments yourself, it is \"partly AI.\" If you only used Auto-Tune or AI mastering, it is \"no AI.\" The uploader applies the label. If there is no label, YouTube can use its own signals to mark a song as fully AI or partly AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "YouTube announced two more things alongside this. The first is a tool that detects singers' voices. For singers who take part in this feature, YouTube automatically finds AI content that imitates their voice, such as an AI cover sung in that singer's voice. The singer then chooses whether to request removal or leave it up. YouTube extended its existing tool, which found AI videos imitating people's faces, to cover singing voices."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Recommendations are affected too. YouTube is reducing the spread of low-quality AI songs in YouTube and YouTube Music recommendations, and it is adding labels to songs where AI played a major role in making them. The announcement does not yet say when these changes will apply in Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The song that topped the Korean music show Inkigayo, which I wrote about in my December 1 "
+				},
+				{
+					"text": "post",
+					"href": "https://www.zero0ne.dev/blog/2026-12-01-ai-song-inkigayo-no1"
+				},
+				{
+					"text": ", had its concept and lyrics done by people, while its melody, arrangement and vocals were made with Suno. From the help article's examples alone, it is hard to say for certain whether a song like this is fully AI or partly AI. YouTube also says it is up to partners to judge how the definitions apply."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the line for sharing revenue is now drawn less by whether AI was used and more by how much of the work a person actually did."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "How we're protecting and rewarding artists as AI changes music (YouTube, December 4)",
+					"href": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Disclose Gen AI usage for music content (YouTube help article)",
+					"href": "https://support.google.com/youtube/answer/17124251"
+				},
+				{
+					"text": ", report: "
+				},
+				{
+					"text": "Engadget",
+					"href": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "AI music policy announcement (YouTube)",
+			"url": "/blog/2026-12-05-youtube-ai-music/baf4cfd73cb3be6fea9dae68.png"
+		},
+		{
+			"kind": "png",
+			"caption": "YouTube's three levels of AI use, with examples (YouTube help article)",
+			"url": "/blog/2026-12-05-youtube-ai-music/9cfa7590582ed0b84d86faf0.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-05-youtube-ai-music",
+	"sourceSha256": "f0e09591a0f99470400f24baf59902963d7e73cdd53d39cac32e1674ddf49ab4",
+	"sourceUpdatedAt": "2026-12-05T02:52:37.311+00:00",
+	"translationPublishedAt": "2026-12-05T03:05:29.762Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-05T03:05:29.762Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-05T03:05:30.201Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-05-youtube-ai-music/baf4cfd73cb3be6fea9dae68.png",
+				"translated": "/blog/2026-12-05-youtube-ai-music/baf4cfd73cb3be6fea9dae68.png",
+				"sourceSha256": "baf4cfd73cb3be6fea9dae682109fd51a1bfcdc398282625bfcc854ecd0e907b",
+				"translatedSha256": "baf4cfd73cb3be6fea9dae682109fd51a1bfcdc398282625bfcc854ecd0e907b"
+			},
+			{
+				"source": "/blog/2026-12-05-youtube-ai-music/9cfa7590582ed0b84d86faf0.png",
+				"translated": "/blog/2026-12-05-youtube-ai-music/44c2a828e73de529ec31ba38-en.png",
+				"sourceSha256": "9cfa7590582ed0b84d86faf03c9e7eb3e9149a7e54cc4ae8cafa1f0dfee9838c",
+				"translatedSha256": "44c2a828e73de529ec31ba388df10821b50c9f35a2fda3cd51a8b4bffaa59d54"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
