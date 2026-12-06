@@ -1,0 +1,162 @@
+{
+	"slug": "2026-12-05-juice-1",
+	"title": "Juice-1, a design AI from a former Anthropic employee, beat Claude and GPT in an in-house test, with 92% of webpages free of an 'AI look'",
+	"description": "Pietro Schirano, CEO of MagicPath and a former Anthropic employee, has released Juice-1, a 27-billion-parameter AI model built for design. In an in-house evaluation, 92% of its pages showed no AI look. That was ahead of Gemini 4 Carbon (67%) and of Claude Opus 5.5 and GPT-6.2 Astra (58% each).",
+	"publishedAt": "2026-12-06T12:40:00.712Z",
+	"updatedAt": "2026-12-05T07:29:15.369+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg",
+		"width": 1960,
+		"height": 1566,
+		"thumb": {
+			"src": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg",
+			"width": 1960,
+			"height": 1566
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-05-juice-1/c6ee726015468a8cb3dd6b5c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Three webpages made by Juice-1 (Pietro Schirano)",
+			"caption": [
+				{
+					"text": "Three webpages made by Juice-1 (Pietro Schirano)"
+				}
+			],
+			"poster": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Juice-1 is a new AI model built for design that claims to make webpages without the 'AI look'."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MagicPath CEO Pietro Schirano, a designer who previously worked at Anthropic, released it on December 4 (US time). You describe the page you want in a sentence, and it builds a finished webpage, copy and images included, as a single HTML file. It also makes app screens and slides."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 3D printing studio, AI startup, sneaker store and tech company pages in the video were all made by Juice-1."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-05-juice-1/ed3df5c8a0ae888d05e3db3d.png",
+			"width": 1960,
+			"height": 1566,
+			"alt": "Results of the in-house Slop Off evaluation (Juice)",
+			"caption": [
+				{
+					"text": "Results of the in-house Slop Off evaluation (Juice)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Schirano's team compared Juice-1 with other AI models using an in-house evaluation called Slop Off. Each model received the same 23 prompts and built each page only once. A separately built grading AI then judged whether each page was generic design that looks AI-made, or 'slop'. The team says this grading AI agreed with professional designers 82% of the time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Juice-1 had the highest share of pages with no AI look, at 92%. Gemini 4 Carbon scored 67%, Claude Opus 5.5 and GPT-6.2 Astra 58%, and Meta's Muse Spark 1.3 38%. However, the Juice team built both the test prompts and the grading AI itself, and no outside party has verified the results yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Juice-1 is available in a research preview app at tryjuice.ai. It can also be added as a plugin to AI tools such as Claude, ChatGPT and Claude Code. The API runs on prepaid credits, and the public documentation does not yet say how much it costs to build one webpage."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is a small model with 27 billion parameters. Schirano described it not as a replacement for the AI you use every day, but as an advisor you call on when you need design sense."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Many people have said that AI-made pages all look alike. Given that, I think more people will plug in specialist models for work that needs taste, such as design."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Pietro Schirano (X)",
+					"href": "https://x.com/skirano/status/2128907172826288167"
+				},
+				{
+					"text": ", Evaluation: "
+				},
+				{
+					"text": "Slop Off (Juice)",
+					"href": "https://tryjuice.ai/slop-off"
+				},
+				{
+					"text": ", Introduction: "
+				},
+				{
+					"text": "A little juice (Juice)",
+					"href": "https://tryjuice.ai/manifesto"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Three webpages made by Juice-1 (Pietro Schirano)",
+			"url": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Results of the in-house Slop Off evaluation (Juice)",
+			"url": "/blog/2026-12-05-juice-1/ed3df5c8a0ae888d05e3db3d.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-05-juice-1",
+	"sourceSha256": "cada2733ebaf58413b7ba563400f5caba44ecbbe7e929934db080d13453992e9",
+	"sourceUpdatedAt": "2026-12-05T07:29:15.369+00:00",
+	"translationPublishedAt": "2026-12-06T12:44:23.489Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-06T12:44:23.489Z"
+	}
+}
