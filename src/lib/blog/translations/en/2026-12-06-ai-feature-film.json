@@ -1,0 +1,163 @@
+{
+	"slug": "2026-12-06-ai-feature-film",
+	"title": "A feature film with every scene made by AI opened in US theaters on December 4",
+	"description": "YouTuber Gossip Goblin's feature film \"Gods Don't Give Gifts\", with every scene made by AI, opened in LA on December 4. About 31 people spent a year on it, and the Academy ruled it ineligible for Best Animated Feature.",
+	"publishedAt": "2026-12-06T06:31:16.808Z",
+	"updatedAt": "2026-12-06T06:20:52.068+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-06-ai-feature-film/8778764dc9c5bd3884820344.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Official trailer for \"Gods Don't Give Gifts\" (Gossip Goblin)",
+			"caption": [
+				{
+					"text": "Official trailer for \"Gods Don't Give Gifts\" (Gossip Goblin)"
+				}
+			],
+			"poster": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A feature film in which every scene on screen was made with AI opened in theaters in LA on December 4."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The film is \"Gods Don't Give Gifts\", a sci-fi film directed by Gossip Goblin (real name Zack London), an AI video creator with 1.62 million YouTube subscribers. US broadcaster CBS described it as the first major theatrical release of a feature film made with AI. It also received an R rating from the Motion Picture Association (MPA), meaning viewers under 17 must be accompanied by a parent or guardian."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now it is showing only in LA. The filmmakers have announced a worldwide theatrical release on January 22."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-06-ai-feature-film/f9c65c7182bb44bfec211394.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From the making-of video (Gossip Goblin)",
+			"caption": [
+				{
+					"text": "From the making-of video (Gossip Goblin)"
+				}
+			],
+			"poster": "/blog/2026-12-06-ai-feature-film/5ff47fef17af51c5ba711b84.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, this was not a film made at the push of a button. Every scene was made with AI, but people handled the voices, music and sound effects. The director told CBS that about 31 people worked 60 hours a week for a year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a making-of video released on November 18, the director explained that even for a single interrogation-room scene, the team picked, mixed and composited results generated from thousands of prompts. Head of animation Alexandru Mihai said that \"the prompt is just the last step.\" He said AI output often gets eye lines or gestures wrong, so the team fixes it and runs it again, and in the end throws most of it away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the Academy of Motion Picture Arts and Sciences decided the film is not eligible to be nominated for Best Animated Feature. According to CBS, this is because of a rule that defines animation as work done by people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Dreamina, the AI video tool from CapCut maker ByteDance, is listed as a sponsor of the theatrical release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 5, YouTube also decided to exclude songs made entirely with AI from music subscription revenue. I think more places are starting to ask how much of the work a person did, rather than whether AI was used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Article: "
+				},
+				{
+					"text": "CBS News",
+					"href": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/"
+				},
+				{
+					"text": ", videos: "
+				},
+				{
+					"text": "Official trailer",
+					"href": "https://www.youtube.com/watch?v=78ygpAV9w0s"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Making of",
+					"href": "https://www.youtube.com/watch?v=Pq_jcHj6914"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Official trailer for \"Gods Don't Give Gifts\" (Gossip Goblin)",
+			"url": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "From the making-of video (Gossip Goblin)",
+			"url": "/blog/2026-12-06-ai-feature-film/5ff47fef17af51c5ba711b84.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-06-ai-feature-film",
+	"sourceSha256": "e19e286a017c0a3c2ebdb32969ca4f7d46068c4ccb965e8a51cc674937c8a393",
+	"sourceUpdatedAt": "2026-12-06T06:20:52.068+00:00",
+	"translationPublishedAt": "2026-12-06T06:35:48.204Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-06T06:35:48.204Z"
+	}
+}
