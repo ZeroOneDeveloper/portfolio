@@ -55,7 +55,12 @@ export const draftPreview = __BLOG_DRAFT_PREVIEW__;
 function localizedAssetsVerified(translation: Translation) {
 	if (!translation.localizedMedia) return false;
 	try {
-		return translation.localizedMedia.images.every((entry) =>
+		const videos = translation.localizedMedia.videos ?? [];
+		return [
+			...translation.localizedMedia.images,
+			...videos,
+			...videos.flatMap((video) => (video.poster ? [video.poster] : []))
+		].every((entry) =>
 			(
 				[
 					['source', 'sourceSha256'],

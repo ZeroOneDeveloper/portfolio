@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-01-cursor-grok-build/5fb60b0e8b81b6616374dc0c.mp4",
+			"src": "/blog/2026-12-01-cursor-grok-build/d81dbb3a4f274336780a6a30-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "From the official Grok Build announcement video (SpaceXSI)",
@@ -28,7 +28,7 @@
 					"text": "From the official Grok Build announcement video (SpaceXSI)"
 				}
 			],
-			"poster": "/blog/2026-12-01-cursor-grok-build/f20553db7ee73d0c2a06225d.jpg"
+			"poster": "/blog/2026-12-01-cursor-grok-build/64f88ed99b18dda45b0b90cd-en.jpg"
 		},
 		{
 			"type": "p",
@@ -111,5 +111,28 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:09:44.444Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:33:58.143Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-01-cursor-grok-build/5fb60b0e8b81b6616374dc0c.mp4",
+				"translated": "/blog/2026-12-01-cursor-grok-build/d81dbb3a4f274336780a6a30-en.mp4",
+				"sourceSha256": "5fb60b0e8b81b6616374dc0c39cdd6ff67a288f0469f3137568cd40609a547a0",
+				"translatedSha256": "d81dbb3a4f274336780a6a30c7c7ef5fca1a1e1256a5e9c96655f75b88bffb07",
+				"poster": {
+					"source": "/blog/2026-12-01-cursor-grok-build/f20553db7ee73d0c2a06225d.jpg",
+					"translated": "/blog/2026-12-01-cursor-grok-build/64f88ed99b18dda45b0b90cd-en.jpg",
+					"sourceSha256": "f20553db7ee73d0c2a06225d99b5dabcf1f0587da1306f6f239ece90e286b24b",
+					"translatedSha256": "64f88ed99b18dda45b0b90cd506924804e75d3e9bd2a690b759c8881125bf030"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

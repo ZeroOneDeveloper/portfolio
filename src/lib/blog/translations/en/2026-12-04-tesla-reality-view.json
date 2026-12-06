@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-04-tesla-reality-view/f13cd1826cd12a1d5a1dcd00.mp4",
+			"src": "/blog/2026-12-04-tesla-reality-view/7af73481d2067df343ce0068-en.mp4",
 			"width": 720,
 			"height": 1280,
 			"alt": "FSD v15 screen in heavy rain (Video: X @Rustavi, Instagram @flyrodu)",
@@ -28,7 +28,7 @@
 					"text": "FSD v15 screen in heavy rain (Video: X @Rustavi, Instagram @flyrodu)"
 				}
 			],
-			"poster": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg"
+			"poster": "/blog/2026-12-04-tesla-reality-view/801298bca5e38b09a2dce2cf-en.jpg"
 		},
 		{
 			"type": "p",
@@ -196,7 +196,7 @@
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-04T03:37:59.381Z"
+			"approvedAt": "2026-12-06T10:38:57.163Z"
 		},
 		"images": [
 			{
@@ -205,6 +205,27 @@
 				"sourceSha256": "92ae6221e22a3ed72979dc0f99bbe2c85e6478a695baaa850d8d61cf59d9e825",
 				"translatedSha256": "85f6bcbdda10d258679abff0b9a3642f26fb3525c59bdbdb6f5f6af04c538b31"
 			}
+		],
+		"videos": [
+			{
+				"source": "/blog/2026-12-04-tesla-reality-view/f13cd1826cd12a1d5a1dcd00.mp4",
+				"translated": "/blog/2026-12-04-tesla-reality-view/7af73481d2067df343ce0068-en.mp4",
+				"sourceSha256": "f13cd1826cd12a1d5a1dcd00e33a19cd1a8824d05ad76f3af3b8b9c75ff3231c",
+				"translatedSha256": "7af73481d2067df343ce0068c93871907123666724d5448c911012e0ce905a1c",
+				"poster": {
+					"source": "/blog/2026-12-04-tesla-reality-view/ebe9ad516e11f07d253e572d.jpg",
+					"translated": "/blog/2026-12-04-tesla-reality-view/801298bca5e38b09a2dce2cf-en.jpg",
+					"sourceSha256": "ebe9ad516e11f07d253e572d426c8aa1099c0ac45fcdf09ee68386af0eafb3ea",
+					"translatedSha256": "801298bca5e38b09a2dce2cfa0c922decd378c28576fdf0d0b2caccdf3ed1c8e"
+				}
+			},
+			{
+				"source": "/blog/2026-12-04-tesla-reality-view/c6383993da49515f6e4c97de.mp4",
+				"translated": "/blog/2026-12-04-tesla-reality-view/c6383993da49515f6e4c97de.mp4",
+				"sourceSha256": "c6383993da49515f6e4c97de4d72e55fdc941f8d27bd2a2b24be9bcd1fe2494c",
+				"translatedSha256": "c6383993da49515f6e4c97de4d72e55fdc941f8d27bd2a2b24be9bcd1fe2494c"
+			}
 		]
-	}
+	},
+	"useLocalizedCover": true
 }

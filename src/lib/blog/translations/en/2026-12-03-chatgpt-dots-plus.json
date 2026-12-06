@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-chatgpt-dots-plus/6f67c5896ab441c9206d1edb.mp4",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/1bd31fac3c4c9f796d093b37-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "dot handling a TV price-drop refund (OpenAI)",
@@ -28,7 +28,7 @@
 					"text": "dot handling a TV price-drop refund (OpenAI)"
 				}
 			],
-			"poster": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg"
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/7bffee98bd007954fc83064d-en.jpg"
 		},
 		{
 			"type": "p",
@@ -64,7 +64,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-chatgpt-dots-plus/be9545a75e4b860c4936b7dd.mp4",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/e2fdc1a4562241f7dc7f9482-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "dot finding a home and booking a viewing (OpenAI)",
@@ -73,7 +73,7 @@
 					"text": "dot finding a home and booking a viewing (OpenAI)"
 				}
 			],
-			"poster": "/blog/2026-12-03-chatgpt-dots-plus/56a8fd428071b31c4a25b69c.jpg"
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/0e0ffbbf8e5727ec00a9454e-en.jpg"
 		},
 		{
 			"type": "p",
@@ -101,7 +101,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-chatgpt-dots-plus/9b024441cbfbe4ad42948fd2.mp4",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/4f144b606a77403424634755-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "dot keeping track of invoices and quotes (OpenAI)",
@@ -110,7 +110,7 @@
 					"text": "dot keeping track of invoices and quotes (OpenAI)"
 				}
 			],
-			"poster": "/blog/2026-12-03-chatgpt-dots-plus/5c299676274c117a70318ee6.jpg"
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/f1bc5684ade1abb780ec0127-en.jpg"
 		},
 		{
 			"type": "p",
@@ -138,7 +138,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-chatgpt-dots-plus/b1fd169e44a140072e7c8433.mp4",
+			"src": "/blog/2026-12-03-chatgpt-dots-plus/76dac46e8fc667d3252c6db4-en.mp4",
 			"width": 720,
 			"height": 900,
 			"alt": "The new ChatGPT mobile screen (OpenAI)",
@@ -147,7 +147,7 @@
 					"text": "The new ChatGPT mobile screen (OpenAI)"
 				}
 			],
-			"poster": "/blog/2026-12-03-chatgpt-dots-plus/3d68ac63ac95f49a38ebfe0d.jpg"
+			"poster": "/blog/2026-12-03-chatgpt-dots-plus/9e4e18dc123fd211f2cbe688-en.jpg"
 		},
 		{
 			"type": "p",
@@ -242,5 +242,64 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:09:17.174Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:34:02.656Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-03-chatgpt-dots-plus/6f67c5896ab441c9206d1edb.mp4",
+				"translated": "/blog/2026-12-03-chatgpt-dots-plus/1bd31fac3c4c9f796d093b37-en.mp4",
+				"sourceSha256": "6f67c5896ab441c9206d1edb1b22906a18083794d2135307502a4ae5b3a3fa4a",
+				"translatedSha256": "1bd31fac3c4c9f796d093b37f5f1ee1a38f3b6f6d69b0d23017dffcfd9c352dd",
+				"poster": {
+					"source": "/blog/2026-12-03-chatgpt-dots-plus/283054427435fb6c36e877c4.jpg",
+					"translated": "/blog/2026-12-03-chatgpt-dots-plus/7bffee98bd007954fc83064d-en.jpg",
+					"sourceSha256": "283054427435fb6c36e877c483fcbb0f4a1bc00fe5546922608762c7f179ef54",
+					"translatedSha256": "7bffee98bd007954fc83064d9e6464ea63dbab23449a76b567c985398e96134f"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-chatgpt-dots-plus/be9545a75e4b860c4936b7dd.mp4",
+				"translated": "/blog/2026-12-03-chatgpt-dots-plus/e2fdc1a4562241f7dc7f9482-en.mp4",
+				"sourceSha256": "be9545a75e4b860c4936b7ddb69c3c22983d82cbac20276c210f172f165273f8",
+				"translatedSha256": "e2fdc1a4562241f7dc7f9482f63f550b0701327c912a8214430e7123f7625f9c",
+				"poster": {
+					"source": "/blog/2026-12-03-chatgpt-dots-plus/56a8fd428071b31c4a25b69c.jpg",
+					"translated": "/blog/2026-12-03-chatgpt-dots-plus/0e0ffbbf8e5727ec00a9454e-en.jpg",
+					"sourceSha256": "56a8fd428071b31c4a25b69c65854f72fc72e3f6d95022576ced8af6e1beb601",
+					"translatedSha256": "0e0ffbbf8e5727ec00a9454e72f6e807c09d4a9520976dcb1d08c5970f060433"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-chatgpt-dots-plus/9b024441cbfbe4ad42948fd2.mp4",
+				"translated": "/blog/2026-12-03-chatgpt-dots-plus/4f144b606a77403424634755-en.mp4",
+				"sourceSha256": "9b024441cbfbe4ad42948fd230c0addb6ce3db0c621bc374ec83a299691ec217",
+				"translatedSha256": "4f144b606a77403424634755f058a7994f4d5a652a9e2012494c6377323d87ac",
+				"poster": {
+					"source": "/blog/2026-12-03-chatgpt-dots-plus/5c299676274c117a70318ee6.jpg",
+					"translated": "/blog/2026-12-03-chatgpt-dots-plus/f1bc5684ade1abb780ec0127-en.jpg",
+					"sourceSha256": "5c299676274c117a70318ee67e818d0955612a458edd525cc88922d0346499ad",
+					"translatedSha256": "f1bc5684ade1abb780ec0127de7b69864318f7a5e603d9d262dd53db95274daa"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-chatgpt-dots-plus/b1fd169e44a140072e7c8433.mp4",
+				"translated": "/blog/2026-12-03-chatgpt-dots-plus/76dac46e8fc667d3252c6db4-en.mp4",
+				"sourceSha256": "b1fd169e44a140072e7c8433de4c04ebc05e9f588cabfb681f512070e5c155a7",
+				"translatedSha256": "76dac46e8fc667d3252c6db486060ade640818426f7529e620e84f1a5f7903f6",
+				"poster": {
+					"source": "/blog/2026-12-03-chatgpt-dots-plus/3d68ac63ac95f49a38ebfe0d.jpg",
+					"translated": "/blog/2026-12-03-chatgpt-dots-plus/9e4e18dc123fd211f2cbe688-en.jpg",
+					"sourceSha256": "3d68ac63ac95f49a38ebfe0d4e87457493aa069a7165728479342879cc614234",
+					"translatedSha256": "9e4e18dc123fd211f2cbe688876dbe075cdc6db35f8c29626ac106dfa00176d9"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

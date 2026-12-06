@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-hyper-effects/7fe8334c90310ffbfaef8cc3.mp4",
+			"src": "/blog/2026-12-03-hyper-effects/40626e5052762c2ecab5b0ec-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "From the official Hyper Effects video (HyperFrames)",
@@ -28,7 +28,7 @@
 					"text": "From the official Hyper Effects video (HyperFrames)"
 				}
 			],
-			"poster": "/blog/2026-12-03-hyper-effects/c65007b47939f26033fe6940.jpg"
+			"poster": "/blog/2026-12-03-hyper-effects/1ad0885dcbb5f4f9f1f1a0b0-en.jpg"
 		},
 		{
 			"type": "p",
@@ -159,5 +159,34 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T10:35:03.253Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:33:59.809Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-03-hyper-effects/7fe8334c90310ffbfaef8cc3.mp4",
+				"translated": "/blog/2026-12-03-hyper-effects/40626e5052762c2ecab5b0ec-en.mp4",
+				"sourceSha256": "7fe8334c90310ffbfaef8cc3b70874a6cd42de803fde70c017cdb37607492cd1",
+				"translatedSha256": "40626e5052762c2ecab5b0ec2bbec930fb23cbc14884b46e7675d2bfb5f34d43",
+				"poster": {
+					"source": "/blog/2026-12-03-hyper-effects/c65007b47939f26033fe6940.jpg",
+					"translated": "/blog/2026-12-03-hyper-effects/1ad0885dcbb5f4f9f1f1a0b0-en.jpg",
+					"sourceSha256": "c65007b47939f26033fe6940ae4b018ef4dc3132b2fa7af3d65e21b7721728a4",
+					"translatedSha256": "1ad0885dcbb5f4f9f1f1a0b01b40fbda779b303489b3941ca297f791ea6a2f87"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-hyper-effects/0043742088be4f503821d760.mp4",
+				"translated": "/blog/2026-12-03-hyper-effects/0043742088be4f503821d760.mp4",
+				"sourceSha256": "0043742088be4f503821d760173887129e66673d50e8bee0785343f13f68e607",
+				"translatedSha256": "0043742088be4f503821d760173887129e66673d50e8bee0785343f13f68e607"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

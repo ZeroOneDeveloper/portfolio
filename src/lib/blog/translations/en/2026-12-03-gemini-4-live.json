@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-gemini-4-live/e26be54c4074ea7133e197ad.mp4",
+			"src": "/blog/2026-12-03-gemini-4-live/fe9de48dcd5840c263fa7934-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Aira prototype pointing out a dropped cloth and the color of clothes (Google)",
@@ -28,7 +28,7 @@
 					"text": "Aira prototype pointing out a dropped cloth and the color of clothes (Google)"
 				}
 			],
-			"poster": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg"
+			"poster": "/blog/2026-12-03-gemini-4-live/4f9dc88b3da90f70014cd1ad-en.jpg"
 		},
 		{
 			"type": "p",
@@ -64,7 +64,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-gemini-4-live/560fa8d92737850b0f38d8e0.mp4",
+			"src": "/blog/2026-12-03-gemini-4-live/b3dc85b2bcd592a2377dddba-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Live interpretation on smart glasses (Google)",
@@ -73,7 +73,7 @@
 					"text": "Live interpretation on smart glasses (Google)"
 				}
 			],
-			"poster": "/blog/2026-12-03-gemini-4-live/961e95d442c6359b5444b93d.jpg"
+			"poster": "/blog/2026-12-03-gemini-4-live/21ecf54c3fdb92b926f52a2a-en.jpg"
 		},
 		{
 			"type": "p",
@@ -137,7 +137,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-gemini-4-live/8f551d0876dc5ad2cbf48a9c.mp4",
+			"src": "/blog/2026-12-03-gemini-4-live/d89de9d0c5bc6e0a395cd546-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Proactive video giving directions from a drawing (Google)",
@@ -146,7 +146,7 @@
 					"text": "Proactive video giving directions from a drawing (Google)"
 				}
 			],
-			"poster": "/blog/2026-12-03-gemini-4-live/836578711d2776899b2bcb78.jpg"
+			"poster": "/blog/2026-12-03-gemini-4-live/b08d86cf46cd38d5f4182e61-en.jpg"
 		},
 		{
 			"type": "p",
@@ -273,7 +273,7 @@
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-03T03:17:31.998Z"
+			"approvedAt": "2026-12-06T10:34:03.511Z"
 		},
 		"images": [
 			{
@@ -282,6 +282,51 @@
 				"sourceSha256": "fe37efa9eb6d8be93e02092bd2ff2076154627dc39ad3d67705664fd567fe2a9",
 				"translatedSha256": "9109593d30a3fb6d2cc018c7b3fec9febb5e9dcc27e6a97f9570b2281c11d040"
 			}
+		],
+		"videos": [
+			{
+				"source": "/blog/2026-12-03-gemini-4-live/e26be54c4074ea7133e197ad.mp4",
+				"translated": "/blog/2026-12-03-gemini-4-live/fe9de48dcd5840c263fa7934-en.mp4",
+				"sourceSha256": "e26be54c4074ea7133e197ad1e382ab658dd15a4f3931ab2e74e88aea53c41ed",
+				"translatedSha256": "fe9de48dcd5840c263fa79340a7828c0eeb25234ebe78dbae923acfd91b1992b",
+				"poster": {
+					"source": "/blog/2026-12-03-gemini-4-live/8b26fa507d921c03a9344755.jpg",
+					"translated": "/blog/2026-12-03-gemini-4-live/4f9dc88b3da90f70014cd1ad-en.jpg",
+					"sourceSha256": "8b26fa507d921c03a9344755cf63cb1db533761ab23ba58fb5bccc37b22504f8",
+					"translatedSha256": "4f9dc88b3da90f70014cd1ad3f073d9408a120a3cbb143c6994621c00e62fba5"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-gemini-4-live/560fa8d92737850b0f38d8e0.mp4",
+				"translated": "/blog/2026-12-03-gemini-4-live/b3dc85b2bcd592a2377dddba-en.mp4",
+				"sourceSha256": "560fa8d92737850b0f38d8e0e1b61d9b851658873911f03dcf8542dd1c862ab3",
+				"translatedSha256": "b3dc85b2bcd592a2377dddbad9ef03eede1a8d4ba99831ebc5029ee73534cd2b",
+				"poster": {
+					"source": "/blog/2026-12-03-gemini-4-live/961e95d442c6359b5444b93d.jpg",
+					"translated": "/blog/2026-12-03-gemini-4-live/21ecf54c3fdb92b926f52a2a-en.jpg",
+					"sourceSha256": "961e95d442c6359b5444b93d7fb4144f3673261bb4db2b6366575660c178c69d",
+					"translatedSha256": "21ecf54c3fdb92b926f52a2ae1cef94d13db1e0f6b4057f26844b58539659d2f"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-gemini-4-live/8f551d0876dc5ad2cbf48a9c.mp4",
+				"translated": "/blog/2026-12-03-gemini-4-live/d89de9d0c5bc6e0a395cd546-en.mp4",
+				"sourceSha256": "8f551d0876dc5ad2cbf48a9c6d01a344b0e7e76ee7af2a46653860964baf91f5",
+				"translatedSha256": "d89de9d0c5bc6e0a395cd54671ee9d96cb01f1f92ff2f6e20d4848033cfe8126",
+				"poster": {
+					"source": "/blog/2026-12-03-gemini-4-live/836578711d2776899b2bcb78.jpg",
+					"translated": "/blog/2026-12-03-gemini-4-live/b08d86cf46cd38d5f4182e61-en.jpg",
+					"sourceSha256": "836578711d2776899b2bcb7808f0acf7484787b20af97f970a258d676453a59c",
+					"translatedSha256": "b08d86cf46cd38d5f4182e61937c8122307c42a6638412cf5649059c3f275008"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-gemini-4-live/dcddc60b8e57d44c7978e3f4.mp4",
+				"translated": "/blog/2026-12-03-gemini-4-live/dcddc60b8e57d44c7978e3f4.mp4",
+				"sourceSha256": "dcddc60b8e57d44c7978e3f4b292c249c379156ce6c9207e753a3057d8ee44db",
+				"translatedSha256": "dcddc60b8e57d44c7978e3f4b292c249c379156ce6c9207e753a3057d8ee44db"
+			}
 		]
-	}
+	},
+	"useLocalizedCover": true
 }

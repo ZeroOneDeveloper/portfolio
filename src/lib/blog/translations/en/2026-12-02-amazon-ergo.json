@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-02-amazon-ergo/bc1b5edd5f3566cbd213dc70.mp4",
+			"src": "/blog/2026-12-02-amazon-ergo/f44bdb62a2adc5a4b4c4e709-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "A program Ergo built from a single prompt, running (Amazon)",
@@ -28,7 +28,7 @@
 					"text": "A program Ergo built from a single prompt, running (Amazon)"
 				}
 			],
-			"poster": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg"
+			"poster": "/blog/2026-12-02-amazon-ergo/ce2abf9f2c21ce61a7b570ec-en.jpg"
 		},
 		{
 			"type": "p",
@@ -157,7 +157,7 @@
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-03T03:17:31.837Z"
+			"approvedAt": "2026-12-06T10:33:58.879Z"
 		},
 		"images": [
 			{
@@ -172,6 +172,21 @@
 				"sourceSha256": "4f8ba62d614b6d9d4e5f98f381cc67dd0d6028b4fd277a4eabb174e643796432",
 				"translatedSha256": "4f8ba62d614b6d9d4e5f98f381cc67dd0d6028b4fd277a4eabb174e643796432"
 			}
+		],
+		"videos": [
+			{
+				"source": "/blog/2026-12-02-amazon-ergo/bc1b5edd5f3566cbd213dc70.mp4",
+				"translated": "/blog/2026-12-02-amazon-ergo/f44bdb62a2adc5a4b4c4e709-en.mp4",
+				"sourceSha256": "bc1b5edd5f3566cbd213dc70f74b10f8022bc39d55294e76fa9bde757107b59a",
+				"translatedSha256": "f44bdb62a2adc5a4b4c4e7099d61ea362506187cb3ca718c7aa7fd6256139459",
+				"poster": {
+					"source": "/blog/2026-12-02-amazon-ergo/d7ede259a1e580c468b4213e.jpg",
+					"translated": "/blog/2026-12-02-amazon-ergo/ce2abf9f2c21ce61a7b570ec-en.jpg",
+					"sourceSha256": "d7ede259a1e580c468b4213e02f98e9945a009b341af8faff0871a6b7354449f",
+					"translatedSha256": "ce2abf9f2c21ce61a7b570ecace229d3144481ee55f6d7cad6bbbee9ba813c89"
+				}
+			}
 		]
-	}
+	},
+	"useLocalizedCover": true
 }

@@ -1,15 +1,20 @@
 import type { Post } from './types';
 
+/** One media file of the source and the file the English edition shows in its place (the same file when unchanged). */
+export interface LocalizedMediaEntry {
+	source: string;
+	translated: string;
+	sourceSha256: string;
+	translatedSha256: string;
+}
+
 export interface Translation extends Post {
 	useLocalizedCover?: boolean;
 	localizedMedia?: {
 		review: { status: string; approvedBy?: string; approvedAt?: string };
-		images: {
-			source: string;
-			translated: string;
-			sourceSha256: string;
-			translatedSha256: string;
-		}[];
+		images: LocalizedMediaEntry[];
+		/** Videos with English subtitles in place of Korean ones, and optionally their posters; size stays the source's. */
+		videos?: (LocalizedMediaEntry & { poster?: LocalizedMediaEntry })[];
 	};
 	translationPublishedAt?: string;
 	language: 'en';
@@ -88,21 +93,46 @@ export function eligibleTranslation(
 			!mapping.review.approvedAt
 		)
 			return false;
-		const sourceImages = source.blocks.filter((b) => b.type === 'image');
-		const images = comparable.blocks.filter((b) => b.type === 'image');
-		if (images.length !== mapping.images.length || images.length !== sourceImages.length)
-			return false;
-		for (let i = 0; i < images.length; i++) {
-			const entry = mapping.images[i];
-			if (
-				entry.source !== sourceImages[i].src ||
-				entry.translated !== images[i].src ||
-				!/^\w{64}$/.test(entry.sourceSha256) ||
-				!/^\w{64}$/.test(entry.translatedSha256)
-			)
-				return false;
-			images[i].src = entry.source;
-		}
+		// Each listed file must sit where the source has that kind of block, in order; after putting the
+		// source paths back, the structure check below compares everything else as usual.
+		const hashed = (e: LocalizedMediaEntry) =>
+			/^\w{64}$/.test(e.sourceSha256) && /^\w{64}$/.test(e.translatedSha256);
+		const restore = (
+			kind: 'image' | 'video',
+			entries: (LocalizedMediaEntry & { poster?: LocalizedMediaEntry })[]
+		) => {
+			const sourceBlocks = source.blocks.filter((b) => b.type === kind);
+			const blocks = comparable.blocks.filter((b) => b.type === kind);
+			if (blocks.length !== entries.length || blocks.length !== sourceBlocks.length) return false;
+			for (let i = 0; i < blocks.length; i++) {
+				const entry = entries[i];
+				const block = blocks[i];
+				const sourceBlock = sourceBlocks[i];
+				if (
+					(block.type !== 'image' && block.type !== 'video') ||
+					(sourceBlock.type !== 'image' && sourceBlock.type !== 'video') ||
+					entry.source !== sourceBlock.src ||
+					entry.translated !== block.src ||
+					!hashed(entry)
+				)
+					return false;
+				block.src = entry.source;
+				if (entry.poster) {
+					if (
+						block.type !== 'video' ||
+						sourceBlock.type !== 'video' ||
+						entry.poster.source !== sourceBlock.poster ||
+						entry.poster.translated !== block.poster ||
+						!hashed(entry.poster)
+					)
+						return false;
+					block.poster = entry.poster.source;
+				}
+			}
+			return true;
+		};
+		if (!restore('image', mapping.images)) return false;
+		if (mapping.videos && !restore('video', mapping.videos)) return false;
 	}
 	if (JSON.stringify(structure(comparable)) !== JSON.stringify(structure(source))) return false;
 	if (!translation.provenance?.writer || !translation.provenance?.artifact) return false;
@@ -146,7 +176,22 @@ export function translationDisplayCover(
 	const image = translation.blocks.find(
 		(block) => block.type === 'image' && block.src === entry?.translated
 	);
-	if (!entry || !image || image.type !== 'image') return translation.cover;
-	const picture = { src: image.src, width: image.width, height: image.height };
+	if (entry && image && image.type === 'image') {
+		const picture = { src: image.src, width: image.width, height: image.height };
+		return { ...picture, thumb: { ...picture } };
+	}
+	// A cover taken from a video's poster follows that poster's English version (same pixel size).
+	const poster = translation.localizedMedia?.videos?.find(
+		(v) => v.poster && v.poster.source === translation.cover?.src
+	)?.poster;
+	const video = translation.blocks.find(
+		(block) => block.type === 'video' && block.poster === poster?.translated
+	);
+	if (!poster || !video || !translation.cover) return translation.cover;
+	const picture = {
+		src: poster.translated,
+		width: translation.cover.width,
+		height: translation.cover.height
+	};
 	return { ...picture, thumb: { ...picture } };
 }

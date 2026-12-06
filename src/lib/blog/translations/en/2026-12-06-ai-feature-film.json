@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-06-ai-feature-film/8778764dc9c5bd3884820344.mp4",
+			"src": "/blog/2026-12-06-ai-feature-film/b017f462200833f786284aa2-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Official trailer for \"Gods Don't Give Gifts\" (Gossip Goblin)",
@@ -56,7 +56,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-06-ai-feature-film/f9c65c7182bb44bfec211394.mp4",
+			"src": "/blog/2026-12-06-ai-feature-film/ca813cc0fb84b110dbbc08fb-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "From the making-of video (Gossip Goblin)",
@@ -65,7 +65,7 @@
 					"text": "From the making-of video (Gossip Goblin)"
 				}
 			],
-			"poster": "/blog/2026-12-06-ai-feature-film/5ff47fef17af51c5ba711b84.jpg"
+			"poster": "/blog/2026-12-06-ai-feature-film/c7db9274638f475481528285-en.jpg"
 		},
 		{
 			"type": "p",
@@ -159,5 +159,33 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-06T06:35:48.204Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:38:57.844Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-06-ai-feature-film/8778764dc9c5bd3884820344.mp4",
+				"translated": "/blog/2026-12-06-ai-feature-film/b017f462200833f786284aa2-en.mp4",
+				"sourceSha256": "8778764dc9c5bd388482034487bc3c3c920a5d85d31b29965e1ac86bbe2529cd",
+				"translatedSha256": "b017f462200833f786284aa26a664345985e3ce42e5cbddd5031a53717ef6004"
+			},
+			{
+				"source": "/blog/2026-12-06-ai-feature-film/f9c65c7182bb44bfec211394.mp4",
+				"translated": "/blog/2026-12-06-ai-feature-film/ca813cc0fb84b110dbbc08fb-en.mp4",
+				"sourceSha256": "f9c65c7182bb44bfec211394dc2ccf433de9f92179e808fd66cbca1f9e9e670e",
+				"translatedSha256": "ca813cc0fb84b110dbbc08fb33f19dc48410d9625699934e2dc018c7402292c0",
+				"poster": {
+					"source": "/blog/2026-12-06-ai-feature-film/5ff47fef17af51c5ba711b84.jpg",
+					"translated": "/blog/2026-12-06-ai-feature-film/c7db9274638f475481528285-en.jpg",
+					"sourceSha256": "5ff47fef17af51c5ba711b846119e88c2d7c594f66681de77751a12bbced895f",
+					"translatedSha256": "c7db9274638f4754815282852c43ffb60f46da311b0e05a4b0d77948a6782ad8"
+				}
+			}
+		]
 	}
 }

@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-ai-3d-tool-demos/6ade5fb07ea84f0d0fe8688c.mp4",
+			"src": "/blog/2026-12-03-ai-3d-tool-demos/ea8adf6ef09e857587152fe8-en.mp4",
 			"width": 1080,
 			"height": 1920,
 			"alt": "A rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)",
@@ -28,7 +28,7 @@
 					"text": "A rainy Kyoto alley made by three AIs from the same prompt (X @mizugame_22)"
 				}
 			],
-			"poster": "/blog/2026-12-03-ai-3d-tool-demos/bbd8a60dfcfb92c5bd11631b.jpg"
+			"poster": "/blog/2026-12-03-ai-3d-tool-demos/72d6ffbab56f3e15b12d345d-en.jpg"
 		},
 		{
 			"type": "p",
@@ -340,7 +340,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-ai-3d-tool-demos/bbbb262587dedc4f112293cf.mp4",
+			"src": "/blog/2026-12-03-ai-3d-tool-demos/c961fc4349b29e9d050f8eb1-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Machines made by AI, from modeling to movement (X @apekshik)",
@@ -349,7 +349,7 @@
 					"text": "Machines made by AI, from modeling to movement (X @apekshik)"
 				}
 			],
-			"poster": "/blog/2026-12-03-ai-3d-tool-demos/b4546c812679fda9d6bcaea7.jpg"
+			"poster": "/blog/2026-12-03-ai-3d-tool-demos/8ff573328091efa0d2e61382-en.jpg"
 		},
 		{
 			"type": "p",
@@ -526,5 +526,70 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T06:01:31.816Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:34:02.162Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/6ade5fb07ea84f0d0fe8688c.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/ea8adf6ef09e857587152fe8-en.mp4",
+				"sourceSha256": "6ade5fb07ea84f0d0fe8688cc536e7d6aff374c737535690a6c07fdee30cac2f",
+				"translatedSha256": "ea8adf6ef09e857587152fe8eb12b5c3fcadea48da2a034f1b1386e8228d54d8",
+				"poster": {
+					"source": "/blog/2026-12-03-ai-3d-tool-demos/bbd8a60dfcfb92c5bd11631b.jpg",
+					"translated": "/blog/2026-12-03-ai-3d-tool-demos/72d6ffbab56f3e15b12d345d-en.jpg",
+					"sourceSha256": "bbd8a60dfcfb92c5bd11631b3df1fe5d9704712333cacbe2fa368d811ab200d4",
+					"translatedSha256": "72d6ffbab56f3e15b12d345d84112b247a4045af0efa7159dc72ed316aebcace"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/1285b26e81cb9d5ecf43d374.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/1285b26e81cb9d5ecf43d374.mp4",
+				"sourceSha256": "1285b26e81cb9d5ecf43d3743695d0fddf96d0b3c7bcf2a1f05883a065645784",
+				"translatedSha256": "1285b26e81cb9d5ecf43d3743695d0fddf96d0b3c7bcf2a1f05883a065645784"
+			},
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/47ad40208204c2355f055634.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/47ad40208204c2355f055634.mp4",
+				"sourceSha256": "47ad40208204c2355f0556342ad157d491972878e2c1acb81689e1187634f1c2",
+				"translatedSha256": "47ad40208204c2355f0556342ad157d491972878e2c1acb81689e1187634f1c2"
+			},
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/94d737ae691a9bdbe6caa452.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/94d737ae691a9bdbe6caa452.mp4",
+				"sourceSha256": "94d737ae691a9bdbe6caa452860606fbab4e8a360036ae0a3ca94a54a01f0bf2",
+				"translatedSha256": "94d737ae691a9bdbe6caa452860606fbab4e8a360036ae0a3ca94a54a01f0bf2"
+			},
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/1fd18025e7e816c24bcb1923.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/1fd18025e7e816c24bcb1923.mp4",
+				"sourceSha256": "1fd18025e7e816c24bcb1923c2a4df4bc5cf4f41c844ecd013020d5797b8061b",
+				"translatedSha256": "1fd18025e7e816c24bcb1923c2a4df4bc5cf4f41c844ecd013020d5797b8061b"
+			},
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/bbbb262587dedc4f112293cf.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/c961fc4349b29e9d050f8eb1-en.mp4",
+				"sourceSha256": "bbbb262587dedc4f112293cf3e0917d3120d7f02112236e00de57caaa7225aa3",
+				"translatedSha256": "c961fc4349b29e9d050f8eb1983ee0b31d43931219709bb8385d07f159f1569b",
+				"poster": {
+					"source": "/blog/2026-12-03-ai-3d-tool-demos/b4546c812679fda9d6bcaea7.jpg",
+					"translated": "/blog/2026-12-03-ai-3d-tool-demos/8ff573328091efa0d2e61382-en.jpg",
+					"sourceSha256": "b4546c812679fda9d6bcaea78a96dd072aa558f23b21d67b693d45762041180e",
+					"translatedSha256": "8ff573328091efa0d2e613826a683e9c6f705c93df40b4a16afd799c9db9b0c6"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-ai-3d-tool-demos/ffe41259b6bcf74c781f37ad.mp4",
+				"translated": "/blog/2026-12-03-ai-3d-tool-demos/ffe41259b6bcf74c781f37ad.mp4",
+				"sourceSha256": "ffe41259b6bcf74c781f37ad22085a3e8f3ff9e8216eacdb4cd18c45d779d541",
+				"translatedSha256": "ffe41259b6bcf74c781f37ad22085a3e8f3ff9e8216eacdb4cd18c45d779d541"
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

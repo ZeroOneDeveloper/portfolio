@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-04-lumine2-cyberpunk/81852d2ba2215994f9caf1c3.mp4",
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/79947f67794d5f70273b61f5-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Cyberpunk 2077 and Spider-Man 2, finished by the AI itself (Lumine 2)",
@@ -28,7 +28,7 @@
 					"text": "Cyberpunk 2077 and Spider-Man 2, finished by the AI itself (Lumine 2)"
 				}
 			],
-			"poster": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg"
+			"poster": "/blog/2026-12-04-lumine2-cyberpunk/5e2ba0c421326e5e8a8bcae9-en.jpg"
 		},
 		{
 			"type": "p",
@@ -64,7 +64,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-04-lumine2-cyberpunk/2d3645b54b2805fc5bfe4d88.mp4",
+			"src": "/blog/2026-12-04-lumine2-cyberpunk/3641cf63db5421c16a380f92-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "A full day of play on a single RTX 5090 (Lumine 2)",
@@ -73,7 +73,7 @@
 					"text": "A full day of play on a single RTX 5090 (Lumine 2)"
 				}
 			],
-			"poster": "/blog/2026-12-04-lumine2-cyberpunk/685af873f0212dfc0c2325f9.jpg"
+			"poster": "/blog/2026-12-04-lumine2-cyberpunk/37660320d6cc24fc87da93bb-en.jpg"
 		},
 		{
 			"type": "p",
@@ -158,5 +158,40 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-04T01:54:58.326Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:38:56.387Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-04-lumine2-cyberpunk/81852d2ba2215994f9caf1c3.mp4",
+				"translated": "/blog/2026-12-04-lumine2-cyberpunk/79947f67794d5f70273b61f5-en.mp4",
+				"sourceSha256": "81852d2ba2215994f9caf1c33a687c85e552d8b52f6093206a2e079b4c9d72ea",
+				"translatedSha256": "79947f67794d5f70273b61f50678f37d681455396296567e4fb6f1727c677c58",
+				"poster": {
+					"source": "/blog/2026-12-04-lumine2-cyberpunk/7c9fe9c92bd60aae29c7b3af.jpg",
+					"translated": "/blog/2026-12-04-lumine2-cyberpunk/5e2ba0c421326e5e8a8bcae9-en.jpg",
+					"sourceSha256": "7c9fe9c92bd60aae29c7b3af40c03ea34d699d49f7d7a3149183e903a92f79b1",
+					"translatedSha256": "5e2ba0c421326e5e8a8bcae97093554d44c31bc9ad229ec3bf4a3bcd9081d583"
+				}
+			},
+			{
+				"source": "/blog/2026-12-04-lumine2-cyberpunk/2d3645b54b2805fc5bfe4d88.mp4",
+				"translated": "/blog/2026-12-04-lumine2-cyberpunk/3641cf63db5421c16a380f92-en.mp4",
+				"sourceSha256": "2d3645b54b2805fc5bfe4d88793b80c33638cdc8ed3b719c012475e2c23b6d3c",
+				"translatedSha256": "3641cf63db5421c16a380f92348f689c17e37fe8e7264dc547f21fe318bb28ed",
+				"poster": {
+					"source": "/blog/2026-12-04-lumine2-cyberpunk/685af873f0212dfc0c2325f9.jpg",
+					"translated": "/blog/2026-12-04-lumine2-cyberpunk/37660320d6cc24fc87da93bb-en.jpg",
+					"sourceSha256": "685af873f0212dfc0c2325f9840baca28f819d2816892f02b465a0bfea1968d9",
+					"translatedSha256": "37660320d6cc24fc87da93bb3efc528c654e9dd1aa817b9f64c9e878d7a6bbba"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-02-elevenreader-character-voices/9f2ffcfcb63b9d872d58555a.mp4",
+			"src": "/blog/2026-12-02-elevenreader-character-voices/dc513b991bb00953ca3c887d-en.mp4",
 			"width": 1280,
 			"height": 720,
 			"alt": "Character Voices introduction video (ElevenReader)",
@@ -28,7 +28,7 @@
 					"text": "Character Voices introduction video (ElevenReader)"
 				}
 			],
-			"poster": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg"
+			"poster": "/blog/2026-12-02-elevenreader-character-voices/497ff35252a3536e10de8db1-en.jpg"
 		},
 		{
 			"type": "p",
@@ -118,5 +118,28 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:11:06.569Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:33:59.248Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-02-elevenreader-character-voices/9f2ffcfcb63b9d872d58555a.mp4",
+				"translated": "/blog/2026-12-02-elevenreader-character-voices/dc513b991bb00953ca3c887d-en.mp4",
+				"sourceSha256": "9f2ffcfcb63b9d872d58555aec0ad7d416f65fec1a4b56a2236abcd3af825b3a",
+				"translatedSha256": "dc513b991bb00953ca3c887d6710420cb9401b2e0c30f5ae3d07af5fc52448f0",
+				"poster": {
+					"source": "/blog/2026-12-02-elevenreader-character-voices/99b132839df21d17c2f1841b.jpg",
+					"translated": "/blog/2026-12-02-elevenreader-character-voices/497ff35252a3536e10de8db1-en.jpg",
+					"sourceSha256": "99b132839df21d17c2f1841b6a3ec5af8f4b443ec074ef9899c388abfb4dca10",
+					"translatedSha256": "497ff35252a3536e10de8db1db4ad74ab1b8242bdbc8cb9d6bbcff455f0190c9"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-04-figma-in-chatgpt/291788239ac373a364306ceb.mp4",
+			"src": "/blog/2026-12-04-figma-in-chatgpt/3708969ff6ca09487680fa20-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Demo of designing together in Figma inside ChatGPT (Figma)",
@@ -28,7 +28,7 @@
 					"text": "Demo of designing together in Figma inside ChatGPT (Figma)"
 				}
 			],
-			"poster": "/blog/2026-12-04-figma-in-chatgpt/d84f85ebb92a38b08eca936e.jpg"
+			"poster": "/blog/2026-12-04-figma-in-chatgpt/462efb1467302efabecfc0df-en.jpg"
 		},
 		{
 			"type": "p",
@@ -150,5 +150,35 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-04T02:31:39.420Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:34:00.096Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-04-figma-in-chatgpt/e1bf36617c29ac776f21887f.png",
+				"translated": "/blog/2026-12-04-figma-in-chatgpt/e1bf36617c29ac776f21887f.png",
+				"sourceSha256": "e1bf36617c29ac776f21887f70c04b8195b5608dc705107dbb359bbefa748298",
+				"translatedSha256": "e1bf36617c29ac776f21887f70c04b8195b5608dc705107dbb359bbefa748298"
+			}
+		],
+		"videos": [
+			{
+				"source": "/blog/2026-12-04-figma-in-chatgpt/291788239ac373a364306ceb.mp4",
+				"translated": "/blog/2026-12-04-figma-in-chatgpt/3708969ff6ca09487680fa20-en.mp4",
+				"sourceSha256": "291788239ac373a364306cebde1803f9f37e255f1bad8219cb597794228a340d",
+				"translatedSha256": "3708969ff6ca09487680fa20033a76e88dcd0f665d683dba8a1fad60d81e316a",
+				"poster": {
+					"source": "/blog/2026-12-04-figma-in-chatgpt/d84f85ebb92a38b08eca936e.jpg",
+					"translated": "/blog/2026-12-04-figma-in-chatgpt/462efb1467302efabecfc0df-en.jpg",
+					"sourceSha256": "d84f85ebb92a38b08eca936ec4961d84aee7411c2d1de77924d8f837561c147d",
+					"translatedSha256": "462efb1467302efabecfc0df4a33c0fa8ab7705b780e8ebf016ace5df1180238"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

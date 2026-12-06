@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-01-embo-cortex/5f3c3cdef28d09cade7ebac5.mp4",
+			"src": "/blog/2026-12-01-embo-cortex/ff4337daa7b4e7148b2804d9-en.mp4",
 			"width": 1280,
 			"height": 720,
 			"alt": "Cortex demo at 4x speed (Embo)",
@@ -28,7 +28,7 @@
 					"text": "Cortex demo at 4x speed (Embo)"
 				}
 			],
-			"poster": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg"
+			"poster": "/blog/2026-12-01-embo-cortex/606369f3464a492b7888b991-en.jpg"
 		},
 		{
 			"type": "p",
@@ -118,5 +118,28 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:09:47.716Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:33:58.361Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-01-embo-cortex/5f3c3cdef28d09cade7ebac5.mp4",
+				"translated": "/blog/2026-12-01-embo-cortex/ff4337daa7b4e7148b2804d9-en.mp4",
+				"sourceSha256": "5f3c3cdef28d09cade7ebac5635580e5d515e34ff5ac426a15b979e70d47174d",
+				"translatedSha256": "ff4337daa7b4e7148b2804d9d0c0b188809cc1b96cf3d33e181324edf6de3d8d",
+				"poster": {
+					"source": "/blog/2026-12-01-embo-cortex/f83a49aa1df2247f3d891736.jpg",
+					"translated": "/blog/2026-12-01-embo-cortex/606369f3464a492b7888b991-en.jpg",
+					"sourceSha256": "f83a49aa1df2247f3d891736fb8c5b041ef72e183c2e2ee0a92f76a6dd750626",
+					"translatedSha256": "606369f3464a492b7888b9918e5502c38e1ba73355c5ea11b45c179cd6e7a13a"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

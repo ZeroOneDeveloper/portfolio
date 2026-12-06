@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-02-baidu-unlimited-svg/da8f1d4a00630234cb404422.mp4",
+			"src": "/blog/2026-12-02-baidu-unlimited-svg/95c17de11dc88fc6f9cf260e-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Unlimited SVG sample output with layers turned off one at a time (Baidu ERNIE)",
@@ -28,7 +28,7 @@
 					"text": "Unlimited SVG sample output with layers turned off one at a time (Baidu ERNIE)"
 				}
 			],
-			"poster": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg"
+			"poster": "/blog/2026-12-02-baidu-unlimited-svg/885c41b4f9f811e55272ec27-en.jpg"
 		},
 		{
 			"type": "p",
@@ -125,5 +125,28 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:10:43.967Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:33:59.050Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-02-baidu-unlimited-svg/da8f1d4a00630234cb404422.mp4",
+				"translated": "/blog/2026-12-02-baidu-unlimited-svg/95c17de11dc88fc6f9cf260e-en.mp4",
+				"sourceSha256": "da8f1d4a00630234cb4044227b05f05a9323a1c8af5c0972a94c1fefad126305",
+				"translatedSha256": "95c17de11dc88fc6f9cf260e030e667206285ebc6072a4c1f60fe76acdb9bcb1",
+				"poster": {
+					"source": "/blog/2026-12-02-baidu-unlimited-svg/a461cc7b96b57fac022d314d.jpg",
+					"translated": "/blog/2026-12-02-baidu-unlimited-svg/885c41b4f9f811e55272ec27-en.jpg",
+					"sourceSha256": "a461cc7b96b57fac022d314d354387de2c2bfab21f575a3395a9d46ddd6cca04",
+					"translatedSha256": "885c41b4f9f811e55272ec27bce3135bae0b5dc793bc8f1d66036765554b3edd"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

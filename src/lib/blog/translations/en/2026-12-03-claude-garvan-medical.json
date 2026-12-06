@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-claude-garvan-medical/57c274a279dc6c80d24f127a.mp4",
+			"src": "/blog/2026-12-03-claude-garvan-medical/10d8198161e41c504ae6d324-en.mp4",
 			"width": 1440,
 			"height": 1080,
 			"alt": "Charlie's family, waiting for a diagnosis, and Garvan researchers (Anthropic)",
@@ -28,7 +28,7 @@
 					"text": "Charlie's family, waiting for a diagnosis, and Garvan researchers (Anthropic)"
 				}
 			],
-			"poster": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg"
+			"poster": "/blog/2026-12-03-claude-garvan-medical/881e512940de5966cc46dd1c-en.jpg"
 		},
 		{
 			"type": "p",
@@ -56,7 +56,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-claude-garvan-medical/c51bf8bd818b0a8d210fb0c8.mp4",
+			"src": "/blog/2026-12-03-claude-garvan-medical/51bbccb9a28eef4719dc73e6-en.mp4",
 			"width": 1440,
 			"height": 1080,
 			"alt": "A virtual lab built with Claude Code (Anthropic)",
@@ -93,7 +93,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-claude-garvan-medical/1aa80e47ad6d90ce24cc3aca.mp4",
+			"src": "/blog/2026-12-03-claude-garvan-medical/f05d1781b2a96fa7052bea97-en.mp4",
 			"width": 1440,
 			"height": 1080,
 			"alt": "Garvan researchers looking for drug candidates (Anthropic)",
@@ -102,7 +102,7 @@
 					"text": "Garvan researchers looking for drug candidates (Anthropic)"
 				}
 			],
-			"poster": "/blog/2026-12-03-claude-garvan-medical/4538fbc123b4ad83daa5bb0f.jpg"
+			"poster": "/blog/2026-12-03-claude-garvan-medical/21291c3c832ab035eefe0b18-en.jpg"
 		},
 		{
 			"type": "p",
@@ -122,7 +122,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-claude-garvan-medical/dbaedce5a5735a98deeaf2d7.mp4",
+			"src": "/blog/2026-12-03-claude-garvan-medical/6e6e0dbd714b3d5ad5d9a4ca-en.mp4",
 			"width": 1440,
 			"height": 1080,
 			"alt": "Garvan's principles for adopting AI (Anthropic)",
@@ -131,7 +131,7 @@
 					"text": "Garvan's principles for adopting AI (Anthropic)"
 				}
 			],
-			"poster": "/blog/2026-12-03-claude-garvan-medical/5bcb00ad346cccdf6ade2051.jpg"
+			"poster": "/blog/2026-12-03-claude-garvan-medical/aa633aa1595bdcdce49be602-en.jpg"
 		},
 		{
 			"type": "p",
@@ -237,5 +237,58 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:56:35.677Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:34:04.566Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-03-claude-garvan-medical/57c274a279dc6c80d24f127a.mp4",
+				"translated": "/blog/2026-12-03-claude-garvan-medical/10d8198161e41c504ae6d324-en.mp4",
+				"sourceSha256": "57c274a279dc6c80d24f127a1dbca38a1500253ef26757392667d1251108cfad",
+				"translatedSha256": "10d8198161e41c504ae6d3249dc763f3e8bc926adf3d0d78fd905ab86dd96f0a",
+				"poster": {
+					"source": "/blog/2026-12-03-claude-garvan-medical/33296e8a9737545f3c45d358.jpg",
+					"translated": "/blog/2026-12-03-claude-garvan-medical/881e512940de5966cc46dd1c-en.jpg",
+					"sourceSha256": "33296e8a9737545f3c45d358c4e31b2d1bd8b17b4de4ee39f9b307433f3cae42",
+					"translatedSha256": "881e512940de5966cc46dd1c2e76dfcca7060b617efcb0341027a4d7de0fddf5"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-claude-garvan-medical/c51bf8bd818b0a8d210fb0c8.mp4",
+				"translated": "/blog/2026-12-03-claude-garvan-medical/51bbccb9a28eef4719dc73e6-en.mp4",
+				"sourceSha256": "c51bf8bd818b0a8d210fb0c8feb08291521791966abecaec530cf9c7329ab4bc",
+				"translatedSha256": "51bbccb9a28eef4719dc73e66de2c66aa322a70ceb113c6de7a622ca0d7df59c"
+			},
+			{
+				"source": "/blog/2026-12-03-claude-garvan-medical/1aa80e47ad6d90ce24cc3aca.mp4",
+				"translated": "/blog/2026-12-03-claude-garvan-medical/f05d1781b2a96fa7052bea97-en.mp4",
+				"sourceSha256": "1aa80e47ad6d90ce24cc3acac5ad0f4abe6ce860ea9fc24aece580b19f30c6f0",
+				"translatedSha256": "f05d1781b2a96fa7052bea97cf630f44b6fe67d95279fbb03717e4089a8e8aca",
+				"poster": {
+					"source": "/blog/2026-12-03-claude-garvan-medical/4538fbc123b4ad83daa5bb0f.jpg",
+					"translated": "/blog/2026-12-03-claude-garvan-medical/21291c3c832ab035eefe0b18-en.jpg",
+					"sourceSha256": "4538fbc123b4ad83daa5bb0f6bb015d742975084ab385d6a155bb98e7963a9c3",
+					"translatedSha256": "21291c3c832ab035eefe0b18bb80dc0f7947173c2b0f868771868e43b67942d0"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-claude-garvan-medical/dbaedce5a5735a98deeaf2d7.mp4",
+				"translated": "/blog/2026-12-03-claude-garvan-medical/6e6e0dbd714b3d5ad5d9a4ca-en.mp4",
+				"sourceSha256": "dbaedce5a5735a98deeaf2d7442043a0f9376a52ded4b488594d2c4e4c346b43",
+				"translatedSha256": "6e6e0dbd714b3d5ad5d9a4caae0e10808ea4496d59ca62a463aa54ab818cdbc2",
+				"poster": {
+					"source": "/blog/2026-12-03-claude-garvan-medical/5bcb00ad346cccdf6ade2051.jpg",
+					"translated": "/blog/2026-12-03-claude-garvan-medical/aa633aa1595bdcdce49be602-en.jpg",
+					"sourceSha256": "5bcb00ad346cccdf6ade20518810518c1ed917d74874386f7cae5a3a79ff4c3b",
+					"translatedSha256": "aa633aa1595bdcdce49be602baf5f11e4004a4e4f5a0781e1d77523e474aff58"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

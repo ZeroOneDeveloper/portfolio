@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-talk-kokotajlo/c35889ed8ac5e3ad41503e14.mp4",
+			"src": "/blog/2026-12-03-talk-kokotajlo/e8c7de3895a41313af0a9609-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Daniel Kokotajlo saying superintelligence comes before jobs (Lex Fridman Podcast)",
@@ -28,7 +28,7 @@
 					"text": "Daniel Kokotajlo saying superintelligence comes before jobs (Lex Fridman Podcast)"
 				}
 			],
-			"poster": "/blog/2026-12-03-talk-kokotajlo/b455f0cda018b36945f9515d.jpg"
+			"poster": "/blog/2026-12-03-talk-kokotajlo/41b1d81ec983c78874ce6eeb-en.jpg"
 		},
 		{
 			"type": "p",
@@ -104,7 +104,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-talk-kokotajlo/7ae28c6d2652d08d05966652.mp4",
+			"src": "/blog/2026-12-03-talk-kokotajlo/6e74fc3cb9a19df6df5fda30-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Daniel Kokotajlo going over the lessons of the OpenAI agent incident (Lex Fridman Podcast)",
@@ -113,7 +113,7 @@
 					"text": "Daniel Kokotajlo going over the lessons of the OpenAI agent incident (Lex Fridman Podcast)"
 				}
 			],
-			"poster": "/blog/2026-12-03-talk-kokotajlo/56d5b577a7a2465923a5ef73.jpg"
+			"poster": "/blog/2026-12-03-talk-kokotajlo/1945be582a3783d4165f7015-en.jpg"
 		},
 		{
 			"type": "p",
@@ -149,7 +149,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-03-talk-kokotajlo/76f1b3787fc059ee3b10ae51.mp4",
+			"src": "/blog/2026-12-03-talk-kokotajlo/2238fd258b1cfda0bf3d0127-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Daniel Kokotajlo comparing 70% and 10% odds of an AI takeover (Lex Fridman Podcast)",
@@ -158,7 +158,7 @@
 					"text": "Daniel Kokotajlo comparing 70% and 10% odds of an AI takeover (Lex Fridman Podcast)"
 				}
 			],
-			"poster": "/blog/2026-12-03-talk-kokotajlo/f807c78d38b1100580515353.jpg"
+			"poster": "/blog/2026-12-03-talk-kokotajlo/b2bed27099bb8c8f9bd029d0-en.jpg"
 		},
 		{
 			"type": "p",
@@ -297,5 +297,52 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T05:48:39.586Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:34:05.224Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-03-talk-kokotajlo/c35889ed8ac5e3ad41503e14.mp4",
+				"translated": "/blog/2026-12-03-talk-kokotajlo/e8c7de3895a41313af0a9609-en.mp4",
+				"sourceSha256": "c35889ed8ac5e3ad41503e14f4a479bc41f72f01a04fe4631aa77f47e200c486",
+				"translatedSha256": "e8c7de3895a41313af0a9609271d6916e6ce4141066c00a2501982b80d2ecc22",
+				"poster": {
+					"source": "/blog/2026-12-03-talk-kokotajlo/b455f0cda018b36945f9515d.jpg",
+					"translated": "/blog/2026-12-03-talk-kokotajlo/41b1d81ec983c78874ce6eeb-en.jpg",
+					"sourceSha256": "b455f0cda018b36945f9515d7383fa7fdb5cd1fb85cc6dfeedc1669b24a30bf9",
+					"translatedSha256": "41b1d81ec983c78874ce6eeb2038005d3f258753eacd2551dffcc145c8f3419c"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-talk-kokotajlo/7ae28c6d2652d08d05966652.mp4",
+				"translated": "/blog/2026-12-03-talk-kokotajlo/6e74fc3cb9a19df6df5fda30-en.mp4",
+				"sourceSha256": "7ae28c6d2652d08d059666523985f0c6af63e5c560f1e5cedba8eb0eda813804",
+				"translatedSha256": "6e74fc3cb9a19df6df5fda30786bed40d1d8d9c628c296611d66c34be3e987cb",
+				"poster": {
+					"source": "/blog/2026-12-03-talk-kokotajlo/56d5b577a7a2465923a5ef73.jpg",
+					"translated": "/blog/2026-12-03-talk-kokotajlo/1945be582a3783d4165f7015-en.jpg",
+					"sourceSha256": "56d5b577a7a2465923a5ef737c80c609b9163929504a07184d9d8a7088fffc6f",
+					"translatedSha256": "1945be582a3783d4165f70152e682d72a882fb4bbaaf5d9fd142190174f1618b"
+				}
+			},
+			{
+				"source": "/blog/2026-12-03-talk-kokotajlo/76f1b3787fc059ee3b10ae51.mp4",
+				"translated": "/blog/2026-12-03-talk-kokotajlo/2238fd258b1cfda0bf3d0127-en.mp4",
+				"sourceSha256": "76f1b3787fc059ee3b10ae5191c2337fb205817e252150b09d1ef551d5e38c90",
+				"translatedSha256": "2238fd258b1cfda0bf3d01273378d12ca0c9cbb32b353ebbab3fed90f8b6abbd",
+				"poster": {
+					"source": "/blog/2026-12-03-talk-kokotajlo/f807c78d38b1100580515353.jpg",
+					"translated": "/blog/2026-12-03-talk-kokotajlo/b2bed27099bb8c8f9bd029d0-en.jpg",
+					"sourceSha256": "f807c78d38b1100580515353dfcf193392c92d5b653dc99c7ccbd8cfa0289df1",
+					"translatedSha256": "b2bed27099bb8c8f9bd029d0c33181f45c51ede3ced9a5b097dfc3cfa9c2b97b"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }

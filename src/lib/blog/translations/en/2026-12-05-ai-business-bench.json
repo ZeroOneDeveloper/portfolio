@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-05-ai-business-bench/0b136221839f186b152888ea.mp4",
+			"src": "/blog/2026-12-05-ai-business-bench/46636c3f13807e1dfc8bc83f-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Make Me a Million-Bench announcement video (Andon Labs)",
@@ -84,7 +84,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-05-ai-business-bench/49410d8b9c145660e561ebf1.mp4",
+			"src": "/blog/2026-12-05-ai-business-bench/e90a0fdb555b5fe205f536b3-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Gemini making up a birthday, Claude retracting a lie (Andon Labs)",
@@ -113,7 +113,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-05-ai-business-bench/bc07ea556f36786ec38b5c54.mp4",
+			"src": "/blog/2026-12-05-ai-business-bench/e3f47def1226da47b094f385-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "The reasoning of an AI that chose a funeral business (Andon Labs)",
@@ -216,7 +216,7 @@
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-05T12:59:21.377Z"
+			"approvedAt": "2026-12-06T10:38:57.513Z"
 		},
 		"images": [
 			{
@@ -224,6 +224,26 @@
 				"translated": "/blog/2026-12-05-ai-business-bench/74be33c394f24d8e14ad89aa-en.png",
 				"sourceSha256": "bdb722e82ae091544b9881aa41c661692bca08db79f071f6d2b74b699dfbd132",
 				"translatedSha256": "74be33c394f24d8e14ad89aa44c041146700e4c2e3b132fd763621d9127903e9"
+			}
+		],
+		"videos": [
+			{
+				"source": "/blog/2026-12-05-ai-business-bench/0b136221839f186b152888ea.mp4",
+				"translated": "/blog/2026-12-05-ai-business-bench/46636c3f13807e1dfc8bc83f-en.mp4",
+				"sourceSha256": "0b136221839f186b152888eabc5b77de4a1136ac0a63d29078097283810733b6",
+				"translatedSha256": "46636c3f13807e1dfc8bc83f2bbb1b7284173569d2fc0469c4212ad7308fcd7c"
+			},
+			{
+				"source": "/blog/2026-12-05-ai-business-bench/49410d8b9c145660e561ebf1.mp4",
+				"translated": "/blog/2026-12-05-ai-business-bench/e90a0fdb555b5fe205f536b3-en.mp4",
+				"sourceSha256": "49410d8b9c145660e561ebf1f96cd2be661e8e208b41c0f95430dfe32a8950a2",
+				"translatedSha256": "e90a0fdb555b5fe205f536b304dbfe186c6ddeda0d5ee6c8240d6ed35e1605d8"
+			},
+			{
+				"source": "/blog/2026-12-05-ai-business-bench/bc07ea556f36786ec38b5c54.mp4",
+				"translated": "/blog/2026-12-05-ai-business-bench/e3f47def1226da47b094f385-en.mp4",
+				"sourceSha256": "bc07ea556f36786ec38b5c546bb0b2c31c625114ca9022b846a12dec9c85605c",
+				"translatedSha256": "e3f47def1226da47b094f3855a5ab94a7caf371ee06fb4b72525e0a4c860c1c5"
 			}
 		]
 	},

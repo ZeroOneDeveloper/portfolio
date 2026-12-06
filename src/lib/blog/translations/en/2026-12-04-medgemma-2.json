@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-04-medgemma-2/37bda9f87151f91f9b71af7d.mp4",
+			"src": "/blog/2026-12-04-medgemma-2/e611db91b76aa87c1c8f0fec-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "MedGemma 2 introduction video, tool-calling section (Google)",
@@ -148,7 +148,7 @@
 		},
 		{
 			"type": "video",
-			"src": "/blog/2026-12-04-medgemma-2/3038a9b41ddfab7cd728106b.mp4",
+			"src": "/blog/2026-12-04-medgemma-2/1924b6dbba7f55b0997acc8b-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "The two sizes of MedGemma 2, for hospital servers and for phones (Google)",
@@ -311,7 +311,7 @@
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-04T07:24:24.180Z"
+			"approvedAt": "2026-12-06T10:38:56.776Z"
 		},
 		"images": [
 			{
@@ -337,6 +337,20 @@
 				"translated": "/blog/2026-12-04-medgemma-2/3df59f7c7caa939eeab0a8e9.jpg",
 				"sourceSha256": "3df59f7c7caa939eeab0a8e9591c2e391c976e91d6320b959bf399e355da3f7f",
 				"translatedSha256": "3df59f7c7caa939eeab0a8e9591c2e391c976e91d6320b959bf399e355da3f7f"
+			}
+		],
+		"videos": [
+			{
+				"source": "/blog/2026-12-04-medgemma-2/37bda9f87151f91f9b71af7d.mp4",
+				"translated": "/blog/2026-12-04-medgemma-2/e611db91b76aa87c1c8f0fec-en.mp4",
+				"sourceSha256": "37bda9f87151f91f9b71af7d1e602fa58f4f12e972c574e476c156968f327b13",
+				"translatedSha256": "e611db91b76aa87c1c8f0feca146039a9b83afd89aeae3b56cb995ff4254aba5"
+			},
+			{
+				"source": "/blog/2026-12-04-medgemma-2/3038a9b41ddfab7cd728106b.mp4",
+				"translated": "/blog/2026-12-04-medgemma-2/1924b6dbba7f55b0997acc8b-en.mp4",
+				"sourceSha256": "3038a9b41ddfab7cd728106b811d20c8682875f01bbbd5c40c7dcf18bdfb2590",
+				"translatedSha256": "1924b6dbba7f55b0997acc8b8c58a0510da60af0fc067819ac2cf8990bcf959b"
 			}
 		]
 	}

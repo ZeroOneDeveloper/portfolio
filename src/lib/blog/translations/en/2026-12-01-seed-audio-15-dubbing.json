@@ -19,7 +19,7 @@
 	"blocks": [
 		{
 			"type": "video",
-			"src": "/blog/2026-12-01-seed-audio-15-dubbing/d438340f0eac8c3c4b70612f.mp4",
+			"src": "/blog/2026-12-01-seed-audio-15-dubbing/434696a20303472933fca01a-en.mp4",
 			"width": 1920,
 			"height": 1080,
 			"alt": "Seed Audio 1.5 multilingual dubbing demo (ByteDance)",
@@ -28,7 +28,7 @@
 					"text": "Seed Audio 1.5 multilingual dubbing demo (ByteDance)"
 				}
 			],
-			"poster": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg"
+			"poster": "/blog/2026-12-01-seed-audio-15-dubbing/938cb3931310f39b61922f59-en.jpg"
 		},
 		{
 			"type": "p",
@@ -103,5 +103,28 @@
 		"status": "approved",
 		"approvedBy": "ZerOne",
 		"approvedAt": "2026-12-03T01:10:06.913Z"
-	}
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:33:58.577Z"
+		},
+		"images": [],
+		"videos": [
+			{
+				"source": "/blog/2026-12-01-seed-audio-15-dubbing/d438340f0eac8c3c4b70612f.mp4",
+				"translated": "/blog/2026-12-01-seed-audio-15-dubbing/434696a20303472933fca01a-en.mp4",
+				"sourceSha256": "d438340f0eac8c3c4b70612f2f55bb88ffa800c282a9d7719b43ab6c0ab846e5",
+				"translatedSha256": "434696a20303472933fca01a9e80f25e8430a6b53f501e6f5010c590027001d6",
+				"poster": {
+					"source": "/blog/2026-12-01-seed-audio-15-dubbing/0e2898d652b194e6ae03bda6.jpg",
+					"translated": "/blog/2026-12-01-seed-audio-15-dubbing/938cb3931310f39b61922f59-en.jpg",
+					"sourceSha256": "0e2898d652b194e6ae03bda686429d01b6f3472b97f8c2f9d09f128ca556c1c5",
+					"translatedSha256": "938cb3931310f39b61922f592a40bffe49cff6a1c54b400f42d5f0c4f342ed4e"
+				}
+			}
+		]
+	},
+	"useLocalizedCover": true
 }
