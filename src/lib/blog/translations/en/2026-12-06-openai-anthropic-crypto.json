@@ -1,0 +1,205 @@
+{
+	"slug": "2026-12-06-openai-anthropic-crypto",
+	"title": "OpenAI and Anthropic confirm their unreleased AI models found a mathematical weakness in internet encryption",
+	"description": "In a joint statement on December 5, OpenAI and Anthropic confirmed that each had found a mathematical weakness in internet encryption while testing AI models they have not yet released. Both companies are moving their own switch to post-quantum cryptography up to the first half of 2027.",
+	"publishedAt": "2026-12-06T12:57:29.870Z",
+	"updatedAt": "2026-12-05T22:13:24.347+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-openai-anthropic-crypto/b8b78575543e1d0353c919bb-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How the warnings about internet encryption unfolded (joint statement, NSA, FT)",
+			"caption": [
+				{
+					"text": "How the warnings about internet encryption unfolded (joint statement, NSA, FT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The encryption that protects the internet has had a mathematical weakness from the start, and an AI that has not yet been released found it. OpenAI and Anthropic have confirmed this themselves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a joint statement on December 5 (local time), the two companies said researchers testing pre-release models had each found the weakness independently over the past few months. They said it is not a software bug but a weakness in the mathematics the encryption is built on. They added, however, that it does not pose an immediate threat to the public."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The statement does not say which encryption is affected, and the companies decided not to disclose how or when they found the weakness. Quantum computing researcher Scott Aaronson wrote on his blog the same day that it most likely involves one or more of elliptic-curve cryptography, RSA and Diffie-Hellman. These methods are widely used to secure website connections and encrypt messaging apps."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the UK business newspaper Financial Times first named the two companies on December 3, there was no official confirmation ("
+				},
+				{
+					"text": "previous post",
+					"href": "https://www.zero0ne.dev/blog/2026-12-04-cloudflare-pqc-2027"
+				},
+				{
+					"text": "). Two days later, the companies spoke for themselves."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-openai-anthropic-crypto/105fcb8371692c4fcb98fb5a.png",
+			"width": 800,
+			"height": 406,
+			"alt": "Original joint statement (Anthropic)",
+			"caption": [
+				{
+					"text": "Original joint statement (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The new standard, post-quantum cryptography (new encryption designed to be hard to break even with quantum computers), uses different mathematical principles and is not affected by this weakness, they said. The finding is also separate from the cryptography paper Anthropic published on November 30."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two companies have moved their schedule for switching their own systems to post-quantum cryptography from \"a few years from now\" to the first half of 2027, and core systems will switch even sooner. Noting that AI is advancing quickly and that US labs are not the only ones doing AI research, they said anyone can prepare by following the measures set out by the US National Security Agency (NSA)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two companies have limited who can see the details of the finding and tightened security around their most powerful models. They are also adding safeguards so that their deployed and internal models cannot help attack widely used encryption."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As with the previous post, there are no settings individuals need to change. The new encryption arrives through browser and app updates."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think this statement carries more weight than earlier reports, because the developers themselves have acknowledged that AI found a weakness that was there from the start."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Anthropic",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+				},
+				{
+					"text": ", analysis: "
+				},
+				{
+					"text": "Scott Aaronson's blog",
+					"href": "https://scottaaronson.blog/?p=10454"
+				},
+				{
+					"text": ", US government announcement: "
+				},
+				{
+					"text": "NSA (December 2)",
+					"href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "How the warnings about internet encryption unfolded (joint statement, NSA, FT)",
+			"url": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Original joint statement (Anthropic)",
+			"url": "/blog/2026-12-06-openai-anthropic-crypto/105fcb8371692c4fcb98fb5a.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-06-openai-anthropic-crypto",
+	"sourceSha256": "c827bc7a555bf7ce49f04b5b38bbcbc21f269d945068c73e5f458f3015c20d29",
+	"sourceUpdatedAt": "2026-12-05T22:13:24.347+00:00",
+	"translationPublishedAt": "2026-12-06T13:01:40.234Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-06T13:01:40.234Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T13:01:43.110Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png",
+				"translated": "/blog/2026-12-06-openai-anthropic-crypto/b8b78575543e1d0353c919bb-en.png",
+				"sourceSha256": "2ef1751be082a8cc68f8e3a8bf31ffac152d489111169eaa40d3c3d0154c80d9",
+				"translatedSha256": "b8b78575543e1d0353c919bb312530da108ea6633adcf91855828cc8d500cd9f"
+			},
+			{
+				"source": "/blog/2026-12-06-openai-anthropic-crypto/105fcb8371692c4fcb98fb5a.png",
+				"translated": "/blog/2026-12-06-openai-anthropic-crypto/105fcb8371692c4fcb98fb5a.png",
+				"sourceSha256": "105fcb8371692c4fcb98fb5ac73ae0b9f5cbef3d212f824389496a6cbc5ed4b4",
+				"translatedSha256": "105fcb8371692c4fcb98fb5ac73ae0b9f5cbef3d212f824389496a6cbc5ed4b4"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
