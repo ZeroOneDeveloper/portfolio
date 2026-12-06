@@ -1,0 +1,154 @@
+{
+	"slug": "2026-12-05-juice-1",
+	"title": "Anthropic 출신이 만든 디자인 AI Juice-1, 자체 평가에서 'AI 티' 없는 웹페이지 92%로 Claude와 GPT를 앞섰습니다",
+	"description": "Anthropic 출신 MagicPath CEO Pietro Schirano가 디자인 전용 AI 모델 Juice-1(270억 매개변수)을 공개했습니다. 자체 평가에서 AI 티가 나지 않은 페이지 비율이 92%로, Gemini 4 Carbon(67%), Claude Opus 5.5와 GPT-6.2 Astra(58%)보다 높았습니다.",
+	"publishedAt": "2026-12-06T12:40:00.712Z",
+	"updatedAt": "2026-12-05T07:29:15.369+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg",
+		"width": 1960,
+		"height": 1566,
+		"thumb": {
+			"src": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg",
+			"width": 1960,
+			"height": 1566
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-05-juice-1/c6ee726015468a8cb3dd6b5c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Juice-1이 만든 웹페이지 3개 (Pietro Schirano)",
+			"caption": [
+				{
+					"text": "Juice-1이 만든 웹페이지 3개 (Pietro Schirano)"
+				}
+			],
+			"poster": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'AI 티' 안 나는 웹페이지를 만든다는 디자인 전용 AI 모델 Juice-1이 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 출신 디자이너인 MagicPath CEO Pietro Schirano가 12월 4일(미국 시간) 공개했습니다. 만들고 싶은 페이지를 문장으로 설명하면 문구와 이미지까지 들어간 완성된 웹페이지를 HTML 파일 하나로 만들어 주고, 앱 화면과 슬라이드도 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 속 3D 프린팅 스튜디오, AI 스타트업, 운동화 쇼핑몰, 기술 회사 페이지가 모두 Juice-1이 만든 결과물입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-05-juice-1/ed3df5c8a0ae888d05e3db3d.png",
+			"width": 1960,
+			"height": 1566,
+			"alt": "자체 평가 Slop Off 결과 (Juice)",
+			"caption": [
+				{
+					"text": "자체 평가 Slop Off 결과 (Juice)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Schirano 팀은 Slop Off라는 자체 평가로 다른 AI와 비교했습니다. 같은 요청 23개로 페이지를 한 번씩만 만들게 하고, 따로 만든 채점 AI가 페이지마다 AI가 만든 티가 나는 뻔한 디자인(슬롭)인지 가려냈습니다. 이 채점 AI는 전문 디자이너와 82% 같은 판단을 내렸다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 티가 나지 않은 페이지 비율은 Juice-1이 92%로 가장 높았습니다. Gemini 4 Carbon은 67%, Claude Opus 5.5와 GPT-6.2 Astra는 58%, Meta의 Muse Spark 1.3은 38%였습니다. 다만 평가 문제와 채점 AI 모두 Juice 팀이 직접 만든 것이라, 아직 외부에서 검증한 결과는 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Juice-1은 tryjuice.ai의 연구용 미리보기 앱에서 써 볼 수 있고, Claude, ChatGPT, Claude Code 같은 AI 도구에 플러그인으로 붙여 쓸 수도 있습니다. API는 크레딧을 충전해 쓰는 방식이고, 한 웹페이지를 구성하는 데 드는 비용은 공개 문서에 아직 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "매개변수 270억 개의 작은 모델로, Schirano는 매일 쓰는 AI를 대신하기보다 디자인 감각이 필요할 때 부르는 조언자라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 만든 페이지가 다 비슷해 보인다는 이야기가 많았던 만큼, 디자인처럼 감각이 필요한 일에는 전문 모델을 붙여 쓰는 방식이 늘어날 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Pietro Schirano (X)",
+					"href": "https://x.com/skirano/status/2128907172826288167"
+				},
+				{
+					"text": ", 평가: "
+				},
+				{
+					"text": "Slop Off (Juice)",
+					"href": "https://tryjuice.ai/slop-off"
+				},
+				{
+					"text": ", 소개 글: "
+				},
+				{
+					"text": "A little juice (Juice)",
+					"href": "https://tryjuice.ai/manifesto"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Juice-1이 만든 웹페이지 3개 (Pietro Schirano)",
+			"url": "/blog/2026-12-05-juice-1/5d95e8fc44d73ca917bd8af6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "자체 평가 Slop Off 결과 (Juice)",
+			"url": "/blog/2026-12-05-juice-1/ed3df5c8a0ae888d05e3db3d.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-05-juice-1",
+		"bodySha256": "722a7793af1b0e44f5812f1007469bfc54b57a356606a03946b0d7fd5cb40db2",
+		"source": "dashboard",
+		"savedAt": "2026-12-05T07:29:15.369+00:00"
+	}
+}
