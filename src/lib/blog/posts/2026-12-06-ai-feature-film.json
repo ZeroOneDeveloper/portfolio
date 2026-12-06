@@ -1,0 +1,155 @@
+{
+	"slug": "2026-12-06-ai-feature-film",
+	"title": "모든 장면을 AI로 만든 장편 영화, 12월 4일 미국 극장에서 개봉했습니다",
+	"description": "유튜버 Gossip Goblin이 모든 장면을 AI로 만든 장편 영화 'Gods Don't Give Gifts'가 12월 4일 LA에서 개봉했습니다. 약 31명이 1년을 들였고, 아카데미는 장편 애니메이션상 후보 자격이 없다고 봤습니다.",
+	"publishedAt": "2026-12-06T06:31:16.808Z",
+	"updatedAt": "2026-12-06T06:20:52.068+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-06-ai-feature-film/8778764dc9c5bd3884820344.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "'Gods Don't Give Gifts' 공식 예고편 (Gossip Goblin)",
+			"caption": [
+				{
+					"text": "'Gods Don't Give Gifts' 공식 예고편 (Gossip Goblin)"
+				}
+			],
+			"poster": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "화면에 나오는 모든 장면을 AI로 만든 장편 영화가 12월 4일 미국 LA 극장에서 개봉했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "YouTube 구독자 162만 명의 AI 영상 크리에이터 Gossip Goblin(본명 Zack London)이 감독한 SF 영화 'Gods Don't Give Gifts'입니다. 미국 방송사 CBS는 AI로 만든 장편 영화의 첫 주요 극장 개봉이라고 소개했습니다. 미국 영화협회(MPA)의 R 등급(17세 미만은 보호자 동반)도 받았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 LA에서만 상영하고, 제작진은 1월 22일 전 세계 극장 개봉을 예고했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-06-ai-feature-film/f9c65c7182bb44bfec211394.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "제작 과정 영상 중 (Gossip Goblin)",
+			"caption": [
+				{
+					"text": "제작 과정 영상 중 (Gossip Goblin)"
+				}
+			],
+			"poster": "/blog/2026-12-06-ai-feature-film/5ff47fef17af51c5ba711b84.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그렇다고 버튼 한 번에 나온 영화는 아닙니다. 장면은 모두 AI로 만들었지만 목소리, 음악, 효과음은 사람이 맡았고, 감독은 CBS에 약 31명이 1년 동안 주 60시간씩 일했다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 18일 공개한 제작 과정 영상에서 감독은 취조실 장면 하나를 두고도 프롬프트 수천 개로 뽑은 결과를 골라 섞고 합성했다고 설명했습니다. 애니메이션 총괄 Alexandru Mihai는 \"프롬프트는 마지막 단계일 뿐\"이라며, AI가 내놓은 결과는 시선이나 몸짓이 어긋나는 일이 많아 고쳐서 다시 돌리고, 결국 대부분 버린다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 미국 영화 아카데미는 이 영화가 장편 애니메이션상 후보 자격이 없다고 결정했습니다. CBS에 따르면 애니메이션을 사람이 하는 작업으로 정의한 규정 때문입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "극장 개봉 후원사로는 CapCut을 만든 ByteDance의 AI 영상 도구 드리미나(Dreamina)가 이름을 올렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 5일에는 YouTube도 AI로만 만든 노래를 음악 구독 수익에서 빼기로 했습니다. AI를 썼느냐보다 사람이 어디까지 손을 댔느냐를 묻는 곳이 늘고 있는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기사: "
+				},
+				{
+					"text": "CBS News",
+					"href": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "공식 예고편",
+					"href": "https://www.youtube.com/watch?v=78ygpAV9w0s"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "제작 과정",
+					"href": "https://www.youtube.com/watch?v=Pq_jcHj6914"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "'Gods Don't Give Gifts' 공식 예고편 (Gossip Goblin)",
+			"url": "/blog/2026-12-06-ai-feature-film/825b918b3e9dde0f63b70a3c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "제작 과정 영상 중 (Gossip Goblin)",
+			"url": "/blog/2026-12-06-ai-feature-film/5ff47fef17af51c5ba711b84.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-06-ai-feature-film",
+		"bodySha256": "904772a8505b63d14fb1d53d41349c5d67b58e31bee62698a10751c734f51e0c",
+		"source": "dashboard",
+		"savedAt": "2026-12-06T06:20:52.068+00:00"
+	}
+}
