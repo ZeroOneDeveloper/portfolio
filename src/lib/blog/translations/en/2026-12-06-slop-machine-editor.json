@@ -1,0 +1,263 @@
+{
+	"slug": "2026-12-06-slop-machine-editor",
+	"title": "An Anthropic engineer shares a four-step method for writing with AI: draft it yourself, let AI edit",
+	"description": "Felix Rieseberg, an Anthropic engineering manager who has been building the Claude app, has shared a four-step writing process that uses AI as an editor rather than a writer, along with the actual prompts.",
+	"publishedAt": "2026-12-06T10:20:40.893Z",
+	"updatedAt": "2026-12-06T10:12:05.826+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-slop-machine-editor/58c0d4406dc927879e2f7a74.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-slop-machine-editor/58c0d4406dc927879e2f7a74.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-slop-machine-editor/e409542dfa8b1c120c2a2bb3-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The four steps of writing with AI (Felix Rieseberg)",
+			"caption": [
+				{
+					"text": "The four steps of writing with AI (Felix Rieseberg)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "How do you write well with AI? An Anthropic engineer who has been building the Claude app has a simple answer: write the draft yourself and leave the editing to AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic engineering manager Felix Rieseberg described the method in a blog post on December 4 (US time). No AI lab has solved writing yet, Rieseberg explained, and AI-written text often sounds like elevator music. People in the AI industry, the post says, generally expect AI to win a Nobel Prize before a Pulitzer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Current models, however, seem far better as editors than as writers. Rieseberg shared the four steps and the actual prompts used for this. The method works with any model, so it can be used as is in ChatGPT or Gemini too."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "1. Clarify your thinking"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before writing, talk with AI about what you want to say. Thoughts usually start as a rambling jumble of words, the post explains, and AI has endless patience for hearing them out. Here is the prompt Rieseberg published."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "I want to write about [topic], but I'm not sure exactly what I'm trying to say. Help me understand my own thoughts, beliefs and opinions. Restate my thinking in your own words often, so I can step back and see what I'm actually trying to say. Bring up perspectives I may have missed, and push back like a demanding reader. Before we move on, let's make sure we settle who the reader is, why I want them to read this, and what I want them to do after reading it. Don't write the piece for me yet. Here's what I'm thinking: [rambling thoughts]"
+					}
+				]
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-slop-machine-editor/b002f8e4cc0a8501aff51654.png",
+			"width": 1200,
+			"height": 830,
+			"alt": "Original prompt for the thinking step (Felix Rieseberg)",
+			"caption": [
+				{
+					"text": "Original prompt for the thinking step (Felix Rieseberg)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "2. Plan the structure"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Borrowing from Pulitzer Prize-winning writer John McPhee, Rieseberg explained that structure decides whether a piece is easy to read and whether people want to read it to the end. AI may be weak at creative writing, the post argues, but it can be excellent at suggesting structure. Even so, Rieseberg writes an outline by hand first and only then asks AI, so the thinking doesn't drift toward the AI's."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "I'm trying to turn [what I want to say] into a piece of writing. Suggest three or four possible structures for it. Use a different approach for each, such as inverted pyramid, narrative, or problem and solution. For each structure, give me a one-line outline for every section, plus what the reader should know or feel after finishing that section. Don't write the piece yet."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The inverted pyramid is a news-writing style that puts the most important information first and moves less important details to the end. Wherever readers stop, they don't miss the main point."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "3. The throwaway draft"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rieseberg advised against handing this step to AI. Writing is how you come to understand your own thoughts and position better, the post explains, and Rieseberg would not want to give that up even if AI one day becomes the better writer. If you think of it as a draft you'll throw away anyway, you can write without pressure."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "4. Edit"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Give the draft to a new conversation that wasn't used for drafting, and have it read the piece as a first reader would. Ask where it got confused, what argument it took away, which paragraphs it would skip, and where the grammar is awkward, a metaphor goes too far, or the flow breaks down."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rieseberg follows Stephen King's formula that the second draft is the first draft minus 10%, and has the AI flag every hedge, every \"very,\" and every sentence that only announces the next one. The more the piece matters, the less Rieseberg lets AI rewrite it wholesale, asking instead for alternatives one sentence at a time. The post also shares a prompt Rieseberg uses often."
+				}
+			]
+		},
+		{
+			"type": "quote",
+			"paragraphs": [
+				[
+					{
+						"text": "I don't like the flow here. Can you show me five better versions?"
+					}
+				]
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Why AI is weak at writing"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In coding and math, a computer can check the answer. There is no test for a good paragraph, so models learn from human ratings. According to several studies, though, people gave higher scores to familiar, safe writing than to new and surprising writing. Raters also score one answer at a time, while the sameness typical of AI writing only shows when you read many pieces, Rieseberg explained."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think this blandness is also why AI-written text is easy to spot. For now, deciding what to say yourself and giving AI the role of a demanding first reader seems to be the better way to produce good writing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "The slop machine is a great editor (Felix Rieseberg)",
+					"href": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The four steps of writing with AI (Felix Rieseberg)",
+			"url": "/blog/2026-12-06-slop-machine-editor/58c0d4406dc927879e2f7a74.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Original prompt for the thinking step (Felix Rieseberg)",
+			"url": "/blog/2026-12-06-slop-machine-editor/b002f8e4cc0a8501aff51654.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-06-slop-machine-editor",
+	"sourceSha256": "099ef1c5f482898f10216043126b8e34a0bd6e0ea0aa4e569812a81e8ce3967e",
+	"sourceUpdatedAt": "2026-12-06T10:12:05.826+00:00",
+	"translationPublishedAt": "2026-12-06T10:25:26.050Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-06T10:25:26.050Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-06T10:25:37.328Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-06-slop-machine-editor/58c0d4406dc927879e2f7a74.png",
+				"translated": "/blog/2026-12-06-slop-machine-editor/e409542dfa8b1c120c2a2bb3-en.png",
+				"sourceSha256": "58c0d4406dc927879e2f7a74eb59ca712d75730c7c8e0f89191f9e1033d6495d",
+				"translatedSha256": "e409542dfa8b1c120c2a2bb355aec60add6bc3ba55364b96bb66eb71355ada6d"
+			},
+			{
+				"source": "/blog/2026-12-06-slop-machine-editor/b002f8e4cc0a8501aff51654.png",
+				"translated": "/blog/2026-12-06-slop-machine-editor/b002f8e4cc0a8501aff51654.png",
+				"sourceSha256": "b002f8e4cc0a8501aff516541108d1778199925cc92f566c3ca826c9c9224cf2",
+				"translatedSha256": "b002f8e4cc0a8501aff516541108d1778199925cc92f566c3ca826c9c9224cf2"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
