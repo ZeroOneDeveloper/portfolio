@@ -1,0 +1,175 @@
+{
+	"slug": "2026-12-06-openai-anthropic-crypto",
+	"title": "OpenAI와 Anthropic, 미공개 AI 모델이 인터넷 암호의 수학적 약점을 찾았다고 직접 확인했습니다",
+	"description": "OpenAI와 Anthropic이 12월 5일 공동성명에서, 아직 공개하지 않은 AI 모델을 테스트하다 인터넷 암호의 수학적 약점을 각자 찾았다고 확인했습니다. 두 회사는 자체 양자내성암호 전환을 2027년 상반기로 앞당깁니다.",
+	"publishedAt": "2026-12-06T12:57:29.870Z",
+	"updatedAt": "2026-12-05T22:13:24.347+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "인터넷 암호 경보가 이어진 과정 (공동성명, NSA, FT)",
+			"caption": [
+				{
+					"text": "인터넷 암호 경보가 이어진 과정 (공동성명, NSA, FT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "인터넷을 지키는 암호에 처음부터 있던 수학적 약점을, 아직 공개되지 않은 AI가 찾아냈습니다. OpenAI와 Anthropic이 직접 확인했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사는 12월 5일(현지 시간) 공동성명을 내고, 최근 몇 달 사이 출시 전 모델을 테스트하던 연구원들이 각자 이 약점을 찾았다고 설명했습니다. 프로그램 버그가 아니라 암호의 바탕이 되는 수학 자체의 약점이라고 합니다. 다만 대중에게 당장 위협이 되는 수준은 아니라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어떤 암호인지는 성명에 없고, 어떻게, 언제 찾았는지도 공개하지 않기로 했습니다. 양자컴퓨팅 연구자 스콧 애런슨은 같은 날 블로그에서 타원곡선 암호, RSA, 디피-헬먼 가운데 일부일 가능성이 높다고 봤습니다. 웹사이트 접속과 메신저 암호화에 널리 쓰이는 방식입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 3일 영국 경제지 Financial Times가 두 회사 이름을 먼저 보도했을 때는 공식 확인이 없었는데("
+				},
+				{
+					"text": "지난 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-04-cloudflare-pqc-2027"
+				},
+				{
+					"text": "), 이틀 만에 두 회사가 직접 입장을 냈습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-openai-anthropic-crypto/105fcb8371692c4fcb98fb5a.png",
+			"width": 800,
+			"height": 406,
+			"alt": "공동성명 원문 (Anthropic)",
+			"caption": [
+				{
+					"text": "공동성명 원문 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새 표준인 양자내성암호(양자컴퓨터로도 풀기 어렵게 만든 새 암호)는 다른 수학 원리를 써서 이번 약점과 상관이 없다고 합니다. 11월 30일 Anthropic이 공개한 암호 논문과도 별개의 발견입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사는 자체 시스템을 양자내성암호로 바꾸는 일정을 '몇 년 뒤'에서 2027년 상반기로 앞당겼고, 핵심 시스템은 그보다 먼저 바꿉니다. AI는 빠르게 발전하고 미국 연구소만 AI를 연구하는 것도 아니라며, 누구든 미국 국가안보국(NSA)이 제시한 조치를 따라 대비할 수 있다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사는 발견 내용을 볼 수 있는 사람을 줄이고 가장 강한 모델의 보안을 높였습니다. 서비스 중인 모델과 내부 모델이 널리 쓰이는 암호를 공격하는 데 도움을 주지 못하도록 안전장치도 늘리고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개인이 따로 바꿀 설정은 지난 글 때와 마찬가지로 없습니다. 새 암호는 브라우저와 앱 업데이트로 들어옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "처음부터 있던 약점을 AI가 찾았다는 걸 개발사가 직접 인정했다는 점에서, 이번 성명은 지난 보도들과 무게가 다른 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Anthropic",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+				},
+				{
+					"text": ", 분석: "
+				},
+				{
+					"text": "Scott Aaronson 블로그",
+					"href": "https://scottaaronson.blog/?p=10454"
+				},
+				{
+					"text": ", 미국 정부 발표: "
+				},
+				{
+					"text": "NSA (12월 2일)",
+					"href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "인터넷 암호 경보가 이어진 과정 (공동성명, NSA, FT)",
+			"url": "/blog/2026-12-06-openai-anthropic-crypto/2ef1751be082a8cc68f8e3a8.png"
+		},
+		{
+			"kind": "png",
+			"caption": "공동성명 원문 (Anthropic)",
+			"url": "/blog/2026-12-06-openai-anthropic-crypto/105fcb8371692c4fcb98fb5a.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-06-openai-anthropic-crypto",
+		"bodySha256": "b26de43a50974fa06212457e2c038880997f4d926de6b7293b2f48784382463d",
+		"source": "dashboard",
+		"savedAt": "2026-12-05T22:13:24.347+00:00"
+	}
+}
