@@ -1,0 +1,241 @@
+{
+	"slug": "2026-12-07-talk-cherny",
+	"title": "Claude Code head Boris Cherny advises deleting your CLAUDE.md every six months",
+	"description": "In a Y Combinator conversation released on July 27, Boris Cherny, head of Claude Code at Anthropic, advised deleting your CLAUDE.md, skills, and hooks every six months. You then add instructions back only when the model keeps getting stuck in the same place. I also cover how the team deleted 80% of the Claude Code system prompt for Opus 5, and his advice not to make instructions overly detailed.",
+	"publishedAt": "2026-12-07T03:48:57.971Z",
+	"updatedAt": "2026-12-07T01:45:40.122+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-07-talk-cherny/b88f045b866b87dd7d1ffcba.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-07-talk-cherny/b88f045b866b87dd7d1ffcba.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-talk-cherny/ac07603d43761f5e113d00a2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Boris Cherny on deleting CLAUDE.md every six months (Y Combinator)",
+			"caption": [
+				{
+					"text": "Boris Cherny on deleting CLAUDE.md every six months (Y Combinator)"
+				}
+			],
+			"poster": "/blog/2026-12-07-talk-cherny/b88f045b866b87dd7d1ffcba.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Boris Cherny, head of Claude Code, advises deleting your CLAUDE.md, skills, and hooks every six months. His reason is that instructions an older model needed may not be needed by a new one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The conversation was released on the Y Combinator YouTube channel on July 27. It took place on stage at Startup School 2026, an event YC holds for founders. YC managing partner Diana Hu spoke with Cherny for 36 minutes, the day after Anthropic released Opus 5."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CLAUDE.md is a memo of instructions that Claude Code reads first every time it starts work. It records a project's rules and common mistakes. Skills are bundles of guidance on how to do specific tasks, and hooks are rules that run automatically at set moments. All of them are instructions people give Claude in advance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cherny said the Claude Code team substantially rewrites the system prompt, its base set of instructions, every time a new model comes out. Models differ a lot in character, so instructions written for a model from three months ago may not fit the next one at all. For Opus 5, the team deleted 80% of the system prompt. Many of those instructions had been added to correct things the model should have done on its own but couldn't. Opus 5 simply does them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also explained how they delete. Following the method researchers use, they delete the entire system prompt, then restore it one line at a time and check what effect each line has. Cherny said they are finding that the model actually behaves a little more intelligently with all of these instructions removed. He added, however, that a product still needs some instructions that make it easier for people to use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The advice to delete every six months came in answer to the host's question of whether everyone building AI products should cut this aggressively. Cherny said of course, and recommended the same approach to people who don't build AI products and simply use Claude Code. With Opus 5 in particular, he said he really recommends trying it with all of these deleted."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interview is from July, but I summarized it because it is worth revisiting each time a new model comes out. I think the same exercise is worth trying on instructions you wrote once and forgot, such as ChatGPT custom instructions."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-talk-cherny/d3f794d936bf9e2daa7b967f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Boris Cherny explaining the order for adding deleted instructions back (Y Combinator)",
+			"caption": [
+				{
+					"text": "Boris Cherny explaining the order for adding deleted instructions back (Y Combinator)"
+				}
+			],
+			"poster": "/blog/2026-12-07-talk-cherny/efdccaf5e276c2e3c1afbccc.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also explained the order for filling things back in after deleting. The first step is to delete. The next step is to use it. Guessing in advance which instructions a model will need is easy to get wrong, so run it yourself and see where it fails and what it does well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only when you see it getting stuck in the same place again and again do you add that instruction back. He also gave a reason not to add it too early. The model reads these instructions every time it is used, so you need to confirm that an instruction is really necessary."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cherny said this is unlike any engineering done before. In the past, systems were designed at scale from the start, and changing their structure could take months, or even years at large companies. But a model, he said, is closer to a living organism. Each generation has a slightly different character, so you have to spend time getting to know it and adjust to it."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-talk-cherny/c93bc77ea65658989e815be4.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Boris Cherny on giving the model slightly harder tasks (Y Combinator)",
+			"caption": [
+				{
+					"text": "Boris Cherny on giving the model slightly harder tasks (Y Combinator)"
+				}
+			],
+			"poster": "/blog/2026-12-07-talk-cherny/10bb71a6d0d3674d0693db21.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He went on to say you should give the model tasks slightly harder than you think it can handle. The most common mistake Cherny sees is giving overly detailed instructions. That means telling it to do this, then this, and setting the order down to steps 1, 2, 3, and 4."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said this approach does not suit today's models. Instead, explain only the task, the boundaries it must respect, and the criteria for calling it done, then leave it and come back a little later. This would not have worked even six months ago, but it works now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said prompt engineering is changing too. The skill needed now is to give Claude a task that looks a bit beyond it, and to give it a way to check its own results as it works. He added that this verification is probably the most important part, yet it is the part people don't do well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He gave an example he had tried himself. He asked Claude running in Slack to rebuild the Claude desktop app, built with web technology (Electron), in Swift, Apple's app development language. The instructions were to launch the existing app in a Mac virtual machine, take screenshots, compare them pixel by pixel with the new app, and not stop until it was done. At the time of the conversation, the job had been running for more than two weeks. Claude had created its own Slack channel and was posting progress screenshots every few minutes. He estimated that thousands to tens of thousands of agents had been used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked how people can use Claude the way he does, he answered half-jokingly: don't listen to LinkedIn influencers, and don't read Twitter. Everyone looks for a trick that works in one go, he said, but there isn't one. Give it a task that is too hard, give it tools to check its results the way you would if you did the work yourself, see where it gets stuck, and fix that. He said people now need to learn to treat the model like a colleague, and that today's models have reached that level of intelligence."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As for what the people who use Claude best have in common, he pointed to an experimental attitude. Forget what you learned from earlier models and the theory you learned in class. Hand it work, see where it gets stuck, and adjust. He said the people doing best right now are those who know to try again with ideas that did not work before."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "qyPCVqFUyDo",
+			"title": "Boris Cherny: We Cut 80% of Claude Code’s Prompt",
+			"thumbnail": {
+				"src": "/blog/2026-12-07-talk-cherny/758b58096d16bb9bef88b6ab.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "Y Combinator YouTube",
+					"href": "https://www.youtube.com/watch?v=qyPCVqFUyDo"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Boris Cherny on deleting CLAUDE.md every six months (Y Combinator)",
+			"url": "/blog/2026-12-07-talk-cherny/b88f045b866b87dd7d1ffcba.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Boris Cherny explaining the order for adding deleted instructions back (Y Combinator)",
+			"url": "/blog/2026-12-07-talk-cherny/efdccaf5e276c2e3c1afbccc.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Boris Cherny on giving the model slightly harder tasks (Y Combinator)",
+			"url": "/blog/2026-12-07-talk-cherny/10bb71a6d0d3674d0693db21.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-07-talk-cherny",
+	"sourceSha256": "0c8da61be5db9664de156d965251064458efcfd9992b1a144c550cfadfefd36b",
+	"sourceUpdatedAt": "2026-12-07T01:45:40.122+00:00",
+	"translationPublishedAt": "2026-12-07T03:54:05.902Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-07T03:54:05.902Z"
+	}
+}
