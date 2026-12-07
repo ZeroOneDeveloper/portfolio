@@ -1,0 +1,264 @@
+{
+	"slug": "2026-12-07-talk-altman",
+	"title": "Sam Altman says he can't be sure it's safe to let AI fully improve itself",
+	"description": "OpenAI CEO Sam Altman said on an a16z podcast released December 6 (US time) that he cannot be sure it would be safe to leave AI fully in charge of improving AI. He said there need to be shared limits on how fast and how far it can go. He also said he cannot confidently predict even 2029 right now.",
+	"publishedAt": "2026-12-07T07:10:19.359Z",
+	"updatedAt": "2026-12-06T20:51:17.666+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-07-talk-altman/3f4844eebaae1fd7e833bf15.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-07-talk-altman/3f4844eebaae1fd7e833bf15.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-talk-altman/f58fdbe142e2ede4b93b1713.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Sam Altman on the need for shared limits on AI progress (a16z)",
+			"caption": [
+				{
+					"text": "Sam Altman on the need for shared limits on AI progress (a16z)"
+				}
+			],
+			"poster": "/blog/2026-12-07-talk-altman/3f4844eebaae1fd7e833bf15.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI CEO Sam Altman said he cannot be sure that letting AI fully improve AI on its own would cause no problems for people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said this in an episode of the podcast from US venture capital firm a16z, released December 6 (US time). a16z co-founder Ben Horowitz and Erik Torenberg spoke with Altman for 46 minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Altman called himself a natural-born tech accelerationist, someone who thinks faster technological progress is better. So arguing that we should not go as fast as possible, or that we should set a ceiling and not go past it, is not an easy position for him. He called it a reluctant conclusion. Still, he said it matters far more that people continue to do well and stay in control of the future."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What worries him is recursive self-improvement (RSI). In RSI, AI does AI research on its own to build a better AI, and that AI then builds an even better one. Altman said he didn't know what the two hosts thought, but he could not be sure that pressing this button all the way would turn out fine for people. That is why, he said, we need shared limits on how fast and how far it can go."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also explained why. If AI becomes far smarter than people, it is hard to get a sense of what it could do. He said the point of limiting how smart AI can get compared with people is to keep understanding what is happening and to be able to see what lies ahead. Things we do not fully understand may also be harder to control."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said it would not be a permanent limit, though. His reasoning is that machines will get better at explaining things to people, and that people will also get smarter through biological discoveries or technology that connects brains and machines. Even so, he said the gap between people and AI seems important for now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 30, OpenAI published a post under the names of Altman and president Greg Brockman, titled \"People must stay in control of the future.\" In it, they proposed a limit on how much smarter than people superintelligence can become. The post said the limit could rise as confidence in safety techniques grows and as human capabilities increase. It gives no specific figures, however."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In this conversation, Altman said he is discussing the proposal with other AI labs and is working on a more concrete version. He also said he is fairly optimistic that they can reach an agreement."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Since the head of the company that has led the way in building AI is the one raising limits, I think how quickly the AI we use gets better may also depend on this agreement."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-talk-altman/051e20697de8e2045921582b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Sam Altman saying he cannot confidently predict even 2029 (a16z)",
+			"caption": [
+				{
+					"text": "Sam Altman saying he cannot confidently predict even 2029 (a16z)"
+				}
+			],
+			"poster": "/blog/2026-12-07-talk-altman/6724d40f3153b9e6795ff667.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Early in the conversation, Altman said the strangest thing about living through the singularity is that time has started to feel strange. The singularity is the point at which technological progress speeds up beyond control. He said this hits him harder than any change he has felt in his life so far."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The second strangest thing, closely tied to the first, is that how far ahead we can see has shrunk sharply. He said it seems that in 2000 you could predict 2020 fairly accurately, and in 2020 you could still predict 2025 fairly accurately, but now he cannot confidently predict even 2029."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said that, as people in San Francisco put it, we are right at the edge of the singularity. What he looks forward to most is doing a thousand years', or a hundred years', worth of science in a single year. He said this will take an enormous amount of compute."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also mentioned this year's results in mathematics. He said it is now possible to pour enormous compute into a single problem, and that 10,000 AI agents working together can do things that would be hard to imagine 10,000 people doing by coordinating without a leader. Agents are AI that handle assigned tasks on their own. They don't let ego get in the way. When they see a better idea, they drop what they were doing right away and focus only on solving the problem."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The conversation opened with cryptography. A host asked about a joint statement from eight companies, including OpenAI, urging a quick switch to encryption that can withstand quantum computers. Altman said models' math skills are improving very quickly, and he expects models that are good at math to find serious flaws in today's cryptographic systems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said, however, that he is not aware of any imminent crisis. Because it is a difficult transition, it is better to start moving quickly now. He added that those with AI models that are very good at math should use them, together with governments, to build new encryption that will hold up longer."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-talk-altman/ab74d3a228e66a7eab75b7ca.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Sam Altman criticizing the AI industry's \"happy pets\" message (a16z)",
+			"caption": [
+				{
+					"text": "Sam Altman criticizing the AI industry's \"happy pets\" message (a16z)"
+				}
+			],
+			"poster": "/blog/2026-12-07-talk-altman/04faac6d1d2949d6324c62ae.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the end of the conversation, they discussed why public opinion on AI is so much worse in the US than in other countries. Altman said Americans feel they have a lot to lose from AI, while people in poorer countries see much more to gain."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He then questioned the promise the AI industry itself has been making. In effect, it said: we will give you material abundance, and in return you give us your freedom, your agency and your power to write your own future. Most Americans are already fairly well off, and they truly value freedom and the power to decide their own future. If what AI companies are saying is that people can live as happy pets, he said, that sounds terrible to him and to most Americans."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He expects that the more we show a world where people use as much AI as they need, create value through their own work and can change the broader direction of things, the better people will feel about AI."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "oXqDllZfe5g",
+			"title": "Sam Altman on Why The Future is Getting Harder to Predict",
+			"thumbnail": {
+				"src": "/blog/2026-12-07-talk-altman/6d7a72f3e0486a798b2dfe34.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "a16z YouTube",
+					"href": "https://www.youtube.com/watch?v=oXqDllZfe5g"
+				},
+				{
+					"text": ", OpenAI proposal: "
+				},
+				{
+					"text": "People must remain in control of the future",
+					"href": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Sam Altman on the need for shared limits on AI progress (a16z)",
+			"url": "/blog/2026-12-07-talk-altman/3f4844eebaae1fd7e833bf15.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Sam Altman saying he cannot confidently predict even 2029 (a16z)",
+			"url": "/blog/2026-12-07-talk-altman/6724d40f3153b9e6795ff667.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Sam Altman criticizing the AI industry's \"happy pets\" message (a16z)",
+			"url": "/blog/2026-12-07-talk-altman/04faac6d1d2949d6324c62ae.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-07-talk-altman",
+	"sourceSha256": "98599047dccdc48c20bf4dca818576867c7e82a8aefb155cc1b66a8c1b53a4d7",
+	"sourceUpdatedAt": "2026-12-06T20:51:17.666+00:00",
+	"translationPublishedAt": "2026-12-07T07:15:43.089Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-07T07:15:43.089Z"
+	}
+}
