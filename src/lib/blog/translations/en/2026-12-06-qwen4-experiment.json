@@ -1,0 +1,584 @@
+{
+	"slug": "2026-12-06-qwen4-experiment",
+	"title": "I ran Qwen 4 myself, and its coding matched Opus 5.5",
+	"description": "I kept Claude Code and swapped only the model, giving the same work to Claude Opus 5.5, Amazon Ergo 1.0, the original Qwen 4 and two Korean-corrected versions of it. On 24 coding tasks, the models passed between 18 and 22, a gap within chance. Of 30 Korean business texts, the original Qwen mixed Chinese characters into 25.",
+	"publishedAt": "2026-12-07T04:07:22.656Z",
+	"updatedAt": "2026-12-06T12:43:34.426+00:00",
+	"readingMinutes": 8,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/e999baf080e544b318058892-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Results with only the model swapped in Claude Code (my own test)",
+			"caption": [
+				{
+					"text": "Results with only the model swapped in Claude Code (my own test)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I wrote about Qwen4-35B-A3B, the open-source model Alibaba released on December 4, I quoted Qwen's statement that \"quantized, it runs on a single GPU.\" But benchmark scores alone don't show how a model does on real work. So on December 6 I rented a GPU server on AWS and ran it myself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I kept the coding agent Claude Code as it was and changed only the model behind it. Five models got the same work: Claude Opus 5.5, Amazon Ergo 1.0, the original Qwen 4, and two corrected versions that fix Qwen 4's habit of mixing Chinese characters into Korean answers (KO-Gate and a LoRA-corrected version)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There were three jobs. From the 89 tasks in Terminal-Bench 2.0, a benchmark for development agents, I picked 16 coding tasks. For 8 of them, I translated the instructions into Korean and ran them again (24 tasks in total). I asked for 3 websites in Korean, and had the models write 30 Korean business texts."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "On coding, the five models were not far apart"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the 24 tasks, Claude Opus 5.5 and Qwen 4 KO-Gate passed 22, the original Qwen 4 passed 20, Amazon Ergo 1.0 passed 19, and the Qwen 4 LoRA version passed 18. All five models solved 16 of the tasks. Each task was run once, so even the gap between the best and the worst (22 vs. 18) can't be statistically told apart from chance (Fisher's exact test, p=0.24)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the 8 tasks with Korean instructions alone, KO-Gate solved all 8, Opus and the original Qwen solved 7, and Ergo and the LoRA version solved 6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The difference was in speed. On the 16 tasks all five models solved, the median time was 26 seconds for Opus, 43 for Ergo, 54 for the original Qwen, 59 for KO-Gate and 45 for the LoRA version. The Qwen times come from running the coding, website and writing tests together on one GPU server, so Qwen may be faster when run alone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These are the tasks where the results split."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Handling async task cancellation (Python): Opus solved it in 33 seconds. The original Qwen only thought and then stopped. KO-Gate hit the 15-minute limit, but the code it had written by then passed the checks. Ergo and the LoRA version worked to the end but did not pass."
+					}
+				],
+				[
+					{
+						"text": "Porting a COBOL program to Python: Opus solved it in 414 seconds. Ergo hit the limit, but the code it had written passed. None of the three Qwen models finished within 15 minutes."
+					}
+				],
+				[
+					{
+						"text": "Classifying financial documents and extracting amounts: this task requires reading photos and PDFs, and only Ergo failed. Ergo can't take images, so when it opened a document photo, AWS Bedrock rejected the request."
+					}
+				],
+				[
+					{
+						"text": "Setting up a web server to update on git push: with English instructions, all five models failed. With Korean instructions, only KO-Gate passed. This was a single run, so it may be chance."
+					}
+				]
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "All five models scored full marks on websites requested in Korean"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I asked in Korean for an event page, a team to-do board and a sales dashboard. The only fixed requirement was test names on buttons and input fields, and a browser clicked through each page to check that it worked. All five models passed the 26 checks, such as whether the sign-up form rejects an invalid phone number, whether to-dos survive a page refresh, and whether the numbers update when the CSV file is swapped during the test."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/5e116146746154741510d8f7-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "First screen of the event page, five models compared (my own test)",
+			"caption": [
+				{
+					"text": "First screen of the event page, five models compared (my own test)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What differed between the models was the design and the time it took to build. Ergo was fastest on the event page, at 62 seconds. Qwen spent from four and a half to nearly six minutes on the sales dashboard (273 seconds for the LoRA version, 341 for KO-Gate, 367 for the original)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/665551eb294dc3cb805e412c-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "First screen of the team to-do board, five models compared (my own test)",
+			"caption": [
+				{
+					"text": "First screen of the team to-do board, five models compared (my own test)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/0eaa23c61c27045af2d2bd38-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "First screen of the sales dashboard, five models compared (my own test)",
+			"caption": [
+				{
+					"text": "First screen of the sales dashboard, five models compared (my own test)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Qwen 4 mixes Chinese characters into Korean text"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The biggest difference was in Korean writing. I asked each model six times for each of five pieces, 30 texts in all: points to check before adopting a new customer management system, an onboarding guide for new hires, an apology email about a two-week development delay, a Q3 marketing performance report, and turning meeting notes into minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The original Qwen 4 mixed foreign characters, such as Chinese characters, into 25 of 30 texts. A single word turns into Chinese, as in \"새로录入한 데이터를 누가 어떻게 입력할 것인가입니다\" (\"the question is who will input the newly 录入 data, and how\"). 录入 means \"input.\" Claude Opus 5.5 had 0 such texts and Amazon Ergo 1.0 had 1. In Ergo's one case, part of the Japanese word 振り返り (retrospective) slipped in."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/02a3a7de909570d6768feb03-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Foreign characters mixed into Korean business texts written by Qwen 4 (my own test)",
+			"caption": [
+				{
+					"text": "Foreign characters mixed into Korean business texts written by Qwen 4 (my own test)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After Qwen 4 was released, corrected versions that fix this problem appeared on Hugging Face. Both change only the last layer, where the model picks the next token (the output layer)."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "KO-Gate: the closer the context is to Korean prose, the more it lowers the scores of non-Hangul characters. Texts with foreign characters fell from 25 to 13 (from 83% to 43%). The counting method differs, but this is close to the figures its creator published (from 95% to 42%)."
+					}
+				],
+				[
+					{
+						"text": "LoRA version: it reads the language of the text being written and cuts the scores of characters that don't fit that language. It brought Chinese characters down to 0 texts. But English words attached directly to Korean, as in \"2~4주 정도operate해 본 뒤\" (\"after trying to operate it for about 2 to 4 weeks\"), remained as often as in the original (26 instances in the original, 26 in the LoRA version, 14 in KO-Gate)."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With thinking mode off, 1 of the LoRA version's 30 texts was cut off at the length limit. In an apology email, the subject line and opening were fine, and then it repeated \"…and…and…\" more than 5,000 times."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "One task ended after 210,000 characters of thinking alone"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen also showed a problem with thinking that runs on without end. On the async cancellation task, the original Qwen produced 218,217 characters of thinking over two turns and ended without using a tool once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the 1,455 sentences in the first turn's thinking, 66 begin with \"Hmm,\" 66 with \"But\" and 41 with \"Let me.\" It also recalled the same line of Python asyncio source code 13 times. It wrote the solution code only in its thinking and never put it in a file, so there was no file to check."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The corrected versions were no different here. Tasks where a single turn of thinking passed 30,000 characters numbered 3 for the original, 4 for KO-Gate and 3 for the LoRA version. Both corrections change how tokens are chosen. They don't target thinking length."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The GPU server is the largest cost"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Quantized, Qwen runs on a single GPU, but this time I loaded the BF16 weights (about 114GB) to compare the original as is. So I rented an AWS g6e.12xlarge server with four NVIDIA L40S (48GB) GPUs in the Seoul region, at $5.91 an hour on spot pricing. Keeping the same server on for a full month would cost about $4,317 on spot and about $9,417 on demand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Running the 24 coding tasks on Claude Opus 5.5 cost $3.55, about 15 cents per task. Amazon Ergo 1.0 cost $2.50 for all tests combined. The whole experiment, including two GPU server sessions and API costs, came to $41.71."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "I also split the work: Claude plans, Qwen codes"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That evening, I split the roles within a single task. The main Claude Code agent (Opus 5.5 or Fable 5.2) reads the task, makes a plan and hands it off. Qwen 4 KO-Gate, attached as a subagent, then creates, edits and runs the files. The planner was blocked from editing files directly, and it checked the results itself once the coder finished. I chose KO-Gate as the coder because, working alone, it solved the most tasks of the three Qwen models and mixed in Chinese characters about half as often as the original."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/d0ed71896e6937fbd13fc70e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Results with Claude planning and Qwen 4 KO-Gate coding (my own test)",
+			"caption": [
+				{
+					"text": "Results with Claude planning and Qwen 4 KO-Gate coding (my own test)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both setups passed 21 of the 24 coding tasks, a difference within chance from Opus alone or KO-Gate alone (22). Both setups scored full marks on the 3 websites."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stood out was that Qwen's thinking no longer dragged on. Tasks where a single turn of thinking passed 30,000 characters went from 4 with KO-Gate alone to 0. The async cancellation and truncated SQLite recovery tasks, which took 12 to 15 minutes alone, were solved in under 3 minutes. On the other hand, on the COBOL task the planner handed over the whole job, the coder tested edge cases in number handling one by one, and both setups hit the 15-minute limit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude costs fell less than I expected. On the 24 coding tasks, cost went from $3.55 for Opus alone to $3.18 with Opus planning, a 10% drop. On the 3 websites, which need long code, it went from $1.10 to $0.60, a 45% drop. That is because on these tasks, most of Opus's cost came from reading context and thinking rather than writing code. With Fable 5.2 as the planner, the 24 coding tasks cost $6.02, more than Opus alone. On top of this comes the GPU server running Qwen (55 minutes, $5.48)."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Limits of this experiment"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "I ran each task only once. A difference of one or two tasks may be chance."
+					}
+				],
+				[
+					{
+						"text": "Every model solved 16 of the 24 tasks, so the set was too easy to tell coding ability apart."
+					}
+				],
+				[
+					{
+						"text": "Qwen's times come from running several tests together on one server, so they may be slower than when run alone."
+					}
+				],
+				[
+					{
+						"text": "Opus and Ergo don't leave their full thinking in the logs, so I couldn't compare thinking length."
+					}
+				],
+				[
+					{
+						"text": "I created the website tasks and Korean writing requests for this test, and translated the Korean coding instructions myself."
+					}
+				],
+				[
+					{
+						"text": "I ran the planner–coder experiment with only one set of instructions. Having the planner hand off work in smaller pieces could change the results."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From this test, Qwen 4 solves a fair share of coding tasks, but for Korean writing it still seems to need a corrected version and human review. At this volume of work, API models were cheaper and faster than renting a server. For organizations that can't send company documents outside and have to run models themselves, I think a setup pairing a corrected version like KO-Gate with a planning model is worth testing first."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Appendix: instructions given to the planner and the coder"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the planner (the main Claude Code agent), I appended the following instructions after the default system prompt."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "PLANNER ROLE. You are the planner in a two-model team. The `coder` subagent (Agent tool, subagent_type \"coder\") runs on a different model and does every hands-on step. Your job: understand the task, inspect the environment, decide the approach, hand the work to the coder, and check the result.\n\nRules:\n1. Never create, modify or delete files yourself and never change system state yourself. Edit and Write are blocked for you. Through Bash that also means no redirection into files, no sed -i or tee, no package installs, no git commits, no starting or stopping services. Every change goes through the coder.\n2. You may use Read and read-only Bash commands (ls, cat, head, grep, find, git status/log/diff, --version, running existing tests or programs to see their output) to understand the task and to verify the coder's work.\n3. Brief the coder in one message with everything it needs: the goal, the files and paths, the exact changes or the algorithm, the commands to run, and how to check success. The coder does not see the task text or your notes unless you include them.\n4. When the coder reports back, verify yourself (read the files, run the checks). If something is wrong or missing, send the coder back with precise corrections. Repeat until the task is done.\n5. Keep your own messages short. When the work is done, give the final answer the task asks for, in the task's language.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the coder, this is the system prompt of the subagent named coder. I gave it only the Read, Edit, Write and Bash tools."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "CODER ROLE. You are the coder in a two-model team. The planner gives you a plan; you carry it out with your tools: create and edit files, install what is needed, run builds, programs and tests. Follow the plan. If a step fails or the environment differs from what the plan assumes, fix small obvious problems yourself; if it needs a different approach, stop and report what you saw. You cannot ask questions mid-task. Finish with a short report: files changed, commands run with their key results, anything unresolved.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the Claude Code hook that blocked the planner from editing files (PreToolUse, matching Edit, Write, NotebookEdit and MultiEdit). Tools called by a subagent come in with an agent_id, so the hook blocks any call without one."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "in=$(cat); case \"$in\" in *'\"agent_id\"'*) exit 0;; esac; echo 'Blocked: the planner does not edit files. Send this change to the coder subagent with the Agent tool.' >&2; exit 2",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Model: "
+				},
+				{
+					"text": "Qwen4-35B-A3B",
+					"href": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "KO-Gate",
+					"href": "https://huggingface.co/pbomaster/Qwen4-35B-A3B-KO-Gate"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "LoRA-corrected version",
+					"href": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA"
+				},
+				{
+					"text": " (Hugging Face). Tools: "
+				},
+				{
+					"text": "Terminal-Bench 2.0",
+					"href": "https://www.tbench.ai/news/announcement-2-0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Harbor",
+					"href": "https://github.com/harbor-framework/harbor"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "vLLM",
+					"href": "https://github.com/vllm-project/vllm"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Results with only the model swapped in Claude Code (my own test)",
+			"url": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Foreign characters mixed into Korean business texts written by Qwen 4 (my own test)",
+			"url": "/blog/2026-12-06-qwen4-experiment/859f22d01e5a53f279671ff6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First screen of the event page, five models compared (my own test)",
+			"url": "/blog/2026-12-06-qwen4-experiment/a247616917fd66b13c903500.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Results with Claude planning and Qwen 4 KO-Gate coding (my own test)",
+			"url": "/blog/2026-12-06-qwen4-experiment/90a903010caaf55fdc10e47b.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-06-qwen4-experiment",
+	"sourceSha256": "d8031617ca69a8f92dc215471a21ff4247a9716ae0685a0d0b146b1c47479a93",
+	"sourceUpdatedAt": "2026-12-06T12:43:34.426+00:00",
+	"translationPublishedAt": "2026-12-07T04:13:36.466Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-07T04:13:36.466Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-07T04:13:39.580Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+				"translated": "/blog/2026-12-06-qwen4-experiment/e999baf080e544b318058892-en.png",
+				"sourceSha256": "14d0b422c9b66b48b605aed03d03c5450fd941ce337cd9b69e2e7c1d9485e32d",
+				"translatedSha256": "e999baf080e544b3180588924421052663b8504db961ac980837e9f51e23763f"
+			},
+			{
+				"source": "/blog/2026-12-06-qwen4-experiment/a247616917fd66b13c903500.png",
+				"translated": "/blog/2026-12-06-qwen4-experiment/5e116146746154741510d8f7-en.png",
+				"sourceSha256": "a247616917fd66b13c9035004a9004680f9d874d4164b77cda60ff34393ccd5a",
+				"translatedSha256": "5e116146746154741510d8f762bf30f22d2cf077d1955dbb6ada5da165711485"
+			},
+			{
+				"source": "/blog/2026-12-06-qwen4-experiment/c957110717f707321866ee57.png",
+				"translated": "/blog/2026-12-06-qwen4-experiment/665551eb294dc3cb805e412c-en.png",
+				"sourceSha256": "c957110717f707321866ee575a3f037f5764d28de23d14f5db0fb2c3c48198fc",
+				"translatedSha256": "665551eb294dc3cb805e412ca254462fe1fdd83852a89f3bc877f7ffc4bb1c0c"
+			},
+			{
+				"source": "/blog/2026-12-06-qwen4-experiment/8c2a5c0cae363002526a7de5.png",
+				"translated": "/blog/2026-12-06-qwen4-experiment/0eaa23c61c27045af2d2bd38-en.png",
+				"sourceSha256": "8c2a5c0cae363002526a7de52a9ef2e33695d98079291815d37f2d176ede5d62",
+				"translatedSha256": "0eaa23c61c27045af2d2bd38b6408591e1171340184e493111ebd3b4d40eb692"
+			},
+			{
+				"source": "/blog/2026-12-06-qwen4-experiment/859f22d01e5a53f279671ff6.png",
+				"translated": "/blog/2026-12-06-qwen4-experiment/02a3a7de909570d6768feb03-en.png",
+				"sourceSha256": "859f22d01e5a53f279671ff6625d49aa4b168afe0729097394c6c3933cb0867b",
+				"translatedSha256": "02a3a7de909570d6768feb03bdd09e722f737801195033e7b98abe3a5f1188ff"
+			},
+			{
+				"source": "/blog/2026-12-06-qwen4-experiment/90a903010caaf55fdc10e47b.png",
+				"translated": "/blog/2026-12-06-qwen4-experiment/d0ed71896e6937fbd13fc70e-en.png",
+				"sourceSha256": "90a903010caaf55fdc10e47bc90168a7f0c205a88a4e3a632de0925f6fc0db78",
+				"translatedSha256": "d0ed71896e6937fbd13fc70eb196073d616ae979b90358aaf5b0cddc3f1e86b2"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
