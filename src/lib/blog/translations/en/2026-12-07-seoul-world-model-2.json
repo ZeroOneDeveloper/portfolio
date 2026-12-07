@@ -1,0 +1,205 @@
+{
+	"slug": "2026-12-07-seoul-world-model-2",
+	"title": "Naver and KAIST's Seoul World Model 2 makes video of what 140mm of rain an hour would do to Namsan",
+	"description": "Seoul World Model 2, from researchers at KAIST, Naver and Seoul National University, takes a question such as \"what if 140mm of rain an hour fell on Namsan\", looks up real terrain and building records, and turns that scene into video. The code and model are slated for release.",
+	"publishedAt": "2026-12-07T13:25:20.932Z",
+	"updatedAt": "2026-12-07T10:21:08.03+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-seoul-world-model-2/a2c347eae0057f1483a72c4d.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Heavy rain simulation over Namsan (Seoul World Model 2)",
+			"caption": [
+				{
+					"text": "Heavy rain simulation over Namsan (Seoul World Model 2)"
+				}
+			],
+			"poster": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ask \"What would Namsan look like with 50mm, 100mm or 140mm of rain an hour?\" and the AI looks up real terrain and building records, then turns the scene into video."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is Seoul World Model 2, which researchers from KAIST, Naver AI Lab, Naver Labs and Seoul National University released as a paper on December 3. The attached video shows the same flight path over Huam-dong, below Namsan, rendered for a clear day and for three rainfall levels."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It produces numbers along with the video. Within 700m on either side of the flight path (4.25km², 6,615 buildings), it calculated that at 140mm an hour, 2.46km² of land could flood, with 4,393 buildings inside that area. On August 8, 2022, 141.5mm of rain an hour actually fell on Dongjak District in Seoul (Newsis)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-seoul-world-model-2/712fbeddbf449c560df483ea.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Street-level disaster simulation (Seoul World Model 2)",
+			"caption": [
+				{
+					"text": "Street-level disaster simulation (Seoul World Model 2)"
+				}
+			],
+			"poster": "/blog/2026-12-07-seoul-world-model-2/f46eb835a9f7abdc53915ca9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also makes scenes viewed from the street: roadside trees falling in a typhoon in Jamsil, the entrance of a Namsan tunnel collapsing, and a building on fire in Ttukseom."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AI reads the question and uses terrain, building and road records to decide how far the event will spread. It then plans a camera path, including the height to view it from. It finds real street photos and aerial photos along that path and edits them to show the event, and a video AI fills in the motion between them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first version, released in March, required a person to enter the scene description and camera path by hand, and could only show views from street level."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-seoul-world-model-2/501492636556362e7e698795.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Aerial-view simulation (Seoul World Model 2)",
+			"caption": [
+				{
+					"text": "Aerial-view simulation (Seoul World Model 2)"
+				}
+			],
+			"poster": "/blog/2026-12-07-seoul-world-model-2/a974b036a7687956c7b43540.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also makes scenes viewed from the sky, such as a total solar eclipse over Gwangalli, fireworks at Hwaseong Fortress in Suwon, and cherry blossoms at Seokchon Lake. Some videos fly continuously for up to 17.3km in a single run."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also takes the date and time into account. When asked to generate a flight over Namsan around sunrise in each season, the sun's position in the video matched the astronomically calculated position to within 2 degrees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is still at the research stage, though. The code and model are only marked as coming soon, so there is no service you can try yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers also note that some factors, such as drainage capacity, building condition and how people respond, are not fully reflected, so results may differ from what actually happens. The damage estimate the AI produced for 140mm an hour (₩478.5 billion to ₩1.4354 trillion) is also a maximum, based on the assumption that water rises to 1.3m."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, a video of a neighborhood I know going underwater feels far more real than a table of numbers. I think it could change how disaster preparedness is explained, to begin with."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Paper: "
+				},
+				{
+					"text": "Seoul World Model 2 (arXiv)",
+					"href": "https://arxiv.org/abs/2612.05086"
+				},
+				{
+					"text": ", video: "
+				},
+				{
+					"text": "project page",
+					"href": "https://seoul-world-model-2.github.io/"
+				},
+				{
+					"text": ", 2022 heavy rain: "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://mobile.newsis.com/view/NISX20220809_0001973183"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Heavy rain simulation over Namsan (Seoul World Model 2)",
+			"url": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Street-level disaster simulation (Seoul World Model 2)",
+			"url": "/blog/2026-12-07-seoul-world-model-2/f46eb835a9f7abdc53915ca9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Aerial-view simulation (Seoul World Model 2)",
+			"url": "/blog/2026-12-07-seoul-world-model-2/a974b036a7687956c7b43540.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-07-seoul-world-model-2",
+	"sourceSha256": "653a25893a2e3d9630e241ced8d2ecb2ea76956f2071b501579b2d573504bf17",
+	"sourceUpdatedAt": "2026-12-07T10:21:08.03+00:00",
+	"translationPublishedAt": "2026-12-07T13:30:49.625Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-07T13:30:49.625Z"
+	}
+}
