@@ -1,0 +1,219 @@
+{
+	"slug": "2026-12-07-rex-terminal",
+	"title": "Terraform creator Mitchell Hashimoto's team releases Rex, a free terminal you can also pick up on iPhone",
+	"description": "Superlogical, co-founded by Mitchell Hashimoto, creator of Terraform and Ghostty, made its terminal Rex free for everyone on December 3. Work keeps running on a Rex server, so AI coding agents don't stop when you close your laptop. You can pick up on an iPhone or iPad to follow along and reply.",
+	"publishedAt": "2026-12-07T08:44:23.581Z",
+	"updatedAt": "2026-12-07T08:23:25.528+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg",
+		"width": 760,
+		"height": 1520,
+		"thumb": {
+			"src": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg",
+			"width": 760,
+			"height": 1520
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-rex-terminal/7deedf6a95f0b57d1bbdc385.mp4",
+			"width": 1728,
+			"height": 1080,
+			"alt": "Following agent work across devices in Rex (Superlogical)",
+			"caption": [
+				{
+					"text": "Following agent work across devices in Rex (Superlogical)"
+				}
+			],
+			"poster": "/blog/2026-12-07-rex-terminal/ee9c7380b920ae8ee8c04645.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rex, a new terminal, is now available for free. AI coding agents keep working on a server after you close your laptop, and when you open your iPhone, the screen picks up right where you left off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Superlogical, a startup co-founded by Mitchell Hashimoto, creator of Terraform and Ghostty, removed its waitlist on December 3 and opened Rex for anyone to download. No invite or account is needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It started a public beta on October 5 and sent invites to about 140,000 people who had signed up. The company says tens of thousands of people now use it every day."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-07-rex-terminal/ad262701231b22fe47f5cd40.png",
+			"width": 760,
+			"height": 1520,
+			"alt": "Rex open on an iPhone (Superlogical)",
+			"caption": [
+				{
+					"text": "Rex open on an iPhone (Superlogical)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A terminal is the window where developers type commands. AI coding agents such as Claude Code and Codex also work inside this window."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Rex, work runs on a Rex server installed on your own computer or on a remote server. So work doesn't stop when you close the app or lose your connection, and when you open Rex on another device, you continue where you left off. Even after the server is updated or rebooted, Rex brings agents back to where they were."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, you can hand a task to an agent on your office computer, then check its progress on your iPhone while on the move, or reply to an agent that is waiting for your approval."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg",
+			"width": 2400,
+			"height": 1260,
+			"alt": "Claude Code working inside Rex (Superlogical)",
+			"caption": [
+				{
+					"text": "Claude Code working inside Rex (Superlogical)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you run several agents at once, Rex sorts their work into in progress, waiting for your reply, and done, and sends a notification if an agent has stopped. You can also copy text or an image on one device and paste it straight into another."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Agents can also operate Rex themselves. For example, an agent can run tests in a new window, wait for them to finish, read the results on screen, and send what needs fixing to another agent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Superlogical says Rex is free and will stay free. It does not collect usage data, and you can host the server yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are apps for Mac (macOS 15 or later) and for iPhone and iPad (iOS 26 or later), and the Rex server can be installed on Linux, Windows, and FreeBSD. The Windows app is still in alpha, and the company expects to release it in early 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rex is built on libghostty, the core of Ghostty, the terminal app Mitchell Hashimoto created earlier. The team includes Jack Pearkes, HashiCorp's first employee, and Alasdair Monk, former VP of Design at Vercel, among others. Investors include Stripe CEO Patrick Collison, Shopify CEO Tobias Lütke, and Vercel CEO Guillermo Rauch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Superlogical says it is starting with the terminal and plans to build tools that bring human work, automated work, and running live services together in a single session."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As more people hand agents tasks that take hours, I think the most welcome part is being able to check progress and reply right away even while you are away from your desk."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Rex is now available to everyone (Superlogical)",
+					"href": "https://www.superlogical.com/updates/rex-available-to-everyone"
+				},
+				{
+					"text": ", Introduction: "
+				},
+				{
+					"text": "Rex (Superlogical)",
+					"href": "https://www.superlogical.com/rex"
+				},
+				{
+					"text": ", Team and plans: "
+				},
+				{
+					"text": "Vision (Superlogical)",
+					"href": "https://www.superlogical.com/vision"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Following agent work across devices in Rex (Superlogical)",
+			"url": "/blog/2026-12-07-rex-terminal/ee9c7380b920ae8ee8c04645.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Rex open on an iPhone (Superlogical)",
+			"url": "/blog/2026-12-07-rex-terminal/ad262701231b22fe47f5cd40.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Claude Code working inside Rex (Superlogical)",
+			"url": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-07-rex-terminal",
+	"sourceSha256": "c5479f7f133bbeb7dc082e09810893e8a891493fb38443be61fa64e589e270b8",
+	"sourceUpdatedAt": "2026-12-07T08:23:25.528+00:00",
+	"translationPublishedAt": "2026-12-07T08:49:07.539Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-07T08:49:07.539Z"
+	}
+}
