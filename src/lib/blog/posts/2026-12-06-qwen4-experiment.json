@@ -1,0 +1,530 @@
+{
+	"slug": "2026-12-06-qwen4-experiment",
+	"title": "Opus 5.5 코딩 실력과 동일한 Qwen 4 모델, 직접 돌려봤습니다",
+	"description": "Claude Code에 모델만 바꿔 Claude Opus 5.5, Amazon Ergo 1.0, Qwen 4 원본과 한국어 보정판 두 가지에 같은 일을 맡겼습니다. 코딩 24문제는 18~22문제로 우연 범위 안이었고, 한국어 업무 글 30편 중 Qwen 원본은 25편에 한자가 섞였습니다.",
+	"publishedAt": "2026-12-07T04:07:22.656Z",
+	"updatedAt": "2026-12-06T12:43:34.426+00:00",
+	"readingMinutes": 8,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude Code에 모델만 바꿔 끼운 결과 (직접 실험)",
+			"caption": [
+				{
+					"text": "Claude Code에 모델만 바꿔 끼운 결과 (직접 실험)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 4일 Alibaba가 공개한 오픈소스 모델 Qwen4-35B-A3B를 소개하면서 \"양자화하면 GPU 한 장으로 돌아간다\"는 Qwen의 설명을 옮겼습니다. 그런데 실제로 일을 맡기면 어떤지는 벤치마크 점수만으로 알기 어려워서, 12월 6일 AWS에서 GPU 서버를 빌려 직접 돌려 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코딩 에이전트 Claude Code는 그대로 두고, 연결하는 모델만 바꿨습니다. Claude Opus 5.5, Amazon Ergo 1.0, Qwen 4 원본, 그리고 Qwen 4가 한국어 답에 한자를 섞는 문제를 고친 보정판 두 가지(KO-Gate, LoRA 보정판)까지 다섯 모델에 같은 일을 맡겼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맡긴 일은 세 가지입니다. 개발 에이전트 벤치마크인 Terminal-Bench 2.0의 89문제 중 코딩 16문제를 고르고, 그중 8문제는 지시문을 한국어로 옮겨 한 번 더 냈습니다(모두 24문제). 웹사이트 3개를 한국어로 요청했고, 한국어 업무 글 30편을 쓰게 했습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "코딩은 다섯 모델이 크게 다르지 않았습니다"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "24문제 중 Claude Opus 5.5와 Qwen 4 KO-Gate가 22문제, Qwen 4 원본이 20문제, Amazon Ergo 1.0이 19문제, Qwen 4 LoRA 보정판이 18문제를 통과했습니다. 16문제는 다섯 모델이 모두 풀었습니다. 문제마다 한 번씩 돌린 결과라, 가장 많이 푼 쪽과 가장 적게 푼 쪽의 차이(22 대 18)도 통계로는 우연과 구별되지 않습니다(피셔 정확 검정 p=0.24)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국어 지시 8문제만 보면 KO-Gate가 8문제를 모두 풀었고, Opus와 Qwen 원본이 7문제, Ergo와 LoRA 보정판이 6문제였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "차이는 속도에서 났습니다. 다섯 모델이 모두 푼 16문제의 소요 시간 중앙값은 Opus 26초, Ergo 43초, Qwen 원본 54초, KO-Gate 59초, LoRA 보정판 45초였습니다. Qwen은 GPU 서버 한 대에서 코딩, 웹사이트, 글 시험을 함께 돌린 값이라 혼자 돌리면 더 빠를 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "결과가 갈린 문제는 이렇습니다."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "비동기 작업 취소 처리(Python): Opus는 33초에 풀었습니다. Qwen 원본은 생각만 하다 끝났고, KO-Gate는 15분 제한에 걸렸지만 그때까지 써 둔 코드가 검사를 통과했습니다. Ergo와 LoRA 보정판은 끝까지 일했지만 통과하지 못했습니다."
+					}
+				],
+				[
+					{
+						"text": "COBOL 프로그램을 Python으로 옮기기: Opus는 414초에 풀었고, Ergo는 제한에 걸렸지만 써 둔 코드가 통과했습니다. Qwen은 세 모델 모두 15분 안에 끝내지 못했습니다."
+					}
+				],
+				[
+					{
+						"text": "재무 문서 분류와 금액 뽑기: 사진과 PDF를 읽어야 하는 문제인데, Ergo만 실패했습니다. Ergo는 이미지를 받지 못해서, 문서 사진을 열자 AWS Bedrock이 요청을 거절했습니다."
+					}
+				],
+				[
+					{
+						"text": "git push 하면 웹서버에 반영되게 설정하기: 영어 지시는 다섯 모델 모두 실패했고, 한국어 지시는 KO-Gate만 통과했습니다. 한 번 돌린 결과라 우연일 수 있습니다."
+					}
+				]
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "한국어로 시킨 웹사이트는 다섯 모델 모두 만점이었습니다"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "행사 소개 페이지, 팀 할 일 보드, 매출 대시보드를 한국어로 요청했습니다. 버튼과 입력칸에 검사용 이름만 붙이라고 정해 두고, 브라우저가 페이지를 직접 눌러 보며 기능을 확인했습니다. 신청 폼이 틀린 전화번호를 막는지, 새로고침해도 할 일이 남는지, 검사 때 CSV 파일을 바꾸면 숫자가 따라 바뀌는지 같은 검사 26개를 다섯 모델 모두 통과했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/a247616917fd66b13c903500.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "행사 소개 페이지 첫 화면, 다섯 모델 비교 (직접 실험)",
+			"caption": [
+				{
+					"text": "행사 소개 페이지 첫 화면, 다섯 모델 비교 (직접 실험)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델마다 달랐던 건 화면 디자인과 만드는 데 걸린 시간이었습니다. 행사 소개 페이지는 Ergo가 62초로 가장 빨랐고, Qwen은 매출 대시보드에 4분 반에서 6분 가까이 썼습니다(LoRA 보정판 273초, KO-Gate 341초, 원본 367초)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/c957110717f707321866ee57.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "팀 할 일 보드 첫 화면, 다섯 모델 비교 (직접 실험)",
+			"caption": [
+				{
+					"text": "팀 할 일 보드 첫 화면, 다섯 모델 비교 (직접 실험)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/8c2a5c0cae363002526a7de5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "매출 대시보드 첫 화면, 다섯 모델 비교 (직접 실험)",
+			"caption": [
+				{
+					"text": "매출 대시보드 첫 화면, 다섯 모델 비교 (직접 실험)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Qwen 4가 쓴 한국어 글에는 한자가 섞입니다"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가장 큰 차이는 한국어 글에서 났습니다. 새 고객 관리 시스템 도입 전 확인할 점, 신입 사원 온보딩 안내문, 개발 일정이 2주 늦어진 것을 알리는 사과 메일, 3분기 마케팅 성과 보고, 회의 메모를 회의록으로 정리하기를 모델마다 6번씩, 30편 받았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen 4 원본은 30편 중 25편에 한자 같은 외국 글자가 섞였습니다. \"새로录入한 데이터를 누가 어떻게 입력할 것인가입니다\"처럼 단어 하나가 중국어로 바뀌는 식입니다. 录入은 \"입력\"이라는 뜻입니다. Claude Opus 5.5는 0편, Amazon Ergo 1.0은 1편이었습니다. Ergo의 1편에는 일본어 振り返り(회고)의 일부가 섞였습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/859f22d01e5a53f279671ff6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Qwen 4가 쓴 한국어 업무 글에 섞인 외국 글자 (직접 실험)",
+			"caption": [
+				{
+					"text": "Qwen 4가 쓴 한국어 업무 글에 섞인 외국 글자 (직접 실험)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen 4가 공개된 뒤 이 문제를 고친 보정판이 Hugging Face에 올라왔습니다. 두 보정판 모두 모델이 다음 글자를 고르는 마지막 층(출력층)만 고친 것입니다."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "KO-Gate: 문맥이 한국어 서술에 가까울수록 한글이 아닌 글자의 점수를 낮춥니다. 외국 글자가 섞인 글이 25편에서 13편으로(83%에서 43%) 줄었습니다. 세는 방식은 다르지만, 만든 이가 공개한 수치(95%에서 42%)와 비슷합니다."
+					}
+				],
+				[
+					{
+						"text": "LoRA 보정판: 지금 쓰는 글의 언어를 읽고 그 언어에 맞지 않는 글자의 점수를 깎습니다. 한자는 0편으로 없앴지만, \"2~4주 정도operate해 본 뒤\"처럼 한글에 영어 낱말이 바로 붙는 경우는 원본만큼 남았습니다(원본 26곳, LoRA 보정판 26곳, KO-Gate 14곳)."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "생각 모드를 끈 LoRA 보정판의 글 30편 중 1편은 길이 한도에서 끊겼습니다. 사과 메일의 제목과 앞부분은 멀쩡하다가 \"…and…and…\"를 5천 번 넘게 되풀이했습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "생각만 21만 자를 하고 끝난 문제도 있었습니다"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen은 생각이 끝없이 길어지는 문제도 보였습니다. 비동기 작업 취소 문제에서 Qwen 원본은 두 차례에 걸쳐 21만 8,217자를 생각만 하고, 도구는 한 번도 쓰지 않은 채 끝냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첫 차례 생각 1,455문장 가운데 \"Hmm\"으로 시작한 문장이 66번, \"But\"이 66번, \"Let me\"가 41번 나옵니다. Python asyncio 소스 코드의 같은 한 줄을 13번 되풀이해 떠올리기도 했습니다. 답 코드는 생각 속에서만 쓰고 파일로 옮기지 않아서, 검사할 파일이 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보정판도 이 점은 같았습니다. 한 차례 생각이 3만 자를 넘은 문제가 원본 3개, KO-Gate 4개, LoRA 보정판 3개였습니다. 두 보정판은 글자를 고르는 방식을 고친 것이라, 생각 길이를 겨냥한 것은 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "비용은 GPU 서버 값이 가장 큽니다"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen은 양자화하면 GPU 한 장으로도 돌아가지만, 이번에는 원본 그대로 비교하려고 BF16 가중치(약 114GB)를 올렸습니다. 그래서 NVIDIA L40S(48GB) 4장이 달린 AWS g6e.12xlarge 서버를 서울 리전에서 빌렸고, 스팟 기준 시간당 5.91달러(약 7,800원)였습니다. 같은 서버를 한 달 내내 켜 두면 스팟으로 약 4,317달러(약 571만 원), 온디맨드로는 약 9,417달러(약 1,246만 원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.5로 코딩 24문제를 푸는 데는 3.55달러(약 4,700원), 문제당 15센트 정도가 들었습니다. Amazon Ergo 1.0은 모든 시험을 합쳐 2.50달러(약 3,300원)였습니다. 이번 실험 전체에는 GPU 서버 두 번과 API 비용을 합쳐 41.71달러(약 5만 5,000원)가 들었습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "계획은 Claude, 코딩은 Qwen에 나눠 맡겨 봤습니다"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 저녁에는 한 작업 안에서 역할을 나눴습니다. Claude Code 본체(Opus 5.5 또는 Fable 5.2)가 문제를 읽고 계획을 세워 넘기면, 하위 에이전트로 붙인 Qwen 4 KO-Gate가 파일을 만들고 고치고 실행합니다. 계획 쪽은 파일을 직접 고치지 못하게 막아 두고, 코딩 쪽이 끝내면 결과를 직접 확인하게 했습니다. 코딩 쪽은 KO-Gate가 혼자 풀었을 때 Qwen 세 모델 중 가장 많이 풀었고 한자 섞임도 원본의 절반 수준이라 골랐습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-06-qwen4-experiment/90a903010caaf55fdc10e47b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "계획은 Claude, 코딩은 Qwen 4 KO-Gate에 나눠 맡긴 결과 (직접 실험)",
+			"caption": [
+				{
+					"text": "계획은 Claude, 코딩은 Qwen 4 KO-Gate에 나눠 맡긴 결과 (직접 실험)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코딩 24문제 통과는 두 구성 모두 21문제로, Opus 혼자나 KO-Gate 혼자(22문제)와 우연 범위 안의 차이입니다. 웹사이트 3개는 두 구성 모두 만점이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "눈에 띈 건 Qwen의 생각이 길게 늘어지지 않았다는 점입니다. 한 차례 생각이 3만 자를 넘은 문제가 KO-Gate 혼자일 때 4개에서 0개가 됐고, 혼자서는 12~15분 걸린 비동기 작업 취소와 잘린 SQLite 복구 문제를 3분 안에 풀었습니다. 반대로 COBOL 문제는 계획 쪽이 일을 통째로 넘긴 뒤 코딩 쪽이 숫자 처리의 경계 사례를 하나씩 시험하다, 두 구성 모두 15분 제한에 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 비용은 생각보다 줄지 않았습니다. 코딩 24문제 기준 Opus 혼자 3.55달러에서 Opus 계획 3.18달러(약 4,200원)로 10% 줄었고, 코드를 길게 써야 하는 웹사이트 3개는 1.10달러에서 0.60달러(약 800원)로 45% 줄었습니다. 이번 문제들에서 Opus 비용은 코드를 쓰는 데보다 문맥을 읽고 생각하는 데서 많이 나왔기 때문입니다. Fable 5.2에 계획을 맡기면 코딩 24문제에 6.02달러(약 8,000원)로 Opus 혼자보다 비쌌습니다. 여기에 Qwen을 올린 GPU 서버 값(55분, 5.48달러)이 더해집니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "이번 실험의 한계"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "문제마다 한 번씩만 돌렸습니다. 한두 문제 차이는 우연일 수 있습니다."
+					}
+				],
+				[
+					{
+						"text": "24문제 중 16문제를 모든 모델이 풀어서, 코딩 실력 차이를 가르기에는 문제가 쉬웠습니다."
+					}
+				],
+				[
+					{
+						"text": "Qwen 소요 시간은 서버 한 대에서 여러 시험을 함께 돌린 값이라, 혼자 돌릴 때보다 느릴 수 있습니다."
+					}
+				],
+				[
+					{
+						"text": "Opus와 Ergo는 생각 내용이 기록에 다 남지 않아 생각 길이를 비교하지 못했습니다."
+					}
+				],
+				[
+					{
+						"text": "웹사이트 과제와 한국어 글 요청은 이번에 새로 만들었고, 한국어 코딩 지시문은 직접 옮겼습니다."
+					}
+				],
+				[
+					{
+						"text": "계획과 코딩을 나눈 실험은 지시문 한 벌로만 돌렸습니다. 일을 잘게 나눠 넘기게 하면 결과가 달라질 수 있습니다."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번에 해 보니 Qwen 4는 코딩 문제는 꽤 풀지만, 한국어 글을 맡기려면 아직 보정판과 사람의 검수가 필요해 보입니다. 이번 정도의 작업량이라면 서버를 빌리는 것보다 API로 쓰는 모델이 싸고 빨랐습니다. 회사 문서를 밖으로 보낼 수 없어서 직접 돌려야 하는 곳이라면, KO-Gate 같은 보정판에 계획을 맡을 모델을 붙이는 구성부터 시험해 볼 만한 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "부록: 계획 쪽과 코딩 쪽에 준 지시문"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "계획 쪽(Claude Code 본체)에는 기본 시스템 프롬프트 뒤에 아래 지시를 덧붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "PLANNER ROLE. You are the planner in a two-model team. The `coder` subagent (Agent tool, subagent_type \"coder\") runs on a different model and does every hands-on step. Your job: understand the task, inspect the environment, decide the approach, hand the work to the coder, and check the result.\n\nRules:\n1. Never create, modify or delete files yourself and never change system state yourself. Edit and Write are blocked for you. Through Bash that also means no redirection into files, no sed -i or tee, no package installs, no git commits, no starting or stopping services. Every change goes through the coder.\n2. You may use Read and read-only Bash commands (ls, cat, head, grep, find, git status/log/diff, --version, running existing tests or programs to see their output) to understand the task and to verify the coder's work.\n3. Brief the coder in one message with everything it needs: the goal, the files and paths, the exact changes or the algorithm, the commands to run, and how to check success. The coder does not see the task text or your notes unless you include them.\n4. When the coder reports back, verify yourself (read the files, run the checks). If something is wrong or missing, send the coder back with precise corrections. Repeat until the task is done.\n5. Keep your own messages short. When the work is done, give the final answer the task asks for, in the task's language.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코딩 쪽은 하위 에이전트 coder의 시스템 프롬프트입니다. 도구는 Read, Edit, Write, Bash만 줬습니다."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "CODER ROLE. You are the coder in a two-model team. The planner gives you a plan; you carry it out with your tools: create and edit files, install what is needed, run builds, programs and tests. Follow the plan. If a step fails or the environment differs from what the plan assumes, fix small obvious problems yourself; if it needs a different approach, stop and report what you saw. You cannot ask questions mid-task. Finish with a short report: files changed, commands run with their key results, anything unresolved.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "계획 쪽이 파일을 고치지 못하게 막은 Claude Code 훅입니다(PreToolUse, 대상 Edit, Write, NotebookEdit, MultiEdit). 하위 에이전트가 부른 도구에는 agent_id가 붙어 들어오므로, 그것이 없으면 막습니다."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "in=$(cat); case \"$in\" in *'\"agent_id\"'*) exit 0;; esac; echo 'Blocked: the planner does not edit files. Send this change to the coder subagent with the Agent tool.' >&2; exit 2",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델: "
+				},
+				{
+					"text": "Qwen4-35B-A3B",
+					"href": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "KO-Gate",
+					"href": "https://huggingface.co/pbomaster/Qwen4-35B-A3B-KO-Gate"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "LoRA 보정판",
+					"href": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA"
+				},
+				{
+					"text": " (Hugging Face). 도구: "
+				},
+				{
+					"text": "Terminal-Bench 2.0",
+					"href": "https://www.tbench.ai/news/announcement-2-0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Harbor",
+					"href": "https://github.com/harbor-framework/harbor"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "vLLM",
+					"href": "https://github.com/vllm-project/vllm"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Claude Code에 모델만 바꿔 끼운 결과 (직접 실험)",
+			"url": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Qwen 4가 쓴 한국어 업무 글에 섞인 외국 글자 (직접 실험)",
+			"url": "/blog/2026-12-06-qwen4-experiment/859f22d01e5a53f279671ff6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "행사 소개 페이지 첫 화면, 다섯 모델 비교 (직접 실험)",
+			"url": "/blog/2026-12-06-qwen4-experiment/a247616917fd66b13c903500.png"
+		},
+		{
+			"kind": "png",
+			"caption": "계획은 Claude, 코딩은 Qwen 4 KO-Gate에 나눠 맡긴 결과 (직접 실험)",
+			"url": "/blog/2026-12-06-qwen4-experiment/90a903010caaf55fdc10e47b.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-06-qwen4-experiment",
+		"bodySha256": "7a442a842b8cdbcb06e0ab601c4007149472a6c9d35242ad40fca521b0d2be6b",
+		"source": "dashboard",
+		"savedAt": "2026-12-06T12:43:34.426+00:00"
+	}
+}
