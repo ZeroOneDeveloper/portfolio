@@ -1,0 +1,197 @@
+{
+	"slug": "2026-12-07-seoul-world-model-2",
+	"title": "네이버와 KAIST의 Seoul World Model 2, 남산에 시간당 140mm 비가 오면 어떻게 되는지 영상으로 만듭니다",
+	"description": "KAIST, 네이버, 서울대 연구진의 Seoul World Model 2는 '남산에 시간당 140mm 비가 오면'처럼 물으면 실제 지형과 건물 기록을 찾아 그 장면을 영상으로 만듭니다. 코드와 모델은 공개 예정입니다.",
+	"publishedAt": "2026-12-07T13:25:20.932Z",
+	"updatedAt": "2026-12-07T10:21:08.03+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-seoul-world-model-2/a2c347eae0057f1483a72c4d.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "남산 폭우 시뮬레이션 (Seoul World Model 2)",
+			"caption": [
+				{
+					"text": "남산 폭우 시뮬레이션 (Seoul World Model 2)"
+				}
+			],
+			"poster": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'남산에 시간당 50mm, 100mm, 140mm 비가 오면 어떤 모습일까'라고 물으면, AI가 실제 지형과 건물 기록을 찾아본 뒤 그 장면을 영상으로 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "KAIST, 네이버 AI Lab, 네이버랩스, 서울대 연구진이 12월 3일 논문으로 공개한 Seoul World Model 2입니다. 첨부 영상은 남산 아래 후암동 위를 나는 같은 경로를 맑은 날과 세 가지 강수량으로 만든 결과입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상과 함께 숫자도 냅니다. 비행 경로 양옆 700m 안(4.25km², 건물 6,615채)에서 시간당 140mm일 때 물이 찰 수 있는 땅은 2.46km², 그 안의 건물은 4,393채로 계산했습니다. 2022년 8월 8일 서울 동작구에는 실제로 시간당 141.5mm의 비가 내렸습니다(뉴시스)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-seoul-world-model-2/712fbeddbf449c560df483ea.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "거리 시점 재난 시뮬레이션 (Seoul World Model 2)",
+			"caption": [
+				{
+					"text": "거리 시점 재난 시뮬레이션 (Seoul World Model 2)"
+				}
+			],
+			"poster": "/blog/2026-12-07-seoul-world-model-2/f46eb835a9f7abdc53915ca9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "거리에서 보는 장면도 만듭니다. 잠실에서 태풍에 가로수가 쓰러지고, 남산 터널 입구가 무너지고, 뚝섬의 건물에 불이 나는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 질문을 읽고 지형, 건물, 도로 기록으로 사건이 어디까지 번질지 정한 뒤, 어느 높이에서 볼지 카메라 경로를 짭니다. 그 경로의 실제 거리 사진과 항공 사진을 찾아 사건이 난 모습으로 고치고, 그 사이의 움직임은 영상 AI가 채웁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3월에 나온 첫 버전은 사람이 장면 설명과 카메라 경로를 직접 넣어야 했고, 거리 높이에서만 볼 수 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-seoul-world-model-2/501492636556362e7e698795.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "항공 시점 시뮬레이션 (Seoul World Model 2)",
+			"caption": [
+				{
+					"text": "항공 시점 시뮬레이션 (Seoul World Model 2)"
+				}
+			],
+			"poster": "/blog/2026-12-07-seoul-world-model-2/a974b036a7687956c7b43540.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "광안리 위 개기일식, 수원 화성 불꽃놀이, 석촌호수 벚꽃처럼 하늘에서 내려다본 장면도 만듭니다. 한 번에 최대 17.3km를 이어서 날아가는 영상도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "날짜와 시각도 따집니다. 계절마다 해 뜰 무렵 남산 위를 나는 장면을 만들게 했더니, 영상 속 해의 위치가 천문 계산으로 구한 위치와 2도 안쪽으로 맞았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 아직은 연구 단계입니다. 코드와 모델은 공개 예정으로만 표시되어 있어, 지금 써 볼 수 있는 서비스는 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연구진도 배수 능력, 건물 상태, 사람들의 대응처럼 충분히 반영하지 못한 요소가 있어 실제 결과와 다를 수 있다고 설명했습니다. AI가 낸 시간당 140mm 피해액(4,785억~1조 4,354억 원)도 물이 1.3m 찬다고 가정해 잡은 최대치입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래도 숫자 표보다 내가 아는 동네가 잠기는 영상이 훨씬 실감 납니다. 재난 대비를 설명하는 방식부터 달라질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "논문: "
+				},
+				{
+					"text": "Seoul World Model 2 (arXiv)",
+					"href": "https://arxiv.org/abs/2612.05086"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "프로젝트 페이지",
+					"href": "https://seoul-world-model-2.github.io/"
+				},
+				{
+					"text": ", 2022년 폭우: "
+				},
+				{
+					"text": "뉴시스",
+					"href": "https://mobile.newsis.com/view/NISX20220809_0001973183"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "남산 폭우 시뮬레이션 (Seoul World Model 2)",
+			"url": "/blog/2026-12-07-seoul-world-model-2/b340c2ff16c67a57bbe8cd61.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "거리 시점 재난 시뮬레이션 (Seoul World Model 2)",
+			"url": "/blog/2026-12-07-seoul-world-model-2/f46eb835a9f7abdc53915ca9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "항공 시점 시뮬레이션 (Seoul World Model 2)",
+			"url": "/blog/2026-12-07-seoul-world-model-2/a974b036a7687956c7b43540.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-07-seoul-world-model-2",
+		"bodySha256": "a9ad0fb102c094ee2672bb33890189570f8101ef0f40bc9b05ce9c56873ee54e",
+		"source": "dashboard",
+		"savedAt": "2026-12-07T10:21:08.03+00:00"
+	}
+}
