@@ -7,11 +7,11 @@
 	"readingMinutes": 8,
 	"tags": [],
 	"cover": {
-		"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+		"src": "/blog/2026-12-06-qwen4-experiment/6710fbe74e75643dc8a2f417.png",
 		"width": 1600,
 		"height": 900,
 		"thumb": {
-			"src": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+			"src": "/blog/2026-12-06-qwen4-experiment/6710fbe74e75643dc8a2f417.png",
 			"width": 1600,
 			"height": 900
 		}
@@ -503,17 +503,17 @@
 		{
 			"kind": "png",
 			"caption": "Results with only the model swapped in Claude Code (my own test)",
-			"url": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png"
+			"url": "/blog/2026-12-06-qwen4-experiment/6710fbe74e75643dc8a2f417.png"
 		},
 		{
 			"kind": "png",
 			"caption": "Foreign characters mixed into Korean business texts written by Qwen 4 (my own test)",
-			"url": "/blog/2026-12-06-qwen4-experiment/859f22d01e5a53f279671ff6.png"
+			"url": "/blog/2026-12-06-qwen4-experiment/bbe0f1f4191fdc8de6e4f5b9.png"
 		},
 		{
 			"kind": "png",
 			"caption": "First screen of the event page, five models compared (my own test)",
-			"url": "/blog/2026-12-06-qwen4-experiment/a247616917fd66b13c903500.png"
+			"url": "/blog/2026-12-06-qwen4-experiment/2e792fae08041e583b4b7244.png"
 		},
 		{
 			"kind": "png",
@@ -527,7 +527,7 @@
 	},
 	"language": "en",
 	"translationOf": "2026-12-06-qwen4-experiment",
-	"sourceSha256": "d8031617ca69a8f92dc215471a21ff4247a9716ae0685a0d0b146b1c47479a93",
+	"sourceSha256": "691f37ace17114baab941d93a08c892ad9877eb489935d60669cb1277e7ed10f",
 	"sourceUpdatedAt": "2026-12-06T12:43:34.426+00:00",
 	"translationPublishedAt": "2026-12-07T04:13:36.466Z",
 	"review": {
@@ -543,33 +543,33 @@
 		},
 		"images": [
 			{
-				"source": "/blog/2026-12-06-qwen4-experiment/14d0b422c9b66b48b605aed0.png",
+				"source": "/blog/2026-12-06-qwen4-experiment/6710fbe74e75643dc8a2f417.png",
 				"translated": "/blog/2026-12-06-qwen4-experiment/e999baf080e544b318058892-en.png",
-				"sourceSha256": "14d0b422c9b66b48b605aed03d03c5450fd941ce337cd9b69e2e7c1d9485e32d",
+				"sourceSha256": "6710fbe74e75643dc8a2f41769760ebfaa4db84d24bb24adbbedc98424f7ae4a",
 				"translatedSha256": "e999baf080e544b3180588924421052663b8504db961ac980837e9f51e23763f"
 			},
 			{
-				"source": "/blog/2026-12-06-qwen4-experiment/a247616917fd66b13c903500.png",
+				"source": "/blog/2026-12-06-qwen4-experiment/2e792fae08041e583b4b7244.png",
 				"translated": "/blog/2026-12-06-qwen4-experiment/5e116146746154741510d8f7-en.png",
-				"sourceSha256": "a247616917fd66b13c9035004a9004680f9d874d4164b77cda60ff34393ccd5a",
+				"sourceSha256": "2e792fae08041e583b4b7244aab22d298a6a7f63a7570d9864481be232bf3b23",
 				"translatedSha256": "5e116146746154741510d8f762bf30f22d2cf077d1955dbb6ada5da165711485"
 			},
 			{
-				"source": "/blog/2026-12-06-qwen4-experiment/c957110717f707321866ee57.png",
+				"source": "/blog/2026-12-06-qwen4-experiment/fcbc6086cdab39cce4d7999e.png",
 				"translated": "/blog/2026-12-06-qwen4-experiment/665551eb294dc3cb805e412c-en.png",
-				"sourceSha256": "c957110717f707321866ee575a3f037f5764d28de23d14f5db0fb2c3c48198fc",
+				"sourceSha256": "fcbc6086cdab39cce4d7999e3c5775ae8939d519fb5be59b7c0285c498db8f9f",
 				"translatedSha256": "665551eb294dc3cb805e412ca254462fe1fdd83852a89f3bc877f7ffc4bb1c0c"
 			},
 			{
-				"source": "/blog/2026-12-06-qwen4-experiment/8c2a5c0cae363002526a7de5.png",
+				"source": "/blog/2026-12-06-qwen4-experiment/7b5e3f4230678947eabf3e08.png",
 				"translated": "/blog/2026-12-06-qwen4-experiment/0eaa23c61c27045af2d2bd38-en.png",
-				"sourceSha256": "8c2a5c0cae363002526a7de52a9ef2e33695d98079291815d37f2d176ede5d62",
+				"sourceSha256": "7b5e3f4230678947eabf3e08c836851ec9f0e72a43281ce042c43f25631db6b5",
 				"translatedSha256": "0eaa23c61c27045af2d2bd38b6408591e1171340184e493111ebd3b4d40eb692"
 			},
 			{
-				"source": "/blog/2026-12-06-qwen4-experiment/859f22d01e5a53f279671ff6.png",
+				"source": "/blog/2026-12-06-qwen4-experiment/bbe0f1f4191fdc8de6e4f5b9.png",
 				"translated": "/blog/2026-12-06-qwen4-experiment/02a3a7de909570d6768feb03-en.png",
-				"sourceSha256": "859f22d01e5a53f279671ff6625d49aa4b168afe0729097394c6c3933cb0867b",
+				"sourceSha256": "bbe0f1f4191fdc8de6e4f5b9f2b301e0f7b1bc0afa9a0b83f43776a81ab2371f",
 				"translatedSha256": "02a3a7de909570d6768feb03bdd09e722f737801195033e7b98abe3a5f1188ff"
 			},
 			{
