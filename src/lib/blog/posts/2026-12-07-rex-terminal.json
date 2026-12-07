@@ -1,0 +1,211 @@
+{
+	"slug": "2026-12-07-rex-terminal",
+	"title": "Terraform 만든 Mitchell Hashimoto 팀, 아이폰으로도 이어 쓰는 무료 터미널 Rex를 출시했습니다",
+	"description": "Terraform과 Ghostty를 만든 Mitchell Hashimoto 등이 세운 Superlogical이 12월 3일 터미널 Rex를 누구나 무료로 쓸 수 있게 열었습니다. 작업이 Rex 서버에서 계속 돌아가 노트북을 닫아도 AI 코딩 에이전트가 멈추지 않고, 아이폰과 아이패드에서 이어 보고 답할 수 있습니다.",
+	"publishedAt": "2026-12-07T08:44:23.581Z",
+	"updatedAt": "2026-12-07T08:23:25.528+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg",
+		"width": 760,
+		"height": 1520,
+		"thumb": {
+			"src": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg",
+			"width": 760,
+			"height": 1520
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-07-rex-terminal/7deedf6a95f0b57d1bbdc385.mp4",
+			"width": 1728,
+			"height": 1080,
+			"alt": "Rex에서 기기 사이를 오가며 에이전트 작업 보기 (Superlogical)",
+			"caption": [
+				{
+					"text": "Rex에서 기기 사이를 오가며 에이전트 작업 보기 (Superlogical)"
+				}
+			],
+			"poster": "/blog/2026-12-07-rex-terminal/ee9c7380b920ae8ee8c04645.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "노트북을 닫아도 AI 코딩 에이전트는 서버에서 계속 일하고, 아이폰을 열면 하던 화면이 그대로 이어지는 터미널 Rex가 무료로 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Terraform과 Ghostty를 만든 Mitchell Hashimoto 등이 세운 스타트업 Superlogical이 12월 3일 대기 명단을 없애고 누구나 내려받을 수 있게 열었습니다. 초대나 계정도 필요 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "10월 5일 공개 테스트를 시작해 신청자 약 14만 명에게 초대를 보냈고, 지금은 수만 명이 매일 쓰고 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-07-rex-terminal/ad262701231b22fe47f5cd40.png",
+			"width": 760,
+			"height": 1520,
+			"alt": "아이폰에서 연 Rex (Superlogical)",
+			"caption": [
+				{
+					"text": "아이폰에서 연 Rex (Superlogical)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "터미널은 개발자가 명령어를 입력하는 창입니다. Claude Code나 Codex 같은 AI 코딩 에이전트도 이 창 안에서 일합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rex에서는 작업이 내 컴퓨터나 원격 서버에 설치한 Rex 서버에서 돌아갑니다. 그래서 앱을 닫거나 연결이 끊겨도 작업은 멈추지 않고, 다른 기기에서 열면 하던 자리에서 이어집니다. 서버를 업데이트하거나 재부팅한 뒤에도 에이전트를 하던 자리로 다시 띄워 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 사무실 컴퓨터에서 에이전트에게 일을 맡겨 두고, 이동 중에 아이폰으로 진행 상황을 보거나 허락을 기다리는 에이전트에 답할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg",
+			"width": 2400,
+			"height": 1260,
+			"alt": "Rex 안에서 일하는 Claude Code (Superlogical)",
+			"caption": [
+				{
+					"text": "Rex 안에서 일하는 Claude Code (Superlogical)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "여러 에이전트를 함께 돌릴 때는 작업을 진행 중, 내 답을 기다리는 중, 완료로 나눠 보여 주고, 멈춘 에이전트가 있으면 알림을 보냅니다. 한 기기에서 복사한 글이나 이미지를 다른 기기에 바로 붙여 넣을 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이전트가 Rex를 직접 다룰 수도 있습니다. 새 창에서 테스트를 돌리고, 끝날 때까지 기다렸다가 화면에 나온 결과를 읽고, 다른 에이전트에게 고칠 일을 보내는 식입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Superlogical은 Rex가 무료이고 앞으로도 그렇다고 설명했습니다. 사용 기록을 수집하지 않고, 서버를 직접 설치해 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mac(macOS 15 이상)과 아이폰, 아이패드(iOS 26 이상) 앱이 있고, Rex 서버는 Linux, Windows, FreeBSD에 설치할 수 있습니다. Windows 앱은 아직 알파 단계로, 2027년 초 공개를 예상한다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rex는 Mitchell Hashimoto가 먼저 만든 터미널 앱 Ghostty의 핵심 부분(libghostty) 위에 만들었습니다. 팀에는 HashiCorp 첫 직원 Jack Pearkes, Vercel 디자인 부사장 출신 Alasdair Monk 등이 있고, Stripe CEO Patrick Collison, Shopify CEO Tobias Lütke, Vercel CEO Guillermo Rauch 등이 투자했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Superlogical은 터미널을 시작으로, 사람이 하는 작업과 자동으로 돌아가는 작업, 실제 서비스 운영까지 하나의 세션으로 묶는 도구를 만들겠다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이전트에게 몇 시간짜리 일을 맡겨 두는 일이 늘어난 만큼, 자리를 비운 사이에도 진행 상황을 보고 바로 답해 줄 수 있다는 점이 가장 반가운 부분인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Rex is now available to everyone (Superlogical)",
+					"href": "https://www.superlogical.com/updates/rex-available-to-everyone"
+				},
+				{
+					"text": ", 소개: "
+				},
+				{
+					"text": "Rex (Superlogical)",
+					"href": "https://www.superlogical.com/rex"
+				},
+				{
+					"text": ", 팀과 계획: "
+				},
+				{
+					"text": "Vision (Superlogical)",
+					"href": "https://www.superlogical.com/vision"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Rex에서 기기 사이를 오가며 에이전트 작업 보기 (Superlogical)",
+			"url": "/blog/2026-12-07-rex-terminal/ee9c7380b920ae8ee8c04645.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "아이폰에서 연 Rex (Superlogical)",
+			"url": "/blog/2026-12-07-rex-terminal/ad262701231b22fe47f5cd40.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Rex 안에서 일하는 Claude Code (Superlogical)",
+			"url": "/blog/2026-12-07-rex-terminal/a490de64b4174e34ad1781fc.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-07-rex-terminal",
+		"bodySha256": "f7199de9e3706208313887a0519aa53aa80afda46bba35cb368cbae28a4209a9",
+		"source": "dashboard",
+		"savedAt": "2026-12-07T08:23:25.528+00:00"
+	}
+}
