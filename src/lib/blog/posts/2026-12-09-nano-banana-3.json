@@ -1,0 +1,579 @@
+{
+	"slug": "2026-12-09-nano-banana-3",
+	"title": "Google Nano Banana 3 출시, 사진 속 물체 하나만 골라 고치고 8K까지 키웁니다",
+	"description": "Google이 12월 8일(미국 시각) Nano Banana 3를 출시했습니다. 사진 속 물체 하나만 골라 고치고, 레이어로 나누고, 투명 배경과 8K 업스케일을 지원합니다. Google 자체 평가에서 정밀 편집 점수 0.824로 GPT-Image-2.5 Sunburst(0.794)를 앞섰고, 가격은 1K 한 장에 0.034달러로 Nano Banana 2.1과 같습니다.",
+	"publishedAt": "2026-12-08T17:23:43.785Z",
+	"updatedAt": "2026-12-08T17:19:40.933+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/f86afce3ce3b3a4e4ff06329.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Nano Banana 3 소개 영상 (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Nano Banana 3 소개 영상 (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google의 새 이미지 AI Nano Banana 3가 나왔습니다. 사진 속 물체 하나를 탭해서 고르면 그것만 고치고, 나머지 장면은 그대로 둡니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 8일(미국 시각) 출시하면서 \"지금까지 가장 정밀한 이미지 모델\"이라고 소개했습니다. 이미지 한 장을 배경, 물체, 글자 레이어로 나누고, 투명 배경 이미지를 바로 만들고, 1K/2K로 만든 이미지를 8K까지 키웁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱에서는 만 18세 이상이면 무료 사용자도 쓸 수 있습니다. API 가격은 1K 한 장에 0.034달러(약 45원)로 Nano Banana 2.1과 같습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "물체 하나만 골라 고치기"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/29dd08127587c1d865050bbe.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Gemini 앱에서 포스터 요소를 골라 고치는 화면 (Google)",
+			"caption": [
+				{
+					"text": "Gemini 앱에서 포스터 요소를 골라 고치는 화면 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/4fd389440d05d1a3c23da5ae.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nano Banana 3는 이미지 속 물체를 하나하나 알아봅니다. 탭하거나, 대충 낙서하듯 표시하거나, 말로 설명하면 그 물체의 경계를 픽셀 단위로 잡아 그것만 고칩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Gemini 앱의 새 편집 화면입니다. 포스터를 의자, 제목, 날짜, 장소 같은 요소로 나눠 보여 주고, 장소만 골라 'LOS ANGELES'를 'NEW YORK'으로 바꿔도 나머지는 그대로입니다. 비율도 16:9, 4:3, 1:1로 바로 바꿉니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "투명 배경"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/7866a2464fd2c04aba3110b2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "투명 배경 스티커 만들기 데모 (Google)",
+			"caption": [
+				{
+					"text": "투명 배경 스티커 만들기 데모 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/2ef5be3006f058718a599bef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "배경 없는 스티커, 아이콘, 로고를 바로 만들고, 기존 사진에서 사람이나 물건만 오려 냅니다. 영상은 Google이 공개한 스티커 만들기 데모입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google 자체 평가에서 투명 배경 점수는 0.930으로, Nano Banana 2.1(0.429)의 두 배가 넘습니다. OpenAI GPT-Image-2.5 Sunburst는 0.922였습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "글자를 나중에 고칠 수 있는 이미지"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/94284c3ebf80ef45b0e759c5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "SVG로 받은 이미지의 글자 고치기 (Google)",
+			"caption": [
+				{
+					"text": "SVG로 받은 이미지의 글자 고치기 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/275e92830f23c045ee9e059a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API와 Google Flow에서는 결과를 SVG 파일로 받을 수 있습니다. 이렇게 받으면 그림 속 글자가 실제 텍스트로 남아서, 나중에 지우고 다시 쓰거나 글꼴을 바꿀 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상처럼 캔에 적힌 글자를 지우고 'SODA'로 다시 써도 거품과 캔의 굴곡이 그대로 따라옵니다. 오타 하나 때문에 이미지를 처음부터 다시 만들 필요가 없습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "물체를 옮기면 그림자도 따라갑니다"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/713fe06b31a72f7f24513fcb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "꽃병을 옮기면 따라 움직이는 그림자 (Google)",
+			"caption": [
+				{
+					"text": "꽃병을 옮기면 따라 움직이는 그림자 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/8bad18ef3efb863ab23f54e6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SVG 결과물에는 장면 효과도 함께 담깁니다. 영상에서 꽃병을 옆으로 옮기면 벽에 드리운 그림자가 같이 움직입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 그림자가 위치에 맞게 바뀌고, 물에 비친 반사도 배경에 따라 달라진다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "곡면을 따라 휘는 글자"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/e0780176935da8af6140d8ec.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "봉지 굴곡을 따라 휘는 글자 (Google)",
+			"caption": [
+				{
+					"text": "봉지 굴곡을 따라 휘는 글자 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/505c858d135da7a639bbc407.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비닐봉지에 인쇄된 'OUT OF ORDER'에서 'OF'를 옮기면, 글자가 봉지의 주름과 굴곡을 따라 휘어집니다. 평면 이미지에 글자를 얹은 게 아니라 물체 표면에 붙은 라벨처럼 다룹니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "포장 시안을 만들 때 문구 위치만 바꿔 보는 작업이 훨씬 빨라질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "이미지 속 글자 번역"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/3ca5f9297859cbbe44841287.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "원두 상자 글자를 한국어로 번역 (Google DeepMind)",
+			"caption": [
+				{
+					"text": "원두 상자 글자를 한국어로 번역 (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/c209f73852819a91e6c1535b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이미 만든 이미지 속 글자를 다른 언어로 바꿔 줍니다. Google이 공개한 예시 중에는 원두 포장 상자의 영어를 한국어로 바꾼 것도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'에티오피아 예가체프', '테이스팅 노트' 같은 글자가 상자 디자인을 해치지 않고 들어갑니다. Google 자체 평가에서 글자 그리기 점수는 0.716으로 Nano Banana 2.1(0.592)보다 높습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "여러 번 고쳐도 사람과 옷이 그대로"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/1afbc4c4618cda32165dc9b9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Nano Banana 2.1과 Nano Banana 3 비교, 왼쪽이 2.1 (Google)",
+			"caption": [
+				{
+					"text": "Nano Banana 2.1과 Nano Banana 3 비교, 왼쪽이 2.1 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/218c15455f1f62de3f30263a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 인물을 두고 배경과 소품을 몇 번씩 바꿔도 얼굴과 옷이 유지됩니다. 영상 왼쪽이 Nano Banana 2.1, 오른쪽이 Nano Banana 3로 같은 편집을 한 결과입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google 자체 평가에서 캐릭터 일관성은 Elo 1,053으로 Nano Banana 2.1(960)보다 높고, 제품 일관성도 1,053 대 979입니다. Google Flow에서는 참고 이미지를 14장까지 넣어 인물과 제품, 스타일을 맞춥니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Google 발표 기준 점수와 가격"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-nano-banana-3/007fc25f29b1c065ec526cc3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Nano Banana 3 자체 평가와 이미지 한 장 가격 (Google, OpenAI)",
+			"caption": [
+				{
+					"text": "Nano Banana 3 자체 평가와 이미지 한 장 가격 (Google, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 비교 상대로 OpenAI GPT-Image-2.5 Sunburst를 골랐습니다. 11월 30일 Arena 순위에서 이미지 만들기와 편집 모두 1위인 모델입니다. 정밀 편집 점수는 0.824 대 0.794로 앞섰고, 색 지정(1,033 대 1,146)과 글꼴 지정(1,034 대 1,045)은 뒤졌습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가격은 1K 한 장에 0.034달러(약 45원)입니다. OpenAI 공식 계산기로 GPT-Image-2.5 Sunburst는 1024x1024 한 장에 medium 0.013달러(약 17원), high 0.053달러(약 70원)라, 그 사이입니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Gemini 앱 이미지 화면도 바뀌었습니다"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/4f42786ee4e135d9ace15b38.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini 앱의 새 이미지 갤러리 (Google)",
+			"caption": [
+				{
+					"text": "Gemini 앱의 새 이미지 갤러리 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/b48d171b8e6eb3e2b27ba247.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "템플릿과 스타일 갤러리에서 골라 시작하고, 참고 이미지 몇 장이나 자주 쓰는 색과 글꼴로 나만의 스타일을 만들어 '@mybrand'처럼 불러 씁니다. 만든 스타일은 다른 사람과 공유할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한 번에 4장까지, Google AI Pro와 Ultra 구독자는 10장까지 만들어 나란히 비교합니다. 만 18세 이상 모든 Gemini 사용자가 쓸 수 있고, 사용량은 요금제마다 다릅니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Google 검색에서도 됩니다"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/019b5085c604f5446e51e58f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Google 검색 AI 모드에서 사진을 투명 배경 그림으로 (Google)",
+			"caption": [
+				{
+					"text": "Google 검색 AI 모드에서 사진을 투명 배경 그림으로 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/7c35cf0d97244216554bb3d0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "검색창에 그림을 부탁하거나, + 버튼으로 사진을 올려 고치거나, Google 렌즈의 Create를 누르면 됩니다. 영상은 두 사람이 걷는 사진에서 둘만 오려 투명 배경 그림으로 바꾸고, 결혼식 칵테일 냅킨을 인쇄할 곳까지 찾는 예시입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 모드를 쓸 수 있는 나라와 언어에서, 로그인한 만 18세 이상 사용자에게 순차 제공됩니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "디자이너가 쓰는 도구에도 들어갑니다"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/97a8ac5f971b3d448d3c4bc0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "스케치에서 실제 램프까지 (Google)",
+			"caption": [
+				{
+					"text": "스케치에서 실제 램프까지 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/7fcb754cc9e43bf3b8b975b3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google Flow에는 새 이미지 편집기와 편집 도구 8개가 같이 나왔고, Adobe, Figma Weave, Comfy, Unreal Engine에도 순차 적용됩니다. 영상은 종이 스케치를 Gemini와 Nano Banana 3로 제품 이미지와 부품 이미지로 만들고, 3D 모델을 거쳐 실제 램프로 출력한 Google 예시입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "만든 이미지에는 눈에 보이지 않는 SynthID 워터마크와 C2PA 정보가 붙어 AI로 만들었는지 확인할 수 있습니다. Arena와 Artificial Analysis의 독립 평가는 아직 나오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Nano Banana 3 (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+				},
+				{
+					"text": ", 모델 페이지: "
+				},
+				{
+					"text": "Google DeepMind",
+					"href": "https://deepmind.google/models/nano-banana/nano-banana-3/"
+				},
+				{
+					"text": ", Gemini 앱: "
+				},
+				{
+					"text": "Google",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+				},
+				{
+					"text": ", 검색: "
+				},
+				{
+					"text": "Google",
+					"href": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Google Cloud",
+					"href": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://developers.openai.com/api/docs/guides/image-generation"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Nano Banana 3 소개 영상 (Google DeepMind)",
+			"url": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini 앱에서 포스터 요소를 골라 고치는 화면 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/4fd389440d05d1a3c23da5ae.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "투명 배경 스티커 만들기 데모 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/2ef5be3006f058718a599bef.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "SVG로 받은 이미지의 글자 고치기 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/275e92830f23c045ee9e059a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "꽃병을 옮기면 따라 움직이는 그림자 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/8bad18ef3efb863ab23f54e6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "봉지 굴곡을 따라 휘는 글자 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/505c858d135da7a639bbc407.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "원두 상자 글자를 한국어로 번역 (Google DeepMind)",
+			"url": "/blog/2026-12-09-nano-banana-3/c209f73852819a91e6c1535b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Nano Banana 2.1과 Nano Banana 3 비교, 왼쪽이 2.1 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/218c15455f1f62de3f30263a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Nano Banana 3 자체 평가와 이미지 한 장 가격 (Google, OpenAI)",
+			"url": "/blog/2026-12-09-nano-banana-3/007fc25f29b1c065ec526cc3.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini 앱의 새 이미지 갤러리 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/b48d171b8e6eb3e2b27ba247.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Google 검색 AI 모드에서 사진을 투명 배경 그림으로 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/7c35cf0d97244216554bb3d0.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "스케치에서 실제 램프까지 (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/7fcb754cc9e43bf3b8b975b3.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-nano-banana-3",
+		"bodySha256": "e31021982fd9a9303e6467da7f37e3589c0a6ad3d925e48f7fc56d749e19d933",
+		"source": "dashboard",
+		"savedAt": "2026-12-08T17:19:40.933+00:00"
+	}
+}
