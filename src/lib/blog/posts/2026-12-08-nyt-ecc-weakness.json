@@ -1,0 +1,167 @@
+{
+	"slug": "2026-12-08-nyt-ecc-weakness",
+	"title": "Anthropic과 OpenAI의 AI가 찾은 암호 약점은 비트코인과 은행 거래에 쓰는 타원곡선 암호라고 뉴욕타임스가 보도했습니다",
+	"description": "Anthropic과 OpenAI의 AI가 찾은 암호 약점이 비트코인과 은행 거래에 쓰는 타원곡선 암호에 있다고 뉴욕타임스가 12월 7일 보도했습니다. 심각도는 소식통마다 다르고, 어떤 곡선인지는 아직 알려지지 않았습니다.",
+	"publishedAt": "2026-12-08T11:01:05.886Z",
+	"updatedAt": "2026-12-08T10:17:20.754+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI가 찾은 암호 약점이 알려진 과정 (뉴욕타임스, 공동성명, NSA)",
+			"caption": [
+				{
+					"text": "AI가 찾은 암호 약점이 알려진 과정 (뉴욕타임스, 공동성명, NSA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic과 OpenAI의 AI가 찾았다는 인터넷 암호의 약점, 어떤 암호인지가 처음 보도됐습니다. 비트코인과 은행 거래, 일부 통신 서비스에 쓰는 타원곡선 암호입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "뉴욕타임스는 12월 7일(현지 시간) 사정을 아는 사람들을 인용해, Anthropic이 10월에 이 약점을 먼저 찾았고 OpenAI가 11월에 거의 같은 결과를 재현했다고 보도했습니다. 이 발견을 계기로 미국 정부 기관과 대형 기술 기업들이 보안 체계를 서둘러 강화하라고 나섰다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-nyt-ecc-weakness/c1231cca06b82443636490cc.png",
+			"width": 1408,
+			"height": 1574,
+			"alt": "타원곡선 암호를 지목한 기사 (뉴욕타임스)",
+			"caption": [
+				{
+					"text": "타원곡선 암호를 지목한 기사 (뉴욕타임스)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사는 이 보도에 답하지 않고, 12월 5일 낸 공동성명을 참고하라고만 했습니다. 성명에서는 출시 전 모델을 테스트하다 각자 찾았다고만 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "얼마나 심각한지는 소식통마다 말이 다릅니다. 미국 가상자산 매체 The Block이 정리한 뉴욕타임스 보도에 따르면, 일부 소식통은 양자컴퓨터 없이도 실제로 쓸 수 있는 공격이라고 했고, 한 소식통은 타원곡선 암호 가운데 약한 버전에만 해당한다고 했습니다. 어떤 곡선인지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비트코인 거래 서명에 쓰는 곡선(secp256k1)이 해당되는지도 아직 알려지지 않았습니다. 코인베이스 등 금융사와 비트코인 기업들이 만든 Bitcoin Security Consortium은 보도 전인 12월 3일, 이 곡선을 실제로 공격한 결과는 공개된 것이 없다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비트코인 개발자들은 같은 날 양자내성 서명(양자컴퓨터로도 풀기 어렵게 만든 서명 방식) 도입을 우선 과제로 삼았고, 이 협의체는 12월 7일 자금과 검토, 테스트로 돕겠다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "중국 AI 회사 MiniMax는 AI가 암호를 뚫을 수 있다는 우려에, 새 모델 M4의 암호 해독 기능을 자격을 갖춘 연구자와 기관에만 열고 오픈소스 공개도 미뤘습니다. AI 안전 책임자 Atum Li는 홍콩 일간지 사우스차이나모닝포스트에 \"솔직히 우리 암호 해독 능력은 아직 OpenAI에 못 미친다\"고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 암호를 위협할 수 있느냐보다, 어떤 암호부터 바꿔야 하느냐를 따지는 단계로 넘어온 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보도: "
+				},
+				{
+					"text": "뉴욕타임스",
+					"href": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "The Block",
+					"href": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bitcoin Security Consortium",
+					"href": "https://x.com/BTCconsortium/status/2128559616460194182"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "사우스차이나모닝포스트",
+					"href": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "두 회사 공동성명",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "AI가 찾은 암호 약점이 알려진 과정 (뉴욕타임스, 공동성명, NSA)",
+			"url": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png"
+		},
+		{
+			"kind": "png",
+			"caption": "타원곡선 암호를 지목한 기사 (뉴욕타임스)",
+			"url": "/blog/2026-12-08-nyt-ecc-weakness/c1231cca06b82443636490cc.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-08-nyt-ecc-weakness",
+		"bodySha256": "5bad6c80e5dc904cb2fb33f0ae06cdda3c8e64c030e1ce9be2f041a8dac72bcc",
+		"source": "dashboard",
+		"savedAt": "2026-12-08T10:17:20.754+00:00"
+	}
+}
