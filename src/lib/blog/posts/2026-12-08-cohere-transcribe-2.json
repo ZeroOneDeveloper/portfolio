@@ -1,0 +1,154 @@
+{
+	"slug": "2026-12-08-cohere-transcribe-2",
+	"title": "Cohere 오픈소스 받아쓰기 AI Transcribe 2, 8GB 맥에서 돌려 보니 26초 한국어 음성을 0.8초에 받아썼습니다",
+	"description": "Cohere가 12월 7일 한국어를 포함한 14개 언어를 받아쓰는 오픈소스 음성 인식 AI Transcribe 2를 공개했습니다. 작은 모델 Nano를 8GB 맥에서 돌려 보니 25.8초 음성을 0.77초에 받아썼습니다.",
+	"publishedAt": "2026-12-08T06:16:50.418Z",
+	"updatedAt": "2026-12-08T04:25:41.571+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-cohere-transcribe-2/288ac6a6d7508644d7ddd3cf.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Transcribe 2 Nano로 한국어 받아쓰기, M1 맥 미니 8GB (직접 실행)",
+			"caption": [
+				{
+					"text": "Transcribe 2 Nano로 한국어 받아쓰기, M1 맥 미니 8GB (직접 실행)"
+				}
+			],
+			"poster": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "26초짜리 한국어 음성을 0.8초 만에 받아썼습니다. 인터넷 연결 없이, 메모리 8GB짜리 M1 맥 미니에서 돌렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "돌린 건 Cohere가 12월 7일 공개한 오픈소스 음성 인식 AI Transcribe 2의 작은 모델 Nano입니다. 25.8초 음성을 0.77초에 받아썼고 메모리는 0.7GB 정도 썼습니다. '미국 지질조사국', '플래그스태프', '글렌 쿠싱' 같은 고유명사도 정답 문장과 똑같았습니다. 영상에서 글자가 나타나는 시점도 모델이 단어마다 기록한 시각 그대로입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-cohere-transcribe-2/49c94c57c0c3d09cac174e8c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "한국어 받아쓰기 오류율 비교 (Cohere 모델 카드)",
+			"caption": [
+				{
+					"text": "한국어 받아쓰기 오류율 비교 (Cohere 모델 카드)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cohere는 기업용 AI를 만드는 캐나다 회사입니다. Transcribe 2는 매개변수 20억 개인 기본 모델과 4.5억 개인 Nano 두 가지로, 한국어를 포함한 14개 언어를 받아씁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cohere가 Google의 다국어 음성 평가 데이터 FLEURS로 잰 한국어 오류율(글자 기준)은 기본 모델이 2.28%입니다. OpenAI의 오픈소스 모델 Whisper large-v3(2.69%)보다 오류가 15% 적고, 유료 서비스인 OpenAI gpt-transcribe(2.53%), Google Gemini 3.5 Transcribe(2.48%)보다도 낮습니다. 다만 ElevenLabs Scribe v3(2.18%), Alibaba Qwen3.1 ASR Flash(1.77%)는 더 정확합니다. Nano는 2.67%로 Whisper large-v3와 비슷합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 맥에서 Whisper large-v3-turbo로 같은 음성을 받아써 보니 2.39초가 걸렸고, '플래그스태프'를 '플래그스테프'로, '지표면의'를 '지표면에'로 받아썼습니다. 문장 하나로 해 본 비교라 차이를 일반화하기는 어렵습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Transcribe 2는 어떤 언어인지 스스로 알아내고 단어마다 시작과 끝 시각도 붙입니다. 다만 여러 사람이 말할 때 누가 말했는지 구분하는 기능은 없고, 말하는 동안 바로바로 받아쓰는 실시간 기능도 기본으로는 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Apache 2.0 라이선스라 상업적으로 써도 되고, 사용료도 없습니다. Hugging Face 데모 페이지에서 바로 써 볼 수 있고, Cohere에 따르면 Superwhisper, Whisper Memos, Handy 같은 받아쓰기 앱 12개가 이 모델을 지원합니다. Cohere API도 횟수 제한 안에서는 무료입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회의 녹음이나 인터뷰처럼 밖으로 보내기 꺼려지는 음성도 이제 노트북 안에서 바로 받아쓸 수 있을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Cohere 블로그",
+					"href": "https://cohere.com/blog/transcribe-2"
+				},
+				{
+					"text": ", 한국어 수치: "
+				},
+				{
+					"text": "Hugging Face 모델 카드",
+					"href": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+				},
+				{
+					"text": ", 데모: "
+				},
+				{
+					"text": "Hugging Face Space",
+					"href": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Transcribe 2 Nano로 한국어 받아쓰기, M1 맥 미니 8GB (직접 실행)",
+			"url": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "한국어 받아쓰기 오류율 비교 (Cohere 모델 카드)",
+			"url": "/blog/2026-12-08-cohere-transcribe-2/49c94c57c0c3d09cac174e8c.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-08-cohere-transcribe-2",
+		"bodySha256": "f062fdc840db85e8a56e570f4b75117e91acd4995042b91b76ed9f2a8a036a86",
+		"source": "dashboard",
+		"savedAt": "2026-12-08T04:25:41.571+00:00"
+	}
+}
