@@ -1,0 +1,177 @@
+{
+	"slug": "2026-12-08-cohere-transcribe-2",
+	"title": "I ran Cohere's open-source transcription AI Transcribe 2 on an 8GB Mac, and it transcribed 26 seconds of Korean speech in 0.8 seconds",
+	"description": "On December 7, Cohere released Transcribe 2, an open-source speech recognition AI that transcribes 14 languages, including Korean. I ran the small Nano model on an 8GB Mac, and it transcribed 25.8 seconds of speech in 0.77 seconds.",
+	"publishedAt": "2026-12-08T06:16:50.418Z",
+	"updatedAt": "2026-12-08T04:25:41.571+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-cohere-transcribe-2/288ac6a6d7508644d7ddd3cf.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Korean transcription with Transcribe 2 Nano on an 8GB M1 Mac mini (my own test)",
+			"caption": [
+				{
+					"text": "Korean transcription with Transcribe 2 Nano on an 8GB M1 Mac mini (my own test)"
+				}
+			],
+			"poster": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It transcribed 26 seconds of Korean speech in 0.8 seconds. I ran it with no internet connection, on an M1 Mac mini with 8GB of memory."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What I ran was Nano, the small model of Transcribe 2, the open-source speech recognition AI Cohere released on December 7. It transcribed 25.8 seconds of speech in 0.77 seconds and used about 0.7GB of memory. Proper nouns such as '미국 지질조사국' (U.S. Geological Survey), '플래그스태프' (Flagstaff) and '글렌 쿠싱' (Glen Cushing) matched the reference transcript exactly. In the video, each word appears at exactly the time the model recorded for that word."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-cohere-transcribe-2/077d7c61722712e4845797cb-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Korean transcription error rates compared (Cohere model card)",
+			"caption": [
+				{
+					"text": "Korean transcription error rates compared (Cohere model card)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cohere is a Canadian company that builds AI for businesses. Transcribe 2 comes in two versions, a base model with 2 billion parameters and Nano with 450 million. Both transcribe 14 languages, including Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cohere measured Korean error rates (character-based) on FLEURS, Google's multilingual speech evaluation dataset. The base model scored 2.28%. That is 15% fewer errors than OpenAI's open-source model Whisper large-v3 (2.69%), and also lower than the paid services OpenAI gpt-transcribe (2.53%) and Google Gemini 3.5 Transcribe (2.48%). ElevenLabs Scribe v3 (2.18%) and Alibaba Qwen3.1 ASR Flash (1.77%) are more accurate, though. Nano scored 2.67%, about the same as Whisper large-v3."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I ran the same audio through Whisper large-v3-turbo on the same Mac, it took 2.39 seconds. It wrote '플래그스태프' (Flagstaff) as '플래그스테프', and '지표면의' ('of the surface') as '지표면에' ('on the surface'). This comparison used a single sentence, so the difference is hard to generalize."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Transcribe 2 detects the language on its own and adds start and end times to each word. However, it cannot tell who said what when several people speak. Real-time transcription, which writes text as someone is speaking, is not built in either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It uses the Apache 2.0 license, so commercial use is allowed, and there is no fee. You can try it right away on a Hugging Face demo page. According to Cohere, 12 transcription apps, including Superwhisper, Whisper Memos and Handy, support the model. The Cohere API is also free within its usage limits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think audio you would rather not send out, such as meeting recordings or interviews, can now be transcribed right on your laptop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Cohere blog",
+					"href": "https://cohere.com/blog/transcribe-2"
+				},
+				{
+					"text": ", Korean figures: "
+				},
+				{
+					"text": "Hugging Face model card",
+					"href": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+				},
+				{
+					"text": ", demo: "
+				},
+				{
+					"text": "Hugging Face Space",
+					"href": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Korean transcription with Transcribe 2 Nano on an 8GB M1 Mac mini (my own test)",
+			"url": "/blog/2026-12-08-cohere-transcribe-2/e21a50521fa16165860118c2.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Korean transcription error rates compared (Cohere model card)",
+			"url": "/blog/2026-12-08-cohere-transcribe-2/49c94c57c0c3d09cac174e8c.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-08-cohere-transcribe-2",
+	"sourceSha256": "403c74cf16b97741e736df6ed73aefe7899bdd7f8d1a542d7a2a26f5840fdb38",
+	"sourceUpdatedAt": "2026-12-08T04:25:41.571+00:00",
+	"translationPublishedAt": "2026-12-08T06:21:50.320Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-08T06:21:50.320Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-08T06:21:53.625Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-08-cohere-transcribe-2/49c94c57c0c3d09cac174e8c.png",
+				"translated": "/blog/2026-12-08-cohere-transcribe-2/077d7c61722712e4845797cb-en.png",
+				"sourceSha256": "49c94c57c0c3d09cac174e8c32f1e714b1c00a02e564b116b80dcda0ae28ea85",
+				"translatedSha256": "077d7c61722712e4845797cb6636db2046f38d13d64944f22b060c974f96cef1"
+			}
+		]
+	}
+}
