@@ -1,0 +1,220 @@
+{
+	"slug": "2026-12-08-alibaba-happywan",
+	"title": "Alibaba 새 영상 AI HappyWan, 대사와 음악까지 넣은 45초 영상을 한 번에 만듭니다",
+	"description": "Alibaba가 한 번에 최대 45초 영상을 만드는 HappyWan을 공개했습니다. 수십 개 언어로 대사를 넣고, Runway에서 바로 쓸 수 있습니다.",
+	"publishedAt": "2026-12-08T02:37:51.314Z",
+	"updatedAt": "2026-12-08T02:37:19.487+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-alibaba-happywan/a83b2cb13d7c0e8ab9a4e866.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "HappyWan 소개 영상 중 (Alibaba)",
+			"caption": [
+				{
+					"text": "HappyWan 소개 영상 중 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "45초짜리 광고 한 편을 AI가 한 번에 만듭니다. 대사와 배경음악까지 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba가 12월 8일(한국 시간) 새 영상 AI HappyWan을 공개했습니다. 한 번 생성으로 1080p 영상을 최대 45초까지 만들고, 수십 개 언어와 방언으로 대사를 넣습니다. 공개 영상에는 우주 헬멧을 쓴 배달원이 한국어로 \"지구에서 먹고살기 참 힘드네\"라고 말하는 장면도 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Runway에서 바로 쓸 수 있고, Alibaba Cloud API로는 1080p 45초 한 편에 9달러(약 1만 1,900원)입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-alibaba-happywan/3c9034de09bc4d6106559f4a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "참고 자료를 넣어 영상을 만드는 화면 (Alibaba)",
+			"caption": [
+				{
+					"text": "참고 자료를 넣어 영상을 만드는 화면 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-08-alibaba-happywan/ecc08f147f224b3bee0bc66a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고 자료도 한 번에 최대 70개까지 넣습니다. 인물, 배경, 3D 모형, 콘티를 이미지, 오디오, 영상으로 섞어 넣을 수 있고, 공개 영상에는 이미지 50개, 오디오 10개, 영상 10개를 넣는 화면이 나옵니다. 장면이 바뀌어도 같은 캐릭터가 이어지게 하는 기능입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다 만든 영상에서 특정 구간이나 특정 요소만 골라 여러 군데를 한 번에 고치는 편집 기능도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-alibaba-happywan/7f8da95492c9f51aa853f424.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Runway의 HappyWan 소개 영상 (Runway)",
+			"caption": [
+				{
+					"text": "Runway의 HappyWan 소개 영상 (Runway)"
+				}
+			],
+			"poster": "/blog/2026-12-08-alibaba-happywan/a27f174e4745fe87dfcc0ec6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba의 기존 영상 모델은 한 번에 Wan 3.0이 30초, HappyHorse 1.1이 15초까지 만듭니다. Alibaba는 한 번에 45초를 만드는 영상 AI는 HappyWan이 처음이라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API 값은 1초에 1080p 0.2달러(약 264원), 720p 0.1달러(약 132원)입니다. Runway API에서도 1080p 1초에 0.2달러로 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "오픈소스로 공개할지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-alibaba-happywan/b7827e1f72536eaacd1ed414.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "1080p 영상 1초 값 비교 (Runway API 요금표)",
+			"caption": [
+				{
+					"text": "1080p 영상 1초 값 비교 (Runway API 요금표)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다른 영상 AI와 비교하면 싼 편입니다. Runway API 요금표에서 1080p 영상 1초 값을 보면 소리까지 넣는 Veo 3.1이 0.4달러로 HappyWan의 2배, Seedance 2.5는 0.68달러로 3배가 넘습니다. Grok Imagine 1.5는 0.29달러, Kling 4.0은 0.235달러입니다. Google의 Gemini Omni 1.2 Flash는 0.1달러로 더 싸지만, Google 요금표에는 이 모델의 1080p가 업스케일로 나와 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "광고나 숏폼을 만드는 분이라면 컷을 하나씩 뽑아 이어 붙이는 시간보다, 참고 자료를 모으고 고르는 시간이 더 중요해질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Alibaba Cloud (X)",
+					"href": "https://x.com/alibaba_cloud/status/2129975796445970693"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Runway (X)",
+					"href": "https://x.com/runwayml/status/2129970317103960224"
+				},
+				{
+					"text": ", 사양: "
+				},
+				{
+					"text": "Model Studio 문서",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Model Studio 요금표",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+				},
+				{
+					"text": ", 가격 비교: "
+				},
+				{
+					"text": "Runway API 요금표",
+					"href": "https://docs.dev.runwayml.com/guides/pricing/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "HappyWan 소개 영상 중 (Alibaba)",
+			"url": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "참고 자료를 넣어 영상을 만드는 화면 (Alibaba)",
+			"url": "/blog/2026-12-08-alibaba-happywan/ecc08f147f224b3bee0bc66a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Runway의 HappyWan 소개 영상 (Runway)",
+			"url": "/blog/2026-12-08-alibaba-happywan/a27f174e4745fe87dfcc0ec6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "1080p 영상 1초 값 비교 (Runway API 요금표)",
+			"url": "/blog/2026-12-08-alibaba-happywan/b7827e1f72536eaacd1ed414.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-08-alibaba-happywan",
+		"bodySha256": "b2b54be316a82322119c1cb62c3b8803b8e94e33c72406cf0f9cb01fc9dbc7a7",
+		"source": "dashboard",
+		"savedAt": "2026-12-08T02:37:19.487+00:00"
+	}
+}
