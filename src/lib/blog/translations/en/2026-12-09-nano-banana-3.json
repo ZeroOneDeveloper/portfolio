@@ -1,0 +1,602 @@
+{
+	"slug": "2026-12-09-nano-banana-3",
+	"title": "Google releases Nano Banana 3, which edits a single object in a photo and upscales images to 8K",
+	"description": "Google released Nano Banana 3 on December 8 (US time). It can edit a single object in a photo, split an image into layers, and supports transparent backgrounds and 8K upscaling. In Google's own evaluation, it scored 0.824 on precise editing, ahead of GPT-Image-2.5 Sunburst (0.794). The price is $0.034 per 1K image, the same as Nano Banana 2.1.",
+	"publishedAt": "2026-12-08T17:23:43.785Z",
+	"updatedAt": "2026-12-08T17:19:40.933+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/f86afce3ce3b3a4e4ff06329.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Nano Banana 3 introduction video (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Nano Banana 3 introduction video (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's new image AI, Nano Banana 3, is out. Tap an object in a photo to select it, and it edits only that object while leaving the rest of the scene as it is."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google released it on December 8 (US time), calling it its \"most precise image model yet.\" It splits a single image into background, object, and text layers, creates images with transparent backgrounds directly, and upscales images made at 1K or 2K up to 8K."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the Gemini app, free users can use it too, as long as they are 18 or older. The API price is $0.034 per 1K image, the same as Nano Banana 2.1."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Edit just one object"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/29dd08127587c1d865050bbe.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Selecting and editing poster elements in the Gemini app (Google)",
+			"caption": [
+				{
+					"text": "Selecting and editing poster elements in the Gemini app (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/4fd389440d05d1a3c23da5ae.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nano Banana 3 recognizes each object in an image individually. Tap an object, roughly scribble over it, or describe it in words, and it traces that object's boundary down to the pixel and edits only that object."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows the new editing screen in the Gemini app. It breaks a poster into elements such as the chair, title, date, and location. Select only the location and change 'LOS ANGELES' to 'NEW YORK', and everything else stays the same. It can also switch the aspect ratio to 16:9, 4:3, or 1:1 right away."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Transparent backgrounds"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/7866a2464fd2c04aba3110b2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Demo of making stickers with transparent backgrounds (Google)",
+			"caption": [
+				{
+					"text": "Demo of making stickers with transparent backgrounds (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/2ef5be3006f058718a599bef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It creates stickers, icons, and logos without backgrounds directly, and cuts out just the people or objects from existing photos. The video is a sticker-making demo released by Google."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Google's own evaluation, its transparent-background score was 0.930, more than double that of Nano Banana 2.1 (0.429). OpenAI's GPT-Image-2.5 Sunburst scored 0.922."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Images whose text you can edit later"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/94284c3ebf80ef45b0e759c5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Editing text in an image exported as SVG (Google)",
+			"caption": [
+				{
+					"text": "Editing text in an image exported as SVG (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/275e92830f23c045ee9e059a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the API and Google Flow, you can get the results as SVG files. In that format, the text in the image stays as real text, so you can later delete and rewrite it or change the font."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As in the video, you can erase the text on a can and rewrite it as 'SODA', and the foam and the can's curves carry over. You no longer have to regenerate an image from scratch because of a single typo."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Move an object and its shadow follows"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/713fe06b31a72f7f24513fcb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A shadow that moves with the vase (Google)",
+			"caption": [
+				{
+					"text": "A shadow that moves with the vase (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/8bad18ef3efb863ab23f54e6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SVG output also includes scene effects. In the video, when the vase is moved to the side, the shadow it casts on the wall moves with it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google explained that shadows change to match an object's position, and reflections in water change depending on the background."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Text that curves along surfaces"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/e0780176935da8af6140d8ec.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Text curving along the folds of a bag (Google)",
+			"caption": [
+				{
+					"text": "Text curving along the folds of a bag (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/505c858d135da7a639bbc407.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Move 'OF' in 'OUT OF ORDER' printed on a plastic bag, and the letters bend along the bag's wrinkles and curves. Rather than placing text on top of a flat image, it treats the text like a label attached to the object's surface."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think this will make it much faster to try different text positions when making packaging mockups."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Translating text in images"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/3ca5f9297859cbbe44841287.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Translating the text on a coffee bean box into Korean (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Translating the text on a coffee bean box into Korean (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/c209f73852819a91e6c1535b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It changes the text in an existing image into another language. One of the examples Google released turns the English on a coffee bean box into Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Phrases such as '에티오피아 예가체프' (Ethiopia Yirgacheffe) and '테이스팅 노트' (tasting notes) fit in without spoiling the box design. In Google's own evaluation, its text rendering score was 0.716, higher than Nano Banana 2.1 (0.592)."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "People and clothing stay the same across repeated edits"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/1afbc4c4618cda32165dc9b9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Nano Banana 2.1 vs. Nano Banana 3, with 2.1 on the left (Google)",
+			"caption": [
+				{
+					"text": "Nano Banana 2.1 vs. Nano Banana 3, with 2.1 on the left (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/218c15455f1f62de3f30263a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even when you change the background and props several times for the same person, the face and clothing stay the same. The left side of the video shows Nano Banana 2.1 and the right side shows Nano Banana 3, with the same edits applied."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Google's own evaluation, character consistency reached an Elo of 1,053, higher than Nano Banana 2.1 (960), and product consistency was also 1,053 versus 979. In Google Flow, you can add up to 14 reference images to keep people, products, and styles consistent."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Scores and prices, according to Google's announcement"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-nano-banana-3/710e42e80d7e60f61e22a8a4-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Google's evaluation of Nano Banana 3 and per-image prices (Google, OpenAI)",
+			"caption": [
+				{
+					"text": "Google's evaluation of Nano Banana 3 and per-image prices (Google, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google chose OpenAI's GPT-Image-2.5 Sunburst for comparison. It is the model ranked first in both image generation and image editing on the Arena leaderboard as of November 30. Nano Banana 3 led on precise editing, 0.824 to 0.794, but trailed on color specification (1,033 to 1,146) and font specification (1,034 to 1,045)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is $0.034 per 1K image. According to OpenAI's official calculator, GPT-Image-2.5 Sunburst costs $0.013 at medium quality and $0.053 at high quality for one 1024x1024 image, so Nano Banana 3 falls in between."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The Gemini app's image screen has also changed"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/4f42786ee4e135d9ace15b38.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The Gemini app's new image gallery (Google)",
+			"caption": [
+				{
+					"text": "The Gemini app's new image gallery (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/b48d171b8e6eb3e2b27ba247.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can start from a gallery of templates and styles. You can also build your own style from a few reference images or the colors and fonts you use often, then call it up with a name like '@mybrand'. Styles you create can be shared with others."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can make up to 4 images at once, or up to 10 for Google AI Pro and Ultra subscribers, and compare them side by side. It is available to all Gemini users 18 and older, and usage limits vary by plan."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "It works in Google Search too"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/019b5085c604f5446e51e58f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Turning a photo into a transparent-background image in Google Search AI Mode (Google)",
+			"caption": [
+				{
+					"text": "Turning a photo into a transparent-background image in Google Search AI Mode (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/7c35cf0d97244216554bb3d0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can ask for an image in the search box, upload a photo with the + button to edit it, or tap Create in Google Lens. In the video, it cuts out just the two people from a photo of them walking, turns them into an image with a transparent background, and even finds a place to print wedding cocktail napkins."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is rolling out gradually to signed-in users 18 and older in the countries and languages where AI Mode is available."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "It is also coming to the tools designers use"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-nano-banana-3/97a8ac5f971b3d448d3c4bc0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From a sketch to a real lamp (Google)",
+			"caption": [
+				{
+					"text": "From a sketch to a real lamp (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-nano-banana-3/7fcb754cc9e43bf3b8b975b3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google Flow gets a new image editor along with eight editing tools, and Nano Banana 3 is rolling out gradually to Adobe, Figma Weave, Comfy, and Unreal Engine. In the video, a Google example, a paper sketch becomes product and part images through Gemini and Nano Banana 3, then a 3D model, and finally a real printed lamp."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Generated images carry an invisible SynthID watermark and C2PA information, so you can check whether they were made with AI. Independent evaluations from Arena and Artificial Analysis have not been published yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Nano Banana 3 (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+				},
+				{
+					"text": ", model page: "
+				},
+				{
+					"text": "Google DeepMind",
+					"href": "https://deepmind.google/models/nano-banana/nano-banana-3/"
+				},
+				{
+					"text": ", Gemini app: "
+				},
+				{
+					"text": "Google",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+				},
+				{
+					"text": ", Search: "
+				},
+				{
+					"text": "Google",
+					"href": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "Google Cloud",
+					"href": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://developers.openai.com/api/docs/guides/image-generation"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Nano Banana 3 introduction video (Google DeepMind)",
+			"url": "/blog/2026-12-09-nano-banana-3/ce38e2525f8e2ac507623aed.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Selecting and editing poster elements in the Gemini app (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/4fd389440d05d1a3c23da5ae.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Demo of making stickers with transparent backgrounds (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/2ef5be3006f058718a599bef.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Editing text in an image exported as SVG (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/275e92830f23c045ee9e059a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A shadow that moves with the vase (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/8bad18ef3efb863ab23f54e6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Text curving along the folds of a bag (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/505c858d135da7a639bbc407.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Translating the text on a coffee bean box into Korean (Google DeepMind)",
+			"url": "/blog/2026-12-09-nano-banana-3/c209f73852819a91e6c1535b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Nano Banana 2.1 vs. Nano Banana 3, with 2.1 on the left (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/218c15455f1f62de3f30263a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Google's evaluation of Nano Banana 3 and per-image prices (Google, OpenAI)",
+			"url": "/blog/2026-12-09-nano-banana-3/007fc25f29b1c065ec526cc3.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The Gemini app's new image gallery (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/b48d171b8e6eb3e2b27ba247.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Turning a photo into a transparent-background image in Google Search AI Mode (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/7c35cf0d97244216554bb3d0.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "From a sketch to a real lamp (Google)",
+			"url": "/blog/2026-12-09-nano-banana-3/7fcb754cc9e43bf3b8b975b3.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-nano-banana-3",
+	"sourceSha256": "9c0e4d634fbea0dda84462cd67dbb4ac273c5f930eb35b5d622db358987edc89",
+	"sourceUpdatedAt": "2026-12-08T17:19:40.933+00:00",
+	"translationPublishedAt": "2026-12-08T17:32:30.445Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-08T17:32:30.445Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-08T17:32:33.757Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-nano-banana-3/007fc25f29b1c065ec526cc3.png",
+				"translated": "/blog/2026-12-09-nano-banana-3/710e42e80d7e60f61e22a8a4-en.png",
+				"sourceSha256": "007fc25f29b1c065ec526cc314e3ca7986021e83a4156d95c712e187488debfd",
+				"translatedSha256": "710e42e80d7e60f61e22a8a4fa4d56893ba2e37d2ba540a39b12211655a460a5"
+			}
+		]
+	}
+}
