@@ -1,0 +1,197 @@
+{
+	"slug": "2026-12-08-nyt-ecc-weakness",
+	"title": "The New York Times reports that the encryption weakness found by AI from Anthropic and OpenAI is in the elliptic-curve cryptography used for Bitcoin and bank transactions",
+	"description": "The encryption weakness found by AI from Anthropic and OpenAI is in the elliptic-curve cryptography used for Bitcoin and bank transactions, The New York Times reported on December 7. Sources differ on how serious it is, and it is not yet known which curve is affected.",
+	"publishedAt": "2026-12-08T11:01:05.886Z",
+	"updatedAt": "2026-12-08T10:17:20.754+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-nyt-ecc-weakness/669e38592f595251e9bcef0d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How the AI-found encryption weakness came to light (The New York Times, joint statement, NSA)",
+			"caption": [
+				{
+					"text": "How the AI-found encryption weakness came to light (The New York Times, joint statement, NSA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A report has now named, for the first time, which encryption the internet weakness reportedly found by AI from Anthropic and OpenAI affects. It is elliptic-curve cryptography, which is used for Bitcoin, bank transactions and some communication services."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 7 (local time), The New York Times cited people familiar with the matter. It reported that Anthropic found the weakness first, in October, and that OpenAI reproduced nearly the same result in November. According to the report, the discovery led US government agencies and large tech companies to call for security systems to be strengthened quickly."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-nyt-ecc-weakness/c1231cca06b82443636490cc.png",
+			"width": 1408,
+			"height": 1574,
+			"alt": "The article pointing to elliptic-curve cryptography (The New York Times)",
+			"caption": [
+				{
+					"text": "The article pointing to elliptic-curve cryptography (The New York Times)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two companies did not respond to the report. They only pointed to a joint statement they issued on December 5. That statement said only that each company found the weakness on its own while testing pre-release models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources differ on how serious it is. The Block, a US crypto news outlet, summarized The New York Times report. According to that summary, some sources said it is a practical attack that works even without a quantum computer, while one source said it applies only to weaker versions of elliptic-curve cryptography. It is not yet known which curve is affected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is also not yet known whether the curve used to sign Bitcoin transactions (secp256k1) is affected. The Bitcoin Security Consortium was formed by financial companies such as Coinbase and by Bitcoin companies. On December 3, before the report, it said that no results of an actual attack on this curve had been made public."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, Bitcoin developers made adopting quantum-resistant signatures (signature schemes designed to be hard to break even with a quantum computer) a priority. On December 7, the consortium said it would help with funding, review and testing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Over concerns that AI could break encryption, the Chinese AI company MiniMax has opened the cryptanalysis capabilities of its new model M4 only to qualified researchers and institutions. It has also postponed the open-source release. Atum Li, its head of AI safety, told the Hong Kong daily South China Morning Post: \"Honestly, our cryptanalysis capability still falls short of OpenAI's.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think we have moved past asking whether AI can threaten encryption. The question now is which encryption needs to be replaced first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Report: "
+				},
+				{
+					"text": "The New York Times",
+					"href": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "The Block",
+					"href": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bitcoin Security Consortium",
+					"href": "https://x.com/BTCconsortium/status/2128559616460194182"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "South China Morning Post",
+					"href": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "joint statement from the two companies",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "How the AI-found encryption weakness came to light (The New York Times, joint statement, NSA)",
+			"url": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The article pointing to elliptic-curve cryptography (The New York Times)",
+			"url": "/blog/2026-12-08-nyt-ecc-weakness/c1231cca06b82443636490cc.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-08-nyt-ecc-weakness",
+	"sourceSha256": "5cbace39c7d1a3e5445beeb60e7a0996cd1ceb9d69cca4d81de79061633620ad",
+	"sourceUpdatedAt": "2026-12-08T10:17:20.754+00:00",
+	"translationPublishedAt": "2026-12-08T11:06:10.378Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-08T11:06:10.378Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-08T11:06:13.803Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-08-nyt-ecc-weakness/44faf22495aa39a1fe2e4475.png",
+				"translated": "/blog/2026-12-08-nyt-ecc-weakness/669e38592f595251e9bcef0d-en.png",
+				"sourceSha256": "44faf22495aa39a1fe2e4475b00a98c1785ad7b4bc2cf52bee71433bba8ad4fe",
+				"translatedSha256": "669e38592f595251e9bcef0dfd10d5d3fa40b29f2c80104434d5c216d4f5f6b8"
+			},
+			{
+				"source": "/blog/2026-12-08-nyt-ecc-weakness/c1231cca06b82443636490cc.png",
+				"translated": "/blog/2026-12-08-nyt-ecc-weakness/c1231cca06b82443636490cc.png",
+				"sourceSha256": "c1231cca06b82443636490cc65b7dddd5fb8231ce31d1433909b9046aa66994f",
+				"translatedSha256": "c1231cca06b82443636490cc65b7dddd5fb8231ce31d1433909b9046aa66994f"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
