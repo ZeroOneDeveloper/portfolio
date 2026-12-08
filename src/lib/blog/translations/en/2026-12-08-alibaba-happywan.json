@@ -1,0 +1,243 @@
+{
+	"slug": "2026-12-08-alibaba-happywan",
+	"title": "Alibaba's new video AI HappyWan makes 45-second videos with dialogue and music in one pass",
+	"description": "Alibaba has released HappyWan, which makes videos up to 45 seconds long in a single generation. It adds dialogue in dozens of languages, and it is available on Runway now.",
+	"publishedAt": "2026-12-08T02:37:51.314Z",
+	"updatedAt": "2026-12-08T02:37:19.487+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-alibaba-happywan/a83b2cb13d7c0e8ab9a4e866.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Scene from the HappyWan introduction video (Alibaba)",
+			"caption": [
+				{
+					"text": "Scene from the HappyWan introduction video (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI makes a whole 45-second ad in one pass. Dialogue and background music are included."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba released its new video AI, HappyWan, on December 8 (Korea time). A single generation produces 1080p video up to 45 seconds long, with dialogue in dozens of languages and dialects. The demo video even has a scene where a delivery worker in a space helmet says in Korean, \"Making a living on Earth sure is tough.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available on Runway now. Through the Alibaba Cloud API, one 45-second 1080p video costs $9."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-alibaba-happywan/3c9034de09bc4d6106559f4a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Making a video from reference materials (Alibaba)",
+			"caption": [
+				{
+					"text": "Making a video from reference materials (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-08-alibaba-happywan/ecc08f147f224b3bee0bc66a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also takes up to 70 reference files at a time. Characters, backgrounds, 3D models and storyboards can be mixed in as images, audio and video. The demo shows 50 images, 10 audio clips and 10 videos being added. The feature is meant to keep the same character consistent even when the scene changes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also an editing feature that lets you pick specific segments or elements in a finished video and fix several spots at once."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-08-alibaba-happywan/7f8da95492c9f51aa853f424.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Runway's HappyWan introduction video (Runway)",
+			"caption": [
+				{
+					"text": "Runway's HappyWan introduction video (Runway)"
+				}
+			],
+			"poster": "/blog/2026-12-08-alibaba-happywan/a27f174e4745fe87dfcc0ec6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of Alibaba's existing video models, Wan 3.0 makes up to 30 seconds per generation and HappyHorse 1.1 up to 15 seconds. Alibaba said HappyWan is the first video AI to make 45 seconds in a single generation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The API price is $0.20 per second for 1080p and $0.10 per second for 720p. Runway's API charges the same $0.20 per second for 1080p."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not yet known whether the model will be released as open source."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-alibaba-happywan/cb76f0db2a4938a5cf2d6aad-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Per-second price of 1080p video compared (Runway API pricing)",
+			"caption": [
+				{
+					"text": "Per-second price of 1080p video compared (Runway API pricing)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Compared with other video AI, it is on the cheaper side. On Runway's API pricing page, one second of 1080p video costs $0.40 with Veo 3.1, which also generates sound. That is twice HappyWan's price. Seedance 2.5 costs $0.68, more than three times as much. Grok Imagine 1.5 costs $0.29 and Kling 4.0 costs $0.235. Google's Gemini Omni 1.2 Flash is cheaper at $0.10, but Google's pricing page lists this model's 1080p output as upscaled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you make ads or short-form video, I think the time spent gathering and choosing reference material will matter more than the time spent generating cuts one by one and stitching them together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Alibaba Cloud (X)",
+					"href": "https://x.com/alibaba_cloud/status/2129975796445970693"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Runway (X)",
+					"href": "https://x.com/runwayml/status/2129970317103960224"
+				},
+				{
+					"text": ", specs: "
+				},
+				{
+					"text": "Model Studio documentation",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/video-generation"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "Model Studio pricing",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+				},
+				{
+					"text": ", price comparison: "
+				},
+				{
+					"text": "Runway API pricing",
+					"href": "https://docs.dev.runwayml.com/guides/pricing/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Scene from the HappyWan introduction video (Alibaba)",
+			"url": "/blog/2026-12-08-alibaba-happywan/4cc34937b935d14dc25256aa.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Making a video from reference materials (Alibaba)",
+			"url": "/blog/2026-12-08-alibaba-happywan/ecc08f147f224b3bee0bc66a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Runway's HappyWan introduction video (Runway)",
+			"url": "/blog/2026-12-08-alibaba-happywan/a27f174e4745fe87dfcc0ec6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Per-second price of 1080p video compared (Runway API pricing)",
+			"url": "/blog/2026-12-08-alibaba-happywan/b7827e1f72536eaacd1ed414.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-08-alibaba-happywan",
+	"sourceSha256": "23c282088e13307edcc8a0839dd64d18cef64331cb40a909943bc64029614699",
+	"sourceUpdatedAt": "2026-12-08T02:37:19.487+00:00",
+	"translationPublishedAt": "2026-12-08T02:43:16.130Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-08T02:43:16.130Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-08T02:43:19.054Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-08-alibaba-happywan/b7827e1f72536eaacd1ed414.png",
+				"translated": "/blog/2026-12-08-alibaba-happywan/cb76f0db2a4938a5cf2d6aad-en.png",
+				"sourceSha256": "b7827e1f72536eaacd1ed414b38679f9971d25d4028069e145e5e3aece3be150",
+				"translatedSha256": "cb76f0db2a4938a5cf2d6aade14843a55d3bb40cd6c1b89a6369cdd62f9aa027"
+			}
+		]
+	}
+}
