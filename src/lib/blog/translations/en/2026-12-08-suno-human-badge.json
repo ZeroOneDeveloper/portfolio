@@ -1,0 +1,189 @@
+{
+	"slug": "2026-12-08-suno-human-badge",
+	"title": "Suno is introducing a 'human-authored' badge for songs that go beyond a one-line prompt",
+	"description": "On December 7, Suno announced that within the next few weeks it will introduce a 'human-authored' badge for songs that include human work, along with Liner Notes, a link to a record of that work. Songs made from a single one-line prompt cannot carry the badge.",
+	"publishedAt": "2026-12-08T02:53:21.130Z",
+	"updatedAt": "2026-12-08T02:32:06.641+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-08-suno-human-badge/b43d29920040fe6111698a60.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-08-suno-human-badge/b43d29920040fe6111698a60.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-suno-human-badge/b43d29920040fe6111698a60.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A musician working in Suno Studio (Suno)",
+			"caption": [
+				{
+					"text": "A musician working in Suno Studio (Suno)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Songs made with Suno will soon be able to carry a 'human-authored' badge. Songs made from a single one-line prompt will not qualify."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a December 7 blog post, Suno CEO Mikey Shulman announced two changes coming within the next few weeks. The first is a 'human-authored' badge that creators can choose to add to songs where a certain level of human creative input is confirmed. The second is Liner Notes, a private link that shows how much human work went into a song. Creators can share it selectively with other platforms, distributors and collaborators."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the announcement, Suno referred directly to "
+				},
+				{
+					"text": "YouTube's decision",
+					"href": "https://www.zero0ne.dev/blog/2026-12-05-youtube-ai-music"
+				},
+				{
+					"text": ". On December 4, YouTube said it would not pay music subscription revenue for songs made entirely with AI. Suno said it agrees with the intent. But it argued that whether a song can earn revenue should depend on the human effort and intent behind it, not only on which tools were used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Suno also said that a song made entirely from a single prompt should carry a simple label saying so."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-08-suno-human-badge/38f2bc94d5d462c1d1c9e685-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Suno badge eligibility compared with YouTube's classification (Suno, YouTube help article)",
+			"caption": [
+				{
+					"text": "Suno badge eligibility compared with YouTube's classification (Suno, YouTube help article)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to Suno, almost any song qualifies for the badge unless it was made by entering a single song description in Simple mode. For example, if you only typed 'a piano ballad for a winter night' and left the lyrics and style to Suno, the song cannot carry the badge. If you refined the prompt over several rounds, wrote your own lyrics in Custom mode, or uploaded your own audio, the song will be reviewed for the badge."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, this differs from YouTube's standard. YouTube's music partner help article gives, as an example of 'fully AI-generated' music, a song whose composition, performance and vocals were all made with AI and whose prompt was refined several times. A song that carries the badge on Suno could still be classified as fully AI-generated on YouTube."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Suno has not yet said where the badge will appear, which plans will include it, or whether platforms such as YouTube will take the badge or Liner Notes into account. It said only that it will watch how these first measures work and expand its cooperation with music streaming services."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It looks like AI-made songs will now need a record showing how much of the work a person actually did."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Promoting Human Artistry and a Healthy Music Ecosystem (Suno, December 7)",
+					"href": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Suno's reply (X)",
+					"href": "https://x.com/suno/status/2130063303896445132"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Disclose Gen AI usage for music content (YouTube help article)",
+					"href": "https://support.google.com/youtube/answer/17124251"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "A musician working in Suno Studio (Suno)",
+			"url": "/blog/2026-12-08-suno-human-badge/b43d29920040fe6111698a60.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Suno badge eligibility compared with YouTube's classification (Suno, YouTube help article)",
+			"url": "/blog/2026-12-08-suno-human-badge/65e48973d57ce52f8c49aafd.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-08-suno-human-badge",
+	"sourceSha256": "828b488b66ffb3c104a6d012bb1ae18e098ad22a5d5b4fa872dd6c4bb04ff440",
+	"sourceUpdatedAt": "2026-12-08T02:32:06.641+00:00",
+	"translationPublishedAt": "2026-12-08T02:58:35.441Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-08T02:58:35.441Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-08T02:58:38.780Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-08-suno-human-badge/b43d29920040fe6111698a60.jpg",
+				"translated": "/blog/2026-12-08-suno-human-badge/b43d29920040fe6111698a60.jpg",
+				"sourceSha256": "b43d29920040fe6111698a609bd184df7203c972b1f2f1f28d10226104bfd036",
+				"translatedSha256": "b43d29920040fe6111698a609bd184df7203c972b1f2f1f28d10226104bfd036"
+			},
+			{
+				"source": "/blog/2026-12-08-suno-human-badge/65e48973d57ce52f8c49aafd.png",
+				"translated": "/blog/2026-12-08-suno-human-badge/38f2bc94d5d462c1d1c9e685-en.png",
+				"sourceSha256": "65e48973d57ce52f8c49aafdcdea3ea9a30c190753a868435e713b0327d41082",
+				"translatedSha256": "38f2bc94d5d462c1d1c9e6851a96301aa0f948b064471e8663164ecfcbfb7f5c"
+			}
+		]
+	}
+}
