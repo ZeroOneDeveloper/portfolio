@@ -1,0 +1,156 @@
+{
+	"slug": "2026-12-09-kyutai-mirage",
+	"title": "Kyutai releases MIRAGE, an AI that watches through a camera and speaks up first when needed",
+	"description": "On December 8, French AI lab Kyutai released MIRAGE, an AI that watches live video and decides for itself when to speak. Ask it to \"tell me when the lamp turns off,\" and it watches quietly, then speaks up on its own the moment the lamp goes off.",
+	"publishedAt": "2026-12-09T08:52:12.631Z",
+	"updatedAt": "2026-12-09T08:31:29.676+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-kyutai-mirage/44069e47cda529ec5f0f56b5.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "Live demo with a lamp and an orchid (Kyutai)",
+			"caption": [
+				{
+					"text": "Live demo with a lamp and an orchid (Kyutai)"
+				}
+			],
+			"poster": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "\"Tell me when the lamp turns off.\" Say this with the camera on, and the AI watches quietly. The moment the light goes off, it speaks first: \"The lamp has turned off.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a live demo of MIRAGE, released on December 8 by Kyutai, the French AI lab that built the voice AI Moshi. MIRAGE looks at the video one frame per second and, for each scene, decides on its own whether to speak now or stay quiet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also remembers scenes it has already seen. In the demo, while it is looking at the street outside a window, it is asked about the flower it saw earlier. It answers \"a potted orchid with purple flowers.\" Asked when it saw it, it says it was between 27 and 29 seconds into the video."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are seven models, from 800 million to 9 billion parameters. Kyutai released the weights, the training code, and even the method for building the training data. However, the five Qwen-based models, including the 9 billion model, come under a license that does not allow commercial use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Memory use does not grow much even as it keeps watching long video. Instead of piling up past scenes as images, it keeps them as text. Kyutai says the memory that builds up as it watches is about 1/27 of what a model that stores the images as they are would need."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "mirage.kyutai.org",
+					"href": "https://mirage.kyutai.org"
+				},
+				{
+					"text": " lets you turn on your camera and talk to it yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kyutai also points out the limits itself. Because it sees only one frame per second, it can miss fast motion that happens between two frames. The smaller models that could run on a phone still perform worse than the 9 billion model. In another demo, filmed while walking down a street, it wrongly identified a trash can as a mailbox. After the user corrected it, it later found a real mailbox."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kyutai gave a service that helps visually impaired people find their way as one use case. As more AI glasses come with cameras, I think the ability to watch the same scene and speak up first at the moment it matters will become more important."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Kyutai blog",
+					"href": "https://kyutai.org/blog/2026-12-08-mirage/"
+				},
+				{
+					"text": ", Paper: "
+				},
+				{
+					"text": "arXiv 2612.11602",
+					"href": "https://arxiv.org/abs/2612.11602"
+				},
+				{
+					"text": ", Models: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/collections/kyutai/mirage"
+				},
+				{
+					"text": ", Code: "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/kyutai-labs/mirage"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Live demo with a lamp and an orchid (Kyutai)",
+			"url": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-kyutai-mirage",
+	"sourceSha256": "2c7d7c412dfa81d93ce535a4445cec38d5622081807185e64976432ca3ea87b0",
+	"sourceUpdatedAt": "2026-12-09T08:31:29.676+00:00",
+	"translationPublishedAt": "2026-12-09T09:44:05.131Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T09:44:05.131Z"
+	}
+}
