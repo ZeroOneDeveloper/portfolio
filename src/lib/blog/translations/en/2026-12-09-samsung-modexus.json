@@ -1,0 +1,182 @@
+{
+	"slug": "2026-12-09-samsung-modexus",
+	"title": "Samsung Electronics to acquire AI data center cooling company Modexus for $14.5 billion, its largest deal ever",
+	"description": "On December 9, Samsung Electronics agreed to acquire Modexus, a US company that cools AI data centers, for $14.5 billion. It is Samsung's largest acquisition ever, surpassing its 2017 purchase of Harman ($8 billion).",
+	"publishedAt": "2026-12-09T08:42:12.887Z",
+	"updatedAt": "2026-12-09T08:31:29.154+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-samsung-modexus/41537393dd4f91af616ee4ea-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Samsung Electronics acquisition amounts compared (Samsung Electronics Newsroom)",
+			"caption": [
+				{
+					"text": "Samsung Electronics acquisition amounts compared (Samsung Electronics Newsroom)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For its largest acquisition ever, Samsung Electronics chose a company that cools AI data centers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At a special board meeting on December 9, Samsung Electronics approved a deal to acquire 100% of Modexus Solutions, a company listed on the New York Stock Exchange, for $14.5 billion. That is about 1.8 times the Harman acquisition ($8 billion), which Samsung completed in 2017."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Modexus is a US cooling company that has worked with heat since 1916. Its former name is Modine. It supplies AI data centers with chillers (large cooling units that produce chilled water and send it out), as well as air cooling and liquid cooling equipment. Its main customers are large North American cloud companies."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-samsung-modexus/85743bbfd44a094438e7a40d.jpg",
+			"width": 1600,
+			"height": 1184,
+			"alt": "Image introducing the data center cooling business (Modexus)",
+			"caption": [
+				{
+					"text": "Image introducing the data center cooling business (Modexus)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The data center business is growing fast. Modexus's data center revenue for the three months through September was $439.7 million, up 95% from a year earlier. The company said this came from higher volumes sold to large North American cloud companies."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Samsung said that after acquiring the German HVAC company FläktGroup in 2025 (€1.5 billion), adding Modexus in North America gives it a base for an AI data center cooling business in both Europe and North America. The deal is expected to close in mid-2027, subject to approval by at least two-thirds of Modexus shareholders and by regulators."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are also points worth weighing. Samsung named chillers as core equipment. But at CES in January, NVIDIA CEO Jensen Huang said the next-generation AI server Vera Rubin is cooled with 45°C water, so data centers will not need chillers. According to US outlet NBC News, Modexus (then Modine) shares fell more than 7.4% the next day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, Modexus posted record orders for four consecutive quarters through September. It looks like the money going into the AI race is spreading beyond chips to equipment that handles power and heat."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Samsung Electronics Newsroom",
+					"href": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Samsung Global Newsroom",
+					"href": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+				},
+				{
+					"text": ", data center revenue: "
+				},
+				{
+					"text": "Modine fiscal 2027 second-quarter results",
+					"href": "https://www.morningstar.com/news/pr-newswire/20261103cg86979/modine-reports-second-quarter-fiscal-2027-results"
+				},
+				{
+					"text": ", chiller debate: "
+				},
+				{
+					"text": "NBC News",
+					"href": "https://www.nbcnews.com/business/markets/nvidia-vera-rubin-chip-warning-ai-investing-boom-rcna252679"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Samsung Electronics acquisition amounts compared (Samsung Electronics Newsroom)",
+			"url": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Image introducing the data center cooling business (Modexus)",
+			"url": "/blog/2026-12-09-samsung-modexus/85743bbfd44a094438e7a40d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-samsung-modexus",
+	"sourceSha256": "43f146934331de2408f487d2e47f2e82805156ee86396607dd968b0dd74437cd",
+	"sourceUpdatedAt": "2026-12-09T08:31:29.154+00:00",
+	"translationPublishedAt": "2026-12-09T09:33:28.841Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T09:33:28.841Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T09:33:35.642Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png",
+				"translated": "/blog/2026-12-09-samsung-modexus/41537393dd4f91af616ee4ea-en.png",
+				"sourceSha256": "f3d4ec3773692d72d892d2e814e1b9ea81e8458b25f15bb64ffede62ede99375",
+				"translatedSha256": "41537393dd4f91af616ee4eab227b3892b0713cd1b07f874af39dec1c3903fb1"
+			},
+			{
+				"source": "/blog/2026-12-09-samsung-modexus/85743bbfd44a094438e7a40d.jpg",
+				"translated": "/blog/2026-12-09-samsung-modexus/85743bbfd44a094438e7a40d.jpg",
+				"sourceSha256": "85743bbfd44a094438e7a40dee2977457b8d27d32d8c203d436a0b5a04b16027",
+				"translatedSha256": "85743bbfd44a094438e7a40dee2977457b8d27d32d8c203d436a0b5a04b16027"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
