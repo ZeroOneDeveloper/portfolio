@@ -1,0 +1,148 @@
+{
+	"slug": "2026-12-09-kyutai-mirage",
+	"title": "카메라로 지켜보다가 필요한 순간 먼저 말하는 AI, Kyutai가 MIRAGE를 공개했습니다",
+	"description": "프랑스 AI 연구소 Kyutai가 12월 8일 실시간 영상을 보면서 언제 말할지 스스로 정하는 AI MIRAGE를 공개했습니다. '램프가 꺼지면 알려 줘'라고 하면 조용히 지켜보다가 꺼지는 순간 먼저 알려 줍니다.",
+	"publishedAt": "2026-12-09T08:52:12.631Z",
+	"updatedAt": "2026-12-09T08:31:29.676+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-kyutai-mirage/44069e47cda529ec5f0f56b5.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "램프와 난초 실시간 데모 (Kyutai)",
+			"caption": [
+				{
+					"text": "램프와 난초 실시간 데모 (Kyutai)"
+				}
+			],
+			"poster": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'램프가 꺼지면 알려 줘.' 카메라를 켜고 이렇게 말해 두면, AI가 조용히 지켜보다가 불이 꺼지는 순간 '램프가 꺼졌습니다'라고 먼저 말합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "음성 AI Moshi를 만든 프랑스 AI 연구소 Kyutai가 12월 8일 공개한 MIRAGE의 실시간 데모입니다. MIRAGE는 영상을 1초에 한 장씩 보면서, 장면마다 지금 말할지 가만히 있을지를 스스로 정합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지나간 장면도 기억합니다. 데모에서 창밖 거리를 보다가 아까 본 꽃을 묻자 '보라색 꽃이 핀 난초 화분'이라고 답하고, 언제 봤는지 묻자 영상의 27초에서 29초 사이였다고 답합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델은 8억~90억 개 매개변수 크기로 7종이고, 가중치와 학습 코드, 학습 데이터를 만드는 방법까지 공개했습니다. 다만 90억 모델을 비롯한 Qwen 기반 5종은 상업적으로 쓸 수 없는 라이선스입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "긴 영상을 계속 봐도 메모리가 크게 늘지 않습니다. 지나간 장면을 이미지째 쌓아 두지 않고 글로 남기는 방식이라, 영상을 볼수록 늘어나는 메모리가 이미지를 그대로 쌓는 모델의 27분의 1 수준이라고 Kyutai는 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "mirage.kyutai.org",
+					"href": "https://mirage.kyutai.org"
+				},
+				{
+					"text": "에서 카메라를 켜고 직접 말을 걸어 볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한계도 Kyutai가 직접 짚었습니다. 1초에 한 장만 보기 때문에 빠른 동작은 두 장 사이에서 놓칠 수 있고, 휴대폰에서 돌아갈 만한 작은 모델은 아직 90억 모델보다 성능이 떨어집니다. 길을 걸으며 찍은 다른 데모에서는 쓰레기통을 우체통으로 잘못 알려 줬다가, 사용자가 바로잡자 나중에 진짜 우체통을 찾았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kyutai는 시각장애인이 길을 찾는 일을 돕는 서비스를 활용 사례로 들었습니다. 카메라를 단 AI 안경이 늘어날수록, 같은 장면을 보다가 필요한 순간에 먼저 알려 주는 능력이 중요해질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Kyutai 블로그",
+					"href": "https://kyutai.org/blog/2026-12-08-mirage/"
+				},
+				{
+					"text": ", 논문: "
+				},
+				{
+					"text": "arXiv 2612.11602",
+					"href": "https://arxiv.org/abs/2612.11602"
+				},
+				{
+					"text": ", 모델: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/collections/kyutai/mirage"
+				},
+				{
+					"text": ", 코드: "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/kyutai-labs/mirage"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "램프와 난초 실시간 데모 (Kyutai)",
+			"url": "/blog/2026-12-09-kyutai-mirage/84047c283da5af5c683de867.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-kyutai-mirage",
+		"bodySha256": "62638b1baf7c0f9001dd9bbdfbf175b715d6198fdb0e486f8021dc92b26d0734",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T08:31:29.676+00:00"
+	}
+}
