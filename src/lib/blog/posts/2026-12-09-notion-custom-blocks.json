@@ -1,0 +1,128 @@
+{
+	"slug": "2026-12-09-notion-custom-blocks",
+	"title": "Notion 커스텀 블록, 말로 설명하면 팀 데이터베이스로 움직이는 라인업 보드와 조직도를 만들어 줍니다",
+	"description": "Notion이 12월 8일(미국 시간) 커스텀 블록을 베타로 공개했습니다. 원하는 도구를 말로 설명하면 Notion AI가 팀 데이터베이스와 이어진 블록을 만들어 줍니다. 비즈니스와 엔터프라이즈 요금제에서 쓸 수 있습니다.",
+	"publishedAt": "2026-12-09T14:32:07.987Z",
+	"updatedAt": "2026-12-09T14:27:11.285+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-notion-custom-blocks/c4847282744aaa39b9066dec.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "팀 명단으로 라인업 보드를 만드는 커스텀 블록 데모 (Notion)",
+			"caption": [
+				{
+					"text": "팀 명단으로 라인업 보드를 만드는 커스텀 블록 데모 (Notion)"
+				}
+			],
+			"poster": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Notion에 '토요일 경기 라인업, 우리 팀 명단으로'라고 적으면, 선수 명단 데이터베이스를 읽어 축구장 위에 라인업 보드를 만들어 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Notion이 12월 8일(미국 시간) 베타로 공개한 커스텀 블록(Custom Blocks)의 공식 데모입니다. 원하는 도구를 말로 설명하면 Notion AI가 블록을 만들고, 이 블록은 워크스페이스의 데이터베이스와 실시간으로 이어집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에는 조직도, 회고용 화이트보드, 사용자 수를 늘리면 금액이 바로 올라가는 계약 갱신 견적 계산기, 사무실 좌석 배치표도 나옵니다. Notion 도움말은 구성원 데이터베이스로 그리는 조직도, 기본 차트보다 옵션이 많은 대시보드, 맞춤 입력 폼을 예로 듭니다. Claude Code나 Codex 같은 코딩 에이전트로도 만들 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "7월 Notion 3.6부터 AI가 HTML 블록을 만들어 줬는데, 커스텀 블록은 데이터베이스를 직접 읽고 고칩니다. 데모에서 벤치에 있던 선수를 경기장으로 끌어다 놓자, 명단 데이터베이스의 포지션도 벤치에서 윙으로 바뀝니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비즈니스(연간 결제 시 1인 월 3만 원)와 엔터프라이즈 요금제에서 쓸 수 있고, 플러스 요금제에서는 쓸 수 없습니다. 블록은 Notion 서버에서 코드를 돌리는 Workers(베타)로 움직이는데, 기본 설정에서는 워크스페이스 소유자만 만들 수 있습니다. Workers는 베타 동안 무료이고 나중에는 Notion 크레딧을 씁니다. 블록이 보는 사람의 권한으로 데이터를 읽고 고치기 때문에, Notion은 믿을 수 있는 개발자가 만든 블록만 넣으라고 안내합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "팀마다 따로 사거나 개발자에게 부탁하던 작은 사내 도구를, 이제는 매일 쓰는 문서 도구 안에서 말로 만드는 쪽으로 가는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Notion (X)",
+					"href": "https://x.com/NotionHQ/status/2130372794101932270"
+				},
+				{
+					"text": ", 도움말: "
+				},
+				{
+					"text": "Custom blocks",
+					"href": "https://www.notion.com/help/custom-blocks"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Workers 요금",
+					"href": "https://www.notion.com/help/understand-pricing-for-workers"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Notion 요금제",
+					"href": "https://www.notion.com/ko/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "팀 명단으로 라인업 보드를 만드는 커스텀 블록 데모 (Notion)",
+			"url": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-notion-custom-blocks",
+		"bodySha256": "db289a3dd49591a082583b4f5c07c3bcdb7e26066c742acb4911ec9b672a17df",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T14:27:11.285+00:00"
+	}
+}
