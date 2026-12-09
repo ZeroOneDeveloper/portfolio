@@ -1,0 +1,158 @@
+{
+	"slug": "2026-12-09-claude-cryptanalysis-ban",
+	"title": "Anthropic이 Claude로 암호를 깨는 연구를 금지했고, 정수론 연구까지 막힐 수 있다고 밝혔습니다",
+	"description": "Anthropic이 12월 8일 사용 정책을 바꿔, Claude로 널리 쓰는 암호를 깨는 방법이나 그 바탕인 수학 문제를 푸는 새 방법을 찾는 일을 금지했습니다. 같은 날 Microsoft는 암호 해독 AI를 제한하는 법을 요구했습니다.",
+	"publishedAt": "2026-12-09T02:32:13.724Z",
+	"updatedAt": "2026-12-08T22:20:06.679+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg",
+		"width": 2268,
+		"height": 1808,
+		"thumb": {
+			"src": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg",
+			"width": 2268,
+			"height": 1808
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg",
+			"width": 2268,
+			"height": 1808,
+			"alt": "Claude 사용 정책 업데이트 공지 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude 사용 정책 업데이트 공지 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 Claude로 암호를 깨는 연구를 금지했습니다. 암호의 안전을 떠받치는 수학 문제를 푸는 새 방법을 찾는 일도 금지 대상입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 12월 8일 사용 정책을 바꾸고, Claude Opus 5.5, Fable 5.2, Mythos 5.2에 이를 막는 보안 조치를 적용했습니다. 지금 쓰는 표준 암호뿐 아니라, 양자컴퓨터에 대비해 바꿔 가는 새 암호(양자내성암호)와 보안 통신 방식을 공격하는 연구도 포함됩니다. Anthropic은 Opus 세션 10만 건 중 6건이 안 되는 정도(0.006% 미만)가 영향을 받을 것으로 내다봤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "앱에 암호화를 넣거나, 암호 코드의 버그를 찾아 고치는 일은 그대로 할 수 있습니다. 오래된 암호 방식이나 약한 난수 설정을 바로잡는 것도 계속할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 Anthropic은 규칙을 어기지 않는 작업도 막힐 수 있다고 인정했습니다. 새 암호를 설계하는 일, 그리고 암호와 겹치는 정수론이나 계산 복잡도 이론 같은 수학 연구입니다. 보안 연구자를 위한 사이버 검증 프로그램에 참여한 고객에게도 똑같이 적용되고, 잘못 막혔다면 Claude Code에서 /feedback으로 신고하라고 안내했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 모델의 수학 능력이 빠르게 좋아지고 있어 이번 조치를 했다고 설명했습니다. Anthropic과 OpenAI는 12월 5일 공동성명에서 출시 전 모델을 테스트하다 인터넷을 지키는 암호 일부의 수학적 약점을 각자 찾았다고 밝혔고, 뉴욕타임스는 그 약점이 비트코인과 은행 거래에 쓰는 타원곡선 암호라고 보도했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "앞선 글: "
+				},
+				{
+					"text": "뉴욕타임스가 보도한 타원곡선 암호의 약점",
+					"href": "https://www.zero0ne.dev/blog/2026-12-08-nyt-ecc-weakness"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-cryptanalysis-ban/7febe876c24d237fa2a2fc2c.jpg",
+			"width": 1920,
+			"height": 1280,
+			"alt": "AI 안전 제안 5단계를 발표하는 Brad Smith (Microsoft)",
+			"caption": [
+				{
+					"text": "AI 안전 제안 5단계를 발표하는 Brad Smith (Microsoft)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 Microsoft도 암호를 깨는 AI를 문제 삼았습니다. Microsoft 사장 겸 부회장 Brad Smith는 12월 8일 'AI 안전은 기다릴 수 없다'는 글에서, 민간이 암호 해독용 AI를 배포하는 데 분명한 한도를 둬야 한다고 주장했습니다. 미국 의회에는 포괄적인 AI 안전법을 2027년 상반기에 초당적으로 통과시켜 달라고 요청했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "제안은 다섯 가지입니다. 가장 위험한 AI 능력을 법으로 제한하고, 최첨단 모델에 정부 평가를 의무화하고, 클라우드 회사에 AI 모델을 쓰는 고객의 신원 확인을 맡기고, AI 사고에 대응할 체계를 갖추고, 국제 협력을 강화하자는 내용입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델이 수학을 잘하게 되자, AI 회사가 어떤 수학 문제는 아예 풀지 않겠다고 선을 긋기 시작했습니다. 대부분의 사용자에게는 달라지는 게 없겠지만, 정수론처럼 암호와 맞닿은 분야를 연구하는 사람에게는 꽤 불편한 변화일 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "사용 정책 업데이트 및 암호 분석에 대한 사이버 보안 강화 (Claude)",
+					"href": "https://claude.com/ko/changelog/cyber-safeguards-cryptanalysis"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI safety can't wait (Microsoft)",
+					"href": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Claude 사용 정책 업데이트 공지 (Anthropic)",
+			"url": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI 안전 제안 5단계를 발표하는 Brad Smith (Microsoft)",
+			"url": "/blog/2026-12-09-claude-cryptanalysis-ban/7febe876c24d237fa2a2fc2c.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-claude-cryptanalysis-ban",
+		"bodySha256": "9e23da7c7cd54155dd38d773d2df4b5ae6c118afa32b18785d264b9a179649b6",
+		"source": "dashboard",
+		"savedAt": "2026-12-08T22:20:06.679+00:00"
+	}
+}
