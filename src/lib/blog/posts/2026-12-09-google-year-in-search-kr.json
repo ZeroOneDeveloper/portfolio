@@ -1,0 +1,170 @@
+{
+	"slug": "2026-12-09-google-year-in-search-kr",
+	"title": "제미나이가 2026년 한국 구글 '올해의 검색어' 1위, 작년 AI 10위 밖이던 클로드는 종합 7위",
+	"description": "구글코리아가 12월 9일 발표한 2026년 올해의 검색어에서 제미나이가 월드컵을 제치고 종합 1위에 올랐습니다. 작년 AI 부문 10위 밖이던 클로드는 AI 부문 2위, 종합 7위입니다.",
+	"publishedAt": "2026-12-09T12:32:08.753Z",
+	"updatedAt": "2026-12-09T12:28:39.265+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg",
+		"width": 1056,
+		"height": 1056,
+		"thumb": {
+			"src": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg",
+			"width": 1056,
+			"height": 1056
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-google-year-in-search-kr/ab6784fc636ba52277f53943.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "올해의 검색어 1위 발표와 제미나이의 소감 (구글코리아)",
+			"caption": [
+				{
+					"text": "올해의 검색어 1위 발표와 제미나이의 소감 (구글코리아)"
+				}
+			],
+			"poster": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2026년 한국에서 구글 검색이 가장 크게 늘어난 단어는 월드컵도, 민생지원금도 아닌 '제미나이'입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "구글코리아가 12월 9일 '2026 올해의 검색어'를 발표했습니다. 종합 1위가 제미나이, 2위가 2026 FIFA 월드컵, 3위가 민생지원금입니다. 작년 AI 부문 10위 안에도 없던 클로드는 종합 7위로 태풍, 연금보다 위에 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 구글코리아가 1위를 발표하고 제미나이가 직접 소감을 말하는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-google-year-in-search-kr/658ef3d9f952e24355769d05.jpg",
+			"width": 1056,
+			"height": 1056,
+			"alt": "2026 종합 인기 검색어 (구글코리아)",
+			"caption": [
+				{
+					"text": "2026 종합 인기 검색어 (구글코리아)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 부문만 보면 1위 제미나이, 2위 클로드, 3위 ChatGPT입니다. 1년 전에는 ChatGPT가 1위, 제미나이가 2위였고 클로드는 10위 안에 없었습니다. 노트북LM, AI 영상 서비스 힉스필드, AI 에이전트 젠스파크, 구글 플로우도 새로 들어왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 이 순위는 검색량이 아니라 1년 전보다 검색 관심이 얼마나 늘었는지로 매깁니다. ChatGPT가 3위라는 건 덜 검색됐다는 뜻이 아니라, 늘어난 폭이 제미나이와 클로드보다 작았다는 뜻입니다. 네이버가 아니라 구글 검색만 센 순위이기도 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-google-year-in-search-kr/fb767e0e6fbbedae5921a565.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 도구 검색어 순위 2025년과 2026년 (Google 올해의 검색어)",
+			"caption": [
+				{
+					"text": "AI 도구 검색어 순위 2025년과 2026년 (Google 올해의 검색어)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "구글코리아는 코딩 AI 도구 검색이 1년 전보다 90배 넘게 늘었다고 밝혔습니다. 말로 설명하면 AI가 코드를 짜 주는 '바이브 코딩'이 개발자뿐 아니라 많은 사람의 관심을 끌었다는 설명입니다. 26세 취업준비생이 바이브 코딩으로 만든 온라인 절 '산사'는 사흘 만에 60만 명이 찾았다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "클로드가 1년 만에 AI 부문 2위까지 올라온 것도 같은 흐름으로 보입니다. 이제 AI는 하나만 쓰는 서비스가 아니라, 일에 맞춰 골라 쓰는 도구가 된 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "구글코리아 블로그",
+					"href": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2026-kr/"
+				},
+				{
+					"text": ", 순위: "
+				},
+				{
+					"text": "Google 올해의 검색어 2026",
+					"href": "https://trends.withgoogle.com/year-in-search/2026/kr/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "2025",
+					"href": "https://trends.withgoogle.com/year-in-search/2025/kr/"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "요즘구글 (YouTube)",
+					"href": "https://www.youtube.com/watch?v=2Pfs3fCeUlo"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "올해의 검색어 1위 발표와 제미나이의 소감 (구글코리아)",
+			"url": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "2026 종합 인기 검색어 (구글코리아)",
+			"url": "/blog/2026-12-09-google-year-in-search-kr/658ef3d9f952e24355769d05.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 도구 검색어 순위 2025년과 2026년 (Google 올해의 검색어)",
+			"url": "/blog/2026-12-09-google-year-in-search-kr/fb767e0e6fbbedae5921a565.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-google-year-in-search-kr",
+		"bodySha256": "1c4ec30bfaa498912d1001a3ec3aa0ee853a4bf02443ef41b5fbff92970a3f7d",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T12:28:39.265+00:00"
+	}
+}
