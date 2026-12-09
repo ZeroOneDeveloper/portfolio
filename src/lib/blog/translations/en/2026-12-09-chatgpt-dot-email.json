@@ -1,0 +1,184 @@
+{
+	"slug": "2026-12-09-chatgpt-dot-email",
+	"title": "ChatGPT assistant dot gets its own email address and replies to tasks sent by email",
+	"description": "OpenAI has launched a feature that gives each ChatGPT dot assistant its own email address. Send or forward an email, and dot does the work and replies from its own address. It is rolling out gradually, starting with Pro and Business.",
+	"publishedAt": "2026-12-09T07:02:12.652Z",
+	"updatedAt": "2026-12-09T06:45:46.096+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-chatgpt-dot-email/8eaa4dfca78853e6cab90a2b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Video introducing dot's own email address (OpenAI)",
+			"caption": [
+				{
+					"text": "Video introducing dot's own email address (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can now hand off tasks to ChatGPT assistant dot by email."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 8 (local time), OpenAI launched a feature that gives each dot its own email address (name@dotmail.com). Send an email to dot's address, forward an email you received, or CC dot, and dot does the work and replies from its own address. You don't need to connect Gmail or Outlook to ChatGPT."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, you can send a quote and an invoice together and ask, \"Which items weren't in the quote?\" If you CC dot on an email about scheduling a meeting, it finds a time that works for everyone."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-chatgpt-dot-email/3494a2039ee20a4ef4c3dbc2-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Someone handing a task to dot by email, and someone receiving its reply (OpenAI help article)",
+			"caption": [
+				{
+					"text": "Someone handing a task to dot by email, and someone receiving its reply (OpenAI help article)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only dot's owner can give it tasks by email. You have to send from the email address of the ChatGPT account dot belongs to, and dot doesn't read replies from other people. It will, however, reply to anyone you put in To or CC, even people outside your company."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot can't start a new email to someone else. Having an address doesn't let it see the other emails in your inbox. You choose the part before the @ yourself, up to 30 characters, and once set, it can't be changed. Emails dot sends include a line by default saying they were sent by ChatGPT's AI assistant."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is currently rolling out gradually worldwide to the Pro (from ₩159,000 a month) and Business (from ₩28,900 per user a month, billed annually) plans. Support for Plus (₩29,000 a month) is coming soon. For Enterprise, it is a preview that an admin has to turn on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot doesn't always ask before it replies, though. According to OpenAI's help article, it automatically checks the content and the recipients, and if they pass, it can send right away. So if you want to see the wording first, OpenAI advises forwarding the email to dot alone and asking it to \"just write a draft.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You hand over only the emails it needs instead of opening up your whole inbox. Because of that, I think it may actually be a lower-risk way to try an AI assistant at work for the first time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "ChatGPT X",
+					"href": "https://x.com/ChatGPT/status/2130424188087533570"
+				},
+				{
+					"text": ", how to use it and rules: "
+				},
+				{
+					"text": "OpenAI help article",
+					"href": "https://help.openai.com/en/articles/20001732"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT release notes",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "ChatGPT plans",
+					"href": "https://chatgpt.com/ko-KR/pricing/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video introducing dot's own email address (OpenAI)",
+			"url": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Someone handing a task to dot by email, and someone receiving its reply (OpenAI help article)",
+			"url": "/blog/2026-12-09-chatgpt-dot-email/824737c8b1af08899b40693b.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-chatgpt-dot-email",
+	"sourceSha256": "dc383418a81e0ec9449375969b0c7a2c12031179e0043c1d8804129903e881c0",
+	"sourceUpdatedAt": "2026-12-09T06:45:46.096+00:00",
+	"translationPublishedAt": "2026-12-09T07:07:00.202Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T07:07:00.202Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T07:07:05.986Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-chatgpt-dot-email/824737c8b1af08899b40693b.png",
+				"translated": "/blog/2026-12-09-chatgpt-dot-email/3494a2039ee20a4ef4c3dbc2-en.png",
+				"sourceSha256": "824737c8b1af08899b40693b83a7e7f98b4ce351518eece61e3876ab638a3018",
+				"translatedSha256": "3494a2039ee20a4ef4c3dbc299ada252d199ed851b91efec0ad4dc5b648df046"
+			}
+		]
+	}
+}
