@@ -1,0 +1,152 @@
+{
+	"slug": "2026-12-09-samsung-modexus",
+	"title": "삼성전자, 역대 최대 145억 달러에 AI 데이터센터 냉각 기업 모덱서스를 인수합니다",
+	"description": "삼성전자가 12월 9일 미국 AI 데이터센터 냉각 기업 모덱서스를 145억 달러(약 19조 1,000억 원)에 인수하기로 했습니다. 2017년 하만 인수(80억 달러)를 넘는 역대 최대 규모입니다.",
+	"publishedAt": "2026-12-09T08:42:12.887Z",
+	"updatedAt": "2026-12-09T08:31:29.154+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "삼성전자 인수 금액 비교 (삼성전자 뉴스룸)",
+			"caption": [
+				{
+					"text": "삼성전자 인수 금액 비교 (삼성전자 뉴스룸)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "삼성전자가 역대 최대 인수 대상으로 AI 데이터센터를 식히는 회사를 골랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "삼성전자는 12월 9일 임시 이사회에서 미국 뉴욕증권거래소 상장사 모덱서스 솔루션스의 지분 100%를 145억 달러(약 19조 1,000억 원)에 인수하는 계약을 승인했습니다. 2017년 마무리한 하만 인수(80억 달러, 약 10조 6,000억 원)의 약 1.8배입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모덱서스는 1916년부터 열을 다뤄 온 미국 냉각 회사로, 옛 이름은 모딘입니다. AI 데이터센터에 칠러(차가운 물을 만들어 보내는 대형 냉각 장비)와 공기냉각, 액체냉각 설비를 공급하고, 북미 대형 클라우드 회사들이 주요 고객입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-samsung-modexus/85743bbfd44a094438e7a40d.jpg",
+			"width": 1600,
+			"height": 1184,
+			"alt": "데이터센터 냉각 사업 소개 이미지 (Modexus)",
+			"caption": [
+				{
+					"text": "데이터센터 냉각 사업 소개 이미지 (Modexus)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "데이터센터 사업은 빠르게 크고 있습니다. 모덱서스의 데이터센터 매출은 9월까지 석 달 동안 4억 3,970만 달러(약 5,800억 원)로 1년 전보다 95% 늘었습니다. 북미 대형 클라우드 회사에 판 물량이 늘어난 덕이라고 회사는 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "삼성은 2025년 독일 공조 회사 플랙트(15억 유로, 약 2조 1,500억 원)를 인수한 데 이어 북미의 모덱서스까지 품으면서, 유럽과 북미 양쪽에 AI 데이터센터 냉각 사업 기반을 갖췄다고 설명했습니다. 거래는 모덱서스 주주 3분의 2 이상의 찬성과 규제 당국 승인을 거쳐 2027년 중반 마무리될 전망입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 포인트도 있습니다. 삼성이 핵심 설비로 꼽은 칠러를 두고, 젠슨 황 엔비디아 CEO는 1월 CES에서 차세대 AI 서버 Vera Rubin은 45도 물로 식혀 데이터센터에 칠러가 필요 없다고 말했습니다. 미국 NBC 뉴스에 따르면 다음 날 모덱서스(당시 모딘) 주가는 7.4% 넘게 떨어졌습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래도 모덱서스는 9월까지 네 분기 연속 최대 주문 기록을 냈습니다. AI 경쟁에 들어가는 돈이 칩을 넘어 전기와 열을 다루는 설비로 번지고 있는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "삼성전자 뉴스룸",
+					"href": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Samsung Global Newsroom",
+					"href": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+				},
+				{
+					"text": ", 데이터센터 매출: "
+				},
+				{
+					"text": "Modine 2027회계연도 2분기 실적",
+					"href": "https://www.morningstar.com/news/pr-newswire/20261103cg86979/modine-reports-second-quarter-fiscal-2027-results"
+				},
+				{
+					"text": ", 칠러 논란: "
+				},
+				{
+					"text": "NBC News",
+					"href": "https://www.nbcnews.com/business/markets/nvidia-vera-rubin-chip-warning-ai-investing-boom-rcna252679"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "삼성전자 인수 금액 비교 (삼성전자 뉴스룸)",
+			"url": "/blog/2026-12-09-samsung-modexus/f3d4ec3773692d72d892d2e8.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "데이터센터 냉각 사업 소개 이미지 (Modexus)",
+			"url": "/blog/2026-12-09-samsung-modexus/85743bbfd44a094438e7a40d.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-samsung-modexus",
+		"bodySha256": "f52ebf2e36e9a9653bfc15e3354c2b52bb7f5280f048af92875cee50970363fc",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T08:31:29.154+00:00"
+	}
+}
