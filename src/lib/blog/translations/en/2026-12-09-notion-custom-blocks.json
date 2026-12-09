@@ -1,0 +1,136 @@
+{
+	"slug": "2026-12-09-notion-custom-blocks",
+	"title": "Notion's custom blocks turn a plain-language description into lineup boards and org charts that run on team databases",
+	"description": "Notion released Custom Blocks in beta on December 8 (US time). You describe the tool you want in plain language, and Notion AI builds a block connected to your team's databases. It is available on the Business and Enterprise plans.",
+	"publishedAt": "2026-12-09T14:32:07.987Z",
+	"updatedAt": "2026-12-09T14:27:11.285+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-notion-custom-blocks/c4847282744aaa39b9066dec.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Custom block demo building a lineup board from a team roster (Notion)",
+			"caption": [
+				{
+					"text": "Custom block demo building a lineup board from a team roster (Notion)"
+				}
+			],
+			"poster": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Type \"Saturday's match lineup, from our team roster\" in Notion, and it reads the player roster database and builds a lineup board on a soccer field."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the official demo of Custom Blocks, which Notion released in beta on December 8 (US time). You describe the tool you want in plain language and Notion AI builds the block. The block stays connected in real time to the databases in your workspace."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video also shows an org chart, a whiteboard for retrospectives, a contract renewal quote calculator whose price goes up as soon as you add users, and an office seating chart. Notion's help article gives these examples: an org chart drawn from a members database, dashboards with more options than the built-in charts, and custom input forms. You can also build blocks with coding agents such as Claude Code or Codex."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Since Notion 3.6 in July, AI has been able to create HTML blocks, but custom blocks read and edit databases directly. In the demo, when a player on the bench is dragged onto the field, the player's position in the roster database also changes from Bench to Wing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Custom blocks are available on the Business (₩30,000 per person a month, billed annually) and Enterprise plans, but not on the Plus plan. Blocks run on Workers (beta), which runs code on Notion's servers, and by default only workspace owners can create them. Workers is free during the beta and will later use Notion credits. Because blocks read and edit data with the permissions of the person viewing them, Notion advises adding only blocks built by developers you trust."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Small internal tools that teams used to buy separately or ask developers to build now seem to be moving into the document tool they use every day, where they can be built by describing them in plain language."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Notion (X)",
+					"href": "https://x.com/NotionHQ/status/2130372794101932270"
+				},
+				{
+					"text": ", Help article: "
+				},
+				{
+					"text": "Custom blocks",
+					"href": "https://www.notion.com/help/custom-blocks"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Workers pricing",
+					"href": "https://www.notion.com/help/understand-pricing-for-workers"
+				},
+				{
+					"text": ", Pricing: "
+				},
+				{
+					"text": "Notion plans",
+					"href": "https://www.notion.com/ko/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Custom block demo building a lineup board from a team roster (Notion)",
+			"url": "/blog/2026-12-09-notion-custom-blocks/f73fb1a24905e768615c494f.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-notion-custom-blocks",
+	"sourceSha256": "8ff2237f6cd283c2ad5e71ef434cc699b3a1f6a9bf4fe3f073c715e7c1e5b53e",
+	"sourceUpdatedAt": "2026-12-09T14:27:11.285+00:00",
+	"translationPublishedAt": "2026-12-09T14:37:01.073Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T14:37:01.073Z"
+	}
+}
