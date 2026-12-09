@@ -1,0 +1,129 @@
+{
+	"slug": "2026-12-09-gemini-notebook-comics",
+	"title": "Google's Gemini Notebook (formerly NotebookLM) now turns your saved sources into multi-panel comics",
+	"description": "On December 8, Google added a feature to Gemini Notebook (formerly NotebookLM) that turns notes and sources into multi-panel comics. The comics are drawn with Nano Banana 3, and the feature is available first to Google AI Pro and Ultra subscribers.",
+	"publishedAt": "2026-12-09T02:42:09.249Z",
+	"updatedAt": "2026-12-09T00:28:44.101+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-gemini-notebook-comics/9bf1af53bebe5fd42d11806a.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-gemini-notebook-comics/9bf1af53bebe5fd42d11806a.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-gemini-notebook-comics/d3357512cbc34143985c125a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Making a comic in Gemini Notebook (Google)",
+			"caption": [
+				{
+					"text": "Making a comic in Gemini Notebook (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-09-gemini-notebook-comics/9bf1af53bebe5fd42d11806a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Notes and sources saved in Gemini Notebook, formerly NotebookLM, can now become multi-panel comics."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 8 (US time), Google added a Comic feature to the Studio panel, where you create outputs from your sources. It draws with Nano Banana 3, an image model released the same day. In the official video, requests such as \"Summarize Act 1 of Macbeth, focusing on the main characters and plot\" and \"Explain the quadratic formula to someone learning it for the first time\" come out as comic pages with characters and speech bubbles."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can choose the art style, language, format and length. Once a comic is finished, you can enter changes for each page and get a revised version. You can download it as a file or share it by link, and it works on the web and in the Android and iOS apps."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is rolling out gradually, starting with Google AI Pro and Ultra subscribers, and Google says it will open to free users later. Each plan has usage limits. The list of available languages has not been published yet, but the video also shows a comic made in Japanese."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Notebook is the new name Google gave NotebookLM on July 16, when it had more than 30 million users. Studio already offered Audio Overviews, videos, mind maps and slides, and comics now join them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google itself notes that comics may contain errors. Still, the direction seems clear: readers get to choose whether to read the same material as text or to watch it as a video or a comic."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Create comics with Gemini Notebook (Google)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+				},
+				{
+					"text": ", official video: "
+				},
+				{
+					"text": "Gemini Notebook X",
+					"href": "https://x.com/Gemini_Notebook/status/2130352308068524537"
+				},
+				{
+					"text": ", help article: "
+				},
+				{
+					"text": "Generate comics in Gemini Notebook",
+					"href": "https://support.google.com/gemininotebook/answer/19048732?hl=en"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Making a comic in Gemini Notebook (Google)",
+			"url": "/blog/2026-12-09-gemini-notebook-comics/9bf1af53bebe5fd42d11806a.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-gemini-notebook-comics",
+	"sourceSha256": "3eed0fcf5511a372748cc4aa603f19946e9976a673d53444e67a9d7d17111164",
+	"sourceUpdatedAt": "2026-12-09T00:28:44.101+00:00",
+	"translationPublishedAt": "2026-12-09T02:46:41.383Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T02:46:41.383Z"
+	}
+}
