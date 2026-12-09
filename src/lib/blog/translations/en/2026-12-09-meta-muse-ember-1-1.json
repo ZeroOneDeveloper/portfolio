@@ -1,0 +1,184 @@
+{
+	"slug": "2026-12-09-meta-muse-ember-1-1",
+	"title": "Meta's small AI model Muse Ember 1.1 outscores Claude Haiku 5.5 at less than a fifth of the cost per task",
+	"description": "Meta released the small model Muse Ember 1.1 on December 8. It scored higher than Claude Haiku 5.5 on the Artificial Analysis Intelligence Index, at less than a fifth of the cost per task. It is free until December 15.",
+	"publishedAt": "2026-12-09T01:12:14.949Z",
+	"updatedAt": "2026-12-08T22:20:14.076+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-meta-muse-ember-1-1/0420c568f087bcb0c5974b54.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Ember 1.1 organizing 10,000 photos, demo at 10x speed (Meta)",
+			"caption": [
+				{
+					"text": "Muse Ember 1.1 organizing 10,000 photos, demo at 10x speed (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta's small AI model Muse Ember 1.1 scored higher than Claude Haiku 5.5, and a single task costs less than a fifth as much. It is free until December 15."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta released the model on December 8. The video shows the same job run twice from the same one-line prompt: describing 10,000 photos, renaming them and sorting them into albums. Muse Ember 1.1 drew up the plan itself and split the work among 16 copies of itself. The job finished in 5 minutes 19 seconds and cost $0.46. The previous setup, where the larger model Muse Wonder did the planning, took 6 minutes 45 seconds and cost $1.59."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-meta-muse-ember-1-1/87c2f74da31f3287b7c2b6b2-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis Intelligence Index and cost per task (Meta)",
+			"caption": [
+				{
+					"text": "Artificial Analysis Intelligence Index and cost per task (Meta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Intelligence Index (v5.0.2) from the independent evaluator Artificial Analysis, Muse Ember 1.1 scored 40.8. That is higher than Claude Haiku 5.5 (36.5) and GPT-6 Luna (27.9). Solving one task cost $0.077, which is 81% less than Claude Haiku 5.5's $0.411. All figures use the highest reasoning setting, and they are the numbers Meta published in its announcement."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Muse Ember 1.1 scored highest on 11 of the 12 evaluations Meta included. The only exception was the coding evaluation FrontierCode 2.0.1, where Claude Haiku 5.5 (34.9) beat Muse Ember 1.1 (29.7)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available in the Meta Model API and in Muse Code, Meta's coding tool, and it is free until December 15 (US Pacific Time). After that, it costs $0.07 for input and $0.35 for output per million tokens (the units an AI uses to read and write text). That is 30% less than Muse Ember 1.0."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Haiku 5.5 and GPT-6 Luna both list at $0.10 for input and $0.50 for output, so Muse Ember 1.1 is 30% cheaper on token price alone. Claude Haiku 5.5's output price rises to $2.50 once a prompt goes over 100,000 tokens. Muse Ember 1.1 charges the same price at any length. It is also available on Google Cloud, Cloudflare, OpenRouter and other platforms."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, the two runs in the video come from Meta's internal records. The two setups sorted photos into albums with similar accuracy: their results matched the dataset labels 86.3% of the time for the previous setup and 86.8% for Muse Ember 1.1."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, a large model did the planning and several small models split up the work. Now a small model is good enough to handle the planning as well. Cost has always been the sticking point when handing high-volume work like photo sorting to AI. I think that burden has come down another step."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Muse Ember 1.1 (Meta)",
+					"href": "https://research.meta.ai/blog/muse-ember-1-1"
+				},
+				{
+					"text": ", Developer guide: "
+				},
+				{
+					"text": "Build with Muse Ember 1.1 (Meta)",
+					"href": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+				},
+				{
+					"text": ", Pricing: "
+				},
+				{
+					"text": "Claude",
+					"href": "https://platform.claude.com/docs/en/about-claude/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://developers.openai.com/api/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Ember 1.1 organizing 10,000 photos, demo at 10x speed (Meta)",
+			"url": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis Intelligence Index and cost per task (Meta)",
+			"url": "/blog/2026-12-09-meta-muse-ember-1-1/9dbe286ad5d56ca2db6e142d.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-meta-muse-ember-1-1",
+	"sourceSha256": "66b6de98ad02ceb0883e4169ab6a088f1385f7d3e764447b29c3b3a70073b7de",
+	"sourceUpdatedAt": "2026-12-08T22:20:14.076+00:00",
+	"translationPublishedAt": "2026-12-09T02:23:52.196Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T02:23:52.196Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T02:23:55.933Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-meta-muse-ember-1-1/9dbe286ad5d56ca2db6e142d.png",
+				"translated": "/blog/2026-12-09-meta-muse-ember-1-1/87c2f74da31f3287b7c2b6b2-en.png",
+				"sourceSha256": "9dbe286ad5d56ca2db6e142d46b232c949a0e25e2d4e36faf48be7e1de7155df",
+				"translatedSha256": "87c2f74da31f3287b7c2b6b266ef098cbbdcaf7f43d11d4ea4b1674b7f46dfd6"
+			}
+		]
+	}
+}
