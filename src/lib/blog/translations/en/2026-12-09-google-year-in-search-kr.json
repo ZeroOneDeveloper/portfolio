@@ -1,0 +1,199 @@
+{
+	"slug": "2026-12-09-google-year-in-search-kr",
+	"title": "Gemini tops Google's 2026 Year in Search in Korea, and Claude, outside last year's AI top 10, ranks 7th overall",
+	"description": "Google Korea released its 2026 Year in Search on December 9, and Gemini beat the World Cup to rank 1st overall. Claude, which was outside the AI category's top 10 last year, ranked 2nd in AI and 7th overall.",
+	"publishedAt": "2026-12-09T12:32:08.753Z",
+	"updatedAt": "2026-12-09T12:28:39.265+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg",
+		"width": 1056,
+		"height": 1056,
+		"thumb": {
+			"src": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg",
+			"width": 1056,
+			"height": 1056
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-google-year-in-search-kr/ab6784fc636ba52277f53943.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Google Korea announcing the top search of the year, with Gemini's remarks (Google Korea)",
+			"caption": [
+				{
+					"text": "Google Korea announcing the top search of the year, with Gemini's remarks (Google Korea)"
+				}
+			],
+			"poster": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 2026, the term whose Google searches grew the most in Korea was not the World Cup or the livelihood support payments. It was \"Gemini.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google Korea announced its \"2026 Year in Search\" on December 9. Gemini ranked 1st overall, the 2026 FIFA World Cup 2nd, and livelihood support payments 3rd. Claude, which was not even in the AI category's top 10 last year, came in 7th overall, above typhoons and pensions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows Google Korea announcing the No. 1 spot and Gemini giving its own remarks."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-google-year-in-search-kr/658ef3d9f952e24355769d05.jpg",
+			"width": 1056,
+			"height": 1056,
+			"alt": "Top overall searches of 2026 (Google Korea)",
+			"caption": [
+				{
+					"text": "Top overall searches of 2026 (Google Korea)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the AI category alone, Gemini ranked 1st, Claude 2nd and ChatGPT 3rd. A year earlier, ChatGPT was 1st, Gemini was 2nd, and Claude was not in the top 10. NotebookLM, the AI video service Higgsfield, the AI agent Genspark and Google Flow are also new to the list."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the ranking is based not on search volume but on how much search interest grew from a year earlier. ChatGPT placing 3rd does not mean it was searched less. It means its growth was smaller than Gemini's and Claude's. The ranking also counts only Google searches, not Naver."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-google-year-in-search-kr/5bfb76eb3e0b5d136bcfa532-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI tool search rankings, 2025 and 2026 (Google Year in Search)",
+			"caption": [
+				{
+					"text": "AI tool search rankings, 2025 and 2026 (Google Year in Search)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google Korea said searches for AI coding tools rose more than 90-fold from a year earlier. It explained that \"vibe coding,\" where you describe what you want in plain words and AI writes the code, drew interest not only from developers but from many other people. An online temple called \"Sansa,\" built with vibe coding by a 26-year-old job seeker, reportedly drew 600,000 visitors in three days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude's rise to 2nd in the AI category within a year looks like part of the same trend. AI now seems less like one service you stick with and more like a set of tools you pick to fit the job."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Google Korea blog",
+					"href": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2026-kr/"
+				},
+				{
+					"text": ", rankings: "
+				},
+				{
+					"text": "Google Year in Search 2026",
+					"href": "https://trends.withgoogle.com/year-in-search/2026/kr/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "2025",
+					"href": "https://trends.withgoogle.com/year-in-search/2025/kr/"
+				},
+				{
+					"text": ", video: "
+				},
+				{
+					"text": "Yojeum Google (YouTube)",
+					"href": "https://www.youtube.com/watch?v=2Pfs3fCeUlo"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Google Korea announcing the top search of the year, with Gemini's remarks (Google Korea)",
+			"url": "/blog/2026-12-09-google-year-in-search-kr/6e208a1ab8218e179f275e3e.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Top overall searches of 2026 (Google Korea)",
+			"url": "/blog/2026-12-09-google-year-in-search-kr/658ef3d9f952e24355769d05.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI tool search rankings, 2025 and 2026 (Google Year in Search)",
+			"url": "/blog/2026-12-09-google-year-in-search-kr/fb767e0e6fbbedae5921a565.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-google-year-in-search-kr",
+	"sourceSha256": "d8746634842bc6e91ecd3d67cdf5c0153efd3a31af0f92932d770ff545144915",
+	"sourceUpdatedAt": "2026-12-09T12:28:39.265+00:00",
+	"translationPublishedAt": "2026-12-09T12:37:16.335Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T12:37:16.335Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T12:37:22.556Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-google-year-in-search-kr/658ef3d9f952e24355769d05.jpg",
+				"translated": "/blog/2026-12-09-google-year-in-search-kr/658ef3d9f952e24355769d05.jpg",
+				"sourceSha256": "658ef3d9f952e24355769d05e423c4a9b374298763255868e9aef7f711a4ea24",
+				"translatedSha256": "658ef3d9f952e24355769d05e423c4a9b374298763255868e9aef7f711a4ea24"
+			},
+			{
+				"source": "/blog/2026-12-09-google-year-in-search-kr/fb767e0e6fbbedae5921a565.png",
+				"translated": "/blog/2026-12-09-google-year-in-search-kr/5bfb76eb3e0b5d136bcfa532-en.png",
+				"sourceSha256": "fb767e0e6fbbedae5921a5658be23a0f39dd408305e96aaa6acba221acef7218",
+				"translatedSha256": "5bfb76eb3e0b5d136bcfa532b12aad479c7a9c946be9b9ab1ae24e72cdd613c3"
+			}
+		]
+	}
+}
