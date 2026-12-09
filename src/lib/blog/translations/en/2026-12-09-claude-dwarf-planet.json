@@ -1,0 +1,202 @@
+{
+	"slug": "2026-12-09-claude-dwarf-planet",
+	"title": "Claude found a dwarf planet candidate a third the size of Pluto within five hours of being asked to find Planet Nine",
+	"description": "A University of Toronto PhD student asked Claude Fable 5.2 to find Planet Nine in public telescope data. In under five hours, it found a dwarf planet candidate estimated at 700–900 km across. An MIT research team also found the same object independently.",
+	"publishedAt": "2026-12-09T05:22:09.967Z",
+	"updatedAt": "2026-12-09T04:16:36.05+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg",
+		"width": 2048,
+		"height": 1093,
+		"thumb": {
+			"src": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg",
+			"width": 2048,
+			"height": 1093
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-claude-dwarf-planet/fcce0f1ece27ccfd955615eb.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Dwarf planet candidate TESS TNO-2, found by Claude (Anthropic)",
+			"caption": [
+				{
+					"text": "Dwarf planet candidate TESS TNO-2, found by Claude (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude was asked to \"find Planet Nine,\" and in under five hours it found a new dwarf planet candidate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic described the work in a post on its research blog on December 8. On November 9, Nolan Koblischke, an astrophysics PhD student at the University of Toronto, asked Claude Fable 5.2 to search public telescope data for Planet Nine. Planet Nine is a planet beyond Neptune whose existence has only been hypothesized. Koblischke normally studies galaxies and had never searched for dwarf planets before."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was not Planet Nine. Instead, the search turned up an object estimated at 700–900 km in diameter. That is about a third of Pluto's diameter, and it ranks around 20th in size among known dwarf planets and candidates."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-dwarf-planet/c9e5ff511bb592be46aa2c91-en.png",
+			"width": 2048,
+			"height": 1093,
+			"alt": "Images from 2010–2014 and a 2019 image from the Subaru Telescope (Anthropic)",
+			"caption": [
+				{
+					"text": "Images from 2010–2014 and a 2019 image from the Subaru Telescope (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude began by writing the image-stacking program itself. The object is too faint to see in a single image. To make it visible, more than a thousand images of the same patch of sky, taken over 27 days, have to be shifted along the path the object would have moved and then stacked. Because the path was unknown, Claude tested up to 25,000 paths for each section of sky."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude also chose where to look: the band of the Milky Way, which had seen few searches because it is so dense with stars. The object first showed up in 2019 images from NASA's TESS space telescope. It was also at the predicted positions in TESS images from 2022–2023 and in Pan-STARRS images from 2010–2014. The strongest evidence came from 2019 images taken by Japan's Subaru Telescope, which were not used to calculate the orbit. The object was exactly where it was predicted to be in those images too."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-dwarf-planet/6c8c22cb0964a41537008718-en.png",
+			"width": 2048,
+			"height": 1454,
+			"alt": "Orbit and size of TESS TNO-2 (Anthropic)",
+			"caption": [
+				{
+					"text": "Orbit and size of TESS TNO-2 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An MIT research team had also been finding the same object on its own. On November 16, the MIT team posted a paper reporting 11 new objects beyond Neptune, found in eight years of TESS images. One of them, \"TESS TNO-2\", was the same object. Reportedly, neither team knew about the other's search. The MIT team also used Claude and Codex for its analysis code, but it did not hand the search itself to AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Combining the two teams' observations made the orbit about four times more accurate, and Koblischke joined the MIT paper as a co-author. At its farthest point from the Sun, the object travels nearly twice as far out as Pluto. The observations have been submitted to the International Astronomical Union's Minor Planet Center. For now, the object is still a candidate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Koblischke said it was \"a prompt simple enough that people outside astronomy could use it.\" Amateurs have also reportedly used Claude and OpenAI models recently to find a different dwarf planet candidate, about 600 km across."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A dwarf planet is a round body that orbits the Sun, like Pluto. It is not classified as a planet because it has not cleared the area around its orbit. Discoveries of very bright objects beyond Neptune had been declining: more than 18 in the 2000s, 8 in the 2010s, and 1 from 2020 to 2025."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stands out most is that the discovery came from images that had been public for more than ten years, not from new observations. I think using AI to search existing data more broadly is becoming a new way to do research."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "A new dwarf planet, hidden in public data (Anthropic)",
+					"href": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Dwarf planet candidate TESS TNO-2, found by Claude (Anthropic)",
+			"url": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Images from 2010–2014 and a 2019 image from the Subaru Telescope (Anthropic)",
+			"url": "/blog/2026-12-09-claude-dwarf-planet/52b93c623d6c18c5b33e84f5.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Orbit and size of TESS TNO-2 (Anthropic)",
+			"url": "/blog/2026-12-09-claude-dwarf-planet/198c12390d1274e206ba94ef.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-claude-dwarf-planet",
+	"sourceSha256": "413a400df21ab47424bf35d53f8335d525d5ac9abb7affbb8930c343a0ef56a4",
+	"sourceUpdatedAt": "2026-12-09T04:16:36.05+00:00",
+	"translationPublishedAt": "2026-12-09T06:23:59.673Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T06:23:59.673Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T06:24:04.338Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-claude-dwarf-planet/52b93c623d6c18c5b33e84f5.png",
+				"translated": "/blog/2026-12-09-claude-dwarf-planet/c9e5ff511bb592be46aa2c91-en.png",
+				"sourceSha256": "52b93c623d6c18c5b33e84f5bbe8e8e3fee5c07bf5d92a294f7acb7e0ddc130f",
+				"translatedSha256": "c9e5ff511bb592be46aa2c91466fd986970d04927eaae189d32f6d4443eb0fa9"
+			},
+			{
+				"source": "/blog/2026-12-09-claude-dwarf-planet/198c12390d1274e206ba94ef.png",
+				"translated": "/blog/2026-12-09-claude-dwarf-planet/6c8c22cb0964a41537008718-en.png",
+				"sourceSha256": "198c12390d1274e206ba94efe3b7663ada9482885a4e89050d528b4b2fb6ce9b",
+				"translatedSha256": "6c8c22cb0964a415370087180846224e8e7f6ca2ec3f71cc7b9f13bdb6abc6c3"
+			}
+		]
+	}
+}
