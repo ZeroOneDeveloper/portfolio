@@ -1,0 +1,161 @@
+{
+	"slug": "2026-12-09-chatgpt-dot-email",
+	"title": "ChatGPT 비서 dot에게 전용 이메일 주소가 생겼습니다, 메일로 일을 맡기면 답장까지 보냅니다",
+	"description": "OpenAI가 ChatGPT 비서 dot마다 전용 이메일 주소를 주는 기능을 출시했습니다. 메일을 보내거나 전달하면 dot이 일을 하고 자기 주소로 답장합니다. Pro와 Business부터 차례로 열립니다.",
+	"publishedAt": "2026-12-09T07:02:12.652Z",
+	"updatedAt": "2026-12-09T06:45:46.096+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-chatgpt-dot-email/8eaa4dfca78853e6cab90a2b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "dot 전용 이메일 주소 소개 영상 (OpenAI)",
+			"caption": [
+				{
+					"text": "dot 전용 이메일 주소 소개 영상 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT 비서 dot에게 이제 메일로 일을 맡길 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 8일(현지 시간) dot마다 전용 이메일 주소(이름@dotmail.com)를 주는 기능을 출시했습니다. dot 주소로 메일을 보내거나, 받은 메일을 전달하거나, 참조에 넣으면 dot이 일을 하고 자기 주소로 답장합니다. Gmail이나 Outlook을 ChatGPT에 연결하지 않아도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 견적서와 청구서를 함께 보내고 '견적에 없던 항목이 뭐야?'라고 물을 수 있습니다. 일정을 잡는 메일에 dot을 참조로 넣으면 모두가 되는 시간을 찾아 줍니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-chatgpt-dot-email/824737c8b1af08899b40693b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "dot 이메일로 일을 맡기는 사람과 답장을 받는 사람 (OpenAI 도움말)",
+			"caption": [
+				{
+					"text": "dot 이메일로 일을 맡기는 사람과 답장을 받는 사람 (OpenAI 도움말)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "메일로 일을 맡길 수 있는 사람은 dot 주인뿐입니다. dot이 속한 ChatGPT 계정의 메일 주소에서 보내야 하고, 다른 사람이 보낸 답장은 읽지 않습니다. 대신 내가 수신이나 참조에 넣은 사람에게는 회사 밖 사람이라도 답장합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot이 다른 사람에게 새 메일을 먼저 보내지는 못합니다. 주소가 생겨도 내 메일함의 다른 메일은 볼 수 없습니다. 주소의 @ 앞부분은 30자까지 직접 정하고, 한 번 정하면 바꿀 수 없습니다. dot이 보낸 메일에는 ChatGPT의 AI 비서가 보냈다는 문구가 기본으로 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 전 세계 Pro(월 15만 9,000원부터)와 Business(1인당 월 2만 8,900원부터, 연간 결제) 요금제에 차례로 열리고 있습니다. Plus(월 2만 9,000원)는 곧 지원할 예정이고, Enterprise는 관리자가 켜야 쓰는 미리보기입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 dot이 답장 전에 항상 묻지는 않습니다. OpenAI 도움말에 따르면 보낼 내용과 받는 사람을 자동으로 검사해 통과하면 바로 보낼 수 있습니다. 그래서 문구를 먼저 보고 싶다면 dot에게만 따로 전달해 '초안만 써 줘'라고 요청하라고 안내합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "메일함을 통째로 열어 주지 않고 필요한 메일만 넘기는 방식이라, 회사에서 AI 비서를 처음 써 보기에는 오히려 부담이 적을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "ChatGPT X",
+					"href": "https://x.com/ChatGPT/status/2130424188087533570"
+				},
+				{
+					"text": ", 이용 방법과 규칙: "
+				},
+				{
+					"text": "OpenAI 도움말",
+					"href": "https://help.openai.com/en/articles/20001732"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT 릴리스 노트",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "ChatGPT 요금제",
+					"href": "https://chatgpt.com/ko-KR/pricing/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "dot 전용 이메일 주소 소개 영상 (OpenAI)",
+			"url": "/blog/2026-12-09-chatgpt-dot-email/a5833f16bd4ee1d9f0bbde69.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "dot 이메일로 일을 맡기는 사람과 답장을 받는 사람 (OpenAI 도움말)",
+			"url": "/blog/2026-12-09-chatgpt-dot-email/824737c8b1af08899b40693b.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-chatgpt-dot-email",
+		"bodySha256": "ccc24dcee0358fa4bc574cd90da2fdfa73662f4bf992c8fda62f26eda5242363",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T06:45:46.096+00:00"
+	}
+}
