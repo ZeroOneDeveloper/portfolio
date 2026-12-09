@@ -1,0 +1,384 @@
+{
+	"slug": "2026-12-10-midjourney-v9",
+	"title": "Midjourney releases V9, drawing previews as you type and upscaling to 4K",
+	"description": "Midjourney released V9 on December 9 (US time). It draws image previews while you type a prompt and can render paragraph-length text and simple diagrams. A thinking mode, a new editing model and a 4K upscaler came with it. Independent evaluations from Arena and Artificial Analysis are not out yet.",
+	"publishedAt": "2026-12-09T20:41:07.253Z",
+	"updatedAt": "2026-12-09T20:36:47.455+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+		"width": 2000,
+		"height": 1344,
+		"thumb": {
+			"src": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+			"width": 2000,
+			"height": 1344
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+			"width": 2000,
+			"height": 1344,
+			"alt": "Midjourney V9 sample image (Midjourney)",
+			"caption": [
+				{
+					"text": "Midjourney V9 sample image (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney V9 is out. While you type a prompt, it draws a preview image inside the input box. It can also render paragraph-length text and even simple diagrams."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney released it on December 9 (US time) and moved all users to V9. The company said fine detail now holds up in areas that earlier models used to blur, and it replaced the 2K upscaler with a 4K upscaler. A thinking mode for difficult tasks and a new editing model also arrived."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available at midjourney.com, with subscriptions starting at $10 a month."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Long prompts and text"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/fc2196d4c7e7a8330549f0b7.jpg",
+			"width": 2000,
+			"height": 1983,
+			"alt": "V9 sample image with text (Midjourney)",
+			"caption": [
+				{
+					"text": "V9 sample image with text (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney says V9 understands much longer and more complex prompts, places text cleanly, and can render paragraph-length text and simple diagrams. The images are V9 samples published by Midjourney, and each poster contains several lines of quoted text."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For difficult tasks, you turn on thinking mode. During the alpha test in October, Midjourney said thinking mode follows prompts precisely and improves text and overall consistency."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In our own Korean text comparison on December 9, GPT Image 2.6 rendered a paragraph from a newspaper article correctly in all 3 images, and Nano Banana 3 did so in 2. It is not yet known whether V9 handles Korean text well."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Upscaling to 4K instead of 2K"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/6adb8cc6ad05562727a50f26.jpg",
+			"width": 2000,
+			"height": 3033,
+			"alt": "4K upscaler sample image (Midjourney)",
+			"caption": [
+				{
+					"text": "4K upscaler sample image (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The long-used 2K upscaler has been replaced by a new 4K upscaler. Midjourney said it adds noticeably more detail and stays more faithful to small source images. The images are samples released with it. The boxed area on the left is shown enlarged on the right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a new editing model. It is said to preserve details such as faces and characters better, even when the scene changes. Image prompts, tiles, remix and --hd from V8.2 also work in V9."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Previews as you type"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/17c3399dc47d5bfb6f2c8d2e.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "The new Midjourney website (Midjourney)",
+			"caption": [
+				{
+					"text": "The new Midjourney website (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "V9 is the first Midjourney model that draws preview images while you type a prompt into the website's input box. Midjourney said this should also help when you change settings you rarely use, because you can choose while seeing the results."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The website has changed too. The create and organize pages are merged into one, and folders now appear in the left menu, so you can share folders or work together in shared workspaces. Existing personalization settings, style codes and moodboards also work in V9. You can switch back to V8.2 at any time, and the old interface remains at legacy.midjourney.com."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think designers who used to run drafts many times over will notice the preview the most."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "No independent evaluations yet"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/a6c1cc4edfa219a75b6f8842-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Text-to-image AI rankings, December 9 (Arena)",
+			"caption": [
+				{
+					"text": "Text-to-image AI rankings, December 9 (Arena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of December 9, the top model on Arena's text-to-image leaderboard is OpenAI GPT-Image-2.5 Sunburst (1,429 points), and 5 of the top 6 are OpenAI models. Google Nano Banana 3, released on December 8, is in 7th place (1,356 points)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because Midjourney V9 has only just launched, it is not yet ranked on either Arena or Artificial Analysis. Benchmark scores comparing Midjourney with other models have not been published yet either."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "You pay with a monthly subscription"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/ed2dff703e079fed3e781e14-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cost of generating one image (Midjourney, OpenAI, Google)",
+			"caption": [
+				{
+					"text": "Cost of generating one image (Midjourney, OpenAI, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney is used through a monthly subscription. Plans range from Basic at $10 to Mega at $120, and Basic includes 200 minutes of fast GPU time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Based on the documentation so far (V8.2), 4 images take 0.8 minutes of GPU time. If you use up Basic, that works out to about $0.01 per image. This is cheaper than GPT-Image-2.5 Sunburst ($0.013 at 1024x1024 medium, $0.053 at high) and Nano Banana 3 ($0.034 at 1K) used through the API. How much GPU time V9 uses has not been published yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Version 9 (Midjourney)",
+					"href": "https://www.midjourney.com/updates/version-9"
+				},
+				{
+					"text": ", plans: "
+				},
+				{
+					"text": "Midjourney documentation",
+					"href": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+				},
+				{
+					"text": ", rankings: "
+				},
+				{
+					"text": "Arena",
+					"href": "https://arena.ai/leaderboard/text-to-image"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://developers.openai.com/api/docs/guides/image-generation"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google Cloud",
+					"href": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Midjourney V9 sample image (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "V9 sample image with text (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/fc2196d4c7e7a8330549f0b7.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "4K upscaler sample image (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/6adb8cc6ad05562727a50f26.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The new Midjourney website (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/17c3399dc47d5bfb6f2c8d2e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Text-to-image AI rankings, December 9 (Arena)",
+			"url": "/blog/2026-12-10-midjourney-v9/3b5bc0443cad39d723b93880.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Cost of generating one image (Midjourney, OpenAI, Google)",
+			"url": "/blog/2026-12-10-midjourney-v9/eb55eec10987674abeec8f02.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-midjourney-v9",
+	"sourceSha256": "1db21910eee0e33329d81a5011ed68f3df6f15404f0299efa9fb56117fb15694",
+	"sourceUpdatedAt": "2026-12-09T20:36:47.455+00:00",
+	"translationPublishedAt": "2026-12-09T20:47:21.336Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T20:47:21.336Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T20:47:26.231Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+				"translated": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+				"sourceSha256": "d4d4af87206523384fc1ea57e040d68f0e5a84e41cb4233fe9d61f67aaf90ea5",
+				"translatedSha256": "d4d4af87206523384fc1ea57e040d68f0e5a84e41cb4233fe9d61f67aaf90ea5"
+			},
+			{
+				"source": "/blog/2026-12-10-midjourney-v9/fc2196d4c7e7a8330549f0b7.jpg",
+				"translated": "/blog/2026-12-10-midjourney-v9/fc2196d4c7e7a8330549f0b7.jpg",
+				"sourceSha256": "fc2196d4c7e7a8330549f0b7888c41410f1d30d3af2b97740ac13529793ffd0b",
+				"translatedSha256": "fc2196d4c7e7a8330549f0b7888c41410f1d30d3af2b97740ac13529793ffd0b"
+			},
+			{
+				"source": "/blog/2026-12-10-midjourney-v9/6adb8cc6ad05562727a50f26.jpg",
+				"translated": "/blog/2026-12-10-midjourney-v9/6adb8cc6ad05562727a50f26.jpg",
+				"sourceSha256": "6adb8cc6ad05562727a50f2685d8dc38aabaa153d176cb6e71a3db94bcc1a792",
+				"translatedSha256": "6adb8cc6ad05562727a50f2685d8dc38aabaa153d176cb6e71a3db94bcc1a792"
+			},
+			{
+				"source": "/blog/2026-12-10-midjourney-v9/17c3399dc47d5bfb6f2c8d2e.jpg",
+				"translated": "/blog/2026-12-10-midjourney-v9/17c3399dc47d5bfb6f2c8d2e.jpg",
+				"sourceSha256": "17c3399dc47d5bfb6f2c8d2ebb36d6f7aa3b5d7e3d9076661269d1c8baefc875",
+				"translatedSha256": "17c3399dc47d5bfb6f2c8d2ebb36d6f7aa3b5d7e3d9076661269d1c8baefc875"
+			},
+			{
+				"source": "/blog/2026-12-10-midjourney-v9/3b5bc0443cad39d723b93880.png",
+				"translated": "/blog/2026-12-10-midjourney-v9/a6c1cc4edfa219a75b6f8842-en.png",
+				"sourceSha256": "3b5bc0443cad39d723b938809c33b9febb72511c72b281cd10662901ecaf3459",
+				"translatedSha256": "a6c1cc4edfa219a75b6f8842392b561b13b3ac17a1ff64a32dd26fae62602f5e"
+			},
+			{
+				"source": "/blog/2026-12-10-midjourney-v9/eb55eec10987674abeec8f02.png",
+				"translated": "/blog/2026-12-10-midjourney-v9/ed2dff703e079fed3e781e14-en.png",
+				"sourceSha256": "eb55eec10987674abeec8f029b0ade012dd3d68f9f1c65f7584c403c645f6372",
+				"translatedSha256": "ed2dff703e079fed3e781e145b7d14ca78e9351283014eebaff763f50ecd3ad6"
+			}
+		]
+	}
+}
