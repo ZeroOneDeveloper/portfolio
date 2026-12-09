@@ -1,0 +1,161 @@
+{
+	"slug": "2026-12-09-meta-muse-ember-1-1",
+	"title": "Meta 소형 AI Muse Ember 1.1, Claude Haiku 5.5보다 점수는 높고 과제당 비용은 5분의 1도 안 됩니다",
+	"description": "Meta가 12월 8일 공개한 소형 모델 Muse Ember 1.1이 Artificial Analysis 지능 지수에서 Claude Haiku 5.5보다 높은 점수를 받았고, 과제당 비용은 5분의 1도 안 됩니다. 12월 15일까지 무료입니다.",
+	"publishedAt": "2026-12-09T01:12:14.949Z",
+	"updatedAt": "2026-12-08T22:20:14.076+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-meta-muse-ember-1-1/0420c568f087bcb0c5974b54.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Ember 1.1 사진 1만 장 정리 데모, 10배속 (Meta)",
+			"caption": [
+				{
+					"text": "Muse Ember 1.1 사진 1만 장 정리 데모, 10배속 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta의 소형 AI 모델 Muse Ember 1.1이 Claude Haiku 5.5보다 높은 점수를 받으면서, 과제 하나에 드는 비용은 5분의 1도 안 됩니다. 12월 15일까지는 무료입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 12월 8일 공개한 모델입니다. 영상은 사진 1만 장에 설명을 달고 이름을 바꿔 앨범별로 정리하는 일을 같은 프롬프트 한 줄로 두 번 돌린 기록입니다. Muse Ember 1.1이 직접 계획을 짜고 자기 복제 16개에게 나눠 맡기자 5분 19초 만에 끝났고, 비용은 0.46달러(약 600원)였습니다. 큰 모델 Muse Wonder가 계획을 맡았던 기존 방식은 6분 45초, 1.59달러(약 2,090원)였습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-meta-muse-ember-1-1/9dbe286ad5d56ca2db6e142d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis 지능 지수와 과제당 비용 (Meta)",
+			"caption": [
+				{
+					"text": "Artificial Analysis 지능 지수와 과제당 비용 (Meta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis의 지능 지수(v5.0.2)에서 Muse Ember 1.1은 40.8점으로 Claude Haiku 5.5(36.5점), GPT-6 Luna(27.9점)보다 높았습니다. 과제 하나를 푸는 데 든 비용은 0.077달러(약 100원)로, Claude Haiku 5.5의 0.411달러(약 540원)보다 81% 낮았습니다. 모두 최고 추론 설정 기준이고, Meta가 발표에 실은 수치입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 함께 실은 12개 평가 중 11개에서 가장 높았고, 코딩 평가 FrontierCode 2.0.1에서만 Claude Haiku 5.5(34.9점)가 Muse Ember 1.1(29.7점)보다 높았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta Model API와 Meta의 코딩 도구 Muse Code에서 쓸 수 있고, 12월 15일(미국 태평양 시간)까지 무료입니다. 그 뒤에는 토큰(AI가 글을 읽고 쓰는 단위) 100만 개당 입력 0.07달러(약 92원), 출력 0.35달러(약 460원)로 Muse Ember 1.0보다 30% 낮습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Haiku 5.5와 GPT-6 Luna의 정가는 입력 0.10달러, 출력 0.50달러라 토큰 가격만 봐도 30% 쌉니다. Claude Haiku 5.5는 프롬프트가 10만 토큰을 넘으면 출력이 2.50달러로 오르지만, Muse Ember 1.1은 길이와 상관없이 같은 가격입니다. Google Cloud, Cloudflare, OpenRouter 등에서도 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 영상 속 두 실행은 Meta 내부 기록입니다. 사진을 앨범으로 나눈 결과가 데이터셋 라벨과 맞은 비율은 기존 방식 86.3%, Muse Ember 1.1 86.8%로 비슷했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "큰 모델이 계획하고 작은 모델 여럿이 일을 나눠 하던 방식에서, 이제는 작은 모델이 계획까지 맡는 수준이 됐습니다. 사진 정리처럼 양이 많은 일을 AI에게 맡길 때 늘 걸리던 게 비용이었는데, 그 부담이 한 단계 더 내려간 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Muse Ember 1.1 (Meta)",
+					"href": "https://research.meta.ai/blog/muse-ember-1-1"
+				},
+				{
+					"text": ", 개발자 안내: "
+				},
+				{
+					"text": "Build with Muse Ember 1.1 (Meta)",
+					"href": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Claude",
+					"href": "https://platform.claude.com/docs/en/about-claude/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://developers.openai.com/api/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Ember 1.1 사진 1만 장 정리 데모, 10배속 (Meta)",
+			"url": "/blog/2026-12-09-meta-muse-ember-1-1/c984151ad25d51d9c5e5e8ed.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis 지능 지수와 과제당 비용 (Meta)",
+			"url": "/blog/2026-12-09-meta-muse-ember-1-1/9dbe286ad5d56ca2db6e142d.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-meta-muse-ember-1-1",
+		"bodySha256": "ef5deb7c3fdefc4f04494f836bbe5e3c6bcffeb77214da44ee26bb8c4eafbd4d",
+		"source": "dashboard",
+		"savedAt": "2026-12-08T22:20:14.076+00:00"
+	}
+}
