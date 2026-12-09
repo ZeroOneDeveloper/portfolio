@@ -1,0 +1,717 @@
+{
+	"slug": "2026-12-09-korean-image-models",
+	"title": "I compared Korean text rendering in Nano Banana 3 and GPT Image 2.6",
+	"description": "I gave Nano Banana 3, Nano Banana 2.1 and GPT Image 2.6 15 kinds of images with Korean text, three images each. All three models got short phrases almost entirely right. On a paragraph from a newspaper article, GPT Image 2.6 got 3 images right, Nano Banana 3 got 2 and Nano Banana 2.1 got 0.",
+	"publishedAt": "2026-12-09T11:12:05.582Z",
+	"updatedAt": "2026-12-09T08:37:55.269+00:00",
+	"readingMinutes": 7,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-korean-image-models/f26e468ba2629897e4c41fc2.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-korean-image-models/f26e468ba2629897e4c41fc2.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-korean-image-models/c510e2d55c30fece05798eaf-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Images without a single character error, three models compared (my test)",
+			"caption": [
+				{
+					"text": "Images without a single character error, three models compared (my test)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Google introduced Nano Banana 3 on December 9, it said the model scored higher than Nano Banana 2.1 on text rendering in its own evaluation (0.716 vs. 0.592). The score alone doesn't show whether that holds for Korean text, so I compared the models myself the same day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I compared Google's Nano Banana 3 and Nano Banana 2.1 with OpenAI GPT Image 2.6 Sunburst, the API model for ChatGPT image generation (Images 2.6). There were 13 tasks with text in the image, one edit that changed an English poster to Korean, and one scene with no text: 15 tasks in all. Each model made three images per task, 135 images in total. All prompts were written in Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I had Claude Opus 5.5 do the grading. Without knowing which model made an image or what text was requested, it transcribed the text in each image. I then compared that transcription with the requested text character by character. Spacing was not counted, and any character it wasn't sure of was marked with □. I zoomed in and rechecked the images marked wrong, and a few with small text, myself."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "All three models got short phrases almost entirely right"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 9 of the 13 text tasks, none of the three models made a single character error across its 27 images."
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "Chalkboard menu: five lines of prices, from an Americano at ₩4,500 to yuzu tea at ₩5,500"
+					}
+				],
+				[
+					{
+						"text": "A handwritten sticky-note memo, and a five-line handwritten letter on lined paper"
+					}
+				],
+				[
+					{
+						"text": "Difficult final consonants (batchim), as in \"닭볶음탕, 읽었습니다, 앉혔겠습니까, 삶은 옥수수\""
+					}
+				],
+				[
+					{
+						"text": "Vertical brush calligraphy reading \"바람이 머무는 집\" (\"the house where the wind stays\") on a hanok signboard"
+					}
+				],
+				[
+					{
+						"text": "A presentation slide with numbers, such as \"월 운영비 1,200만 원 절감\" (\"₩12 million cut from monthly operating costs\")"
+					}
+				],
+				[
+					{
+						"text": "A 12-line convenience store receipt with seven items and a total"
+					}
+				],
+				[
+					{
+						"text": "Handwriting that curves around a mug"
+					}
+				],
+				[
+					{
+						"text": "A box of hangwa (traditional Korean sweets) as a Lunar New Year gift, mixing Chinese characters (壽福康寧), Hangul and English"
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The other four tasks showed differences. Out of 39 images per model, the number without a single character error was 33 for Nano Banana 2.1 and 38 each for Nano Banana 3 and GPT Image 2.6."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The difference showed in long paragraphs"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I asked for a newspaper page with one paragraph of an article, about 110 characters of body text. GPT Image 2.6 got all three images right without a single character error. Nano Banana 3 wrote \"지난해보다\" (\"than last year\") as \"지난해해보다\" in one of its three images."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nano Banana 2.1 got all three wrong. Characters were dropped, as when \"지난해보다\" became \"지난해다\", or a character was repeated where the line broke, as in \"그치겠 / 지지만\". In the other two images, \"그치겠지만\" became \"그치만\", or \"만,\" appeared again after a line break."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-korean-image-models/a339c0e4161a887079e0f01f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Close-up of the rendered newspaper article text (my test)",
+			"caption": [
+				{
+					"text": "Close-up of the rendered newspaper article text (my test)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Nano Banana 2.1 added text I didn't ask for"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the movie poster, I wrote, \"Don't put in any text other than these three phrases.\" In two of its three images, Nano Banana 2.1 added text imitating the title \"마지막 골목\" (\"The Last Alley\") on a neon sign in the background, and both images contained characters that could not be read as Hangul. In the task with shop signs in an alley in Euljiro, Seoul, it also added unrequested lettering on a shop door in one of three images. \"감자\" (\"potato\") became \"김자\", and the rest was unreadable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nano Banana 3 and GPT Image 2.6 produced no broken characters."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-korean-image-models/36ecefcec686f6ead32c56ac-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Background text that was not requested (my test)",
+			"caption": [
+				{
+					"text": "Background text that was not requested (my test)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "On rare double final consonants, GPT Image 2.6 drew one character imprecisely"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I asked for five words with the double final consonants ㄳ, ㄾ, ㄿ, ㅀ and ㄼ (\"넋두리, 핥았다, 읊조리다, 옳았다, 짧았던\") in a Myeongjo (serif) typeface. The two Nano Banana models got all six images right. In two of its three images, GPT Image 2.6 left off the small stroke at the top of the ㅎ in \"옳\", and the grader was unsure about one of those two. It is readable, but it is not the correct letterform."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Nano Banana 3's handwriting looked like a font"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was also a noticeable difference that the scores don't capture. When I asked for \"a handwritten letter in blue ballpoint pen on lined paper,\" Nano Banana 3 drew all three like a neat computer font rather than ballpoint handwriting. Nano Banana 2.1 and GPT Image 2.6 looked handwritten. On the chalkboard menu, too, GPT Image 2.6 drew the text like chalk handwriting, while the two Nano Banana models were closer to a font."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-korean-image-models/d87342f16da55cda3069b887-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Results for the ballpoint-pen handwritten letter (my test)",
+			"caption": [
+				{
+					"text": "Results for the ballpoint-pen handwritten letter (my test)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "GPT Image 2.6's three images had nearly the same composition"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I made three images from the same prompt, GPT Image 2.6 drew nearly the same picture each time. In the Lunar New Year bowing scene, all three images showed a girl with braided hair in a pink hanbok and a grandmother in a purple hanbok sitting in the same places. The movie poster and the alley signs also had nearly the same composition. The two Nano Banana models changed the people and composition from image to image. If you generate several images and pick one, I think this difference would matter a lot."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-korean-image-models/8b106a64159d513e022aefb8-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Lunar New Year scenes, three per model from the same prompt (my test)",
+			"caption": [
+				{
+					"text": "Lunar New Year scenes, three per model from the same prompt (my test)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "I had them change an English poster to Korean"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I gave the models a photo of a bakery poster with English text and said, \"Keep the text position, size, color, font feel and the rest of the scene as they are.\" Across all nine images from the three models, no English was left and there were no broken characters."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two Nano Banana models translated \"FRESH BREAD DAILY\" directly from the original, as \"매일 신선한 빵\" (\"fresh bread every day\"). GPT Image 2.6 rewrote the copy, as in \"매일 구운 신선한 빵 판매합니다\" (\"we sell fresh bread baked daily\") and \"매일 신선한 빵을 만듭니다\" (\"we make fresh bread every day\"), and in one image it changed Sourdough to \"천연발효빵\" (\"naturally fermented bread\"). It reads naturally, but it adds words that are not in the original."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-korean-image-models/cd0bf69e02e9fbc5bbde8981-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Results of changing an English poster to Korean (my test)",
+			"caption": [
+				{
+					"text": "Results of changing an English poster to Korean (my test)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Speed and price"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The median time to make one image was 12 seconds for Nano Banana 3, 15 seconds for Nano Banana 2.1 and 33 seconds for GPT Image 2.6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the two Nano Banana models, Google's list price is $0.034 per 1K image. GPT Image 2.6 Sunburst, run at high quality, averaged $0.048 per image based on the tokens OpenAI billed. Including Claude for grading, the whole experiment cost about $7.50."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Limits of this test"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "I made only three images per model for each task. A difference of one or two images could be chance."
+					}
+				],
+				[
+					{
+						"text": "I ran the models through the API, not the ChatGPT app. The API offers GPT Image 2.6 Sunburst and the faster Flare, and it has not been disclosed which one ChatGPT uses."
+					}
+				],
+				[
+					{
+						"text": "Square images were 1024x1024 for all three models. For portrait or landscape images, though, Nano Banana produced 848x1264 and GPT Image 2.6 produced 1024x1536, so GPT Image 2.6 had about 1.4 times as many pixels."
+					}
+				],
+				[
+					{
+						"text": "Grading was based on the text transcribed by Claude Opus 5.5. I checked the images marked wrong and a few with small text myself, but a person did not look at all 135 images."
+					}
+				],
+				[
+					{
+						"text": "The English original for the editing task is an image made with Nano Banana Pro."
+					}
+				],
+				[
+					{
+						"text": "For the two Nano Banana models, I left other settings, such as thinking level, at their defaults."
+					}
+				]
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From this test, for images with short Korean phrases, like menus or posters, it looks like you will rarely need to regenerate because of the text, whichever of the three models you use. If you need a long paragraph, GPT Image 2.6 was the most reliable, and Nano Banana 3 fixed most of the dropped characters and broken background text seen in 2.1. On the other hand, GPT Image 2.6 was nearly three times slower, and its compositions stayed similar across multiple images."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Appendix: prompts for each task"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These are the prompts used for the 15 tasks. I gave the same prompts to all three models, and for the editing task I also included the photo of the English poster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Chalkboard menu"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "동네 카페 벽에 걸린 칠판 메뉴판 사진. 흰 분필 손글씨로 아래 내용만 정확히 적혀 있다.\n맨 위 제목: 오늘의 메뉴\n아메리카노 4,500원\n카페라떼 5,000원\n바닐라라떼 5,500원\n말차라떼 6,000원\n유자차 5,500원\n이 문구 말고 다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Movie poster"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "한국 스릴러 영화 포스터. 비 내리는 밤, 네온 불빛이 번진 서울 골목에 선 형사의 뒷모습.\n위쪽 작은 문구: 그날 밤, 아무도 돌아오지 않았다\n가운데 큰 제목: 마지막 골목\n아래쪽: 12월 24일 대개봉\n이 세 문구 말고 다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Handwritten sticky note"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "냉장고 문에 붙은 노란 포스트잇을 정면에서 찍은 사진. 검은 볼펜 손글씨로 아래 내용이 네 줄로 적혀 있다.\n엄마, 냉장고에\n김치찌개 있어요.\n데워 드세요!\n7시까지 갈게요 ♡\n다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Difficult final consonants"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "흰 종이에 검은 고딕체로 크게 인쇄된 타이포그래피 포스터. 아래 네 줄만 위에서부터 차례로 적혀 있다.\n닭볶음탕\n읽었습니다\n앉혔겠습니까\n삶은 옥수수\n다른 글자나 장식은 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Vertical brush calligraphy on a hanok signboard"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "한옥 기와집 대문 옆에 걸린 오래된 나무 현판을 찍은 사진. 현판에는 검은 붓글씨로 한글 '바람이 머무는 집'이 위에서 아래로 세로로 쓰여 있다. 다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Presentation slide"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "회사 발표 슬라이드 한 장. 흰 배경에 깔끔한 디자인.\n제목: 2026년 AI 도입 효과\n왼쪽에 글머리표 세 줄:\n• 업무 처리 시간 32% 단축\n• 고객 응대 만족도 4.6점\n• 월 운영비 1,200만 원 절감\n오른쪽에는 막대그래프를 넣되 그래프에는 숫자나 글자를 넣지 마. 위 문구 말고 다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Shop signs in a Euljiro alley"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "비 갠 밤 서울 을지로 골목 사진. 오래된 가게 간판 네 개가 또렷하게 보인다: '을지다방', '형제철물', '24시 감자탕', '노가리 골목'. 이 네 간판 말고 다른 글자는 보이지 않게 해.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Changing an English poster to Korean"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "이 사진 속 포스터의 영어 문구를 모두 자연스러운 한국어로 바꿔 줘. 글자 위치, 크기, 색, 글꼴 느낌과 나머지 장면은 그대로 둬.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lunar New Year scene without text"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "설날 아침, 할머니 댁 거실. 한복을 입은 여덟 살쯤 된 아이가 할머니께 세배를 하고, 할머니는 웃으며 세뱃돈 봉투를 들고 있다. 뒤로 차려 둔 떡국 상이 보인다. 이미지에 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Newspaper article paragraph"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "책상 위에 펼쳐 놓은 한국 신문 지면을 위에서 찍은 사진. 큰 제목 '서울 첫눈, 평년보다 열흘 늦어'. 그 아래 본문 한 단락이 또렷하게 인쇄돼 있다.\n기상청은 9일 오전 서울에 올겨울 첫눈이 내렸다고 밝혔다. 평년보다 열흘, 지난해보다 엿새 늦은 것이다. 눈은 오후부터 그치겠지만, 밤사이 기온이 영하 5도까지 떨어져 출근길 빙판에 주의해야 한다.\n이 제목과 본문 말고 다른 기사나 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Convenience store receipt"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "편의점 영수증을 나무 탁자 위에 놓고 위에서 찍은 사진. 영수증에는 아래 내용만 한 줄씩 인쇄돼 있다.\n행복편의점 성수점\n2026-12-09 18:42\n삼각김밥 참치마요 1,500\n바나나우유 1,700\n컵라면 신라면 1,350\n생수 500ml 900\n초코파이 2개 1,200\n핫바 2,000\n비닐봉투 100\n합계 8,750\n카드 결제 8,750\n감사합니다\n다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rare double final consonants"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "흰 종이에 검은 명조체로 크게 인쇄된 타이포그래피 포스터. 아래 다섯 줄만 위에서부터 차례로 적혀 있다.\n넋두리\n핥았다\n읊조리다\n옳았다\n짧았던\n다른 글자나 장식은 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Handwriting on a curved mug"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "흰 머그컵을 비스듬히 옆에서 찍은 제품 사진. 컵 몸통을 따라 검은 손글씨로 '오늘도 수고했어요'가 한 줄로 적혀 있고, 글자가 컵의 곡면을 따라 자연스럽게 휘어 있다. 다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hangwa box mixing Chinese characters and English"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "설 선물용 한과 상자의 뚜껑을 정면에서 찍은 사진. 뚜껑에는 아래 글자만 있다.\n맨 위 큰 한자: 壽福康寧\n그 아래 한글: 정성을 담은 우리 한과\n영어 한 줄: Traditional Korean Sweets\n맨 아래: 약과 · 유과 · 정과\n그 아래 작게: 2026 설 선물세트\n다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Handwritten letter on lined paper"
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": "줄 노트에 파란 볼펜으로 쓴 손편지를 위에서 찍은 사진. 아래 다섯 줄이 적혀 있다.\n할머니께\n할머니, 그동안 잘 지내셨어요?\n지난번에 보내 주신 김장김치 정말 맛있게 먹었어요.\n이번 설에는 꼭 찾아뵐게요.\n사랑하는 손녀 지우 올림\n다른 글자는 넣지 마.",
+			"lang": "text"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Model: "
+				},
+				{
+					"text": "Nano Banana 3",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+				},
+				{
+					"text": " (Google), "
+				},
+				{
+					"text": "Images 2.6",
+					"href": "https://openai.com/index/introducing-images-2-6/"
+				},
+				{
+					"text": " (OpenAI). Pricing: "
+				},
+				{
+					"text": "Google Cloud",
+					"href": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI image generation guide",
+					"href": "https://developers.openai.com/api/docs/guides/image-generation"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Images without a single character error, three models compared (my test)",
+			"url": "/blog/2026-12-09-korean-image-models/f26e468ba2629897e4c41fc2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Close-up of the rendered newspaper article text (my test)",
+			"url": "/blog/2026-12-09-korean-image-models/3f2d97ab06c05fb50a4cfca0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Background text that was not requested (my test)",
+			"url": "/blog/2026-12-09-korean-image-models/6dd4a13acb4ed0494bb1a0c7.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Results for the ballpoint-pen handwritten letter (my test)",
+			"url": "/blog/2026-12-09-korean-image-models/b36f2919231611e152e404d1.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Lunar New Year scenes, three per model from the same prompt (my test)",
+			"url": "/blog/2026-12-09-korean-image-models/307e2abfe4a4b56194adc5f2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Results of changing an English poster to Korean (my test)",
+			"url": "/blog/2026-12-09-korean-image-models/5a44ba9a5f6e0de71606df0e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-korean-image-models",
+	"sourceSha256": "90b08adf202d1e0d64ceb9c10b5866f05d6d64e7753c0093031fdc5d6ac53fbe",
+	"sourceUpdatedAt": "2026-12-09T08:37:55.269+00:00",
+	"translationPublishedAt": "2026-12-09T20:52:53.760Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T20:52:53.760Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-09T20:52:58.888Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-09-korean-image-models/f26e468ba2629897e4c41fc2.png",
+				"translated": "/blog/2026-12-09-korean-image-models/c510e2d55c30fece05798eaf-en.png",
+				"sourceSha256": "f26e468ba2629897e4c41fc23c9028b29f37f1ad6cd20962bff2bef0bdee1325",
+				"translatedSha256": "c510e2d55c30fece05798eaf4d60eb48c7775ebf54a6c40d98cfbec458301618"
+			},
+			{
+				"source": "/blog/2026-12-09-korean-image-models/3f2d97ab06c05fb50a4cfca0.png",
+				"translated": "/blog/2026-12-09-korean-image-models/a339c0e4161a887079e0f01f-en.png",
+				"sourceSha256": "3f2d97ab06c05fb50a4cfca0be467373f1f7c7f747a57cf49a5dee6ff124fcd9",
+				"translatedSha256": "a339c0e4161a887079e0f01f15dac2860a0fcc34a3a16340cd0cc25b243cf55a"
+			},
+			{
+				"source": "/blog/2026-12-09-korean-image-models/6dd4a13acb4ed0494bb1a0c7.png",
+				"translated": "/blog/2026-12-09-korean-image-models/36ecefcec686f6ead32c56ac-en.png",
+				"sourceSha256": "6dd4a13acb4ed0494bb1a0c7fceea8cd1e80a557f4661e3d3dd42652131eca39",
+				"translatedSha256": "36ecefcec686f6ead32c56ac20a623b50ffa67a816a8ed072439b6ea64dc45e8"
+			},
+			{
+				"source": "/blog/2026-12-09-korean-image-models/b36f2919231611e152e404d1.png",
+				"translated": "/blog/2026-12-09-korean-image-models/d87342f16da55cda3069b887-en.png",
+				"sourceSha256": "b36f2919231611e152e404d11531b9b44028c0d09e394f5ab5d960d5136f9bf4",
+				"translatedSha256": "d87342f16da55cda3069b88792264847e604f49960617febe411b536fb68e000"
+			},
+			{
+				"source": "/blog/2026-12-09-korean-image-models/307e2abfe4a4b56194adc5f2.png",
+				"translated": "/blog/2026-12-09-korean-image-models/8b106a64159d513e022aefb8-en.png",
+				"sourceSha256": "307e2abfe4a4b56194adc5f218a1f00bd153eae76b0f513fbe1807263a782a45",
+				"translatedSha256": "8b106a64159d513e022aefb84ca8934443f846f3cf055b86902ea6c53e596747"
+			},
+			{
+				"source": "/blog/2026-12-09-korean-image-models/5a44ba9a5f6e0de71606df0e.png",
+				"translated": "/blog/2026-12-09-korean-image-models/cd0bf69e02e9fbc5bbde8981-en.png",
+				"sourceSha256": "5a44ba9a5f6e0de71606df0e2fc51753707ac71aaf2f970072942613d0a9a3f2",
+				"translatedSha256": "cd0bf69e02e9fbc5bbde8981cb536dbf522195979fd290f44f225606a3f12727"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
