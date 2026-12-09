@@ -1,0 +1,166 @@
+{
+	"slug": "2026-12-09-claude-cryptanalysis-ban",
+	"title": "Anthropic bans encryption-breaking research with Claude and says number theory research may be blocked too",
+	"description": "On December 8, Anthropic changed its usage policy to prohibit using Claude to find new ways to break widely used encryption or to solve the mathematical problems it rests on. The same day, Microsoft called for a law restricting AI that breaks encryption.",
+	"publishedAt": "2026-12-09T02:32:13.724Z",
+	"updatedAt": "2026-12-08T22:20:06.679+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg",
+		"width": 2268,
+		"height": 1808,
+		"thumb": {
+			"src": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg",
+			"width": 2268,
+			"height": 1808
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg",
+			"width": 2268,
+			"height": 1808,
+			"alt": "Claude usage policy update announcement (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude usage policy update announcement (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic has banned using Claude for research into breaking encryption. Finding new ways to solve the mathematical problems that encryption's security depends on is also prohibited."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 8, Anthropic changed its usage policy and applied safeguards to block this work in Claude Opus 5.5, Fable 5.2 and Mythos 5.2. The ban covers research that attacks today's standard encryption. It also covers research that attacks the new encryption being adopted to prepare for quantum computers (post-quantum cryptography) and secure communication protocols. Anthropic expects fewer than 6 in 100,000 Opus sessions (under 0.006%) to be affected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can still add encryption to apps, and find and fix bugs in cryptographic code. Fixing outdated encryption methods or weak random number settings is also still allowed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Anthropic acknowledged that some work that breaks no rules may also be blocked. This includes designing new encryption and mathematical research that overlaps with cryptography, such as number theory and computational complexity theory. The same rules apply to customers in its cyber verification program for security researchers. Anthropic asked anyone who is wrongly blocked to report it with /feedback in Claude Code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic said it took this step because the models' math abilities are improving quickly. In a joint statement on December 5, Anthropic and OpenAI said they had each found mathematical weaknesses in some of the encryption that protects the internet while testing models before release. The New York Times reported that the weakness is in elliptic curve cryptography, which is used for Bitcoin and bank transactions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Earlier post: "
+				},
+				{
+					"text": "The elliptic curve cryptography weakness reported by The New York Times",
+					"href": "https://www.zero0ne.dev/blog/2026-12-08-nyt-ecc-weakness"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-cryptanalysis-ban/7febe876c24d237fa2a2fc2c.jpg",
+			"width": 1920,
+			"height": 1280,
+			"alt": "Brad Smith presenting a five-step AI safety proposal (Microsoft)",
+			"caption": [
+				{
+					"text": "Brad Smith presenting a five-step AI safety proposal (Microsoft)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Microsoft also took aim at encryption-breaking AI the same day. In a December 8 post titled \"AI safety can't wait,\" Microsoft President and Vice Chair Brad Smith argued for clear limits on the private sector deploying AI to break encryption. He asked the US Congress to pass a comprehensive AI safety law with bipartisan support in the first half of 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are five proposals. Restrict the most dangerous AI capabilities by law. Require government evaluations of frontier models. Make cloud companies responsible for verifying the identity of customers who use AI models. Build a system for responding to AI incidents. Strengthen international cooperation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As models have become good at math, AI companies have started drawing lines around certain math problems they will not solve at all. For most users nothing will change. But I think it will be a fairly inconvenient change for people who research fields close to cryptography, such as number theory."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Usage policy update and strengthened cybersecurity safeguards for cryptanalysis (Claude)",
+					"href": "https://claude.com/ko/changelog/cyber-safeguards-cryptanalysis"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI safety can't wait (Microsoft)",
+					"href": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Claude usage policy update announcement (Anthropic)",
+			"url": "/blog/2026-12-09-claude-cryptanalysis-ban/51a004062878b9d676ff41f4.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Brad Smith presenting a five-step AI safety proposal (Microsoft)",
+			"url": "/blog/2026-12-09-claude-cryptanalysis-ban/7febe876c24d237fa2a2fc2c.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-claude-cryptanalysis-ban",
+	"sourceSha256": "f50cd941ef83e9a72e1c698ba37cf2fde0c68c0bb1b00ebfa2718ea90c02cc58",
+	"sourceUpdatedAt": "2026-12-08T22:20:06.679+00:00",
+	"translationPublishedAt": "2026-12-09T02:36:44.595Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T02:36:44.595Z"
+	}
+}
