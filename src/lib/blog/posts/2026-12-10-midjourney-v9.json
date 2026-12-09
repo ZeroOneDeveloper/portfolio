@@ -1,0 +1,331 @@
+{
+	"slug": "2026-12-10-midjourney-v9",
+	"title": "Midjourney V9 출시, 프롬프트를 치는 동안 이미지가 미리 그려지고 4K로 키웁니다",
+	"description": "Midjourney가 12월 9일(미국 시각) V9를 출시했습니다. 프롬프트를 치는 동안 이미지가 미리 그려지고, 문단 길이 글자와 간단한 도표를 그리며, 생각 모드, 새 편집 모델, 4K 업스케일러가 함께 나왔습니다. Arena와 Artificial Analysis의 독립 평가는 아직 나오지 않았습니다.",
+	"publishedAt": "2026-12-09T20:41:07.253Z",
+	"updatedAt": "2026-12-09T20:36:47.455+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+		"width": 2000,
+		"height": 1344,
+		"thumb": {
+			"src": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+			"width": 2000,
+			"height": 1344
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg",
+			"width": 2000,
+			"height": 1344,
+			"alt": "Midjourney V9 예시 이미지 (Midjourney)",
+			"caption": [
+				{
+					"text": "Midjourney V9 예시 이미지 (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney V9가 나왔습니다. 프롬프트를 치는 동안 입력창 안에서 이미지가 미리 그려지고, 문단 길이의 글과 간단한 도표까지 그립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney가 12월 9일(미국 시각) 출시하면서 모든 사용자를 V9로 옮겼습니다. 이전 모델에서 뭉개지던 곳에도 섬세한 디테일이 살아 있다고 설명했고, 2K 업스케일러를 4K 업스케일러로 바꿨습니다. 어려운 작업을 위한 생각 모드와 새 편집 모델도 함께 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "midjourney.com에서 월 10달러(약 1만 3,200원) 구독부터 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "긴 프롬프트와 글자"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/fc2196d4c7e7a8330549f0b7.jpg",
+			"width": 2000,
+			"height": 1983,
+			"alt": "글자가 들어간 V9 예시 이미지 (Midjourney)",
+			"caption": [
+				{
+					"text": "글자가 들어간 V9 예시 이미지 (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "V9는 훨씬 길고 복잡한 프롬프트를 알아듣고, 글자를 보기 좋게 넣고, 문단 길이의 글과 간단한 도표까지 그린다고 합니다. 이미지는 Midjourney가 공개한 V9 예시로, 포스터마다 인용문이 여러 줄 들어가 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어려운 작업에는 생각 모드를 켭니다. Midjourney는 10월 알파 테스트 때 생각 모드가 프롬프트를 정확히 따르고 글자와 전체 일관성을 높인다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 9일 저희가 직접 해 본 한국어 글자 비교에서는 신문 기사 한 단락을 GPT Image 2.6이 3장 모두, Nano Banana 3가 2장 정확하게 그렸습니다. V9가 한국어 글자도 잘 그릴지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "2K 대신 4K로 키웁니다"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/6adb8cc6ad05562727a50f26.jpg",
+			"width": 2000,
+			"height": 3033,
+			"alt": "4K 업스케일러 예시 이미지 (Midjourney)",
+			"caption": [
+				{
+					"text": "4K 업스케일러 예시 이미지 (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "오래 쓰던 2K 업스케일러를 새 4K 업스케일러로 바꿨습니다. Midjourney는 디테일이 눈에 띄게 많아지고 작은 원본 이미지에도 더 충실하다고 설명했습니다. 이미지는 함께 공개한 예시로, 왼쪽 네모 친 부분을 오른쪽에 크게 보여 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "편집 모델도 새로 나왔습니다. 장면이 바뀌어도 얼굴과 캐릭터 같은 디테일을 더 잘 유지한다고 합니다. V8.2의 이미지 프롬프트, 타일, 리믹스, --hd도 V9에서 그대로 씁니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "치는 동안 미리 그려 줍니다"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/17c3399dc47d5bfb6f2c8d2e.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "새 Midjourney 웹사이트 (Midjourney)",
+			"caption": [
+				{
+					"text": "새 Midjourney 웹사이트 (Midjourney)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "V9는 웹사이트 입력창에 프롬프트를 치는 동안 이미지를 미리 그려 주는 첫 Midjourney 모델입니다. Midjourney는 잘 쓰지 않던 설정을 바꿀 때도 결과를 보며 고르는 데 도움이 될 거라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "웹사이트도 바뀌었습니다. 만들기와 정리 화면을 하나로 합쳤고, 왼쪽 메뉴에 폴더가 생겨 폴더를 공유하거나 공유 작업 공간에서 함께 작업합니다. 기존 개인화 설정, 스타일 코드, 무드보드도 V9에서 그대로 씁니다. 언제든 V8.2로 돌아갈 수 있고, 예전 화면은 legacy.midjourney.com에 남아 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시안을 여러 번 돌려 보던 디자이너에게는 미리보기가 가장 크게 체감될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "독립 평가는 아직입니다"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/3b5bc0443cad39d723b93880.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "텍스트로 이미지 만들기 AI 순위, 12월 9일 (Arena)",
+			"caption": [
+				{
+					"text": "텍스트로 이미지 만들기 AI 순위, 12월 9일 (Arena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 9일 기준 Arena의 텍스트로 이미지 만들기 순위 1위는 OpenAI GPT-Image-2.5 Sunburst(1,429점)이고, 상위 6개 중 5개가 OpenAI 모델입니다. 12월 8일 출시된 Google Nano Banana 3는 7위(1,356점)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney V9는 출시 직후라 Arena와 Artificial Analysis 모두 아직 순위에 없습니다. 다른 모델과 비교한 Midjourney의 벤치마크 점수도 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "값은 월 구독으로 냅니다"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-midjourney-v9/eb55eec10987674abeec8f02.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "이미지 한 장을 만드는 값 (Midjourney, OpenAI, Google)",
+			"caption": [
+				{
+					"text": "이미지 한 장을 만드는 값 (Midjourney, OpenAI, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Midjourney는 월 구독으로 씁니다. Basic 10달러(약 1만 3,200원)부터 Mega 120달러까지이고, Basic에는 빠른 GPU 시간 200분이 들어 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금까지의 문서 기준(V8.2)으로는 이미지 4장에 GPU 0.8분이 들어, Basic을 다 쓰면 한 장에 약 0.01달러(약 13원)입니다. API로 쓰는 GPT-Image-2.5 Sunburst(1024x1024 medium 0.013달러, high 0.053달러)와 Nano Banana 3(1K 0.034달러)보다 쌉니다. V9에서 GPU 시간이 얼마나 드는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Version 9 (Midjourney)",
+					"href": "https://www.midjourney.com/updates/version-9"
+				},
+				{
+					"text": ", 요금제: "
+				},
+				{
+					"text": "Midjourney 문서",
+					"href": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+				},
+				{
+					"text": ", 순위: "
+				},
+				{
+					"text": "Arena",
+					"href": "https://arena.ai/leaderboard/text-to-image"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "OpenAI",
+					"href": "https://developers.openai.com/api/docs/guides/image-generation"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google Cloud",
+					"href": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Midjourney V9 예시 이미지 (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/d4d4af87206523384fc1ea57.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "글자가 들어간 V9 예시 이미지 (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/fc2196d4c7e7a8330549f0b7.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "4K 업스케일러 예시 이미지 (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/6adb8cc6ad05562727a50f26.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "새 Midjourney 웹사이트 (Midjourney)",
+			"url": "/blog/2026-12-10-midjourney-v9/17c3399dc47d5bfb6f2c8d2e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "텍스트로 이미지 만들기 AI 순위, 12월 9일 (Arena)",
+			"url": "/blog/2026-12-10-midjourney-v9/3b5bc0443cad39d723b93880.png"
+		},
+		{
+			"kind": "png",
+			"caption": "이미지 한 장을 만드는 값 (Midjourney, OpenAI, Google)",
+			"url": "/blog/2026-12-10-midjourney-v9/eb55eec10987674abeec8f02.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-10-midjourney-v9",
+		"bodySha256": "bfb104c1c3f9300b0cd8a7119ba9f38b189b6dcea82de56c2dcc4da95cdd048b",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T20:36:47.455+00:00"
+	}
+}
