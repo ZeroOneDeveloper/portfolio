@@ -1,0 +1,170 @@
+{
+	"slug": "2026-12-09-canva-cora",
+	"title": "Canva's new AI assistant Cora makes eight outputs, from posters to dashboards, with a single request",
+	"description": "Canva launched its new AI assistant, Cora, on December 9. A single request produces eight outputs in one design, including a poster, social media posts, an email and a dashboard. It is also available on the free plan.",
+	"publishedAt": "2026-12-09T03:10:14.094Z",
+	"updatedAt": "2026-12-09T02:41:24.89+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-canva-cora/9c1801730d17b5d079e7e292.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Cora demo making eight outputs from one request (Canva)",
+			"caption": [
+				{
+					"text": "Cora demo making eight outputs from one request (Canva)"
+				}
+			],
+			"poster": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Canva, one request produces eight outputs at once, from a poster, Instagram and LinkedIn posts and an email to a spreadsheet and a dashboard."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Canva launched its new AI assistant, Cora, on December 9. The video is Canva's official demo. A few slides from an investor pitch deck are uploaded along with a one-sentence request. Cora returns eight outputs in a single design, keeping the deck's blue, its fonts and its architectural photos. When asked next for a website for New York clients, it builds a new website page within the same design."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, Canva AI split the work across different AIs for each task. With Cora, one AI handles the whole project from start to finish. Every output is a regular Canva design, so each piece of text and each photo can be edited directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It keeps working after you close your laptop. It pulls in context from your brand kit and connected apps such as Slack, Gmail and Zoom, so even the first results match your brand. For example, Canva says that if a restaurant owner shares a link to their Instagram account, Cora makes business cards, a menu and a website in one go."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-canva-cora/6a1584adb43fe21db514990d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Cora demo building a summer launch campaign (Canva)",
+			"caption": [
+				{
+					"text": "Cora demo building a summer launch campaign (Canva)"
+				}
+			],
+			"poster": "/blog/2026-12-09-canva-cora/8132fb763870355f6e8c907d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The second video is an official demo in which three photos and last year's sales file are uploaded and a summer launch campaign is requested by voice. It produces a month-long posting schedule, an order page, an ad budget sheet and a whiteboard summarizing competitors."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From December 9, it is rolling out worldwide to users on Canva's Free, Pro and Business plans, and a Korean-language introduction page is available. If your account doesn't show it yet, you can join the waitlist inside Canva and get a notification when it opens. You choose the AI level from Standard, Premium and Ultra. Ultra is only available on paid plans. In Korea, Pro costs ₩99,000 a year for one person."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Canva said that after it launched Canva AI 2.0 in April, usage nearly tripled almost overnight. Instead of raising prices or moving features to paid plans, it rebuilt the technology from scratch. It says it cut the cost of serving AI by up to 95% by using its own image model, Craft, and its design editing model, Brush, together with external reasoning models. On November 4, it also announced role changes, relocations and layoffs affecting 22% of its employees (1,271 people)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using AI output in real work usually means spending time fixing it by hand. I think the biggest difference is that Cora's results come out as Canva designs you can edit from the start."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Meet Cora (Canva Newsroom)",
+					"href": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+				},
+				{
+					"text": ", Introduction: "
+				},
+				{
+					"text": "Canva Cora",
+					"href": "https://www.canva.com/ko_kr/canva-cora/"
+				},
+				{
+					"text": ", Pricing: "
+				},
+				{
+					"text": "Canva plans",
+					"href": "https://www.canva.com/ko_kr/pricing/"
+				},
+				{
+					"text": ", See also: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Cora demo making eight outputs from one request (Canva)",
+			"url": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Cora demo building a summer launch campaign (Canva)",
+			"url": "/blog/2026-12-09-canva-cora/8132fb763870355f6e8c907d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-09-canva-cora",
+	"sourceSha256": "ee659ab7987a7afe56bd4b3a0fb12b06be21645a40bd8c52450808bacd55912f",
+	"sourceUpdatedAt": "2026-12-09T02:41:24.89+00:00",
+	"translationPublishedAt": "2026-12-09T03:32:38.603Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-09T03:32:38.603Z"
+	}
+}
