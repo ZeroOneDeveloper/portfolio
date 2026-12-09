@@ -1,0 +1,162 @@
+{
+	"slug": "2026-12-09-canva-cora",
+	"title": "Canva 새 AI 비서 Cora, 요청 한 번에 포스터부터 대시보드까지 8가지를 만들어 줍니다",
+	"description": "Canva가 12월 9일 새 AI 비서 Cora를 출시했습니다. 요청 한 번에 포스터, SNS 게시물, 이메일, 대시보드 등 8가지를 한 디자인 안에 만들고, 무료 요금제에서도 쓸 수 있습니다.",
+	"publishedAt": "2026-12-09T03:10:14.094Z",
+	"updatedAt": "2026-12-09T02:41:24.89+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-canva-cora/9c1801730d17b5d079e7e292.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "요청 한 번에 8가지를 만드는 Cora 데모 (Canva)",
+			"caption": [
+				{
+					"text": "요청 한 번에 8가지를 만드는 Cora 데모 (Canva)"
+				}
+			],
+			"poster": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Canva에서 요청 한 번에 포스터, 인스타그램과 링크드인 게시물, 이메일, 스프레드시트, 대시보드까지 8가지가 한꺼번에 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Canva가 12월 9일 새 AI 비서 Cora를 출시했습니다. 영상은 Canva의 공식 데모입니다. 투자자 피치 자료 몇 장을 올리고 한 문장으로 요청하자, 자료의 파란색과 글꼴, 건축 사진을 그대로 살린 8가지 결과물이 디자인 하나에 담겨 나옵니다. 이어서 뉴욕 고객용 웹사이트를 요청하자 같은 디자인 안에 웹사이트 페이지를 새로 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기존 Canva AI는 작업마다 다른 AI가 나눠 맡았는데, Cora는 AI 하나가 프로젝트 전체를 처음부터 끝까지 맡습니다. 결과물은 모두 일반 Canva 디자인이라 글자와 사진 하나하나를 직접 고칠 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "노트북을 닫아도 작업을 이어 가고, 브랜드 키트와 Slack, Gmail, Zoom 같은 연결된 앱의 맥락을 가져와 첫 결과물부터 브랜드에 맞춥니다. 예를 들어 식당 주인이 인스타그램 계정 링크를 주면 명함, 메뉴, 웹사이트를 한 번에 만든다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-canva-cora/6a1584adb43fe21db514990d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "여름 출시 캠페인을 만드는 Cora 데모 (Canva)",
+			"caption": [
+				{
+					"text": "여름 출시 캠페인을 만드는 Cora 데모 (Canva)"
+				}
+			],
+			"poster": "/blog/2026-12-09-canva-cora/8132fb763870355f6e8c907d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 번째 영상은 사진 3장과 작년 매출 파일을 올리고 말로 여름 출시 캠페인을 요청한 공식 데모입니다. 한 달 치 게시물 일정, 주문 페이지, 광고 예산표, 경쟁사를 정리한 화이트보드가 함께 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 9일부터 Canva 무료, Pro, Business 요금제 사용자에게 전 세계에서 차례로 제공되고, 한국어 소개 페이지도 나와 있습니다. 아직 보이지 않는 계정은 Canva 안에서 대기 명단에 올려 두면 열릴 때 알림을 받습니다. AI 수준은 Standard, Premium, Ultra 중에서 고르는데, Ultra는 유료 요금제에서만 쓸 수 있습니다. 한국 가격으로 Pro는 1인 연 9만 9,000원입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Canva는 4월 Canva AI 2.0을 출시한 뒤 사용량이 거의 하룻밤 새 3배로 늘자, 값을 올리거나 기능을 유료로 돌리는 대신 기술을 처음부터 다시 만들었다고 설명했습니다. 직접 만든 이미지 모델 Craft, 디자인 편집 모델 Brush를 외부 추론 모델과 함께 써서 AI 제공 비용을 최대 95% 줄였다고 합니다. 11월 4일에는 직원 22%(1,271명)의 역할 변경, 근무지 이전, 감원을 발표하기도 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 만든 결과물을 실무에 쓰려면 결국 손으로 다시 고치는 시간이 드는데, 처음부터 고칠 수 있는 Canva 디자인으로 나온다는 점이 가장 큰 차이인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Meet Cora (Canva 뉴스룸)",
+					"href": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+				},
+				{
+					"text": ", 소개: "
+				},
+				{
+					"text": "Canva Cora",
+					"href": "https://www.canva.com/ko_kr/canva-cora/"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Canva 요금제",
+					"href": "https://www.canva.com/ko_kr/pricing/"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "요청 한 번에 8가지를 만드는 Cora 데모 (Canva)",
+			"url": "/blog/2026-12-09-canva-cora/480d62c737d05e3b9e962797.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "여름 출시 캠페인을 만드는 Cora 데모 (Canva)",
+			"url": "/blog/2026-12-09-canva-cora/8132fb763870355f6e8c907d.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-canva-cora",
+		"bodySha256": "39ac0733c0789db6bdd9e18c96292157589e7b948ba8fd7f9e5e253b64a9800e",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T02:41:24.89+00:00"
+	}
+}
