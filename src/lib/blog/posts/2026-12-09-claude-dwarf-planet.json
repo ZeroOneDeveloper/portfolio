@@ -1,0 +1,173 @@
+{
+	"slug": "2026-12-09-claude-dwarf-planet",
+	"title": "Claude가 '제9행성을 찾아 줘'라는 요청에 5시간이 안 돼 명왕성 3분의 1 크기 왜행성 후보를 찾았습니다",
+	"description": "토론토대 박사과정생이 Claude Fable 5.2에 공개 망원경 자료에서 제9행성을 찾아 달라고 하자, 5시간이 안 돼 지름 700~900km로 추정되는 왜행성 후보를 찾았습니다. MIT 연구팀도 같은 천체를 따로 찾았습니다.",
+	"publishedAt": "2026-12-09T05:22:09.967Z",
+	"updatedAt": "2026-12-09T04:16:36.05+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg",
+		"width": 2048,
+		"height": 1093,
+		"thumb": {
+			"src": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg",
+			"width": 2048,
+			"height": 1093
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-09-claude-dwarf-planet/fcce0f1ece27ccfd955615eb.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Claude가 찾은 왜행성 후보 TESS TNO-2 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude가 찾은 왜행성 후보 TESS TNO-2 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude에게 '제9행성을 찾아 줘'라고 맡겼더니, 5시간이 채 안 돼 새 왜행성 후보를 찾았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 8일 연구 블로그에 올린 글입니다. 토론토대 천체물리학 박사과정생 Nolan Koblischke는 11월 9일 Claude Fable 5.2에 공개된 망원경 자료에서 제9행성(해왕성 너머에 있다고 추정만 되는 행성)을 찾아 달라고 요청했습니다. 평소 은하를 연구하고, 왜행성을 찾아본 적은 없었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "제9행성은 아니었지만, 지름이 700~900km로 추정되는 천체가 나왔습니다. 명왕성 지름의 약 3분의 1이고, 알려진 왜행성과 후보 가운데 크기로 20위 안팎입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-dwarf-planet/52b93c623d6c18c5b33e84f5.png",
+			"width": 2048,
+			"height": 1093,
+			"alt": "2010~2014년 사진과 2019년 스바루 망원경 사진 (Anthropic)",
+			"caption": [
+				{
+					"text": "2010~2014년 사진과 2019년 스바루 망원경 사진 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude는 사진을 겹치는 프로그램부터 직접 짰습니다. 한 장으로는 보이지 않을 만큼 희미해서, 같은 하늘을 27일 동안 천 장 넘게 찍은 사진을 천체가 움직였을 경로대로 밀어 겹쳐야 보입니다. 경로를 모르니 하늘 한 구역마다 최대 2만 5,000개 경로를 시험했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "찾을 곳도 Claude가 골랐습니다. 별이 빽빽해 그동안 탐색이 드물었던 은하수 띠입니다. 2019년 NASA 우주망원경 TESS 사진에서 처음 잡혔고, 2022~2023년 TESS 사진과 2010~2014년 Pan-STARRS 사진에서도 예측한 자리에 있었습니다. 궤도 계산에 쓰지 않은 2019년 일본 스바루 망원경 사진에서도 예측한 자리에 정확히 있어 가장 강한 증거가 됐습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-09-claude-dwarf-planet/198c12390d1274e206ba94ef.png",
+			"width": 2048,
+			"height": 1454,
+			"alt": "TESS TNO-2의 궤도와 크기 (Anthropic)",
+			"caption": [
+				{
+					"text": "TESS TNO-2의 궤도와 크기 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 천체를 MIT 연구팀도 따로 찾고 있었습니다. 11월 16일 MIT 팀이 TESS 사진 8년 치에서 해왕성 너머 새 천체 11개를 찾았다는 논문을 올렸는데, 그중 'TESS TNO-2'가 같은 천체였습니다. 두 팀 모두 서로의 탐색을 몰랐다고 합니다. MIT 팀도 분석 코드에 Claude와 Codex를 썼지만, 탐색 자체를 AI에 맡기지는 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 팀의 관측을 합치자 궤도 정확도가 약 4배 높아졌고, Koblischke는 MIT 논문의 공동 저자로 합류했습니다. 이 천체는 태양에서 가장 멀어질 때 명왕성보다 2배 가까이 먼 곳까지 갑니다. 관측 자료는 국제천문연맹의 소행성센터에 제출했고, 아직은 후보입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Koblischke는 '천문학 밖의 사람도 쓸 수 있을 만큼 단순한 프롬프트였다'고 설명했습니다. 최근에는 아마추어들이 Claude와 OpenAI 모델로 지름 약 600km의 다른 왜행성 후보를 찾기도 했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "왜행성은 명왕성처럼 태양을 도는 둥근 천체지만, 궤도 주변을 다 정리하지 못해 행성으로 분류되지 않습니다. 해왕성 너머 아주 밝은 천체 발견은 2000년대 18개 이상, 2010년대 8개, 2020~2025년 1개로 줄던 중이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새로 관측하지 않고 10년 넘게 공개돼 있던 사진에서 나온 발견이라는 점이 가장 눈에 띕니다. 이미 쌓인 데이터를 AI로 더 넓게 뒤지는 일이 연구의 새 방법이 되어 가는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "A new dwarf planet, hidden in public data (Anthropic)",
+					"href": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Claude가 찾은 왜행성 후보 TESS TNO-2 (Anthropic)",
+			"url": "/blog/2026-12-09-claude-dwarf-planet/bd6f2b20f40a0f9c423d4a89.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "2010~2014년 사진과 2019년 스바루 망원경 사진 (Anthropic)",
+			"url": "/blog/2026-12-09-claude-dwarf-planet/52b93c623d6c18c5b33e84f5.png"
+		},
+		{
+			"kind": "png",
+			"caption": "TESS TNO-2의 궤도와 크기 (Anthropic)",
+			"url": "/blog/2026-12-09-claude-dwarf-planet/198c12390d1274e206ba94ef.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-09-claude-dwarf-planet",
+		"bodySha256": "0a18aa20b94a39d530f13358fa8633010126f8be19a16ef05f7367af98f8fd58",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T04:16:36.05+00:00"
+	}
+}
