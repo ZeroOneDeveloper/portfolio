@@ -1,0 +1,165 @@
+{
+	"slug": "2026-12-10-claude-explore",
+	"title": "Claude Explore 베타 출시, 다른 사람이 Claude로 만든 대시보드와 계산기를 둘러보고 내 버전으로 고쳐 씁니다",
+	"description": "Anthropic이 Claude에 Explore 페이지를 베타로 출시했습니다. 다른 사람이 만든 아티팩트를 둘러보고 'Make your own'으로 사본을 만든 뒤 말로 고쳐 씁니다.",
+	"publishedAt": "2026-12-10T01:32:11.769Z",
+	"updatedAt": "2026-12-09T22:31:53.522+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg",
+		"width": 1920,
+		"height": 1275,
+		"thumb": {
+			"src": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg",
+			"width": 1920,
+			"height": 1275
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-claude-explore/987da16847f0f67ff1618e9f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Explore 소개 영상 (Anthropic)",
+			"caption": [
+				{
+					"text": "Explore 소개 영상 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "동료가 Claude로 만든 대시보드나 계산기를 둘러보다가 'Make your own'(내 버전 만들기)을 누르고 바꿀 점만 말하면 내 도구가 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 9일(미국 시각) Claude에 Explore 페이지를 베타로 출시했습니다. 웹과 데스크톱에서 쓰고, Team과 Enterprise 요금제 회사는 사내 전용 Explore 페이지를 받습니다. 공개 Explore 페이지는 로그인 없이 누구나 둘러볼 수 있습니다(EU와 영국 제외)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 영상에서는 사무실 3D 도면을 내 버전으로 복사한 뒤 \"건물이 열을 어떻게 머금는지 보여 줘\"라고 하자, 건물 안 온도가 색으로 칠해집니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-claude-explore/22760092d482b361dbe277db.jpg",
+			"width": 1920,
+			"height": 1275,
+			"alt": "회사 Explore 페이지, Klaviyo 예시 (Anthropic)",
+			"caption": [
+				{
+					"text": "회사 Explore 페이지, Klaviyo 예시 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "여기서 둘러보는 건 아티팩트입니다. Claude에게 말로 설명해서 만든 대시보드, 가격 계산기 같은 작은 앱입니다. 'Make your own'을 누르면 나만 보는 사본이 생기고, 바꿀 점은 Claude에게 말로 하면 됩니다. Claude 계정만 있으면 되고 코딩은 필요 없습니다. 원본은 만든 사람의 것으로 남습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사 페이지에는 내가 열어 볼 권한이 있는 것만 보입니다. 이메일 마케팅 회사 Klaviyo는 올해 아티팩트를 7,000개 넘게 만들었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-claude-explore/85a12e482bf443bc1984dabf.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "공개 Explore 페이지 (Anthropic)",
+			"caption": [
+				{
+					"text": "공개 Explore 페이지 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공개 페이지에는 Anthropic이 직접 고른 작품만 올라갑니다. Anthropic 직원과 초대받은 크리에이터의 작품부터 올렸고, 팀 전체가 서명하는 카드, Slack에서 칭찬받은 사람의 화단에 꽃을 심어 주는 'Kudos Garden' 등이 있습니다. 내 프로필을 공개하려면 월 200달러(약 26만 원) Ultra 요금제가 필요합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Enterprise 요금제는 관리자가 켜야 Explore가 보이고, Team 요금제는 처음부터 켜져 있습니다. 다른 사람이 내 아티팩트로 사본을 만들면 원본에 들어 있던 파일과 그 사람이 볼 수 있는 저장 데이터가 함께 넘어갈 수 있어, 공유하기 전에 무엇이 들어 있는지 확인하라고 Anthropic은 안내했습니다. 공개 페이지의 사본에는 저장 데이터가 넘어가지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 공개된 아티팩트가 하는 일을 모두 확인하지는 않았다며, 내 계정을 연결하기 전에 무엇에 접근하는지 살펴보라고 덧붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프롬프트를 공유하던 데서, 이미 돌아가는 도구를 공유하고 고쳐 쓰는 쪽으로 넘어가는 것 같습니다. 회사 안에서 팀마다 같은 도구를 따로 만드는 일도 줄어들 듯싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Find and build on artifacts your coworkers share (Claude)",
+					"href": "https://claude.com/resources/articles/explore-artifacts"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Explore 소개 영상 (Anthropic)",
+			"url": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "회사 Explore 페이지, Klaviyo 예시 (Anthropic)",
+			"url": "/blog/2026-12-10-claude-explore/22760092d482b361dbe277db.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "공개 Explore 페이지 (Anthropic)",
+			"url": "/blog/2026-12-10-claude-explore/85a12e482bf443bc1984dabf.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-10-claude-explore",
+		"bodySha256": "1a30924625ce0ff5ea43c1e8ecc3a4ca0e80b3620a5f8e3e3edfd5888e976395",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T22:31:53.522+00:00"
+	}
+}
