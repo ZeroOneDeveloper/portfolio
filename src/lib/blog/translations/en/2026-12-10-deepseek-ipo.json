@@ -1,0 +1,137 @@
+{
+	"slug": "2026-12-10-deepseek-ipo",
+	"title": "DeepSeek weighs a $250 billion valuation for a Shanghai listing, about five times its June value",
+	"description": "DeepSeek is considering a valuation of about $250 billion as it aims to list in Shanghai in mid-2027, Reuters reported exclusively on December 10.",
+	"publishedAt": "2026-12-10T11:52:09.481Z",
+	"updatedAt": "2026-12-10T10:13:50.376+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-deepseek-ipo/a25d5bd4d7adbe147106393b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "DeepSeek's valuation over time and listing target (Reuters report)",
+			"caption": [
+				{
+					"text": "DeepSeek's valuation over time and listing target (Reuters report)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek, the Chinese AI company whose R1 model shook global stock markets in January 2025, is considering a listing valuation of $250 billion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reuters reported this exclusively on December 10, citing two people familiar with the matter. The plan is to file listing documents by February 6, 2027, when the Lunar New Year holiday begins. The listing would follow in mid-2027 on the STAR Market, the Shanghai Stock Exchange's tech board."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek was valued at about $52 billion in June, when it raised $7.4 billion in its first outside investment. In October it raised more than 100 billion yuan, and its valuation passed $90 billion. The new target is nearly three times the October figure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One source said DeepSeek expects revenue to grow sharply as it raises prices and gains more institutional customers. When DeepSeek released V4 Pro in August, it priced the model several times higher than V4 Flash. However, no financial details have been made public, and the timeline and valuation could change with market conditions. DeepSeek did not respond to Reuters' request for comment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is about one-sixth of Anthropic's valuation of roughly $1.5 trillion at its IPO price. Anthropic listed on Nasdaq on November 19. The figure also comes as new US chip export controls have made Nvidia chips harder to get, leaving Chinese AI companies more reliant on domestic chips."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think a company that made its name with cheap, well-built models has now reached the stage where it must prove its revenue with expensive models and enterprise customers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Report: "
+				},
+				{
+					"text": "Reuters exclusive",
+					"href": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+				},
+				{
+					"text": ". Anthropic IPO price: "
+				},
+				{
+					"text": "The Next Web",
+					"href": "https://thenextweb.com/news/anthropic-ipo-prices-83-share-1-5-trillion-record-raise"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "DeepSeek's valuation over time and listing target (Reuters report)",
+			"url": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-deepseek-ipo",
+	"sourceSha256": "6970340f2296bd8b3e502de13feb21cf77af360f6f2295aa9df045f48c3cd425",
+	"sourceUpdatedAt": "2026-12-10T10:13:50.376+00:00",
+	"translationPublishedAt": "2026-12-10T11:56:40.205Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-10T11:56:40.205Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-10T11:56:45.345Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png",
+				"translated": "/blog/2026-12-10-deepseek-ipo/a25d5bd4d7adbe147106393b-en.png",
+				"sourceSha256": "d2b0fe134bc945e3d74fa3d8f11d6b29caf4ecbe150491fc78639919ee08a7cc",
+				"translatedSha256": "a25d5bd4d7adbe147106393bb9a3a2b26f562714dcbf0ea023824c1c3fe79264"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
