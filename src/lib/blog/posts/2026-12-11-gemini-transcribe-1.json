@@ -1,0 +1,394 @@
+{
+	"slug": "2026-12-11-gemini-transcribe-1",
+	"title": "Google Gemini Transcribe 1 출시, 8시간 녹음을 한 번에 받아쓰고 1시간에 약 250원입니다",
+	"description": "Google이 12월 10일 받아쓰기 AI Gemini Transcribe 1과 실시간용 Live 1을 출시했습니다. 8시간 녹음을 한 번에 받아쓰고, 값은 1시간에 0.19달러(약 250원)입니다.",
+	"publishedAt": "2026-12-10T17:30:12.957Z",
+	"updatedAt": "2026-12-10T17:27:09.923+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/214d0e76446631d6bb2dc3fd.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "잡음 섞인 전화 상담 실시간 받아쓰기 (Google)",
+			"caption": [
+				{
+					"text": "잡음 섞인 전화 상담 실시간 받아쓰기 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "8시간짜리 녹음도 한 번에 받아쓰는 Google의 새 받아쓰기 AI가 나왔습니다. 1시간 분량에 약 250원입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 10일 녹음 파일용 Gemini Transcribe 1과 실시간용 Gemini Transcribe Live 1을 출시했습니다. 실시간 모델은 여러 회사 모델을 비교하는 Voice Arena의 실시간 받아쓰기에서 단어 오류율과 핵심 단어 정확도 모두 1위라고 합니다(Google 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱과 YouTube 자동 자막(쇼츠 포함)에 들어갔고, 개발자는 Gemini API와 Google AI Studio에서 씁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 잡음 섞인 전화 상담을 실시간으로 받아쓰는 장면입니다. 예약 번호 K4M82R 같은 문자와 숫자 조합도 그대로 받아 적습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/6941d33b209df8c6bfda8c23.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Voice Arena 실시간 받아쓰기 정확도 (Google)",
+			"caption": [
+				{
+					"text": "Voice Arena 실시간 받아쓰기 정확도 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "실시간 모델의 정확도입니다. Voice Arena에서 Gemini Transcribe Live 1의 단어 오류율은 6.1%로, 이전 모델 Gemini 3.5 Transcribe Live(7.0%), AssemblyAI STT 3.7 Realtime Agent(6.8%), ElevenLabs Scribe v3 Live(7.5%)보다 낮았습니다. 이름, 숫자, 코드 같은 핵심 단어를 맞힌 비율도 72.7%로 가장 높았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis 기준 실시간 단어 오류율은 2.6%로 3위입니다. Zoom Scribe V2.1 Pro Live(2.4%), Microsoft MAI-Transcribe-2-Streaming(2.5%)이 더 정확합니다(모두 Google 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/a6e722b4ff215dd855c250f4.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini Transcribe 1 정확도와 값 (Google, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Gemini Transcribe 1 정확도와 값 (Google, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "녹음 파일용 Gemini Transcribe 1의 단어 오류율은 Artificial Analysis 기준 2.2%로, 이전 모델(2.6%)보다 낮아졌습니다. 다만 Google이 공개한 그래프에서 20개 중 8번째로, Alibaba Fun-Realtime-ASR-preview(1.7%), Microsoft MAI-Transcribe-2.5와 ElevenLabs Scribe v3(1.9%)가 더 정확합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 1시간에 0.19달러(약 250원)로 이전 모델(0.30달러)보다 싸졌습니다. Artificial Analysis 집계로 ElevenLabs Scribe v3(0.20달러), OpenAI GPT Transcribe(0.27달러)와 비슷하거나 싸고, MAI-Transcribe-2.5(0.10달러)보다는 비쌉니다. 실시간 모델은 1시간에 0.38달러(약 500원)이고, 무료 등급도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/b928da40ff6e4eaa395ef472.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "6시간 37분 녹음 한 번에 받아쓰기 (Google)",
+			"caption": [
+				{
+					"text": "6시간 37분 녹음 한 번에 받아쓰기 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/5a0564ec53f32eabea965a31.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "녹음 파일은 최대 8시간까지 요청 한 번으로 받아씁니다. 처리 속도는 이전 모델보다 30%쯤 빨라졌고, 단어마다 녹음 속 시각을 붙여 자막을 맞추거나 필요한 대목을 바로 찾아 들을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 6시간 37분짜리 녹음을 한 번에 받아쓰고, 단어마다 붙은 시각을 보여 주는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/5a31e7824897ba3320d819d8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "용어집으로 약 이름 바로잡기 (Google)",
+			"caption": [
+				{
+					"text": "용어집으로 약 이름 바로잡기 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/932fc76310f32f47dfbeed3d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "전문 용어 목록을 최대 1,000개까지 함께 넘기면 그 단어를 정확한 철자로 받아씁니다. 약 이름, 주식 종목 코드, 법률 인용처럼 한 글자만 틀려도 뜻이 바뀌는 분야를 위한 기능이고, 목록에 있어도 실제로 말하지 않은 단어는 넣지 않는다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 심장내과 진료 기록에서 틀렸던 약 이름과 검사 이름 4개가, 용어집을 넣자 모두 바로잡힙니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/43c9e86fb54df255ee051c15.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "말하는 사람별로 나눠 받아쓰기 (Google)",
+			"caption": [
+				{
+					"text": "말하는 사람별로 나눠 받아쓰기 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/12bc3cc9beff03ecf162d6a0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "15분이 안 되는 녹음에서는 말하는 사람을 최대 8명까지 나눠 적습니다. 8월 26일 나온 이전 모델 Gemini 3.5 Transcribe는 3명까지였고, 그 이상은 시험 기능이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Google의 팟캐스트 Release Notes에서 여러 사람이 Gemini 4 Argon 출시를 이야기하는 대목을 사람별로 나눠 받아쓰는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/87525f225a6a0649b03ee9a3.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "소음 속 받아쓰기 오류율 (Google)",
+			"caption": [
+				{
+					"text": "소음 속 받아쓰기 오류율 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시끄러운 곳에서도 오류가 크게 늘지 않습니다. 한국어를 포함한 12개 언어 음성으로 잰 Google 자체 테스트(SVQ)에서 Gemini Transcribe Live 1의 단어 오류율은 조용한 음성 10.34%, 뒤에서 다른 사람이 말할 때 11.88%였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 조건에서 ElevenLabs Scribe v3 Live는 19.09%에서 30.53%로, OpenAI GPT Live Transcribe는 16.18%에서 30.46%로 올랐습니다. 다만 차 소리가 섞인 음성에서는 Microsoft MAI-2 Stream(13.42%)이 Gemini(13.78%)보다 조금 나았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/9b22ed93dcf998bbed8a17a5.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "FLEURS 언어별 오류율 (Google)",
+			"caption": [
+				{
+					"text": "FLEURS 언어별 오류율 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "실시간 모델은 88개, 녹음 파일용은 93개 언어를 받아쓰고, 어떤 언어인지도 스스로 알아냅니다. 다국어 음성 평가 FLEURS의 주요 25개 언어 중 19개에서 오류율이 5% 아래였습니다(Google 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국어 글자 오류율은 녹음 파일용 4.33%, 실시간용 4.25%입니다. 5% 아래지만 일본어(3.02%, 3.42%)보다는 높습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 8일 소개한 "
+				},
+				{
+					"text": "Cohere Transcribe 2",
+					"href": "https://zero0ne.dev/blog/2026-12-08-cohere-transcribe-2"
+				},
+				{
+					"text": "는 한국어를 포함한 14개 언어를 받아쓰는 오픈소스로, 내 컴퓨터에서 무료로 돌릴 수 있었습니다. 이번 모델은 내 컴퓨터가 아닌 Google 서버에서 돌아가는 서비스이고, 받아쓰는 언어는 93개입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/a88c6999f06717e39e9a05be.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini Transcribe 1과 Live 1 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Transcribe 1과 Live 1 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미리 써 본 회사에는 한국 기업도 있습니다. 카페24 사내 도구 관리자 Leo Chang은 실제 한국어 업무 통화 4건에서 휴대폰 기본 받아쓰기보다 5.7배 빠르고, 둘의 결과가 다른 부분에서 실수가 85% 덜 나왔다고 합니다. 돌봄 서비스 CARENINE은 어르신과의 일반 전화 상담에서 돌봄 용어까지 잘 받아썼다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회의나 상담 통화를 기록으로 남기는 팀이라면 정확도 순위보다 용어 목록 1,000개와 8시간 한 번 처리 쪽이 더 반가울 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Accurate, robust transcription for real-world audio (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "Gemini API 요금표",
+					"href": "https://aistudio.google.com/docs/pricing"
+				},
+				{
+					"text": ", 비교: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/speech-to-text"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Voice Arena",
+					"href": "https://voicearena.com/entity-bench"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "잡음 섞인 전화 상담 실시간 받아쓰기 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Voice Arena 실시간 받아쓰기 정확도 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/6941d33b209df8c6bfda8c23.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini Transcribe 1 정확도와 값 (Google, Artificial Analysis)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/a6e722b4ff215dd855c250f4.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "6시간 37분 녹음 한 번에 받아쓰기 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/5a0564ec53f32eabea965a31.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "용어집으로 약 이름 바로잡기 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/932fc76310f32f47dfbeed3d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "말하는 사람별로 나눠 받아쓰기 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/12bc3cc9beff03ecf162d6a0.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "소음 속 받아쓰기 오류율 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/87525f225a6a0649b03ee9a3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "FLEURS 언어별 오류율 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/9b22ed93dcf998bbed8a17a5.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gemini Transcribe 1과 Live 1 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/a88c6999f06717e39e9a05be.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-11-gemini-transcribe-1",
+		"bodySha256": "a74980458063e4fceb445c180a5a3610fd04c0a28fce3da9baff2d942bdb047a",
+		"source": "dashboard",
+		"savedAt": "2026-12-10T17:27:09.923+00:00"
+	}
+}
