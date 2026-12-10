@@ -1,0 +1,170 @@
+{
+	"slug": "2026-12-10-meta-muse-korea",
+	"title": "Meta launches AI assistant Muse in Korea, handling tasks from checking email to grocery shopping, with basic features free",
+	"description": "Meta launched its personal AI agent Muse in Korea on December 10. Connect your email, calendar and Instagram and give it a task, and it keeps working even after you close the app. It asks for permission before making a payment or sending an email. Basic features are free.",
+	"publishedAt": "2026-12-10T01:12:08.625Z",
+	"updatedAt": "2026-12-10T00:43:04.881+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-meta-muse-korea/a7607cff88ce0d42ffc6805b.jpg",
+		"width": 1573,
+		"height": 1967,
+		"thumb": {
+			"src": "/blog/2026-12-10-meta-muse-korea/a7607cff88ce0d42ffc6805b.jpg",
+			"width": 1573,
+			"height": 1967
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-meta-muse-korea/79bf21b768c3e1b4cf83933d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Muse introduction video (Meta)",
+			"caption": [
+				{
+					"text": "Muse introduction video (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-10-meta-muse-korea/a7607cff88ce0d42ffc6805b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta's AI assistant Muse is available in Korea from December 10. Basic features are free."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta launched this personal AI agent in the US in September. You give it a task in plain words, and it moves between websites to do it for you. After Japan, Singapore, the UK and the EU, Muse's official account announced on December 10 that it had \"finally come to Korea.\" You can sign up through the iOS and Android apps or at muse.ai, and it supports Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In one video, for example, a single request, \"Take care of the school emails,\" leads it to find a first-grade supply list in the inbox and fill a shopping cart. It asks for permission before going ahead with the $47.80 payment."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-meta-muse-korea/3fd29a1dc3d3efd0a0940a72.jpg",
+			"width": 1573,
+			"height": 1967,
+			"alt": "Muse Korea launch image (Meta)",
+			"caption": [
+				{
+					"text": "Muse Korea launch image (Meta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta announced the Korean launch with a photo of the Muse character wearing the sheep-style towel hat from a Korean jjimjilbang (bathhouse), with eggs and sikhye in front of it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Each user gets their own cloud computer, and Muse uses a browser on it to make bookings and fill in forms. That is why it keeps working after you close the app. You can connect email, calendar, Instagram and Facebook, and it asks for permission before sending an email or making a payment. Everything it does is recorded in an activity log."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alexandr Wang, Meta's Chief AI Officer, shared on December 10 that Muse can now also be called up in Facebook and Messenger chats. It is already in Instagram DMs and WhatsApp. It is not yet known whether this works for Korean accounts."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 2, OpenAI expanded its AI assistant dot to the Plus plan at ₩29,000 a month, and on December 3 it announced integrations with eight Korean services, including Olive Young and Musinsa. 'Modu-ui AI' (AI for Everyone) from SKT, Kakao and KT launches on December 15."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Muse has not yet said whether it will connect with Korean shopping sites, or how much its paid plans will cost in won."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think what an AI assistant can actually get done will come down to how well it connects with the apps I use every day. Being built into Instagram and WhatsApp is Muse's strength, while dot is a step ahead on integrations with Korean shopping sites."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Muse's official Threads post",
+					"href": "https://www.threads.com/@muse/post/Dgvgl-jkXNW"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "Introducing Muse (Meta)",
+					"href": "https://muse.ai/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Alexandr Wang (X)",
+					"href": "https://x.com/alexandr_wang/status/2130710268024148214"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse introduction video (Meta)",
+			"url": "/blog/2026-12-10-meta-muse-korea/a7607cff88ce0d42ffc6805b.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Muse Korea launch image (Meta)",
+			"url": "/blog/2026-12-10-meta-muse-korea/3fd29a1dc3d3efd0a0940a72.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-meta-muse-korea",
+	"sourceSha256": "dd87676f6d1e7249e7044bccc945f5fc4700e31b6daa3d587c3997dfecbd3d4b",
+	"sourceUpdatedAt": "2026-12-10T00:43:04.881+00:00",
+	"translationPublishedAt": "2026-12-10T01:17:28.531Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-10T01:17:28.531Z"
+	}
+}
