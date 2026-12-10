@@ -1,0 +1,441 @@
+{
+	"slug": "2026-12-11-gemini-transcribe-1",
+	"title": "Google launches Gemini Transcribe 1, which transcribes an 8-hour recording in one pass for about ₩250 an hour",
+	"description": "On December 10, Google released Gemini Transcribe 1, a transcription AI, along with Live 1 for real-time use. It transcribes an 8-hour recording in one pass and costs $0.19 per hour.",
+	"publishedAt": "2026-12-10T17:30:12.957Z",
+	"updatedAt": "2026-12-10T17:27:09.923+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/214d0e76446631d6bb2dc3fd.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Real-time transcription of a noisy phone support call (Google)",
+			"caption": [
+				{
+					"text": "Real-time transcription of a noisy phone support call (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google has released a new transcription AI that can handle even an 8-hour recording in one pass. An hour of audio costs about ₩250."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 10, Google released Gemini Transcribe 1 for recorded files and Gemini Transcribe Live 1 for real-time use. On Voice Arena, which compares models from many companies, the real-time model ranked first in real-time transcription on both word error rate and key-term accuracy (according to Google)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is already in the Gemini app and in YouTube auto-captions (including Shorts). Developers can use it through the Gemini API and Google AI Studio."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a noisy phone support call being transcribed in real time. It captures letter-and-number combinations such as the booking number K4M82R exactly."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/6941d33b209df8c6bfda8c23.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Real-time transcription accuracy on Voice Arena (Google)",
+			"caption": [
+				{
+					"text": "Real-time transcription accuracy on Voice Arena (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the real-time model's accuracy. On Voice Arena, Gemini Transcribe Live 1 had a word error rate of 6.1%. That is lower than the previous model, Gemini 3.5 Transcribe Live (7.0%), AssemblyAI STT 3.7 Realtime Agent (6.8%) and ElevenLabs Scribe v3 Live (7.5%). It also had the highest rate of getting key terms such as names, numbers and codes right, at 72.7%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Artificial Analysis, its real-time word error rate is 2.6%, which ranks third. Zoom Scribe V2.1 Pro Live (2.4%) and Microsoft MAI-Transcribe-2-Streaming (2.5%) are more accurate (all figures as reported by Google)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/c0458f7a3e6e8eb020b24b03-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini Transcribe 1 accuracy and price (Google, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Gemini Transcribe 1 accuracy and price (Google, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Transcribe 1, the model for recorded files, has a word error rate of 2.2% on Artificial Analysis, down from 2.6% for the previous model. However, it ranks 8th out of 20 in the chart Google published. Alibaba Fun-Realtime-ASR-preview (1.7%), Microsoft MAI-Transcribe-2.5 and ElevenLabs Scribe v3 (both 1.9%) are more accurate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is $0.19 per hour, down from $0.30 for the previous model. By Artificial Analysis's figures, that is similar to or cheaper than ElevenLabs Scribe v3 ($0.20) and OpenAI GPT Transcribe ($0.27), but more expensive than MAI-Transcribe-2.5 ($0.10). The real-time model costs $0.38 per hour, and there is also a free tier."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/b928da40ff6e4eaa395ef472.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Transcribing a 6-hour 37-minute recording in one pass (Google)",
+			"caption": [
+				{
+					"text": "Transcribing a 6-hour 37-minute recording in one pass (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/5a0564ec53f32eabea965a31.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Recorded files of up to 8 hours are transcribed in a single request. Processing is about 30% faster than the previous model. Each word is tagged with its timestamp in the recording, so you can sync subtitles or jump straight to the part you need to hear."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a 6-hour 37-minute recording transcribed in one pass, with a timestamp attached to each word."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/5a31e7824897ba3320d819d8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Correcting drug names with a glossary (Google)",
+			"caption": [
+				{
+					"text": "Correcting drug names with a glossary (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/932fc76310f32f47dfbeed3d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you pass along a list of up to 1,000 specialized terms, it transcribes those words with the correct spelling. The feature is meant for fields where a single wrong letter changes the meaning, such as drug names, stock ticker symbols and legal citations. Google says it will not insert a word from the list if that word was not actually spoken."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, four drug and test names that had been transcribed wrongly in a cardiology visit record are all corrected once the glossary is added."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/43c9e86fb54df255ee051c15.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Transcription split by speaker (Google)",
+			"caption": [
+				{
+					"text": "Transcription split by speaker (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-11-gemini-transcribe-1/12bc3cc9beff03ecf162d6a0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For recordings under 15 minutes, it separates up to 8 speakers. The previous model, Gemini 3.5 Transcribe, released on August 26, handled up to 3, and anything beyond that was an experimental feature."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a segment of Google's podcast Release Notes, in which several people discuss the launch of Gemini 4 Argon, transcribed and split by speaker."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/87525f225a6a0649b03ee9a3.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Transcription error rates in noise (Google)",
+			"caption": [
+				{
+					"text": "Transcription error rates in noise (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Errors do not rise much in noisy settings. In Google's own test (SVQ), using speech in 12 languages including Korean, Gemini Transcribe Live 1 had a word error rate of 10.34% on clean speech and 11.88% when another person was talking in the background."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Under the same conditions, ElevenLabs Scribe v3 Live rose from 19.09% to 30.53%, and OpenAI GPT Live Transcribe from 16.18% to 30.46%. However, on speech mixed with car noise, Microsoft MAI-2 Stream (13.42%) did slightly better than Gemini (13.78%)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/9b22ed93dcf998bbed8a17a5.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Error rates by language on FLEURS (Google)",
+			"caption": [
+				{
+					"text": "Error rates by language on FLEURS (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The real-time model transcribes 88 languages and the model for recorded files transcribes 93, and both detect the language on their own. On FLEURS, a multilingual speech benchmark, the error rate was below 5% in 19 of the 25 major languages (according to Google)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For Korean, the character error rate is 4.33% for the recorded-file model and 4.25% for the real-time model. That is under 5%, but higher than Japanese (3.02% and 3.42%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 8, I wrote about "
+				},
+				{
+					"text": "Cohere Transcribe 2",
+					"href": "https://zero0ne.dev/blog/2026-12-08-cohere-transcribe-2"
+				},
+				{
+					"text": ", an open-source model that transcribes 14 languages including Korean and that you could run for free on your own computer. This new model is a service that runs on Google's servers, not on your computer, and it transcribes 93 languages."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-gemini-transcribe-1/a88c6999f06717e39e9a05be.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini Transcribe 1 and Live 1 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Transcribe 1 and Live 1 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some of the companies that tried it early are Korean. Leo Chang, an internal tools manager at Cafe24, says that on four real Korean-language business calls it was 5.7 times faster than the phone's built-in transcription. Where the two results differed, it made 85% fewer mistakes. The care service CARENINE said it transcribed ordinary phone consultations with older adults well, including care terminology."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For teams that keep records of meetings or support calls, I think the 1,000-term list and single-pass handling of 8 hours will be more welcome than the accuracy rankings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Accurate, robust transcription for real-world audio (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "Gemini API pricing page",
+					"href": "https://aistudio.google.com/docs/pricing"
+				},
+				{
+					"text": ", comparison: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/speech-to-text"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Voice Arena",
+					"href": "https://voicearena.com/entity-bench"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Real-time transcription of a noisy phone support call (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/16857702e241df8eb81f1fc9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Real-time transcription accuracy on Voice Arena (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/6941d33b209df8c6bfda8c23.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini Transcribe 1 accuracy and price (Google, Artificial Analysis)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/a6e722b4ff215dd855c250f4.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Transcribing a 6-hour 37-minute recording in one pass (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/5a0564ec53f32eabea965a31.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Correcting drug names with a glossary (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/932fc76310f32f47dfbeed3d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Transcription split by speaker (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/12bc3cc9beff03ecf162d6a0.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Transcription error rates in noise (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/87525f225a6a0649b03ee9a3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Error rates by language on FLEURS (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/9b22ed93dcf998bbed8a17a5.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gemini Transcribe 1 and Live 1 (Google)",
+			"url": "/blog/2026-12-11-gemini-transcribe-1/a88c6999f06717e39e9a05be.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-11-gemini-transcribe-1",
+	"sourceSha256": "119fe93bb62c535bf763efc2c6c1089994d20d923b79ccf84de78c211eab435b",
+	"sourceUpdatedAt": "2026-12-10T17:27:09.923+00:00",
+	"translationPublishedAt": "2026-12-10T17:38:43.395Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-10T17:38:43.395Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-10T17:38:48.693Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-11-gemini-transcribe-1/6941d33b209df8c6bfda8c23.png",
+				"translated": "/blog/2026-12-11-gemini-transcribe-1/6941d33b209df8c6bfda8c23.png",
+				"sourceSha256": "6941d33b209df8c6bfda8c23e19882aa7419764ece43b0d285da5a5e66d16c17",
+				"translatedSha256": "6941d33b209df8c6bfda8c23e19882aa7419764ece43b0d285da5a5e66d16c17"
+			},
+			{
+				"source": "/blog/2026-12-11-gemini-transcribe-1/a6e722b4ff215dd855c250f4.png",
+				"translated": "/blog/2026-12-11-gemini-transcribe-1/c0458f7a3e6e8eb020b24b03-en.png",
+				"sourceSha256": "a6e722b4ff215dd855c250f4aa69a0bc04a235943361b5819cdc6f4abdf413db",
+				"translatedSha256": "c0458f7a3e6e8eb020b24b035e970324e57b8650f1dd9c985ef6afcae832e27c"
+			},
+			{
+				"source": "/blog/2026-12-11-gemini-transcribe-1/87525f225a6a0649b03ee9a3.png",
+				"translated": "/blog/2026-12-11-gemini-transcribe-1/87525f225a6a0649b03ee9a3.png",
+				"sourceSha256": "87525f225a6a0649b03ee9a3786e58462c08c983ad730d129012bc5fd42ab574",
+				"translatedSha256": "87525f225a6a0649b03ee9a3786e58462c08c983ad730d129012bc5fd42ab574"
+			},
+			{
+				"source": "/blog/2026-12-11-gemini-transcribe-1/9b22ed93dcf998bbed8a17a5.png",
+				"translated": "/blog/2026-12-11-gemini-transcribe-1/9b22ed93dcf998bbed8a17a5.png",
+				"sourceSha256": "9b22ed93dcf998bbed8a17a5b6fcfa86301fe320c6a48864517c5f4e34757605",
+				"translatedSha256": "9b22ed93dcf998bbed8a17a5b6fcfa86301fe320c6a48864517c5f4e34757605"
+			},
+			{
+				"source": "/blog/2026-12-11-gemini-transcribe-1/a88c6999f06717e39e9a05be.jpg",
+				"translated": "/blog/2026-12-11-gemini-transcribe-1/a88c6999f06717e39e9a05be.jpg",
+				"sourceSha256": "a88c6999f06717e39e9a05be64991d5187113ac8efd1f49acff39a08667ad362",
+				"translatedSha256": "a88c6999f06717e39e9a05be64991d5187113ac8efd1f49acff39a08667ad362"
+			}
+		]
+	}
+}
