@@ -1,0 +1,154 @@
+{
+	"slug": "2026-12-10-chatgpt-water-energy",
+	"title": "ChatGPT 보통 질문 하나에 데이터센터가 쓰는 물은 참깨 한 알, OpenAI가 실제 사용량을 재서 공개했습니다",
+	"description": "OpenAI가 ChatGPT와 Codex 질문 하나에 드는 전기와 물을 실제로 재서 공개했습니다. 보통 질문은 전기 0.33Wh, 데이터센터 물 0.002mL였고, 평균은 2.9Wh, 0.97mL였습니다.",
+	"publishedAt": "2026-12-10T01:22:08.981Z",
+	"updatedAt": "2026-12-09T22:28:56.659+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "ChatGPT 질문 하나에 드는 전기와 물 (OpenAI 보고서)",
+			"caption": [
+				{
+					"text": "ChatGPT 질문 하나에 드는 전기와 물 (OpenAI 보고서)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 이메일 하나 쓰는 데 물 한 병이 든다는 말이 있었습니다. OpenAI가 실제로 재 보니 ChatGPT 보통 질문 하나에 데이터센터가 쓴 물은 0.002mL, 참깨 한 알만큼이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 9일(미국 시각) 공개한 보고서입니다. 2026년 7월 ChatGPT와 Codex 질문 0.1%를 뽑아, 질문마다 실제로 처리한 서버의 전력 측정값과 데이터센터 기록을 붙여 계산했습니다. 보통 질문(중앙값) 하나에 드는 전기는 0.33Wh로, TV를 15초 켜는 정도입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그런데 평균은 꽤 다릅니다. 전기는 평균 2.9Wh로 중앙값의 9배 가까이 되고, TV 2분 9초 정도입니다. 데이터센터 물도 평균 0.97mL로 티스푼 5분의 1입니다. Codex처럼 길고 어려운 작업이 일부 섞여 평균을 끌어올렸다고 OpenAI는 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발전소가 전기를 만들며 쓰는 물까지 따로 셌습니다(미국 데이터센터 기준). 보통 질문은 0.91mL, 평균은 11mL입니다. 전자레인지를 1분 돌리는 전기로는 보통 질문 51번, 평균 질문 6번쯤을 처리합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-chatgpt-water-energy/0ed451ac5ae21ad26dbbda09.png",
+			"width": 1800,
+			"height": 1200,
+			"alt": "물 사용량을 ChatGPT 질문 수로 바꿔 본 그림 (OpenAI)",
+			"caption": [
+				{
+					"text": "물 사용량을 ChatGPT 질문 수로 바꿔 본 그림 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보통 질문의 물이 이렇게 적게 나온 건, 그 질문이 물을 증발시켜 식히지 않는 데이터센터에서 처리됐기 때문일 것으로 보고서는 추정합니다. 증발식 냉각을 쓰는 곳은 물을 더 쓰는 대신 전기를 덜 쓰기도 해서, 데이터센터마다 물 사용량 차이가 크다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다른 회사 숫자와 견주면 Google은 2025년 8월 Gemini 앱의 보통 텍스트 질문 하나에 0.24Wh, 물 0.26mL라고 밝혔고, 샘 올트먼은 2025년 6월 블로그에서 ChatGPT 평균 질문이 0.34Wh라고 했습니다. OpenAI는 이번 측정이 쉬는 장비와 이미지, 음성 질문까지 넣어 범위가 더 넓다며 그대로 비교하기는 어렵다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3월부터 7월까지 질문당 평균 전기는 27%, 데이터센터 물은 49% 줄었다고 합니다. 질문당 쓰는 토큰은 늘었는데도 소프트웨어 개선으로 줄였다는 설명입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 포인트도 몇 가지 있습니다. OpenAI가 직접 잰 값이고, 질문에 답하는 전체 서버 용량의 4분의 1 남짓만 담았습니다. 외부 전문가가 계산 방법을 검토했지만 원자료를 직접 보지는 않았습니다. 모델 학습에 든 전기도 이 숫자에 들어가지 않았는데, 최근 대표 모델 하나를 학습시킨 전기를 지금까지 받은 질문 수로 나누면 질문당 2.43Wh라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보통 질문은 생각보다 훨씬 적게 쓰지만, Codex에 긴 일을 맡기는 쪽이 평균을 끌어올린다는 점이 눈에 띕니다. AI를 일에 깊이 쓸수록 질문 하나의 무게도 달라지는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "How much water and electricity does AI use? (OpenAI)",
+					"href": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+				},
+				{
+					"text": ", 보고서: "
+				},
+				{
+					"text": "Inference Water and Energy Use (PDF)",
+					"href": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "ChatGPT 질문 하나에 드는 전기와 물 (OpenAI 보고서)",
+			"url": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png"
+		},
+		{
+			"kind": "png",
+			"caption": "물 사용량을 ChatGPT 질문 수로 바꿔 본 그림 (OpenAI)",
+			"url": "/blog/2026-12-10-chatgpt-water-energy/0ed451ac5ae21ad26dbbda09.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-10-chatgpt-water-energy",
+		"bodySha256": "77ebbf7bb020df86a6b80d31870bea67446de45ba8b6c78fa8bd0eaae626b0b9",
+		"source": "dashboard",
+		"savedAt": "2026-12-09T22:28:56.659+00:00"
+	}
+}
