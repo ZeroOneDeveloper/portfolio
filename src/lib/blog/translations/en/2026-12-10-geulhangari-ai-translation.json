@@ -1,0 +1,248 @@
+{
+	"slug": "2026-12-10-geulhangari-ai-translation",
+	"title": "Korean publisher Geulhangari credited a fake translator on an AI-translated book, then halted new-title shipments",
+	"description": "Geulhangari, the Korean publisher of Capital in the Twenty-First Century, was found to have credited a nonexistent translator on Divided America, a book whose first draft was translated with AI. It has stopped selling the book and halted shipments of new titles.",
+	"publishedAt": "2026-12-10T06:32:08.559Z",
+	"updatedAt": "2026-12-10T06:20:49.294+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-geulhangari-ai-translation/5301c3a6066d95fdb70da1a9.png",
+		"width": 1690,
+		"height": 1278,
+		"thumb": {
+			"src": "/blog/2026-12-10-geulhangari-ai-translation/5301c3a6066d95fdb70da1a9.png",
+			"width": 1690,
+			"height": 1278
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-geulhangari-ai-translation/5301c3a6066d95fdb70da1a9.png",
+			"width": 1690,
+			"height": 1278,
+			"alt": "Divided America sales page, December 10 (Aladin)",
+			"caption": [
+				{
+					"text": "Divided America sales page, December 10 (Aladin)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Geulhangari, the publisher of the Korean edition of Capital in the Twenty-First Century, put the name of a nonexistent translator on a book translated with AI. It has since stopped selling the book and halted shipments of new titles."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to an exclusive report by the Hankyoreh on December 9, the Korean edition of Colin Woodard's book, released on October 16 as Divided America, was first translated by an editor. The editor fed the English original into an AI translation tool one paragraph at a time, then checked and edited the output. The credited translator, \"Kim Ju-heon,\" did not exist. The bio was also false: \"Studied business administration and political science in college. Worked as a magazine reporter and a publishing editor.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The editor reportedly worried about the ethics after the first pass and suggested hiring a new translator, but the suggestion was not accepted. The author, Woodard, was not told about the AI translation either. Woodard told the Hankyoreh, \"Feeding an entire book into an AI service owned by a third party could infringe intellectual property rights, which concerns me.\""
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-geulhangari-ai-translation/7e0dd76f780abf03c342c6ca.png",
+			"width": 852,
+			"height": 820,
+			"alt": "Geulhangari's first apology, morning of December 9 (Geulhangari)",
+			"caption": [
+				{
+					"text": "Geulhangari's first apology, morning of December 9 (Geulhangari)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-geulhangari-ai-translation/a8d23eff63776021070962aa.png",
+			"width": 852,
+			"height": 820,
+			"alt": "Geulhangari's second apology, afternoon of December 9 (Geulhangari)",
+			"caption": [
+				{
+					"text": "Geulhangari's second apology, afternoon of December 9 (Geulhangari)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Geulhangari stopped selling the book on December 7, after the reporting began, and issued two apologies on December 9. It said it would give buyers a full refund and, once a retranslated edition is out, send it to any buyer who wants one. It said it would no longer use AI for translation and would bar entering copyrighted works into AI at all. It is halting shipments of new titles until it has publishing ethics rules and standards for AI use at work in place."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-geulhangari-ai-translation/348549d33adb79f276151376-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The publishing industry's three-level AI-use principles and current labeling (12 groups including the Korean Publishers Society)",
+			"caption": [
+				{
+					"text": "The publishing industry's three-level AI-use principles and current labeling (12 groups including the Korean Publishers Society)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 29, 12 groups including the Korean Publishers Society announced principles for AI use. A book whose AI-generated content was given final verification by a person counts as an \"AI-assisted work.\" The principles recommend disclosing AI use where readers can easily see it, such as the copyright page."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "While drafting the principles, the groups surveyed 188 publishers and found that 76.1% were already using or piloting generative AI (Dong-A Ilbo). Yet according to the Korean Publishers Society, in the past three months not a single publisher has noted AI use on the copyright page as the principles suggest. Publishers are reportedly reluctant because they fear their books will be mistaken for ones made by AI alone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the bigger problem was not using AI for the first draft, but inventing a person to hide it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reporting: "
+				},
+				{
+					"text": "Hankyoreh exclusive",
+					"href": "https://www.hani.co.kr/arti/society/labor/1291141.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "author interview",
+					"href": "https://www.hani.co.kr/arti/society/labor/1291245.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "apology coverage",
+					"href": "https://www.hani.co.kr/arti/culture/book/1291161.html"
+				},
+				{
+					"text": ". Apologies: "
+				},
+				{
+					"text": "first",
+					"href": "https://x.com/bookpot1/status/2130496331873714194"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "second",
+					"href": "https://x.com/bookpot1/status/2130554718439235585"
+				},
+				{
+					"text": " (Geulhangari). AI-use principles: "
+				},
+				{
+					"text": "Dong-A Ilbo",
+					"href": "https://v.daum.net/v/pGfMxotWU4"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Segye Ilbo",
+					"href": "https://www.segye.com/newsView/20261002511726"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Divided America sales page, December 10 (Aladin)",
+			"url": "/blog/2026-12-10-geulhangari-ai-translation/5301c3a6066d95fdb70da1a9.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Geulhangari's first apology, morning of December 9 (Geulhangari)",
+			"url": "/blog/2026-12-10-geulhangari-ai-translation/7e0dd76f780abf03c342c6ca.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Geulhangari's second apology, afternoon of December 9 (Geulhangari)",
+			"url": "/blog/2026-12-10-geulhangari-ai-translation/a8d23eff63776021070962aa.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The publishing industry's three-level AI-use principles and current labeling (12 groups including the Korean Publishers Society)",
+			"url": "/blog/2026-12-10-geulhangari-ai-translation/0df8f65be17a1e35b66f9568.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-geulhangari-ai-translation",
+	"sourceSha256": "dac205b350bcbbed7399be6d8aabb839ee67fdbbffba7ceedba65243878a8883",
+	"sourceUpdatedAt": "2026-12-10T06:20:49.294+00:00",
+	"translationPublishedAt": "2026-12-10T06:37:16.066Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-10T06:37:16.066Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-10T06:37:21.701Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-10-geulhangari-ai-translation/5301c3a6066d95fdb70da1a9.png",
+				"translated": "/blog/2026-12-10-geulhangari-ai-translation/5301c3a6066d95fdb70da1a9.png",
+				"sourceSha256": "5301c3a6066d95fdb70da1a9cb514a4ceda7b112451ab85f16ec6b9971785b38",
+				"translatedSha256": "5301c3a6066d95fdb70da1a9cb514a4ceda7b112451ab85f16ec6b9971785b38"
+			},
+			{
+				"source": "/blog/2026-12-10-geulhangari-ai-translation/7e0dd76f780abf03c342c6ca.png",
+				"translated": "/blog/2026-12-10-geulhangari-ai-translation/7e0dd76f780abf03c342c6ca.png",
+				"sourceSha256": "7e0dd76f780abf03c342c6cab939d67b24b08ff053075f4abd39a7e05d233121",
+				"translatedSha256": "7e0dd76f780abf03c342c6cab939d67b24b08ff053075f4abd39a7e05d233121"
+			},
+			{
+				"source": "/blog/2026-12-10-geulhangari-ai-translation/a8d23eff63776021070962aa.png",
+				"translated": "/blog/2026-12-10-geulhangari-ai-translation/a8d23eff63776021070962aa.png",
+				"sourceSha256": "a8d23eff63776021070962aa47a34e3dd480740abb2627999a6dfa4ec2e2c9af",
+				"translatedSha256": "a8d23eff63776021070962aa47a34e3dd480740abb2627999a6dfa4ec2e2c9af"
+			},
+			{
+				"source": "/blog/2026-12-10-geulhangari-ai-translation/0df8f65be17a1e35b66f9568.png",
+				"translated": "/blog/2026-12-10-geulhangari-ai-translation/348549d33adb79f276151376-en.png",
+				"sourceSha256": "0df8f65be17a1e35b66f9568d3de3983ed418b0f72824fb1d65156120adec397",
+				"translatedSha256": "348549d33adb79f27615137655d2b4734b565b6f02e118030b5aa65f266d1482"
+			}
+		]
+	}
+}
