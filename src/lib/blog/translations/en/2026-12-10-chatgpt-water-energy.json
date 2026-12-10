@@ -1,0 +1,184 @@
+{
+	"slug": "2026-12-10-chatgpt-water-energy",
+	"title": "OpenAI measured real usage and found a typical ChatGPT question uses a sesame seed's worth of data center water",
+	"description": "OpenAI measured the electricity and water used by a single ChatGPT or Codex question and published the results. A typical question used 0.33 Wh of electricity and 0.002 mL of data center water. The averages were 2.9 Wh and 0.97 mL.",
+	"publishedAt": "2026-12-10T01:22:08.981Z",
+	"updatedAt": "2026-12-09T22:28:56.659+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-chatgpt-water-energy/38f18263fd49c213c824052d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Electricity and water per ChatGPT question (OpenAI report)",
+			"caption": [
+				{
+					"text": "Electricity and water per ChatGPT question (OpenAI report)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was a claim that writing one email with AI takes a bottle of water. When OpenAI actually measured it, a typical ChatGPT question used 0.002 mL of data center water, about the size of a sesame seed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI published the report on December 9 (US time). It sampled 0.1% of ChatGPT and Codex questions from July 2026 and calculated the figures by matching each question with power measurements from the servers that actually processed it and with data center records. A typical (median) question used 0.33 Wh of electricity, about the same as running a TV for 15 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The average, however, is quite different. Average electricity use was 2.9 Wh, close to nine times the median, or about 2 minutes and 9 seconds of TV. Average data center water use was 0.97 mL, about one-fifth of a teaspoon. OpenAI explained that a small share of long, difficult tasks, such as those in Codex, pulled the average up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report also counted, separately, the water that power plants use to generate the electricity (based on US data centers). That came to 0.91 mL for a typical question and 11 mL for the average. The electricity used to run a microwave for one minute could handle about 51 typical questions or about 6 average questions."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-chatgpt-water-energy/0ed451ac5ae21ad26dbbda09.png",
+			"width": 1800,
+			"height": 1200,
+			"alt": "Water use converted into numbers of ChatGPT questions (OpenAI)",
+			"caption": [
+				{
+					"text": "Water use converted into numbers of ChatGPT questions (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report estimates that the typical question used so little water probably because it was processed in a data center that does not cool by evaporating water. Data centers that use evaporative cooling use more water but sometimes less electricity, so water use varies widely from one data center to another."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For comparison with other companies, Google said in August 2025 that a typical text prompt in the Gemini app used 0.24 Wh and 0.26 mL of water, and Sam Altman wrote in a June 2025 blog post that an average ChatGPT query used 0.34 Wh. OpenAI said its new measurement has a broader scope, including idle equipment and image and voice questions, so the numbers are hard to compare directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From March to July, average electricity per question fell 27% and data center water fell 49%. Tokens used per question went up, but OpenAI says software improvements brought the figures down."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are a few points to weigh. These are figures OpenAI measured itself, and they cover only a little over a quarter of the total server capacity used to answer questions. Outside experts reviewed the calculation method but did not see the raw data. The electricity used to train models is not included either. According to OpenAI, dividing the electricity used to train one recent flagship model by the number of questions it has received so far comes to 2.43 Wh per question."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A typical question uses far less than one might expect, but what stands out is that handing long tasks to Codex pulls the average up. I think the more deeply we use AI for work, the more weight each question carries."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "How much water and electricity does AI use? (OpenAI)",
+					"href": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+				},
+				{
+					"text": ", report: "
+				},
+				{
+					"text": "Inference Water and Energy Use (PDF)",
+					"href": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Electricity and water per ChatGPT question (OpenAI report)",
+			"url": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Water use converted into numbers of ChatGPT questions (OpenAI)",
+			"url": "/blog/2026-12-10-chatgpt-water-energy/0ed451ac5ae21ad26dbbda09.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-chatgpt-water-energy",
+	"sourceSha256": "ca266f3ac7e23c3e47cafb45d8b060eb638b254608e053e7f029aba34fa0bbea",
+	"sourceUpdatedAt": "2026-12-09T22:28:56.659+00:00",
+	"translationPublishedAt": "2026-12-10T01:26:31.920Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-10T01:26:31.920Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-10T01:26:34.526Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-10-chatgpt-water-energy/d0f1fbb4aa2e0b35b6e4f8a7.png",
+				"translated": "/blog/2026-12-10-chatgpt-water-energy/38f18263fd49c213c824052d-en.png",
+				"sourceSha256": "d0f1fbb4aa2e0b35b6e4f8a7308d87b48d45f5eb4c3c9640043d7967f671e655",
+				"translatedSha256": "38f18263fd49c213c824052d92a8a6db136cfe778a4d210bffcf68fbea573886"
+			},
+			{
+				"source": "/blog/2026-12-10-chatgpt-water-energy/0ed451ac5ae21ad26dbbda09.png",
+				"translated": "/blog/2026-12-10-chatgpt-water-energy/0ed451ac5ae21ad26dbbda09.png",
+				"sourceSha256": "0ed451ac5ae21ad26dbbda09fa59702d5031f38cd0c25d9cf36de3db0c157bd8",
+				"translatedSha256": "0ed451ac5ae21ad26dbbda09fa59702d5031f38cd0c25d9cf36de3db0c157bd8"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
