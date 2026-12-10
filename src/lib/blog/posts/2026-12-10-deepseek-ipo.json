@@ -1,0 +1,113 @@
+{
+	"slug": "2026-12-10-deepseek-ipo",
+	"title": "DeepSeek, 상하이 상장에 기업가치 2,500억 달러 검토, 6월의 약 5배",
+	"description": "DeepSeek가 2027년 중반 상하이 상장을 목표로 기업가치 약 2,500억 달러(약 330조 원)를 검토하고 있다고 Reuters가 12월 10일 단독 보도했습니다.",
+	"publishedAt": "2026-12-10T11:52:09.481Z",
+	"updatedAt": "2026-12-10T10:13:50.376+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "DeepSeek 기업가치 변화와 상장 목표 (Reuters 보도)",
+			"caption": [
+				{
+					"text": "DeepSeek 기업가치 변화와 상장 목표 (Reuters 보도)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "R1으로 2025년 1월 세계 증시를 흔들었던 중국 AI 회사 DeepSeek가 상장 기업가치로 2,500억 달러(약 330조 원)를 검토하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reuters가 12월 10일 사정을 아는 두 사람을 인용해 단독 보도한 내용입니다. 설 연휴가 시작되는 2027년 2월 6일까지 상장 서류를 내고, 2027년 중반 상하이 증권거래소의 기술주 시장인 커촹반에 상장하는 일정입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek의 기업가치는 6월 첫 외부 투자로 74억 달러(약 9조 8,000억 원)를 받을 때 약 520억 달러였고, 10월 1,000억 위안(약 19조 7,000억 원) 넘게 투자받으며 900억 달러를 넘겼습니다. 이번 목표는 10월의 3배 가까이 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한 소식통은 DeepSeek가 가격 인상과 기관 고객 증가로 매출이 크게 늘 것으로 기대한다고 말했습니다. DeepSeek는 8월 V4 Pro를 출시하면서 V4 Flash보다 몇 배 비싼 값을 매겼습니다. 다만 재무 정보는 알려진 게 없고, 일정과 기업가치는 시장 상황에 따라 바뀔 수 있다고 합니다. DeepSeek는 Reuters의 문의에 답하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 19일 나스닥에 상장한 Anthropic의 공모가 기준 기업가치 약 1조 5,000억 달러와 비교하면 6분의 1 수준입니다. 미국의 새 칩 수출 규제로 엔비디아 칩을 구하기 어려워져 중국 AI 회사들이 자국 칩에 더 기대야 하는 상황에서 나온 숫자이기도 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "싸고 잘 만든 모델로 이름을 알린 회사가, 이제는 비싼 모델과 기업 고객으로 매출을 증명해야 하는 단계에 들어선 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보도: "
+				},
+				{
+					"text": "Reuters 단독",
+					"href": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+				},
+				{
+					"text": ". Anthropic 공모가: "
+				},
+				{
+					"text": "The Next Web",
+					"href": "https://thenextweb.com/news/anthropic-ipo-prices-83-share-1-5-trillion-record-raise"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "DeepSeek 기업가치 변화와 상장 목표 (Reuters 보도)",
+			"url": "/blog/2026-12-10-deepseek-ipo/d2b0fe134bc945e3d74fa3d8.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-10-deepseek-ipo",
+		"bodySha256": "54d2726f8b27826068346b411de8a4da26514d2de3f627e9ccda95e4a002c5a6",
+		"source": "dashboard",
+		"savedAt": "2026-12-10T10:13:50.376+00:00"
+	}
+}
