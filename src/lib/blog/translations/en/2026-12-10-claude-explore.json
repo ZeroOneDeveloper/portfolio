@@ -1,0 +1,173 @@
+{
+	"slug": "2026-12-10-claude-explore",
+	"title": "Anthropic launches Claude Explore in beta, where you can browse dashboards and calculators others built with Claude and adapt them into your own version",
+	"description": "Anthropic has released an Explore page for Claude in beta. You browse artifacts other people made, create a copy with 'Make your own', and then revise it by telling Claude what to change.",
+	"publishedAt": "2026-12-10T01:32:11.769Z",
+	"updatedAt": "2026-12-09T22:31:53.522+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg",
+		"width": 1920,
+		"height": 1275,
+		"thumb": {
+			"src": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg",
+			"width": 1920,
+			"height": 1275
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-claude-explore/987da16847f0f67ff1618e9f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Video introducing Explore (Anthropic)",
+			"caption": [
+				{
+					"text": "Video introducing Explore (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Browse a dashboard or calculator a colleague built with Claude, click 'Make your own', and say only what you want changed. It becomes your own tool."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 9 (US time), Anthropic released an Explore page for Claude in beta. It works on the web and desktop, and companies on Team and Enterprise plans get their own internal Explore page. Anyone can browse the public Explore page without logging in (except in the EU and the UK)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, for example, a 3D floor plan of an office is copied into a personal version. When asked to \"Show me how the building holds heat,\" Claude colors the inside of the building by temperature."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-claude-explore/22760092d482b361dbe277db.jpg",
+			"width": 1920,
+			"height": 1275,
+			"alt": "Company Explore page, Klaviyo example (Anthropic)",
+			"caption": [
+				{
+					"text": "Company Explore page, Klaviyo example (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What you browse here are artifacts. These are small apps, such as dashboards or pricing calculators, made by describing them to Claude in plain language. Clicking 'Make your own' creates a copy that only you can see, and you tell Claude what to change. All you need is a Claude account. No coding is required. The original stays with the person who made it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On a company page, you see only what you have permission to open. Klaviyo, an email marketing company, says it has made more than 7,000 artifacts this year."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-claude-explore/85a12e482bf443bc1984dabf.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Public Explore page (Anthropic)",
+			"caption": [
+				{
+					"text": "Public Explore page (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only work hand-picked by Anthropic appears on the public page. It started with work by Anthropic employees and invited creators. Examples include a card the whole team signs and 'Kudos Garden', which plants a flower in the flower bed of someone praised on Slack. To make your own profile public, you need the Ultra plan at $200 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Enterprise plan, Explore appears only after an admin turns it on. On the Team plan, it is on from the start. When someone makes a copy of your artifact, the files in the original and any stored data that person can see may carry over with it. Anthropic advised checking what is inside before sharing. Copies made from the public page do not carry over stored data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic added that it has not verified everything that public artifacts do, and advised looking at what an artifact accesses before connecting your account."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think we are moving from sharing prompts to sharing tools that already work and adapting them. Inside companies, it will probably also mean fewer teams building the same tool separately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Find and build on artifacts your coworkers share (Claude)",
+					"href": "https://claude.com/resources/articles/explore-artifacts"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video introducing Explore (Anthropic)",
+			"url": "/blog/2026-12-10-claude-explore/0f301bdfcad5c08166212727.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Company Explore page, Klaviyo example (Anthropic)",
+			"url": "/blog/2026-12-10-claude-explore/22760092d482b361dbe277db.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Public Explore page (Anthropic)",
+			"url": "/blog/2026-12-10-claude-explore/85a12e482bf443bc1984dabf.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-claude-explore",
+	"sourceSha256": "2ce956fb4acc53d0ad8d0583d7e9dbdc47f6aa4d76c201461c637ed787ca52c6",
+	"sourceUpdatedAt": "2026-12-09T22:31:53.522+00:00",
+	"translationPublishedAt": "2026-12-10T01:37:25.895Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-10T01:37:25.895Z"
+	}
+}
