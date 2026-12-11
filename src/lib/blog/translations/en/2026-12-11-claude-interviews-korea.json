@@ -1,0 +1,242 @@
+{
+	"slug": "2026-12-11-claude-interviews-korea",
+	"title": "In Claude user interviews released by Anthropic, Korean users asked for price and features more than safety, unlike US users",
+	"description": "I tallied the 6,248 Korean interviews among the 187,098 Claude user interviews Anthropic released. The share asking for \"safer AI\" was 27.4%, lower than in the US (46.4%). The share asking about price, features and usage (29.8%) was higher.",
+	"publishedAt": "2026-12-11T04:22:07.302Z",
+	"updatedAt": "2026-12-11T04:14:29.004+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-claude-interviews-korea/d08c1a84c5dd879f74434d17.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-11-claude-interviews-korea/d08c1a84c5dd879f74434d17.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-interviews-korea/1dd363e2cb25625600865a99-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What Claude users want from Anthropic (Anthropic public data)",
+			"caption": [
+				{
+					"text": "What Claude users want from Anthropic (Anthropic public data)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked what they want from Anthropic, 46% of US Claude users chose \"safer AI.\" In Korea, it was 27%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 10, Anthropic published the results of interviews with 490,074 Claude users. From September 29 to October 7, an interview tool built with Claude talked with each person for about 15 minutes. People in 180 countries took part. The 187,098 interviews whose participants agreed to publication can be downloaded by anyone, so I tallied the 6,248 Korean interviews among them myself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, requests to lower prices or expand features and usage were actually more common, at 29.8%, than requests for safety (27.4%). In the US, safety was at 46.4% and price and features at 21.1%. Japan was at 33.9% and 24.3%, and Taiwan at 32.6% and 28.0%. Safety came first in all three. Looking only at requests to lower prices, Korea was at 12.1%, the US at 5.5% and Japan at 7.8%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In its report, Anthropic explained that the higher a country's income, the more its users asked for safety. On the report's chart, Korea sits well below Japan, which has a similar income level. Its share asking for safety is close to that of India and Brazil."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-interviews-korea/aa90615a5d13f63a09d3950b.png",
+			"width": 1580,
+			"height": 1168,
+			"alt": "Income by country and the share asking for \"safer AI\" (Anthropic)",
+			"caption": [
+				{
+					"text": "Income by country and the share asking for \"safer AI\" (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-interviews-korea/3f46f48aa62034ad68402ae8-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Two things that stood out in Korean responses (Anthropic public data)",
+			"caption": [
+				{
+					"text": "Two things that stood out in Korean responses (Anthropic public data)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When asked what AI had made worse, 20.0% of Korean interviews talked about losing skills from relying on AI. That is twice the global figure (10.0%) and close to Japan (22.1%). One person said they \"clicked away like crazy to make the materials,\" yet nothing actually stayed in their head."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, 9.1% also named trials and the justice system as an area they wanted AI to change. That is more than four times the global figure (2.1%). One answer read: \"Judges can be swayed by personal interest and can be corrupt, but if AI replaced judges, I think it would judge by the standards.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic also featured two Korean interviews in its report. One programmer answered: \"Since it has come to this, I'd rather AI advance very fast so we can quickly get through the process of mass unemployment and then universal welfare like basic income.\" Another person recalled asking AI how to offer comfort in reply to a text announcing a death, and said: \"I blamed myself, thinking, 'I can't even express my own feelings?'\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, these are Claude users who agreed to be interviewed and to have their interviews published, so it is hard to read this as what Korea as a whole thinks. For the categories, I used the labels Anthropic attached to each interview as they were."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Requests for more usage were 7.4% in Korea, also about twice the US (3.8%). Pricing and limits coming up ahead of safety seems to mean that many people already use it heavily enough to hit the limits. Because they rely on it for so much, it also seems that stories of losing skills came up more often."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "What half a million people want from AI (Anthropic Institute)",
+					"href": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+				},
+				{
+					"text": ", data: "
+				},
+				{
+					"text": "Your thoughts on AI public interviews",
+					"href": "https://institute.anthropic.com/your-thoughts-on-ai/download/"
+				},
+				{
+					"text": " ("
+				},
+				{
+					"text": "CC BY 4.0",
+					"href": "https://creativecommons.org/licenses/by/4.0/"
+				},
+				{
+					"text": ", tallied by country myself), interviews quoted: "
+				},
+				{
+					"text": "1",
+					"href": "https://institute.anthropic.com/your-thoughts-on-ai/explore/#read=r1-yy8ba3u5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "2",
+					"href": "https://institute.anthropic.com/your-thoughts-on-ai/explore/#read=r1-yzg2myl0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "3",
+					"href": "https://institute.anthropic.com/your-thoughts-on-ai/explore/#read=r1-b3iqjxl0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "4",
+					"href": "https://institute.anthropic.com/your-thoughts-on-ai/explore/#read=r1-d0sm88qp"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "What Claude users want from Anthropic (Anthropic public data)",
+			"url": "/blog/2026-12-11-claude-interviews-korea/d08c1a84c5dd879f74434d17.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Income by country and the share asking for \"safer AI\" (Anthropic)",
+			"url": "/blog/2026-12-11-claude-interviews-korea/aa90615a5d13f63a09d3950b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Two things that stood out in Korean responses (Anthropic public data)",
+			"url": "/blog/2026-12-11-claude-interviews-korea/ed2c39888a92e32f1387a8e5.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-11-claude-interviews-korea",
+	"sourceSha256": "610884972b63ea781bf2ca7b6b3f7e4f50748014acb6a712c37021f01c192657",
+	"sourceUpdatedAt": "2026-12-11T04:14:29.004+00:00",
+	"translationPublishedAt": "2026-12-11T04:26:52.452Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-11T04:26:52.452Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-11T04:26:57.350Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-11-claude-interviews-korea/d08c1a84c5dd879f74434d17.png",
+				"translated": "/blog/2026-12-11-claude-interviews-korea/1dd363e2cb25625600865a99-en.png",
+				"sourceSha256": "d08c1a84c5dd879f74434d17cc0b97fc3409ae8fff782b939395ff3633ca43a1",
+				"translatedSha256": "1dd363e2cb25625600865a990c09916b5c24e34b7f77f4ba7ffdb6122ea0aaba"
+			},
+			{
+				"source": "/blog/2026-12-11-claude-interviews-korea/aa90615a5d13f63a09d3950b.png",
+				"translated": "/blog/2026-12-11-claude-interviews-korea/aa90615a5d13f63a09d3950b.png",
+				"sourceSha256": "aa90615a5d13f63a09d3950b07491379be9cbfefdc1823fac200b6e7d5222837",
+				"translatedSha256": "aa90615a5d13f63a09d3950b07491379be9cbfefdc1823fac200b6e7d5222837"
+			},
+			{
+				"source": "/blog/2026-12-11-claude-interviews-korea/ed2c39888a92e32f1387a8e5.png",
+				"translated": "/blog/2026-12-11-claude-interviews-korea/3f46f48aa62034ad68402ae8-en.png",
+				"sourceSha256": "ed2c39888a92e32f1387a8e5cb4490c6fb9ac5c934c8a239556dbb1234dc2fb1",
+				"translatedSha256": "3f46f48aa62034ad68402ae800d9d2254bdb28140e91b64bd16632151ba40adc"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
