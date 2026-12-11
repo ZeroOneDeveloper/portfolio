@@ -1,0 +1,264 @@
+{
+	"slug": "2026-12-11-nexon-maple-hwick",
+	"title": "넥슨, 메이플스토리 월드에 AI 게임 제작 기능 '휙' 공개, 아이디어 한 줄을 AI 팀장 4명이 게임으로 만듭니다",
+	"description": "넥슨이 12월 11일 메이플스토리 월드에 AI로 게임과 웹툰을 만드는 '휙'을 공개했습니다. 기획, 개발, 리소스, 테스트를 맡은 AI 팀장 4명이 한 줄 아이디어를 기획서와 그림, 코드로 만들고, 넥슨 영상 속 설정 화면에는 Claude Opus 5.5와 GPT-6.2 Sol이 보입니다.",
+	"publishedAt": "2026-12-11T14:32:09.474Z",
+	"updatedAt": "2026-12-11T08:34:41.303+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/65e9de8739de4c39289aa173.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "휙 소개 영상 (넥슨)",
+			"caption": [
+				{
+					"text": "휙 소개 영상 (넥슨)"
+				}
+			],
+			"poster": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넥슨이 메이플스토리 월드에 AI로 게임과 웹툰을 만드는 기능 '휙'을 붙였습니다. 만들고 싶은 게임을 한 줄로 적으면 기획, 개발, 리소스, 테스트를 맡은 AI 팀장 4명이 기획서부터 그림, 소리, 코드까지 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 11일 서울에서 열린 크리에이터 행사에서 처음 공개했습니다. 영상은 넥슨의 소개 영상으로, '기사가 검을 들고 싸우는 액션게임 만들어줘', '톡톡 터지는 귀여운 퍼즐 만들어줘' 같은 한 줄을 넣으면 게임이 나오는 장면을 담았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/5aad75025c1a2c6b84cb7fa9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "한 줄로 좀비 생존 게임을 만드는 과정 (넥슨)",
+			"caption": [
+				{
+					"text": "한 줄로 좀비 생존 게임을 만드는 과정 (넥슨)"
+				}
+			],
+			"poster": "/blog/2026-12-11-nexon-maple-hwick/b40e796161cf1eb2b43121f7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넥슨이 함께 올린 가이드 영상은 '몰려오는 좀비 떼를 자동 사격으로 버티면서, 레벨업할 때마다 스킬을 골라 강해지는 생존 게임' 한 줄로 시작합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기획팀장이 약 4분 만에 컨셉 카드 5장을 내놓고, 하나를 고르면 약 9분 만에 기획서를 씁니다. 채팅으로 고쳐 승인하면 화면 시안 3장, 리소스(그림 74개, 동작 29개, 사운드 20개, 약 40분), 코드(약 20분)가 차례로 나오고, 미리보기에서 바로 플레이합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 예시에는 MP 43이 들었습니다. MP는 AI 팀장이 일할 때마다 쓰는 포인트인데, 가격은 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/23959bde773801faecddccb7.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "아이디어 한 줄에서 플레이까지, 단계별 시간 (넥슨 가이드 예시)",
+			"caption": [
+				{
+					"text": "아이디어 한 줄에서 플레이까지, 단계별 시간 (넥슨 가이드 예시)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/dd53027d3928786eabb12ecf.png",
+			"width": 1040,
+			"height": 1000,
+			"alt": "팀장 모델 설정 화면 (넥슨태그)",
+			"caption": [
+				{
+					"text": "팀장 모델 설정 화면 (넥슨태그)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넥슨태그 인터뷰 영상에 잠깐 나온 '팀장 모델 설정' 화면에는 기획팀장과 개발팀장이 Claude Opus 5.5, 리소스팀장과 테스트팀장이 GPT-6.2 Sol로 정해져 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넥슨이 직접 만든 모델이 아니라 Anthropic과 OpenAI 모델을 역할마다 나눠 맡긴 모습입니다. 정식 서비스에서도 같은 모델을 쓸지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/52f161c62471e48972fc7d82.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "신민석 메이플스토리 월드 총괄 디렉터 인터뷰 (넥슨태그)",
+			"caption": [
+				{
+					"text": "신민석 메이플스토리 월드 총괄 디렉터 인터뷰 (넥슨태그)"
+				}
+			],
+			"poster": "/blog/2026-12-11-nexon-maple-hwick/3d886c847b30b0fa8f6874ef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "신민석 메이플스토리 월드 총괄 디렉터는 처음에는 Claude나 Codex에 말하듯 한마디만 하면 게임이 나오게 만들었다고 합니다. 그런데 여러 번 해 보니 내가 만드는 기분이 들지 않아, 넥슨이 게임을 만들어 온 과정대로 팀장들을 툴 안에 넣었다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그는 \"이게 딸깍한다고 안 되고, AI가 해주는 거는 시간을 줄여주는 역할 밖에는 못 한 것 같다\"고 말했습니다. "
+				},
+				{
+					"text": "인기가요 1위에 오른 AI 노래도 딸깍 한 번으로 나온 곡이 아니었습니다.",
+					"href": "https://www.zero0ne.dev/blog/2026-12-01-ai-song-inkigayo-no1"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "휙으로 만든 게임과 웹툰은 12월 11일부터 PC와 휴대폰 브라우저, 새 '메이플스토리 월드 휙' 앱에서 즐길 수 있습니다. 만드는 기능은 넥슨이 고른 크리에이터와 앰배서더에게 먼저 열렸고, 모든 이용자에게는 2027년 4월 글로벌 정식 서비스 때 열 계획입니다(지디넷코리아)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 10일 31개 나라로 넓힌 게임 제작 도구 Playground는 한국에서 아직 쓸 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넥슨은 한 번에 뽑아 주는 AI 대신 단계마다 사람이 고르고 고치는 구조를 택했습니다. AI에게 일을 맡길 때도 중간 결과를 보며 고쳐야 '내가 만든 것'이 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "메이플스토리 월드 휙 (넥슨)",
+					"href": "https://maplestoryworlds.nexon.com/events/ko/hwick-preview"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "소개 영상",
+					"href": "https://www.youtube.com/watch?v=mHizUObRfTU"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "휙플 가이드 01",
+					"href": "https://www.youtube.com/watch?v=1V35KS_h9QM"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "넥슨태그 인터뷰",
+					"href": "https://www.youtube.com/watch?v=C3Fx94ZEvXU"
+				},
+				{
+					"text": ", 보도: "
+				},
+				{
+					"text": "지디넷코리아",
+					"href": "https://zdnet.co.kr/view/?no=20261211162141"
+				},
+				{
+					"text": ", Playground: "
+				},
+				{
+					"text": "Google 블로그",
+					"href": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "휙 소개 영상 (넥슨)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "한 줄로 좀비 생존 게임을 만드는 과정 (넥슨)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/b40e796161cf1eb2b43121f7.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "아이디어 한 줄에서 플레이까지, 단계별 시간 (넥슨 가이드 예시)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/23959bde773801faecddccb7.png"
+		},
+		{
+			"kind": "png",
+			"caption": "팀장 모델 설정 화면 (넥슨태그)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/dd53027d3928786eabb12ecf.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "신민석 메이플스토리 월드 총괄 디렉터 인터뷰 (넥슨태그)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/3d886c847b30b0fa8f6874ef.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-11-nexon-maple-hwick",
+		"bodySha256": "98f7bfa5e0099c913c3c057e59a732d5ce0a5a832d438bee4e140f0d28423f08",
+		"source": "dashboard",
+		"savedAt": "2026-12-11T08:34:41.303+00:00"
+	}
+}
