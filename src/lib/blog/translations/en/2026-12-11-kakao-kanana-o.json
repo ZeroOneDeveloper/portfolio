@@ -1,0 +1,234 @@
+{
+	"slug": "2026-12-11-kakao-kanana-o",
+	"title": "Kakao releases Kanana-2-o-1.3b, an open-source AI for phones that understands photos and voice together and writes subtitles while people speak",
+	"description": "On December 11, Kakao released Kanana-2-o-1.3b, an open-source AI built to run on phones. It understands photos and speech together. In Kakao's own tests, its real-time Korean transcription had a lower character error rate than Google Gemini 3.5 Transcribe Live.",
+	"publishedAt": "2026-12-11T07:52:11.371Z",
+	"updatedAt": "2026-12-11T06:20:55.208+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg",
+		"width": 1924,
+		"height": 792,
+		"thumb": {
+			"src": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg",
+			"width": 1924,
+			"height": 792
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-kakao-kanana-o/ffec1c8c51e2cc477f25ff3c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Real-time Korean translation of an English lecture (Kakao)",
+			"caption": [
+				{
+					"text": "Real-time Korean translation of an English lecture (Kakao)"
+				}
+			],
+			"poster": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kakao has released a 1.16GB AI built to run on phones as open source. It understands photos and voice together, and it transcribes or translates while the other person is still speaking."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model is Kanana-2-o-1.3b, released on December 11. The video is a Kakao demo. As an English lecture on AI plays, the Korean translation follows along with the speech. Kakao says the goal is to process photos and voice on the device itself, without sending them to a server."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-kakao-kanana-o/fb01b41093d7740052542de6.png",
+			"width": 1924,
+			"height": 792,
+			"alt": "A phone handling a photo and a spoken question together (Kakao)",
+			"caption": [
+				{
+					"text": "A phone handling a photo and a spoken question together (Kakao)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kakao gives this example. You open a photo of a field-trip notice posted in a family group chat and ask out loud, 'It's supposed to rain tomorrow. Where do I send them, and by what time?' The model reads the notice closely enough to find the meeting place for rainy days and answers, 'The auditorium, by 8:40 a.m.'"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Counting the parts that read audio and images, it has about 1.5 billion parameters. The 1.16GB figure is the size of the 4-bit quantized version. The original is 3.06GB. It can also transcribe up to 20 minutes of conversation among as many as seven people, separated by speaker."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-kakao-kanana-o/374fdbe8c0801753df67caee-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Real-time Korean transcription compared (Kakao's own tests)",
+			"caption": [
+				{
+					"text": "Real-time Korean transcription compared (Kakao's own tests)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Kakao's own tests, its real-time Korean transcription had a character error rate of 9.06%, lower than Google Gemini 3.5 Transcribe Live (13.39%). Its subtitles were also faster, trailing the speech by 1.22 seconds on average, compared with 1.81 seconds. The Gemini model in the comparison was not Gemini Transcribe Live 1, released on December 10, but the model before it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In translation from Korean to English, it scored about the same as Gemini 3.5 Live Translate and OpenAI gpt-realtime-translate. From English to Korean, it scored lower than both. In both directions, its translated subtitles appeared 1 to 2 seconds later than Gemini's."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-kakao-kanana-o/372d7a3816f0caf18946ecc3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Real-time transcription of a Jeju weather forecast (Kakao)",
+			"caption": [
+				{
+					"text": "Real-time transcription of a Jeju weather forecast (Kakao)"
+				}
+			],
+			"poster": "/blog/2026-12-11-kakao-kanana-o/5e8c4ed53a1028ac5695eaa4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In this Kakao demo, the model listens to a weather forecast from a local Jeju broadcaster and transcribes it in Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model can be downloaded from Hugging Face. Kakao released it under its own license, so you can build it into your own service and use it commercially, with no fees. However, offering it to other companies through an API, or selling it built into devices, requires a separate agreement with Kakao. 'Powered by Kanana' must also be shown wherever it is used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It answers in text only. Kakao says it did not release the part that answers by voice because of concerns about misuse. Kakao has not yet shared speeds measured on real phones or when the model will come to KakaoTalk."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For organizations that need to handle Korean-language material they would rather not send to a server, such as meeting recordings or customer photos, I think its size and performance make it worth running yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Building Kanana-2-o-1.3b (Kakao tech blog)",
+					"href": "https://tech.kakao.com/posts/853"
+				},
+				{
+					"text": ", model: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+				},
+				{
+					"text": ", license: "
+				},
+				{
+					"text": "Kanana Open License",
+					"href": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/main/LICENSE"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Real-time Korean translation of an English lecture (Kakao)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "A phone handling a photo and a spoken question together (Kakao)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/fb01b41093d7740052542de6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Real-time Korean transcription compared (Kakao's own tests)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/ed4e0b72e2da02446b4d56ff.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Real-time transcription of a Jeju weather forecast (Kakao)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/5e8c4ed53a1028ac5695eaa4.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-11-kakao-kanana-o",
+	"sourceSha256": "fb219e76fa3135cf23e1eab0d9eaf9d3d5961a771c8f5a382ed40a36a170816b",
+	"sourceUpdatedAt": "2026-12-11T06:20:55.208+00:00",
+	"translationPublishedAt": "2026-12-11T07:57:08.080Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-11T07:57:08.080Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-11T07:57:13.797Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-11-kakao-kanana-o/fb01b41093d7740052542de6.png",
+				"translated": "/blog/2026-12-11-kakao-kanana-o/fb01b41093d7740052542de6.png",
+				"sourceSha256": "fb01b41093d7740052542de6f83b506adc9d4f025197d3f144649ed2b08a63a2",
+				"translatedSha256": "fb01b41093d7740052542de6f83b506adc9d4f025197d3f144649ed2b08a63a2"
+			},
+			{
+				"source": "/blog/2026-12-11-kakao-kanana-o/ed4e0b72e2da02446b4d56ff.png",
+				"translated": "/blog/2026-12-11-kakao-kanana-o/374fdbe8c0801753df67caee-en.png",
+				"sourceSha256": "ed4e0b72e2da02446b4d56ffa55a971e17d32947b9929d8c77c34ab21d490283",
+				"translatedSha256": "374fdbe8c0801753df67caee14c31784ce6190e70146e1352bef3ba9199ef0e9"
+			}
+		]
+	}
+}
