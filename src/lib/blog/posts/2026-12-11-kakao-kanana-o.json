@@ -1,0 +1,205 @@
+{
+	"slug": "2026-12-11-kakao-kanana-o",
+	"title": "카카오, 휴대폰용 오픈소스 AI Kanana-2-o-1.3b 공개, 사진과 목소리를 함께 알아듣고 말하는 동안 자막을 씁니다",
+	"description": "카카오가 12월 11일 휴대폰 안에서 돌아가도록 만든 오픈소스 AI Kanana-2-o-1.3b를 공개했습니다. 사진과 음성을 함께 이해하고, 한국어 실시간 받아쓰기는 카카오 자체 측정에서 Google Gemini 3.5 Transcribe Live보다 글자 오류율이 낮았습니다.",
+	"publishedAt": "2026-12-11T07:52:11.371Z",
+	"updatedAt": "2026-12-11T06:20:55.208+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg",
+		"width": 1924,
+		"height": 792,
+		"thumb": {
+			"src": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg",
+			"width": 1924,
+			"height": 792
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-kakao-kanana-o/ffec1c8c51e2cc477f25ff3c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "영어 강의를 한국어로 실시간 번역 (카카오)",
+			"caption": [
+				{
+					"text": "영어 강의를 한국어로 실시간 번역 (카카오)"
+				}
+			],
+			"poster": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "카카오가 휴대폰에서 돌리려고 만든 1.16GB짜리 AI를 오픈소스로 공개했습니다. 사진과 목소리를 함께 알아듣고, 상대가 말하는 동안 받아쓰거나 번역합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 11일 공개한 Kanana-2-o-1.3b입니다. 영상은 카카오 데모로, 영어 AI 강의를 들려주자 한국어 번역이 말을 따라 이어서 나옵니다. 사진과 음성을 서버로 보내지 않고 기기 안에서 처리하는 것이 목표라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-kakao-kanana-o/fb01b41093d7740052542de6.png",
+			"width": 1924,
+			"height": 792,
+			"alt": "휴대폰에서 사진과 음성 질문을 함께 처리하는 예시 (카카오)",
+			"caption": [
+				{
+					"text": "휴대폰에서 사진과 음성 질문을 함께 처리하는 예시 (카카오)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "카카오가 든 예시는 이렇습니다. 가족 대화방에 올라온 현장학습 안내문 사진을 열어 두고 '내일 비 온다는데, 몇 시까지 어디로 보내면 돼?'라고 말로 물으면, 비가 올 때 모이는 장소까지 읽어 '오전 8시 40분까지 강당'이라고 답합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "음성과 이미지를 읽는 부분까지 합쳐 매개변수는 약 15억 개입니다. 1.16GB는 4비트로 양자화한 버전의 크기이고, 원본은 3.06GB입니다. 최대 7명이 20분 동안 이야기한 내용을 사람별로 나눠 받아쓰는 기능도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-kakao-kanana-o/ed4e0b72e2da02446b4d56ff.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "한국어 실시간 받아쓰기 비교 (카카오 자체 측정)",
+			"caption": [
+				{
+					"text": "한국어 실시간 받아쓰기 비교 (카카오 자체 측정)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "카카오 자체 측정에서 한국어 실시간 받아쓰기의 글자 오류율은 9.06%로 Google Gemini 3.5 Transcribe Live(13.39%)보다 낮았고, 자막도 평균 1.22초 만에 따라와 더 빨랐습니다(1.81초). 비교한 Gemini는 12월 10일 출시된 Gemini Transcribe Live 1이 아니라 그 전 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "번역은 한국어를 영어로 옮길 때 Gemini 3.5 Live Translate, OpenAI gpt-realtime-translate와 점수가 비슷했지만, 영어를 한국어로 옮길 때는 둘보다 낮았습니다. 번역 자막은 두 방향 모두 Gemini보다 1~2초 늦게 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-kakao-kanana-o/372d7a3816f0caf18946ecc3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "제주 일기예보 실시간 받아쓰기 (카카오)",
+			"caption": [
+				{
+					"text": "제주 일기예보 실시간 받아쓰기 (카카오)"
+				}
+			],
+			"poster": "/blog/2026-12-11-kakao-kanana-o/5e8c4ed53a1028ac5695eaa4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 영상은 제주 지역 방송의 일기예보를 들으며 한국어로 받아쓴 카카오 데모입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델은 허깅페이스에서 내려받을 수 있습니다. 카카오가 따로 만든 라이선스로 공개해 자기 서비스에 넣어 상업적으로 써도 되고 사용료도 없습니다. 다만 다른 회사에 API로 제공하거나 기기에 넣어 팔려면 카카오와 따로 계약해야 하고, 쓰는 곳에 'Powered by Kanana'를 표시해야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "답은 글로만 합니다. 목소리로 답하는 부분은 악용 우려로 공개하지 않았다고 합니다. 실제 휴대폰에서 잰 속도와 카카오톡에 들어갈 시기는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회의 녹음이나 고객 사진처럼 서버로 보내기 꺼려지는 자료를 한국어로 다뤄야 하는 곳이라면, 직접 돌려 볼 만한 크기와 성능인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Kanana-2-o-1.3b 개발기 (카카오 기술 블로그)",
+					"href": "https://tech.kakao.com/posts/853"
+				},
+				{
+					"text": ", 모델: "
+				},
+				{
+					"text": "허깅페이스",
+					"href": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+				},
+				{
+					"text": ", 라이선스: "
+				},
+				{
+					"text": "Kanana Open License",
+					"href": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/main/LICENSE"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "영어 강의를 한국어로 실시간 번역 (카카오)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/776816685b3e126e92a2f79c.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "휴대폰에서 사진과 음성 질문을 함께 처리하는 예시 (카카오)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/fb01b41093d7740052542de6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "한국어 실시간 받아쓰기 비교 (카카오 자체 측정)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/ed4e0b72e2da02446b4d56ff.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "제주 일기예보 실시간 받아쓰기 (카카오)",
+			"url": "/blog/2026-12-11-kakao-kanana-o/5e8c4ed53a1028ac5695eaa4.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-11-kakao-kanana-o",
+		"bodySha256": "a85ccc120f490aec920d89efca3f3f2de5e21f76d3b6aa56e939379035040ed4",
+		"source": "dashboard",
+		"savedAt": "2026-12-11T06:20:55.208+00:00"
+	}
+}
