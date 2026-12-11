@@ -1,0 +1,363 @@
+{
+	"slug": "2026-12-10-time-person-of-year-amodei",
+	"title": "Time names Dario Amodei, CEO of Claude maker Anthropic, its 2026 Person of the Year",
+	"description": "The US newsweekly Time named Anthropic CEO Dario Amodei its 2026 Person of the Year on December 10. He is the eighth business leader to be chosen on his own. Time portrayed him as a paradox: someone who builds the most powerful AI while warning of its dangers.",
+	"publishedAt": "2026-12-11T02:22:08.721Z",
+	"updatedAt": "2026-12-10T14:32:29.171+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+		"width": 1500,
+		"height": 2000,
+		"thumb": {
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+			"width": 1500,
+			"height": 2000
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+			"width": 1500,
+			"height": 2000,
+			"alt": "Time's 2026 Person of the Year cover (TIME)",
+			"caption": [
+				{
+					"text": "Time's 2026 Person of the Year cover (TIME)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Dario Amodei, CEO of Anthropic, the company behind Claude, has been named 2026 Person of the Year by the US newsweekly Time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Last year he was one of the \"Architects of AI\" chosen together with Jensen Huang, Sam Altman, Elon Musk and others. One year later, he has the cover to himself. Time called him a \"confounding paradox\": he builds the most powerful AI while warning that it could drive humanity to extinction."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Why Amodei"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/93a1b5bcc2807f5ceca344ba.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Amodei's view of where AI is headed (TIME)",
+			"caption": [
+				{
+					"text": "Amodei's view of where AI is headed (TIME)"
+				}
+			],
+			"poster": "/blog/2026-12-10-time-person-of-year-amodei/c8d6cebc988680f88c5c7fa7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time announced Amodei as Person of the Year on December 10 (US time). Editor-in-chief Sam Jacobs described him as someone who pioneered a new form of intelligence, made the world aware of the promise and the risks of this era, and led the race that defines it. He is the eighth business leader to be chosen on his own, after Andy Grove (Intel), Jeff Bezos (Amazon), Mark Zuckerberg (Facebook) and Elon Musk (SpaceX), among others."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is a November 30 interview that Time released with the announcement. Asked whether AI-driven hacking would make things worse, he answered, \"It will probably get worse for a while, but once we get past that, we get to a world that is fundamentally better and safer.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time explains that Person of the Year is not an award. It goes to the person who, for better or worse, had the most influence on the world that year. Time interviewed Amodei twice at length and spoke with more than 40 people, including co-founders, rivals, current and former colleagues, investors, AI safety experts and senior US government officials. The story was written by Time reporter Billy Perrigo, and the cover photo was taken by photographer Martin Schoeller in San Francisco on November 30. The issue goes on newsstands on December 18."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amodei is 43 and grew up in San Francisco. He was studying theoretical physics at Princeton when his father died of complications from hepatitis C in 2006, and he switched to biophysics. He joined Baidu's AI lab in 2014, moved on to Google Brain, and then led OpenAI's safety team before leaving with six others to found Anthropic."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The year's key moments, according to Time"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/091a6a6dbe4bb7f560ba2ced-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Dario Amodei's 2026 (TIME)",
+			"caption": [
+				{
+					"text": "Dario Amodei's 2026 (TIME)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On February 24, in negotiations with the US Department of Defense, he held firm to the end on the clause barring the use of Claude for mass surveillance of Americans and for autonomous weapons. The Secretary of Defense pressured Anthropic by threatening to designate it a supply chain risk."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In late February, after a new model found security vulnerabilities in every major web browser and operating system, he delayed its public release and gave it first to a small number of companies. That model is what is now Mythos."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 19, Anthropic listed on Nasdaq at a valuation of $1.5 trillion. More than half of Fortune 500 companies use Claude."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time reported that Anthropic's revenue actually jumped sharply after the dispute with the Department of Defense. Some employees estimated that the decision to delay the Mythos release cost the company billions of dollars in revenue. Amodei's net worth is about $28 billion, and the seven co-founders, Amodei included, have each pledged to give away 80% of their Anthropic shares."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Six weeks without training"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/d8a2ed144dcd4fbe0e815fb1.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Why the next model was delayed by six weeks (TIME)",
+			"caption": [
+				{
+					"text": "Why the next model was delayed by six weeks (TIME)"
+				}
+			],
+			"poster": "/blog/2026-12-10-time-person-of-year-amodei/1b6c1cf5b5b9916409dd8e6d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the morning of November 30, the day of the Time interview, Amodei published an essay arguing that it is dangerous to let AI build the next AI without humans in the loop. Anthropic paused training of its next model for at least six weeks and decided that a newly trained Claude would not be used to develop the next model for 14 days. More than 100 employees also moved from capabilities work to safety and security."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video he said, \"Six weeks may not sound long, but in the world of AI it's an eternity,\" and described it as a decision to give up a big advantage."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Mixed verdicts"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/2244fbd4d68d8d7fb2002fa6.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Opening frame of Time's Person of the Year interview video (TIME)",
+			"caption": [
+				{
+					"text": "Opening frame of Time's Person of the Year interview video (TIME)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Amodei that Time portrays is full of contradictions. He became a business leader reluctantly, yet he runs one of the fastest-growing companies in the world. He is a tech mogul who dislikes tech moguls. He once put the risk of AI driving humanity to extinction at 25%, yet he builds the most powerful AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jaan Tallinn, who led Anthropic's first investment, said Anthropic has become one of the frontrunners in a race to superintelligence that is likely to end in humanity's ruin. An employee who left the company criticized it, saying \"we are gambling with our lives.\" Amodei's position is that someone will build powerful AI anyway, so Anthropic should build it and make it safer."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Does he worry about becoming the villain?"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/40480b03699f147c26fcc4a7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Amodei answering whether he worries about becoming the villain (TIME)",
+			"caption": [
+				{
+					"text": "Amodei answering whether he worries about becoming the villain (TIME)"
+				}
+			],
+			"poster": "/blog/2026-12-10-time-person-of-year-amodei/e18b4987cbb51262bace2b93.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the end of the interview, asked whether he worries about becoming the villain of this story, he said he loses sleep over whether each of his decisions is wrong, and that the worry will not go away as long as he is CEO."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As someone who works with Claude every day, I think how far the company behind the tool goes, and where it stops, now matters as much as model performance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Dario Amodei Is TIME’s 2026 Person of the Year (TIME)",
+					"href": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+				},
+				{
+					"text": ", Why he was chosen: "
+				},
+				{
+					"text": "Why Dario Amodei Is TIME’s 2026 Person of the Year (TIME)",
+					"href": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+				},
+				{
+					"text": ", Announcement: "
+				},
+				{
+					"text": "TIME press release",
+					"href": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Time's 2026 Person of the Year cover (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Amodei's view of where AI is headed (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/c8d6cebc988680f88c5c7fa7.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Dario Amodei's 2026 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/688ce653899a13f569dfe995.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Why the next model was delayed by six weeks (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/1b6c1cf5b5b9916409dd8e6d.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Opening frame of Time's Person of the Year interview video (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/2244fbd4d68d8d7fb2002fa6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Amodei answering whether he worries about becoming the villain (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/e18b4987cbb51262bace2b93.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-time-person-of-year-amodei",
+	"sourceSha256": "7d30265a1842f57e3ebb3d40342ed4ffce8e6d5d1b2398b8ecdd9d6f31aa0b37",
+	"sourceUpdatedAt": "2026-12-10T14:32:29.171+00:00",
+	"translationPublishedAt": "2026-12-11T02:32:11.616Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-11T02:32:11.616Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-11T02:32:23.986Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+				"translated": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+				"sourceSha256": "a25e4a1283b4cbd065a557312cef7abf8edba39dedb1e180ed278e3fb84a7c1e",
+				"translatedSha256": "a25e4a1283b4cbd065a557312cef7abf8edba39dedb1e180ed278e3fb84a7c1e"
+			},
+			{
+				"source": "/blog/2026-12-10-time-person-of-year-amodei/688ce653899a13f569dfe995.png",
+				"translated": "/blog/2026-12-10-time-person-of-year-amodei/091a6a6dbe4bb7f560ba2ced-en.png",
+				"sourceSha256": "688ce653899a13f569dfe995ee188bf69c9868729457827ebe5cc9c042aee1ec",
+				"translatedSha256": "091a6a6dbe4bb7f560ba2ced6a1bd35a1e41d9590c1c4134c1aa8d5be7241fb6"
+			},
+			{
+				"source": "/blog/2026-12-10-time-person-of-year-amodei/2244fbd4d68d8d7fb2002fa6.jpg",
+				"translated": "/blog/2026-12-10-time-person-of-year-amodei/2244fbd4d68d8d7fb2002fa6.jpg",
+				"sourceSha256": "2244fbd4d68d8d7fb2002fa6e069084f7af5318bf9c97cb85cf1549f47624f59",
+				"translatedSha256": "2244fbd4d68d8d7fb2002fa6e069084f7af5318bf9c97cb85cf1549f47624f59"
+			}
+		]
+	}
+}
