@@ -1,0 +1,214 @@
+{
+	"slug": "2026-12-10-samsung-ai-glasses",
+	"title": "Samsung launches AI glasses in Korea, pairing Gentle Monster design with Gemini to interpret more than 70 languages",
+	"description": "Samsung Electronics launched \"Intelligent Eyewear,\" AI glasses made with Google and Gentle Monster, in Korea and the US on December 10. You ask Gemini about what you see and hear the answer in your ear, and the glasses interpret more than 70 languages in real time. The Korean price is ₩650,000 to ₩700,000, similar to the Ray-Ban Meta Gen 2 (from ₩690,000).",
+	"publishedAt": "2026-12-11T14:52:07.510Z",
+	"updatedAt": "2026-12-10T02:23:54.546+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-samsung-ai-glasses/c33bb8fb683df4f19d193f9b.jpg",
+		"width": 2424,
+		"height": 2424,
+		"thumb": {
+			"src": "/blog/2026-12-10-samsung-ai-glasses/c33bb8fb683df4f19d193f9b.jpg",
+			"width": 2424,
+			"height": 2424
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-samsung-ai-glasses/03fcd2b58930fd6e396b987f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gentle Monster AI glasses interpreting in real time, video (Gentle Monster)",
+			"caption": [
+				{
+					"text": "Gentle Monster AI glasses interpreting in real time, video (Gentle Monster)"
+				}
+			],
+			"poster": "/blog/2026-12-10-samsung-ai-glasses/c33bb8fb683df4f19d193f9b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google Gemini is now inside Gentle Monster glasses. Samsung Electronics launched \"Intelligent Eyewear,\" AI glasses made with Google and Gentle Monster, in Korea and the US on December 10."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The lenses have no display. The glasses have a camera, speakers and a microphone. You press the temple or say \"Hey Gemini,\" then ask about what is in front of you, and the answer plays in your ear. They interpret more than 70 languages in real time, weigh about 41 g, and last up to 9 hours on a single charge."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, for example, French and Korean spoken across a dinner table are interpreted into English in the wearer's ear."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-samsung-ai-glasses/5f774645c2e30540c1b4eb9f.jpg",
+			"width": 2424,
+			"height": 2424,
+			"alt": "Gentle Monster Intelligent Eyewear (Samsung Electronics)",
+			"caption": [
+				{
+					"text": "Gentle Monster Intelligent Eyewear (Samsung Electronics)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At a demo on December 8, a reporter from The Asia Business Daily tried them. The Korean interpretation of Japanese reached the ear about 2 seconds behind, and it cut out briefly because of a network problem. A reporter from The Kyunghyang Shinmun said the Thai interpretation was good enough for everyday conversation, even if the word order was somewhat awkward. At the same demo, the glasses recognized a photographic work from the 1970s, but misread a price of ₩16,900 as ₩169,000."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Shown a photo of the actor Park Bo-gum, the glasses did not say who it was. Samsung Electronics explained that faces are made unrecognizable when Gemini looks at the surroundings, that an outward-facing LED turns on while recording, and that covering this LED turns the camera off. In The Kyunghyang Shinmun's demo, however, recording took tens of seconds to stop after the LED was covered."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-samsung-ai-glasses/74ce3165fb4f2763e6d1dfe5-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Samsung AI glasses and Ray-Ban Meta Gen 2 compared on Korean price and specs (Samsung Electronics, Meta)",
+			"caption": [
+				{
+					"text": "Samsung AI glasses and Ray-Ban Meta Gen 2 compared on Korean price and specs (Samsung Electronics, Meta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, only 16 styles from the Gentle Monster collection are sold, priced at ₩650,000 to ₩700,000 depending on the model. That is similar to the Ray-Ban Meta Gen 2 (from ₩690,000), which launched in Korea in May, and the battery lasts one hour longer. The glasses pair with Galaxy S and Z series phones, Pixel 7 and later, and iPhone 13 and later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From December 10, you can try and buy them at Gentle Monster stores across Korea. You can also try them at Samsung Gangnam and the Samsung Store in Hongdae. According to The Financial News, the first pre-order batch, which opened on November 12, sold out, and second-round orders are expected to ship in mid-March 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If the interpretation arrives only about 2 seconds late, it looks usable enough for travel or business trips. But I think it is still too early to rely on it for interpretation in meetings where people talk quickly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Samsung Newsroom",
+					"href": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B5%AC%EA%B8%80%C2%B7%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%C2%B7%EC%9B%8C%EB%B9%84%ED%8C%8C%EC%BB%A4%EC%99%80-%ED%98%91%EC%97%85%ED%95%9C-%EC%9D%B8"
+				},
+				{
+					"text": ", hands-on: "
+				},
+				{
+					"text": "The Asia Business Daily",
+					"href": "https://www.asiae.co.kr/article/2026120811560677016"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Kyunghyang Shinmun",
+					"href": "https://www.khan.co.kr/en/article/202612090006007/"
+				},
+				{
+					"text": ", pre-orders: "
+				},
+				{
+					"text": "The Financial News",
+					"href": "https://www.fnnews.com/news/202612090939310975"
+				},
+				{
+					"text": ", Ray-Ban Meta price: "
+				},
+				{
+					"text": "Meta Newsroom",
+					"href": "https://about.fb.com/ko/news/2026/05/meta-wearables-launch-in-korea/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gentle Monster AI glasses interpreting in real time, video (Gentle Monster)",
+			"url": "/blog/2026-12-10-samsung-ai-glasses/c33bb8fb683df4f19d193f9b.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gentle Monster Intelligent Eyewear (Samsung Electronics)",
+			"url": "/blog/2026-12-10-samsung-ai-glasses/5f774645c2e30540c1b4eb9f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Samsung AI glasses and Ray-Ban Meta Gen 2 compared on Korean price and specs (Samsung Electronics, Meta)",
+			"url": "/blog/2026-12-10-samsung-ai-glasses/ba2b71045d0ff419347e1f2d.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-10-samsung-ai-glasses",
+	"sourceSha256": "09e3b942c2dafd144e48531205e285ca04c12c1f59195415b8764ac99293d175",
+	"sourceUpdatedAt": "2026-12-10T02:23:54.546+00:00",
+	"translationPublishedAt": "2026-12-11T14:58:15.291Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-11T14:58:15.291Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-11T14:58:18.177Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-10-samsung-ai-glasses/5f774645c2e30540c1b4eb9f.jpg",
+				"translated": "/blog/2026-12-10-samsung-ai-glasses/5f774645c2e30540c1b4eb9f.jpg",
+				"sourceSha256": "5f774645c2e30540c1b4eb9fdc44fb59072042bf89ca29bee32ae41cbda715cd",
+				"translatedSha256": "5f774645c2e30540c1b4eb9fdc44fb59072042bf89ca29bee32ae41cbda715cd"
+			},
+			{
+				"source": "/blog/2026-12-10-samsung-ai-glasses/ba2b71045d0ff419347e1f2d.png",
+				"translated": "/blog/2026-12-10-samsung-ai-glasses/74ce3165fb4f2763e6d1dfe5-en.png",
+				"sourceSha256": "ba2b71045d0ff419347e1f2d72a4034f69ec1685ff1791b6e98f1530c361c69a",
+				"translatedSha256": "74ce3165fb4f2763e6d1dfe590d3e902b69990c5fc215e010af238ff73542a44"
+			}
+		]
+	}
+}
