@@ -1,0 +1,293 @@
+{
+	"slug": "2026-12-11-nexon-maple-hwick",
+	"title": "Nexon adds Hwik, an AI game-making tool, to MapleStory Worlds, where four AI team leads turn a one-line idea into a game",
+	"description": "On December 11, Nexon unveiled Hwik (휙), a MapleStory Worlds feature for making games and webtoons with AI. Four AI team leads cover planning, development, resources and testing, and they turn a one-line idea into a design document, art and code. A settings screen in a Nexon video shows Claude Opus 5.5 and GPT-6.2 Sol.",
+	"publishedAt": "2026-12-11T14:32:09.474Z",
+	"updatedAt": "2026-12-11T08:34:41.303+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/65e9de8739de4c39289aa173.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Hwik introduction video (Nexon)",
+			"caption": [
+				{
+					"text": "Hwik introduction video (Nexon)"
+				}
+			],
+			"poster": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nexon has added Hwik, a feature for making games and webtoons with AI, to MapleStory Worlds. You describe the game you want in one line. Four AI team leads, in charge of planning, development, resources and testing, then produce everything from the design document to the art, sound and code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was first shown at a creator event in Seoul on December 11. The video is Nexon's introduction video. It shows games appearing from one-line prompts such as \"Make an action game where a knight fights with a sword\" and \"Make a cute puzzle where things pop.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/5aad75025c1a2c6b84cb7fa9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Making a zombie survival game from one line (Nexon)",
+			"caption": [
+				{
+					"text": "Making a zombie survival game from one line (Nexon)"
+				}
+			],
+			"poster": "/blog/2026-12-11-nexon-maple-hwick/b40e796161cf1eb2b43121f7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The guide video Nexon posted with it starts from one line: \"A survival game where you hold off swarms of zombies with auto-fire and pick a skill each time you level up to get stronger.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The planning lead offers five concept cards in about 4 minutes. Once you pick one, it writes a design document in about 9 minutes. After you revise it through chat and approve it, three screen mockups, the resources (74 images, 29 animations and 20 sounds, about 40 minutes) and the code (about 20 minutes) come out in turn. You can then play the game right away in the preview."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This example used 43 MP. MP are points the AI team leads spend each time they work. Pricing has not been announced yet."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/9fd76bce7bfdd5c55c1e4ff5-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "From a one-line idea to play: time per stage (Nexon guide example)",
+			"caption": [
+				{
+					"text": "From a one-line idea to play: time per stage (Nexon guide example)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/dd53027d3928786eabb12ecf.png",
+			"width": 1040,
+			"height": 1000,
+			"alt": "Team lead model settings screen (Nexon Tag)",
+			"caption": [
+				{
+					"text": "Team lead model settings screen (Nexon Tag)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A \"team lead model settings\" screen appears briefly in the Nexon Tag interview video. On it, the planning and development leads are set to Claude Opus 5.5, and the resources and testing leads are set to GPT-6.2 Sol."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So these are not models Nexon built itself. Nexon has assigned Anthropic and OpenAI models by role. Nexon has not yet said whether the official service will use the same models."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-nexon-maple-hwick/52f161c62471e48972fc7d82.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Interview with Shin Min-seok, general director of MapleStory Worlds (Nexon Tag)",
+			"caption": [
+				{
+					"text": "Interview with Shin Min-seok, general director of MapleStory Worlds (Nexon Tag)"
+				}
+			],
+			"poster": "/blog/2026-12-11-nexon-maple-hwick/3d886c847b30b0fa8f6874ef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Shin Min-seok, general director of MapleStory Worlds, said they first built it so that a single prompt would produce a game, the way you talk to Claude or Codex. After trying it several times, though, it did not feel like he was the one making the game. So, he explained, they put the team leads inside the tool, following the process Nexon has always used to make games."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said, \"This doesn't work with just a click. I think all the AI did was cut down the time.\" "
+				},
+				{
+					"text": "The AI song that reached No. 1 on Inkigayo did not come from a single click either.",
+					"href": "https://www.zero0ne.dev/blog/2026-12-01-ai-song-inkigayo-no1"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Games and webtoons made with Hwik can be played from December 11 in PC and mobile browsers and in the new \"MapleStory Worlds Hwik\" app. The creation feature opened first to creators and ambassadors selected by Nexon. Nexon plans to open it to all users at the global official launch in April 2027 (ZDNet Korea)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Playground, the game-making tool Google expanded to 31 countries on December 10, is not yet available in Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nexon chose a structure where a person picks and revises at each stage, instead of an AI that produces everything in one go. The same holds when you hand work to AI: you have to review and revise the intermediate results for it to become \"something I made.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "MapleStory Worlds Hwik (Nexon)",
+					"href": "https://maplestoryworlds.nexon.com/events/ko/hwick-preview"
+				},
+				{
+					"text": ", videos: "
+				},
+				{
+					"text": "introduction video",
+					"href": "https://www.youtube.com/watch?v=mHizUObRfTU"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Hwikple Guide 01",
+					"href": "https://www.youtube.com/watch?v=1V35KS_h9QM"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Nexon Tag interview",
+					"href": "https://www.youtube.com/watch?v=C3Fx94ZEvXU"
+				},
+				{
+					"text": ", coverage: "
+				},
+				{
+					"text": "ZDNet Korea",
+					"href": "https://zdnet.co.kr/view/?no=20261211162141"
+				},
+				{
+					"text": ", Playground: "
+				},
+				{
+					"text": "Google blog",
+					"href": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Hwik introduction video (Nexon)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/0834424c2990da1402b8b6ee.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Making a zombie survival game from one line (Nexon)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/b40e796161cf1eb2b43121f7.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "From a one-line idea to play: time per stage (Nexon guide example)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/23959bde773801faecddccb7.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Team lead model settings screen (Nexon Tag)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/dd53027d3928786eabb12ecf.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Interview with Shin Min-seok, general director of MapleStory Worlds (Nexon Tag)",
+			"url": "/blog/2026-12-11-nexon-maple-hwick/3d886c847b30b0fa8f6874ef.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-11-nexon-maple-hwick",
+	"sourceSha256": "56a0f1990ad9cec06eb83700572d9a333546f7d9f645750bb3a1fd14ca3888e1",
+	"sourceUpdatedAt": "2026-12-11T08:34:41.303+00:00",
+	"translationPublishedAt": "2026-12-11T14:38:22.483Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-11T14:38:22.483Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-11T14:38:28.486Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-11-nexon-maple-hwick/23959bde773801faecddccb7.png",
+				"translated": "/blog/2026-12-11-nexon-maple-hwick/9fd76bce7bfdd5c55c1e4ff5-en.png",
+				"sourceSha256": "23959bde773801faecddccb77151bb3dac1d930caeeaff229f17410490261828",
+				"translatedSha256": "9fd76bce7bfdd5c55c1e4ff5e9da9851e4949788d3c951b03554acc171baff10"
+			},
+			{
+				"source": "/blog/2026-12-11-nexon-maple-hwick/dd53027d3928786eabb12ecf.png",
+				"translated": "/blog/2026-12-11-nexon-maple-hwick/dd53027d3928786eabb12ecf.png",
+				"sourceSha256": "dd53027d3928786eabb12ecf0f64bc65e1d746dc5979d98b4a13b38eceaa92c5",
+				"translatedSha256": "dd53027d3928786eabb12ecf0f64bc65e1d746dc5979d98b4a13b38eceaa92c5"
+			}
+		]
+	}
+}
