@@ -1,0 +1,384 @@
+{
+	"slug": "2026-12-11-claude-duet-korea",
+	"title": "Anthropic makes Claude Duet generally available, with no waitlist in Korea and $500 in weekly credits until January 8",
+	"description": "On December 10 (US time), Anthropic ended the research preview of Claude Duet and made it generally available in 153 countries, including Korea. It is included in the Pro, Max, Ultra and Team plans at no extra cost, and until January 8, Anthropic is giving $500 a week in credits for use in Duet.",
+	"publishedAt": "2026-12-11T02:02:08.558Z",
+	"updatedAt": "2026-12-11T01:26:57.602+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-11-claude-duet-korea/73bcd67fc62c9d205c5f5409.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-11-claude-duet-korea/73bcd67fc62c9d205c5f5409.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-11-claude-duet-korea/3ac8fd458422da4ba8cd54ff.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Claude Duet introduction video (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude Duet introduction video (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-11-claude-duet-korea/73bcd67fc62c9d205c5f5409.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Duet, an AI assistant that reaches out to you first, is now available in Korea without a waitlist."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 10 (US time), Anthropic ended Duet's research preview and made it generally available in 153 countries, including Korea. Duet checks your email and calendar every few hours and tells you when something needs attention. It carries on with the tasks you give it on its own computer in the cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is included in the Pro, Max, Ultra and Team plans at no extra cost. The cheapest plan, Pro, is $20 a month. It works in the iPhone, Android and Mac apps and on the web."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, the Anthropic employee in the video says on the walk to work, \"Build me a product usage dashboard, and move my 3 o'clock meeting,\" and leaves the rest to Duet."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "How it differs from using Claude Code"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-duet-korea/a4ac0adeac87cf7b8126e759-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude Code and Claude Duet compared (based on Claude help articles and documentation)",
+			"caption": [
+				{
+					"text": "Claude Code and Claude Duet compared (based on Claude help articles and documentation)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Duet and Claude Code use the same models, Claude Opus 5.5 and Fable 5.2. If you connect apps such as HubSpot, you can ask Claude Code to do similar work. The difference is not the model but the way they work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Code starts working only when you open a session, and a report you want every week has to be built and maintained yourself as a scheduled task or script. Duet checks your email, calendar and connected apps on its own every few hours and brings up work first. Before sending anything, it asks you with an approval card."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mike Gresham of Pave said he moved a system he had built from scheduled tasks, dashboards and a database over to Duet. Claude Code is still the right tool for the coding work that builds that kind of automation, and you can open a Claude Code session directly from Duet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Duet checks connected apps every few hours, not in real time. For work that needs an immediate response, such as answering customer inquiries within minutes, it makes sense to keep your existing alerts and leave the follow-up work to Duet."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "What has changed since the October research preview"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-duet-korea/835522beee8f11aba0025244-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude Duet's October research preview and December general release compared (based on Anthropic's announcement)",
+			"caption": [
+				{
+					"text": "Claude Duet's October research preview and December general release compared (based on Anthropic's announcement)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During the October research preview, Pro and Max users in the US needed a waitlist invitation, and they could not see the cloud browser screen Duet uses."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Now you can watch that screen, take over at any time to handle things yourself, and then hand the work back to Duet. The connectors and plugins that link it to other apps, such as email and calendar, have grown from more than 6,000 to more than 15,000."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-duet-korea/f97933f6509d57e6e9295605.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Some of the apps you can connect to Duet (Anthropic)",
+			"caption": [
+				{
+					"text": "Some of the apps you can connect to Duet (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "My post from the October research preview: "
+				},
+				{
+					"text": "When Claude Duet takes on the work, what is left for people?",
+					"href": "https://www.zero0ne.dev/blog/2026-10-22-claude-duet"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-duet-korea/bc7e0d673eddbbf8cc6a9f9b.jpg",
+			"width": 1999,
+			"height": 900,
+			"alt": "How Duet sends an approval card before an important action (Anthropic)",
+			"caption": [
+				{
+					"text": "How Duet sends an approval card before an important action (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The way it asks for confirmation has also changed. Before acting on email, calendar events and documents, it now asks about a third less often than in the research preview. When a decision is needed, it sends a recommendation along with the question. You can also set rules in advance, such as \"Post updates to this Slack channel without asking.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Payments and deletions still require approval. Trading securities, transferring money between accounts, and calling or texting other people are things it will not do, even with your approval. Recurring tasks you have scheduled run without asking, but even then, payments still require approval."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-11-claude-duet-korea/4a3285f590836d6b88cce3bc.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A Series A pitch deck in Duet's work tab, with an approval card for an email to investors (Anthropic)",
+			"caption": [
+				{
+					"text": "A Series A pitch deck in Duet's work tab, with an approval card for an email to investors (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is no separate charge, but Duet shares usage limits with Claude chat and Claude Code. Background work such as morning briefings and check-ins counts only toward the weekly limit, not the 5-hour limit. The model is Claude Opus 5.5, and Max and Ultra users can switch to Claude Fable 5.2."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For users worried about limits, Anthropic is giving $500 a week in credits for use in Duet until January 8. Duet uses these credits first and then moves on to your plan's limits. Depending on the account, usage may be capped at $75 per 24 hours. Unused credits do not carry over to the next week."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Korean App Store lists a separate app called \"Claude Duet by Anthropic.\" Its description is in Korean, and Korean is among its supported languages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, paying for purchases with Stripe Link and Shop Pay is still limited to Pro, Max and Ultra users in the US. If your company uses the Team plan, Duet will be turned on automatically on December 17, and admins can turn it on before then or keep it off. It is not yet available in the European Economic Area (EEA), the UK or Switzerland."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Similar AI assistants available in Korea include ChatGPT dot (with Plus, from ₩29,000 a month) and Meta Muse, launched on December 10 (basic features free). Anthropic describes Duet as \"a proactive AI agent for work.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In October, Anthropic decided when Duet would stop and ask. Now users set part of those criteria themselves, as rules. I think deciding what to let it do without asking has now become the job of the person using it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Work has a new rhythm with Claude Duet (Anthropic)",
+					"href": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "Claude Duet help article",
+					"href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Credits guide",
+					"href": "https://support.claude.com/en/articles/18709048"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Safety, privacy and security overview",
+					"href": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Claude Duet introduction video (Anthropic)",
+			"url": "/blog/2026-12-11-claude-duet-korea/73bcd67fc62c9d205c5f5409.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Claude Code and Claude Duet compared (based on Claude help articles and documentation)",
+			"url": "/blog/2026-12-11-claude-duet-korea/d8ef3620a2ae1d728b8b459a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Claude Duet's October research preview and December general release compared (based on Anthropic's announcement)",
+			"url": "/blog/2026-12-11-claude-duet-korea/93a8681df1eebbba37ee1301.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Some of the apps you can connect to Duet (Anthropic)",
+			"url": "/blog/2026-12-11-claude-duet-korea/f97933f6509d57e6e9295605.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "A Series A pitch deck in Duet's work tab, with an approval card for an email to investors (Anthropic)",
+			"url": "/blog/2026-12-11-claude-duet-korea/4a3285f590836d6b88cce3bc.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "How Duet sends an approval card before an important action (Anthropic)",
+			"url": "/blog/2026-12-11-claude-duet-korea/bc7e0d673eddbbf8cc6a9f9b.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-11-claude-duet-korea",
+	"sourceSha256": "32c506a46fef780ed5af5e048f294d4dc1d20c1778a23830d86ce777f0cd39d3",
+	"sourceUpdatedAt": "2026-12-11T01:26:57.602+00:00",
+	"translationPublishedAt": "2026-12-11T02:09:07.857Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-11T02:09:07.857Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-11T02:09:14.669Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-11-claude-duet-korea/d8ef3620a2ae1d728b8b459a.png",
+				"translated": "/blog/2026-12-11-claude-duet-korea/a4ac0adeac87cf7b8126e759-en.png",
+				"sourceSha256": "d8ef3620a2ae1d728b8b459a1dcc406e011eb208655eaf1df2a5329aec70c4bc",
+				"translatedSha256": "a4ac0adeac87cf7b8126e75963000ece51f21f43af7fbd812347c6f0ed525614"
+			},
+			{
+				"source": "/blog/2026-12-11-claude-duet-korea/93a8681df1eebbba37ee1301.png",
+				"translated": "/blog/2026-12-11-claude-duet-korea/835522beee8f11aba0025244-en.png",
+				"sourceSha256": "93a8681df1eebbba37ee1301692749239bba78e006adefb826db3e07c773f3ea",
+				"translatedSha256": "835522beee8f11aba0025244a172448ba1caea9514f57e80e551871311df15cd"
+			},
+			{
+				"source": "/blog/2026-12-11-claude-duet-korea/f97933f6509d57e6e9295605.jpg",
+				"translated": "/blog/2026-12-11-claude-duet-korea/f97933f6509d57e6e9295605.jpg",
+				"sourceSha256": "f97933f6509d57e6e9295605afbc8739024e86d438dfc91ae669286831d9cf36",
+				"translatedSha256": "f97933f6509d57e6e9295605afbc8739024e86d438dfc91ae669286831d9cf36"
+			},
+			{
+				"source": "/blog/2026-12-11-claude-duet-korea/bc7e0d673eddbbf8cc6a9f9b.jpg",
+				"translated": "/blog/2026-12-11-claude-duet-korea/bc7e0d673eddbbf8cc6a9f9b.jpg",
+				"sourceSha256": "bc7e0d673eddbbf8cc6a9f9b22ab93b8679418ea6a380d12f39850b26d3f102c",
+				"translatedSha256": "bc7e0d673eddbbf8cc6a9f9b22ab93b8679418ea6a380d12f39850b26d3f102c"
+			},
+			{
+				"source": "/blog/2026-12-11-claude-duet-korea/4a3285f590836d6b88cce3bc.jpg",
+				"translated": "/blog/2026-12-11-claude-duet-korea/4a3285f590836d6b88cce3bc.jpg",
+				"sourceSha256": "4a3285f590836d6b88cce3bcc5e93fcb501ce2cc4c3e762c0af706c1a92cb182",
+				"translatedSha256": "4a3285f590836d6b88cce3bcc5e93fcb501ce2cc4c3e762c0af706c1a92cb182"
+			}
+		]
+	}
+}
