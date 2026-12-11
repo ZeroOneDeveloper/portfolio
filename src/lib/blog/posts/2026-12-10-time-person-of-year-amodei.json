@@ -1,0 +1,328 @@
+{
+	"slug": "2026-12-10-time-person-of-year-amodei",
+	"title": "Time, 2026년 올해의 인물로 Claude를 만든 Anthropic CEO 다리오 아모데이를 뽑았습니다",
+	"description": "미국 시사주간지 Time이 12월 10일 Anthropic CEO 다리오 아모데이를 2026년 올해의 인물로 발표했습니다. 기업인이 혼자 뽑힌 건 8번째이고, Time은 그를 가장 강력한 AI를 만들면서 그 위험을 경고하는 역설적인 인물로 그렸습니다.",
+	"publishedAt": "2026-12-11T02:22:08.721Z",
+	"updatedAt": "2026-12-10T14:32:29.171+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+		"width": 1500,
+		"height": 2000,
+		"thumb": {
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+			"width": 1500,
+			"height": 2000
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg",
+			"width": 1500,
+			"height": 2000,
+			"alt": "Time 2026년 올해의 인물 표지 (TIME)",
+			"caption": [
+				{
+					"text": "Time 2026년 올해의 인물 표지 (TIME)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude를 만든 Anthropic의 CEO 다리오 아모데이가 미국 시사주간지 Time의 2026년 올해의 인물로 뽑혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "작년에는 젠슨 황, 샘 올트먼, 일론 머스크 등과 함께 'AI의 설계자들'로 뽑혔는데, 1년 만에 혼자 표지에 올랐습니다. Time은 가장 강력한 AI를 만들면서 그 AI가 인류를 멸종시킬 수 있다고 경고하는 그를 '종잡을 수 없는 역설'이라고 불렀습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "왜 아모데이인가"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/93a1b5bcc2807f5ceca344ba.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "아모데이가 내다본 AI의 앞날 (TIME)",
+			"caption": [
+				{
+					"text": "아모데이가 내다본 AI의 앞날 (TIME)"
+				}
+			],
+			"poster": "/blog/2026-12-10-time-person-of-year-amodei/c8d6cebc988680f88c5c7fa7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time은 12월 10일(미국 시간) 아모데이를 올해의 인물로 발표했습니다. 편집장 샘 제이컵스는 새로운 형태의 지능을 개척하고, 이 시대의 가능성과 위험을 세상에 알리고, 시대를 가르는 경쟁을 이끈 사람이라고 설명했습니다. 기업인이 혼자 뽑힌 건 앤디 그로브(인텔), 제프 베이조스(아마존), 마크 저커버그(페이스북), 일론 머스크(SpaceX) 등에 이어 8번째입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Time이 함께 공개한 11월 30일 인터뷰입니다. AI 해킹으로 상황이 더 나빠지겠느냐는 질문에 그는 \"당분간은 더 나빠질 것 같지만, 그 고비를 넘기면 근본적으로 더 낫고 더 안전한 세상이 온다\"고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올해의 인물은 상이 아니라, 좋든 나쁘든 그해 세상에 가장 큰 영향을 준 사람을 고르는 자리라고 Time은 설명합니다. Time은 아모데이를 두 번 길게 인터뷰했고, 공동창업자와 경쟁자, 전현직 동료, 투자자, AI 안전 전문가, 미국 정부 고위 관계자 등 40명 넘게 취재했다고 합니다. 기사는 Time 기자 빌리 페리고가 썼고, 표지 사진은 사진가 마틴 쇨러가 11월 30일 샌프란시스코에서 찍었습니다. 잡지는 12월 18일 가판대에 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아모데이는 43세로 샌프란시스코에서 자랐습니다. 프린스턴에서 이론물리학을 공부하다 2006년 아버지가 C형 간염 합병증으로 세상을 떠나자 생물물리학으로 전공을 바꿨습니다. 2014년 Baidu의 AI 연구소에 들어갔고, Google Brain을 거쳐 OpenAI 안전팀을 이끌다가 여섯 명과 함께 나와 Anthropic을 세웠습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Time이 꼽은 올해의 장면"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/688ce653899a13f569dfe995.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "다리오 아모데이의 2026년 (TIME)",
+			"caption": [
+				{
+					"text": "다리오 아모데이의 2026년 (TIME)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2월 24일 미국 국방부와의 협상에서 미국인 대규모 감시와 자율 무기에는 Claude를 쓰지 못하게 한 조항을 끝까지 지켰습니다. 국방장관은 Anthropic을 공급망 위험 기업으로 지정하겠다고 압박했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2월 말에는 새 모델이 주요 웹 브라우저와 운영체제 전부에서 보안 취약점을 찾아내자 공개를 미루고 소수 기업에만 먼저 제공했습니다. 이 모델이 지금의 Mythos입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 19일에는 기업가치 1조 5,000억 달러(약 1,982조 원)로 나스닥에 상장했습니다. Claude는 Fortune 500 기업 절반 이상이 씁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국방부 갈등 뒤 Anthropic 매출은 오히려 크게 뛰었다고 Time은 전했습니다. Mythos 공개를 미룬 결정으로 회사가 잃은 매출이 수십억 달러에 이른다고 본 직원도 있었습니다. 아모데이의 자산은 약 280억 달러(약 37조 원)이고, 아모데이를 포함한 공동창업자 7명은 각자 Anthropic 지분의 80%를 기부하기로 약속했습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "학습을 멈춘 6주"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/d8a2ed144dcd4fbe0e815fb1.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "다음 모델을 6주 늦춘 이유 (TIME)",
+			"caption": [
+				{
+					"text": "다음 모델을 6주 늦춘 이유 (TIME)"
+				}
+			],
+			"poster": "/blog/2026-12-10-time-person-of-year-amodei/1b6c1cf5b5b9916409dd8e6d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time 인터뷰가 있던 11월 30일 아침, 아모데이는 AI가 사람 손을 거치지 않고 다음 AI를 만들게 두면 위험하다는 글을 냈습니다. Anthropic은 다음 모델 학습을 최소 6주 멈췄고, 새로 학습한 Claude는 14일 동안 다음 모델 개발에 쓰지 않기로 했습니다. 100명 넘는 직원도 성능 개발에서 안전과 보안 쪽으로 옮겼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서 그는 \"6주가 길게 들리지 않겠지만 AI 세계에서는 영원 같은 시간\"이라며, 큰 이점을 내려놓는 결정이라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "엇갈리는 평가"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/2244fbd4d68d8d7fb2002fa6.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Time 올해의 인물 인터뷰 영상 첫 화면 (TIME)",
+			"caption": [
+				{
+					"text": "Time 올해의 인물 인터뷰 영상 첫 화면 (TIME)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Time이 그린 아모데이는 모순이 많은 사람입니다. 마지못해 사업가가 됐는데 세계에서 가장 빨리 크는 회사 중 하나를 이끌고, 테크 거물을 싫어하는 테크 거물이며, AI로 인류가 멸종할 위험을 한때 25%로 봤으면서 가장 강력한 AI를 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 첫 투자를 이끈 얀 탈린은 Anthropic이 인류 파멸로 이어질 가능성이 큰 초지능 경쟁에서 앞서가는 회사 중 하나가 됐다고 말했고, 회사를 떠난 한 직원은 '우리 목숨을 걸고 도박한다'고 비판했습니다. 아모데이는 강력한 AI는 어차피 누군가 만들 테니 직접 만들어 더 안전하게 만들겠다는 입장입니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "악당이 될까 걱정하느냐는 질문"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-10-time-person-of-year-amodei/40480b03699f147c26fcc4a7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "악당이 될까 걱정하느냐는 질문에 답하는 아모데이 (TIME)",
+			"caption": [
+				{
+					"text": "악당이 될까 걱정하느냐는 질문에 답하는 아모데이 (TIME)"
+				}
+			],
+			"poster": "/blog/2026-12-10-time-person-of-year-amodei/e18b4987cbb51262bace2b93.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "인터뷰 마지막에 이 이야기의 악당이 될까 걱정하느냐는 질문을 받자, 그는 결정 하나하나가 틀린 건 아닐까 밤잠을 설친다며 CEO로 있는 동안 그 걱정은 사라지지 않을 거라고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "매일 Claude로 일하는 입장에서는, 도구를 만드는 회사가 어디까지 가고 어디서 멈추는지도 이제 모델 성능만큼 중요해진 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Dario Amodei Is TIME’s 2026 Person of the Year (TIME)",
+					"href": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+				},
+				{
+					"text": ", 선정 이유: "
+				},
+				{
+					"text": "Why Dario Amodei Is TIME’s 2026 Person of the Year (TIME)",
+					"href": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+				},
+				{
+					"text": ", 발표: "
+				},
+				{
+					"text": "TIME 보도자료",
+					"href": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Time 2026년 올해의 인물 표지 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/a25e4a1283b4cbd065a55731.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "아모데이가 내다본 AI의 앞날 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/c8d6cebc988680f88c5c7fa7.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "다리오 아모데이의 2026년 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/688ce653899a13f569dfe995.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "다음 모델을 6주 늦춘 이유 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/1b6c1cf5b5b9916409dd8e6d.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Time 올해의 인물 인터뷰 영상 첫 화면 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/2244fbd4d68d8d7fb2002fa6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "악당이 될까 걱정하느냐는 질문에 답하는 아모데이 (TIME)",
+			"url": "/blog/2026-12-10-time-person-of-year-amodei/e18b4987cbb51262bace2b93.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-10-time-person-of-year-amodei",
+		"bodySha256": "0e94846dab7172ba84ef932ce8a3666ef04f37cc86d9bb44f0e17200460fbf8b",
+		"source": "dashboard",
+		"savedAt": "2026-12-10T14:32:29.171+00:00"
+	}
+}
