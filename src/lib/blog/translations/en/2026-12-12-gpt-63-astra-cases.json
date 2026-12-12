@@ -1,0 +1,1046 @@
+{
+	"slug": "2026-12-12-gpt-63-astra-cases",
+	"title": "OpenAI releases GPT-6.3 Astra, scoring close to Claude Fable 5.2 at a quarter of the cost per task",
+	"description": "OpenAI released GPT-6.3 Astra on December 11 (US time). It ranks second on the Artificial Analysis overall index, 0.8 points behind Claude Fable 5.2, at about a quarter of the cost per task. This post covers OpenAI's published benchmarks, independent evaluations, and launch-day use cases, from an overnight cleanup of about 250,000 lines of code to estimating a bronchoscope's position.",
+	"publishedAt": "2026-12-12T04:00:02.029Z",
+	"updatedAt": "2026-12-12T03:56:36.833+00:00",
+	"readingMinutes": 10,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/67549b8f9d293801c1f99b20.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "GPT-6.3 Astra launch video (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-6.3 Astra launch video (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI released GPT-6.3 Astra on December 11 (US time). On the overall index from independent evaluator Artificial Analysis, it scored 64.0, second only to Claude Fable 5.2 (64.8). Its cost per task was $6.13, about a quarter of Fable 5.2's $26.54."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It understands video and audio directly, and with the new Persistent mode it works on its own for hours, sometimes for more than a day. It is available now in ChatGPT Plus (₩29,000 a month in Korea) and higher plans, and in Codex, with usage at three times that of GPT-6.2 Astra. API pricing is $8 per million input tokens and $40 per million output tokens. That is the same as Fable 5.2 and twice the price of Claude Opus 5.5 and Gemini 4 Carbon."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The launch video above was reportedly made by Astra itself. Below is a summary of the benchmarks and launch-day use cases."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/ff4af095e508f63fe2b100c3-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API price per million tokens compared (OpenAI, Anthropic, Google pricing pages)",
+			"caption": [
+				{
+					"text": "API price per million tokens compared (OpenAI, Anthropic, Google pricing pages)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Benchmarks: first on 6 of 8 in OpenAI's results, second in independent evaluation"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/8fa8aa1514c5bdf28e105b46-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "GPT-6.3 Astra benchmark scores compared (OpenAI announcement)",
+			"caption": [
+				{
+					"text": "GPT-6.3 Astra benchmark scores compared (OpenAI announcement)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On 6 of the 8 benchmarks OpenAI published, GPT-6.3 Astra scored higher than Fable 5.2, Opus 5.5 and Gemini 4 Neon. On a legal work evaluation it scored 17.5%, more than double Fable 5.2's 7.2%. On the agentic coding evaluation Terminal-Bench 4.1, it outscored Fable 5.2 at about one-eleventh of the cost ($4.40 per task)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fable 5.2 scored slightly higher on the overall index and on FrontierCode."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In independent evaluations, it ranks second of 111 models on the Artificial Analysis overall index and first on Arena WebDev (1,829 points), a voting comparison of web development results (as of December 12)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Source: "
+				},
+				{
+					"text": "openai.com/index/introducing-gpt-6-3-astra",
+					"href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "artificialanalysis.ai/models/gpt-6-3-astra",
+					"href": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "arena.ai/leaderboard/webdev",
+					"href": "https://arena.ai/leaderboard/webdev"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "12 hours overnight, about 250,000 lines of code cleaned up (Claire Vo)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/1d5439712865cc8377272d47.png",
+			"width": 1450,
+			"height": 1190,
+			"alt": "Claire Vo's hands-on review of GPT-6.3 Astra (Lenny's Newsletter)",
+			"caption": [
+				{
+					"text": "Claire Vo's hands-on review of GPT-6.3 Astra (Lenny's Newsletter)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It cleaned up about 250,000 lines of code overnight. Claire Vo, host of How I AI, a podcast about how people use AI, got early access to Astra before launch and ran it for 12 hours in Codex's Persistent mode."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seventy helper AIs that split up the work (subagents) deleted about 250,000 lines of code across three repositories. After a review designed to deliberately look for weak spots, the work was organized into 9 PRs (code change requests)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, Vo described Astra as \"a great engineer but a terrible PM.\" The point is that it gets absorbed in the task in front of it and loses the wider view."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+					"href": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "26 PRs in 20 minutes, but tied for last on overall score (Every)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/78ce269414ca87306d714bd4.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Every's junior engineer evaluation results (Every)",
+			"caption": [
+				{
+					"text": "Every's junior engineer evaluation results (Every)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/31b44139f8a64a59d6c6122e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It opened 26 PRs in 20 minutes, and 21 of them were good enough to approve. This was an in-house test by Every, a US company that makes an AI newsletter and apps, which gave its backlog of development work to Astra before launch. Claude Opus 5.5, which opened the next most, had 10 approvable out of 11."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, its overall score, which also rated the quality of the work, was 0.53, tied with Gemini for the lowest. According to Every, this was because it rushed into work that had not been decided yet or was already finished."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every also shared a case where Persistent mode cut the latency of its in-house video editing tool from 0.701 seconds to 0.019 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "x.com/danshipper/status/2131467108550905874",
+					"href": "https://x.com/danshipper/status/2131467108550905874"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Listening to a composer's 500 tracks to find classification errors (Michael Wall)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/743cafa60dc15019e8a10877.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "3D hand anatomy built from a piano performance video (Michael Wall)",
+			"caption": [
+				{
+					"text": "3D hand anatomy built from a piano performance video (Michael Wall)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/4918f0d29bf1e78b68210d9f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Composer Michael Wall had Astra listen twice to each of the more than 500 tracks in Wall's own licensing catalog. Astra summarized the structure, key, tempo, time signature and instrumentation of each track, and pointed out a few that might have been misclassified."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On a track commissioned by a choreographer 20 years ago, it listened to the recorded speech and estimated that it came from certain regions of South Africa. It then used the release date and Wall's Gmail to find the original commission, worked out the context, and translated the speech into English."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows the result after Astra watched and listened to a piano performance Wall filmed on a phone: it overlays the fingering and the bones, muscles and nerves of the hand in Blender 3D. Wall tried it early as part of a ChatGPT Pro user test group."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "x.com/sound4movement/status/2131466762399162531",
+					"href": "https://x.com/sound4movement/status/2131466762399162531"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Analyzing a bug screen recording in 25.9 seconds for about 10 cents (Flavio Copes)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/118842ba15334ddaa5b25c27.png",
+			"width": 1300,
+			"height": 1070,
+			"alt": "Analysis of a bug screen recording (Flavio Copes)",
+			"caption": [
+				{
+					"text": "Analysis of a bug screen recording (Flavio Copes)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/e901b73fc54c504e67d6d23d.png",
+			"width": 1350,
+			"height": 330,
+			"alt": "Comment on a performance fix, 20 hours versus 1 hour (Reddit)",
+			"caption": [
+				{
+					"text": "Comment on a performance fix, 20 hours versus 1 hour (Reddit)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Flavio Copes, an author of programming books, sent a short bug screen recording with voice narration and an alert sound through the API, without any hints. Astra rewatched the video in four passes, zoomed in on the problem section, and found the moment where a red error alert and a wrong price appeared and disappeared within 0.4 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It took 25.9 seconds and cost about 10 cents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An anonymous Reddit user said 20 hours of manual work on their app's performance had not made it any faster, but Astra found a 70% improvement in one hour. Which app it was and how it was measured were not disclosed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "flaviocopes.com/gpt-6-3-astra",
+					"href": "https://flaviocopes.com/gpt-6-3-astra/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "reddit.com/r/codex/comments/1yilbbd/comment/19tzki4j4ulz8",
+					"href": "https://www.reddit.com/r/codex/comments/1yilbbd/comment/19tzki4j4ulz8/"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Complete deliverables: a training video and a browser game (Louie Peters, Theo)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/e375b0ee28b37cf65c6555d6.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Part of a video made from training slides (Louie Peters)",
+			"caption": [
+				{
+					"text": "Part of a video made from training slides (Louie Peters)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/4d7f035f751ce7c946777bbe.jpg"
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/0d3d4acdd41056e75f43feae.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Browser game Slopwater (Theo)",
+			"caption": [
+				{
+					"text": "Browser game Slopwater (Theo)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/85acbad35a789785382a343a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some people had it produce complete deliverables. Louie Peters, CEO of the AI education company Towards AI, handed over slides and demos for training investment bank traders, and Astra made this video with Codex Cloud and Blender. Reportedly, nothing was edited by hand, from the demo testing and scene animation to the music."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Theo, a YouTuber and CEO of the company behind the AI chat app T3 Chat, shared Slopwater, a browser game made with Astra, and mentioned having played it for hours already."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "linkedin.com/feed/update/urn:li:activity:7537239280608399361",
+					"href": "https://www.linkedin.com/feed/update/urn:li:activity:7537239280608399361/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "x.com/theo/status/2131472985521607127",
+					"href": "https://x.com/theo/status/2131472985521607127"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Examples from OpenAI staff: a whiteboard prototype, a library rewrite, a golf swing"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/c27ed8bc0ad07de2fe0351e0.png",
+			"width": 1180,
+			"height": 1772,
+			"alt": "Thariq's whiteboard prototype (X)",
+			"caption": [
+				{
+					"text": "Thariq's whiteboard prototype (X)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/a8e99559697d2527faf33f20.png",
+			"width": 1180,
+			"height": 868,
+			"alt": "jason's Persistent mode example (X)",
+			"caption": [
+				{
+					"text": "jason's Persistent mode example (X)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/3840b72994ce331ee9e596e4.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "3D reconstruction of a golf swing (Soo Lee)",
+			"caption": [
+				{
+					"text": "3D reconstruction of a golf swing (Soo Lee)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/fb4019ad0f39806b5a2b0340.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI staff shared examples too. Thariq, who moved over from the Claude Code team, handed over a video of a screen draft being sketched on a whiteboard with a spoken explanation, and got back a clickable prototype. jason, who created the open-source library instructor, reported rebuilding it with Codex, with half the code and one-fortieth of the latency."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Soo Lee put in two videos of mishit golf swings and one line: \"What should I fix first in my swing?\" Astra analyzed the sound of impact and the motion together and reconstructed the swing in 3D. It showed the right heel already lifting before the ball was struck. After fixing that, Lee reportedly made an eagle in the next round."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "x.com/trq212/status/2131482656366121032",
+					"href": "https://x.com/trq212/status/2131482656366121032"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "x.com/jxnlco/status/2131467472536781021",
+					"href": "https://x.com/jxnlco/status/2131467472536781021"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "threads.com/@soo.openai/post/Dg0nrFyAKIQ",
+					"href": "https://www.threads.com/@soo.openai/post/Dg0nrFyAKIQ"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Tracking a bronchoscope's position from bronchoscopy video (Park Hyung-jun)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/033208602d4a9911bf063969.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Bronchoscope position estimate on screen (Park Hyung-jun)",
+			"caption": [
+				{
+					"text": "Bronchoscope position estimate on screen (Park Hyung-jun)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/07be1e4f0d2028667395ba6c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Park Hyung-jun, a pulmonologist at a general hospital, saw OpenAI's tennis demo (which recovered the ball's 3D flight path from match video). Park then gave Astra bronchoscopy video and asked it to build something similar."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This video is the result. It draws a map of the bronchial tree next to the scope view, then estimates and marks which branch the scope is currently near. Sections where the view is blocked are marked \"location unknown.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Park said it cannot yet keep up when a person turns the scope quickly, but it gives an easy view of roughly where the scope is."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "threads.com/@ed_hjpark/post/Dg1Je2DE89h",
+					"href": "https://www.threads.com/@ed_hjpark/post/Dg1Je2DE89h"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The same circuit board design: Astra in 35 minutes, Fable 5.2 in 114 minutes (Cubroid CEO)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/eec7a2f0083648b15ebe9954.jpg",
+			"width": 720,
+			"height": 900,
+			"alt": "Final frame of the KiCad board design comparison (Cubroid CEO)",
+			"caption": [
+				{
+					"text": "Final frame of the KiCad board design comparison (Cubroid CEO)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This comparison gave the same circuit board design to Claude Fable 5.2 and Astra separately. The CEO of Cubroid, a robot coding education company for children, ran it in the circuit board design program KiCad, and both models completed the board."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra took 35 minutes and Fable 5.2 took 114 minutes. The costs shown in the video are $13.80 for Astra and $40.94 for Fable 5.2."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, this compares only speed and cost. The quality of the designs, such as the boards' signal integrity, has not been verified yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "threads.com/@cubroid_ceo/post/Dg1FLu0CfSK",
+					"href": "https://www.threads.com/@cubroid_ceo/post/Dg1FLu0CfSK"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Structural analysis from a 29-year potter's equipment drawings (Park Il-jun)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/438fbff95c6a85f70c154faf.jpg",
+			"width": 1324,
+			"height": 757,
+			"alt": "3D drawing of a workshop stacker (Park Il-jun)",
+			"caption": [
+				{
+					"text": "3D drawing of a workshop stacker (Park Il-jun)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Park Il-jun has made pottery for 29 years and builds the kilns, CNC machines and mold equipment used in the studio. To design a rig for handling molds that weigh more than 50 kg, Park gave Astra the full drawings of a self-built stacker (equipment for lifting heavy objects)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The original plan was to build new equipment, but Astra first suggested adding an attachment to the existing stacker. So Park set the goal as the structural design for the load and the mounting position, also got a structural analysis of the tilting function that was needed, and plans to weld it next week."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "threads.com/@iljoon_park/post/Dg1A3jJk6oO",
+					"href": "https://www.threads.com/@iljoon_park/post/Dg1A3jJk6oO"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Reviewing AI video, images and voice (Noahmungmung)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/24874502d7e6ae04e9e45dc6.jpg",
+			"width": 837,
+			"height": 640,
+			"alt": "AI video error review results (Noahmungmung)",
+			"caption": [
+				{
+					"text": "AI video error review results (Noahmungmung)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/0d6a6472e7bac3bf6542ed2f.jpg",
+			"width": 837,
+			"height": 389,
+			"alt": "AI image anatomy error review results (Noahmungmung)",
+			"caption": [
+				{
+					"text": "AI image anatomy error review results (Noahmungmung)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/7840e9454dd4c547de8183a0.jpg",
+			"width": 1172,
+			"height": 673,
+			"alt": "Ableton Live session screen (Noahmungmung)",
+			"caption": [
+				{
+					"text": "Ableton Live session screen (Noahmungmung)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Noahmungmung, who makes AI videos and images, tried Astra for quality review. It found every error in 7 AI videos chosen to be deliberately difficult, and got all 8 anatomy-error questions right, picked from tens of thousands of generated images."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Noahmungmung also tried pronunciation review of AI voice. Normally, speech-to-text (STT) is run and a person re-listens only to the suspicious sections. Here, Astra listened directly, and its judgments all matched the results of an earlier manual review. Noahmungmung added that the sample was not large."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Noahmungmung also shared a case of asking in one line for \"music like Anyma's Eternity\" in Ableton Live, a music program used by composers, and getting a track in 16 minutes 50 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "threads.com/@noahmungmung/post/Dg00IzEE40V",
+					"href": "https://www.threads.com/@noahmungmung/post/Dg00IzEE40V"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "threads.com/@noahmungmung/post/Dg08rksk0H0",
+					"href": "https://www.threads.com/@noahmungmung/post/Dg08rksk0H0"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Points to weigh"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are points to weigh as well. OpenAI itself explained that Astra 6.3 is more likely than before to keep working past warnings or to take actions beyond what the user asked for. In Every's senior engineer evaluation, turning on Persistent mode made it take on too much, and its score actually dropped."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also, many of the cases above come from people with pre-release access or from self-run tests by individuals."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Looking at these cases, it seems that while Astra handles long tasks quickly and in volume, setting the direction and checking the results still falls to people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Launch announcement: "
+				},
+				{
+					"text": "Introducing GPT-6.3 Astra (OpenAI)",
+					"href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "OpenAI model page",
+					"href": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Claude API pricing",
+					"href": "https://platform.claude.com/docs/en/about-claude/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gemini API pricing",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.3 Astra launch video (OpenAI)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API price per million tokens compared (OpenAI, Anthropic, Google pricing pages)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/3e922e2f3cb7dedd35ae7e4a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "GPT-6.3 Astra benchmark scores compared (OpenAI announcement)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/3f8ea00555591473e52db50b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Claire Vo's hands-on review of GPT-6.3 Astra (Lenny's Newsletter)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/1d5439712865cc8377272d47.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Every's junior engineer evaluation results (Every)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/31b44139f8a64a59d6c6122e.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "3D hand anatomy built from a piano performance video (Michael Wall)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/4918f0d29bf1e78b68210d9f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Analysis of a bug screen recording (Flavio Copes)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/118842ba15334ddaa5b25c27.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Comment on a performance fix, 20 hours versus 1 hour (Reddit)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/e901b73fc54c504e67d6d23d.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Part of a video made from training slides (Louie Peters)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/4d7f035f751ce7c946777bbe.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Browser game Slopwater (Theo)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/85acbad35a789785382a343a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Thariq's whiteboard prototype (X)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/c27ed8bc0ad07de2fe0351e0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "jason's Persistent mode example (X)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/a8e99559697d2527faf33f20.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "3D reconstruction of a golf swing (Soo Lee)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/fb4019ad0f39806b5a2b0340.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Bronchoscope position estimate on screen (Park Hyung-jun)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/07be1e4f0d2028667395ba6c.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Final frame of the KiCad board design comparison (Cubroid CEO)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/eec7a2f0083648b15ebe9954.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "3D drawing of a workshop stacker (Park Il-jun)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/438fbff95c6a85f70c154faf.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI video error review results (Noahmungmung)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/24874502d7e6ae04e9e45dc6.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI image anatomy error review results (Noahmungmung)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/0d6a6472e7bac3bf6542ed2f.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Ableton Live session screen (Noahmungmung)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/7840e9454dd4c547de8183a0.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-12-gpt-63-astra-cases",
+	"sourceSha256": "f0f2037ce6ebe2a279607116a6dd2f2f7936e5752afed7847568f3fbb08ffef3",
+	"sourceUpdatedAt": "2026-12-12T03:56:36.833+00:00",
+	"translationPublishedAt": "2026-12-12T04:11:19.500Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-12T04:11:19.500Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-12T04:11:25.270Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/3e922e2f3cb7dedd35ae7e4a.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/ff4af095e508f63fe2b100c3-en.png",
+				"sourceSha256": "3e922e2f3cb7dedd35ae7e4a273bdd390a479ebf9b1d89d63b3eff93593cc508",
+				"translatedSha256": "ff4af095e508f63fe2b100c328199de94362b50cd2d44f020f2707377f24a151"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/3f8ea00555591473e52db50b.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/8fa8aa1514c5bdf28e105b46-en.png",
+				"sourceSha256": "3f8ea00555591473e52db50be74561f987b8ab526527a4ebb3acfb285a3a52f0",
+				"translatedSha256": "8fa8aa1514c5bdf28e105b465825a3d8be83f84c5d4fdb589271240a761415ce"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/1d5439712865cc8377272d47.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/1d5439712865cc8377272d47.png",
+				"sourceSha256": "1d5439712865cc8377272d475f111068f7a456710f2557f6f10da4165fd4279d",
+				"translatedSha256": "1d5439712865cc8377272d475f111068f7a456710f2557f6f10da4165fd4279d"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/118842ba15334ddaa5b25c27.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/118842ba15334ddaa5b25c27.png",
+				"sourceSha256": "118842ba15334ddaa5b25c27586d27c4a91dc23c16b660b6696855120e039fd6",
+				"translatedSha256": "118842ba15334ddaa5b25c27586d27c4a91dc23c16b660b6696855120e039fd6"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/e901b73fc54c504e67d6d23d.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/e901b73fc54c504e67d6d23d.png",
+				"sourceSha256": "e901b73fc54c504e67d6d23d5a20d35985209564294cb0d0ac1ee053fcfc0e62",
+				"translatedSha256": "e901b73fc54c504e67d6d23d5a20d35985209564294cb0d0ac1ee053fcfc0e62"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/c27ed8bc0ad07de2fe0351e0.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/c27ed8bc0ad07de2fe0351e0.png",
+				"sourceSha256": "c27ed8bc0ad07de2fe0351e01fd34ed670a33c62890a9b59f64972b74e594a9e",
+				"translatedSha256": "c27ed8bc0ad07de2fe0351e01fd34ed670a33c62890a9b59f64972b74e594a9e"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/a8e99559697d2527faf33f20.png",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/a8e99559697d2527faf33f20.png",
+				"sourceSha256": "a8e99559697d2527faf33f208cf21283928b0657929b5fb465966e6b438622de",
+				"translatedSha256": "a8e99559697d2527faf33f208cf21283928b0657929b5fb465966e6b438622de"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/eec7a2f0083648b15ebe9954.jpg",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/eec7a2f0083648b15ebe9954.jpg",
+				"sourceSha256": "eec7a2f0083648b15ebe99546027b32119186a7a17c1b73b17455144e39a3541",
+				"translatedSha256": "eec7a2f0083648b15ebe99546027b32119186a7a17c1b73b17455144e39a3541"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/438fbff95c6a85f70c154faf.jpg",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/438fbff95c6a85f70c154faf.jpg",
+				"sourceSha256": "438fbff95c6a85f70c154fafcf7404f458396d620d7931e8c4a9cf9f53af3a08",
+				"translatedSha256": "438fbff95c6a85f70c154fafcf7404f458396d620d7931e8c4a9cf9f53af3a08"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/24874502d7e6ae04e9e45dc6.jpg",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/24874502d7e6ae04e9e45dc6.jpg",
+				"sourceSha256": "24874502d7e6ae04e9e45dc6b2016123bbac18fd27b056c3a4aeaabb236c37d0",
+				"translatedSha256": "24874502d7e6ae04e9e45dc6b2016123bbac18fd27b056c3a4aeaabb236c37d0"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/0d6a6472e7bac3bf6542ed2f.jpg",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/0d6a6472e7bac3bf6542ed2f.jpg",
+				"sourceSha256": "0d6a6472e7bac3bf6542ed2fee536bf0044157af36889aacb4d0f30ed9d375ce",
+				"translatedSha256": "0d6a6472e7bac3bf6542ed2fee536bf0044157af36889aacb4d0f30ed9d375ce"
+			},
+			{
+				"source": "/blog/2026-12-12-gpt-63-astra-cases/7840e9454dd4c547de8183a0.jpg",
+				"translated": "/blog/2026-12-12-gpt-63-astra-cases/7840e9454dd4c547de8183a0.jpg",
+				"sourceSha256": "7840e9454dd4c547de8183a033661071feda788652fd5a5807404694f38aac32",
+				"translatedSha256": "7840e9454dd4c547de8183a033661071feda788652fd5a5807404694f38aac32"
+			}
+		]
+	}
+}
