@@ -1,0 +1,957 @@
+{
+	"slug": "2026-12-12-gpt-63-astra-cases",
+	"title": "OpenAI GPT-6.3 Astra 출시, Claude Fable 5.2급 점수에 과제당 비용은 4분의 1",
+	"description": "OpenAI가 12월 11일(미국 시간) GPT-6.3 Astra를 출시했습니다. Artificial Analysis 종합 지수에서 Claude Fable 5.2보다 0.8점 낮은 2위이고 과제당 비용은 약 4분의 1입니다. OpenAI 발표 벤치마크와 독립 평가, 밤새 코드 약 25만 줄을 정리한 사례부터 기관지 내시경 위치 추정까지 출시 첫날 활용 사례를 정리했습니다.",
+	"publishedAt": "2026-12-12T04:00:02.029Z",
+	"updatedAt": "2026-12-12T03:56:36.833+00:00",
+	"readingMinutes": 10,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/67549b8f9d293801c1f99b20.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "GPT-6.3 Astra 출시 영상 (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-6.3 Astra 출시 영상 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 11일(미국 시간) GPT-6.3 Astra를 출시했습니다. 독립 평가 기관 Artificial Analysis의 종합 지수에서 64.0점으로 Claude Fable 5.2(64.8점) 다음 2위이고, 과제당 비용은 6.13달러(약 8,100원)로 Fable 5.2(26.54달러)의 약 4분의 1입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상과 소리를 그대로 이해하고, 새 Persistent 모드로는 몇 시간, 길게는 하루 넘게 혼자 일합니다. ChatGPT Plus(한국 월 2만 9,000원) 이상과 Codex에서 바로 쓰고, 사용량은 GPT-6.2 Astra의 3배입니다. API 값은 100만 토큰당 입력 8달러(약 1만 600원), 출력 40달러(약 5만 3,000원)로 Fable 5.2와 같고, Claude Opus 5.5와 Gemini 4 Carbon의 두 배입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "위 출시 영상도 Astra가 직접 만들었다고 합니다. 벤치마크와 출시 첫날 활용 사례를 정리했습니다 🧵"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/3e922e2f3cb7dedd35ae7e4a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API 100만 토큰당 값 비교 (OpenAI, Anthropic, Google 요금표)",
+			"caption": [
+				{
+					"text": "API 100만 토큰당 값 비교 (OpenAI, Anthropic, Google 요금표)"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "벤치마크: OpenAI 발표 8개 중 6개 1위, 독립 평가 2위"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/3f8ea00555591473e52db50b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "GPT-6.3 Astra 벤치마크 점수 비교 (OpenAI 발표)",
+			"caption": [
+				{
+					"text": "GPT-6.3 Astra 벤치마크 점수 비교 (OpenAI 발표)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 공개한 벤치마크 8개 중 6개에서 GPT-6.3 Astra가 Fable 5.2, Opus 5.5, Gemini 4 Neon보다 높았습니다. 법률 업무 평가는 17.5%로 Fable 5.2(7.2%)의 두 배를 넘었고, 에이전트 코딩 평가 Terminal-Bench 4.1에서는 Fable 5.2보다 높은 점수를 약 11분의 1 비용(과제당 4.40달러, 약 5,800원)으로 냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "종합 지수와 FrontierCode에서는 Fable 5.2가 조금 높았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가에서는 Artificial Analysis 종합 지수 111개 모델 중 2위, 웹 개발 결과 비교 투표인 Arena WebDev 1위(1,829점)입니다(12월 12일 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "openai.com/index/introducing-gpt-6-3-astra",
+					"href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "artificialanalysis.ai/models/gpt-6-3-astra",
+					"href": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "arena.ai/leaderboard/webdev",
+					"href": "https://arena.ai/leaderboard/webdev"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "밤새 12시간, 코드 약 25만 줄 정리 (Claire Vo)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/1d5439712865cc8377272d47.png",
+			"width": 1450,
+			"height": 1190,
+			"alt": "Claire Vo의 GPT-6.3 Astra 사용기 (Lenny's Newsletter)",
+			"caption": [
+				{
+					"text": "Claire Vo의 GPT-6.3 Astra 사용기 (Lenny's Newsletter)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "밤새 코드 약 25만 줄을 정리했습니다. AI 활용법 팟캐스트 How I AI 진행자 Claire Vo는 출시 전에 미리 받은 Astra를 Codex의 Persistent 모드로 12시간 돌렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일을 나눠 맡는 보조 AI(서브에이전트) 70개가 저장소 세 곳에서 코드 약 25만 줄을 지웠고, 일부러 허점을 찾는 검토를 거쳐 PR(코드 변경 요청) 9개로 정리했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 그는 Astra를 '뛰어난 엔지니어지만 형편없는 PM'이라고 평가했습니다. 눈앞의 작업에만 몰두해 시야가 좁아진다는 뜻입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+					"href": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "20분 만에 PR 26개, 종합 점수는 공동 최하위 (Every)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/78ce269414ca87306d714bd4.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Every의 주니어 엔지니어 평가 결과 (Every)",
+			"caption": [
+				{
+					"text": "Every의 주니어 엔지니어 평가 결과 (Every)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/31b44139f8a64a59d6c6122e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "20분 만에 PR 26개를 열었고, 그중 21개는 승인할 수 있는 수준이었습니다. AI 뉴스레터와 앱을 만드는 미국 회사 Every가 출시 전에 미리 받은 Astra에 밀린 개발 업무를 맡긴 자체 테스트입니다. 다음으로 많았던 Claude Opus 5.5는 11개 중 10개였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 결과물의 질까지 매긴 종합 점수는 0.53으로 Gemini와 함께 가장 낮았습니다. 아직 결정되지 않았거나 이미 끝난 일까지 서둘러 손댔기 때문이라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every는 Persistent 모드로 사내 영상 편집 도구의 지연을 0.701초에서 0.019초로 줄인 사례도 공유했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "x.com/danshipper/status/2131467108550905874",
+					"href": "https://x.com/danshipper/status/2131467108550905874"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "작곡가의 곡 500곡을 듣고 분류 오류 찾기 (Michael Wall)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/743cafa60dc15019e8a10877.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "피아노 연주 영상으로 만든 손 해부학 3D (Michael Wall)",
+			"caption": [
+				{
+					"text": "피아노 연주 영상으로 만든 손 해부학 3D (Michael Wall)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/4918f0d29bf1e78b68210d9f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "작곡가 Michael Wall은 직접 만들어 라이선스로 파는 500곡이 넘는 곡을 Astra에게 두 번씩 들려줬습니다. Astra는 곡마다 구조, 조성, 템포, 박자, 악기 구성을 정리했고, 분류가 잘못됐을 수 있는 곡 몇 개를 짚어 냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "20년 전 안무가의 의뢰로 만든 곡에서는 녹음된 말을 듣고 남아프리카공화국 몇몇 지역의 말이라고 추정했습니다. 이어 발매일과 그의 Gmail로 당시 의뢰를 찾아 맥락을 잡고 영어로 번역했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 그가 휴대폰으로 찍은 피아노 연주를 Astra가 보고 들은 뒤, 손가락 운지와 손의 뼈, 근육, 신경을 Blender 3D로 겹쳐 보여 준 결과입니다. 그는 ChatGPT Pro 사용자 테스트 그룹으로 미리 써 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "x.com/sound4movement/status/2131466762399162531",
+					"href": "https://x.com/sound4movement/status/2131466762399162531"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "버그 화면 녹화를 25.9초, 약 10센트에 분석 (Flavio Copes)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/118842ba15334ddaa5b25c27.png",
+			"width": 1300,
+			"height": 1070,
+			"alt": "버그 화면 녹화 분석 결과 (Flavio Copes)",
+			"caption": [
+				{
+					"text": "버그 화면 녹화 분석 결과 (Flavio Copes)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/e901b73fc54c504e67d6d23d.png",
+			"width": 1350,
+			"height": 330,
+			"alt": "20시간 대 1시간 성능 개선 댓글 (Reddit)",
+			"caption": [
+				{
+					"text": "20시간 대 1시간 성능 개선 댓글 (Reddit)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개발서 저자 Flavio Copes는 목소리 설명과 경고음이 든 짧은 버그 화면 녹화를 아무 힌트 없이 API로 넘겼습니다. Astra는 영상을 네 번 나눠 다시 보며 문제 구간을 확대했고, 0.4초 동안 빨간 오류 알림과 잘못된 가격이 떴다 사라지는 장면을 찾았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "걸린 시간은 25.9초, 비용은 약 10센트(약 130원)였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reddit의 한 익명 사용자는 자기 앱 성능을 20시간 동안 직접 손봐도 빨라지지 않았는데, Astra가 1시간 만에 70% 개선점을 찾았다고 했습니다. 어떤 앱을 어떻게 쟀는지는 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "flaviocopes.com/gpt-6-3-astra",
+					"href": "https://flaviocopes.com/gpt-6-3-astra/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "reddit.com/r/codex/comments/1yilbbd/comment/19tzki4j4ulz8",
+					"href": "https://www.reddit.com/r/codex/comments/1yilbbd/comment/19tzki4j4ulz8/"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "결과물을 통째로: 교육 영상과 브라우저 게임 (Louie Peters, Theo)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/e375b0ee28b37cf65c6555d6.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "교육 슬라이드로 만든 영상 일부 (Louie Peters)",
+			"caption": [
+				{
+					"text": "교육 슬라이드로 만든 영상 일부 (Louie Peters)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/4d7f035f751ce7c946777bbe.jpg"
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/0d3d4acdd41056e75f43feae.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "브라우저 게임 Slopwater (Theo)",
+			"caption": [
+				{
+					"text": "브라우저 게임 Slopwater (Theo)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/85acbad35a789785382a343a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "결과물을 통째로 만든 사례도 있습니다. AI 교육 회사 Towards AI의 CEO Louie Peters는 투자은행 트레이더 교육용 슬라이드와 데모를 넘겼고, Astra가 Codex Cloud와 Blender로 이 영상을 만들었습니다. 데모 테스트, 장면 애니메이션, 음악까지 사람이 손으로 편집한 부분은 없다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유튜버이자 AI 채팅 앱 T3 Chat을 만드는 회사의 CEO인 Theo는 Astra로 만든 브라우저 게임 Slopwater를 공개하며, 자기도 몇 시간째 하고 있다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "linkedin.com/feed/update/urn:li:activity:7537239280608399361",
+					"href": "https://www.linkedin.com/feed/update/urn:li:activity:7537239280608399361/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "x.com/theo/status/2131472985521607127",
+					"href": "https://x.com/theo/status/2131472985521607127"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "OpenAI 직원들의 사례: 화이트보드 시제품, 라이브러리 재작성, 골프 스윙"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/c27ed8bc0ad07de2fe0351e0.png",
+			"width": 1180,
+			"height": 1772,
+			"alt": "Thariq의 화이트보드 시제품 사례 (X)",
+			"caption": [
+				{
+					"text": "Thariq의 화이트보드 시제품 사례 (X)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/a8e99559697d2527faf33f20.png",
+			"width": 1180,
+			"height": 868,
+			"alt": "jason의 Persistent 모드 사례 (X)",
+			"caption": [
+				{
+					"text": "jason의 Persistent 모드 사례 (X)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/3840b72994ce331ee9e596e4.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "골프 스윙 3D 재구성 영상 (Soo Lee)",
+			"caption": [
+				{
+					"text": "골프 스윙 3D 재구성 영상 (Soo Lee)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/fb4019ad0f39806b5a2b0340.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI 직원들이 공유한 사례도 있습니다. Claude Code 팀에서 옮겨 온 Thariq는 화이트보드에 화면 초안을 그리며 말로 설명한 영상을 넘겨 눌러 볼 수 있는 시제품을 받았습니다. 오픈소스 라이브러리 instructor를 만든 jason은 Codex로 이를 다시 만들어 코드는 절반, 지연 시간은 40분의 1로 줄였다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Soo Lee는 빗맞은 골프 스윙 영상 두 개와 '내 스윙에서 뭐부터 고치면 좋을까?' 한 줄을 넣었습니다. Astra가 타격음과 동작을 함께 분석해 3D로 재구성하자 공이 맞기 전에 오른발 뒤꿈치가 이미 들려 있었고, 이를 고친 다음 라운드에서 이글을 했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "x.com/trq212/status/2131482656366121032",
+					"href": "https://x.com/trq212/status/2131482656366121032"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "x.com/jxnlco/status/2131467472536781021",
+					"href": "https://x.com/jxnlco/status/2131467472536781021"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "threads.com/@soo.openai/post/Dg0nrFyAKIQ",
+					"href": "https://www.threads.com/@soo.openai/post/Dg0nrFyAKIQ"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "기관지 내시경 영상으로 내시경 위치 추적 (박형준)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/033208602d4a9911bf063969.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "기관지 내시경 위치 추정 화면 (박형준)",
+			"caption": [
+				{
+					"text": "기관지 내시경 위치 추정 화면 (박형준)"
+				}
+			],
+			"poster": "/blog/2026-12-12-gpt-63-astra-cases/07be1e4f0d2028667395ba6c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "종합병원 호흡기내과 의사 박형준 님은 OpenAI의 테니스 데모(경기 영상에서 공이 날아간 3D 궤적을 복원)를 보고, 기관지 내시경 영상을 넣어 비슷하게 만들어 보라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그 결과가 이 영상입니다. 내시경 화면 옆에 기관지 지도를 그리고, 지금 내시경이 어느 가지 근처에 있는지 추정해 표시합니다. 시야가 가려진 구간은 '위치 미확인'으로 둡니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그는 사람이 내시경을 빠르게 돌리는 속도는 아직 못 따라오지만, 내시경이 대략 어디쯤 있는지는 편하게 보여 준다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "threads.com/@ed_hjpark/post/Dg1Je2DE89h",
+					"href": "https://www.threads.com/@ed_hjpark/post/Dg1Je2DE89h"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "같은 회로 기판 설계, Astra 35분 대 Fable 5.2 114분 (큐브로이드 CEO)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/eec7a2f0083648b15ebe9954.jpg",
+			"width": 720,
+			"height": 900,
+			"alt": "KiCad 기판 설계 비교 마지막 장면 (큐브로이드 CEO)",
+			"caption": [
+				{
+					"text": "KiCad 기판 설계 비교 마지막 장면 (큐브로이드 CEO)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 회로 기판 설계를 Claude Fable 5.2와 Astra에 각각 맡긴 비교입니다. 어린이 로봇 코딩 교육 회사 큐브로이드의 CEO가 회로 기판 설계 프로그램 KiCad에서 돌렸고, 둘 다 기판을 완성했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "걸린 시간은 Astra 35분, Fable 5.2 114분이었습니다. 영상에 표시된 비용은 Astra 13.80달러(약 1만 8,000원), Fable 5.2 40.94달러(약 5만 4,000원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 속도와 비용만 비교한 결과이고, 기판의 신호 품질 같은 설계 완성도는 아직 검증되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "threads.com/@cubroid_ceo/post/Dg1FLu0CfSK",
+					"href": "https://www.threads.com/@cubroid_ceo/post/Dg1FLu0CfSK"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "29년 차 도예가의 장비 도면으로 구조 분석 (박일준)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/438fbff95c6a85f70c154faf.jpg",
+			"width": 1324,
+			"height": 757,
+			"alt": "작업실 스태커 3D 도면 (박일준)",
+			"caption": [
+				{
+					"text": "작업실 스태커 3D 도면 (박일준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "29년째 도자기를 만들며 가마, CNC, 몰드 장비까지 직접 만들어 쓰는 박일준 님은 50kg이 넘는 몰드를 다룰 기구를 설계하려고, 직접 만든 스태커(무거운 물건을 들어 올리는 장비) 도면을 Astra에 통째로 넣었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원래는 새 장비를 만들 생각이었는데, Astra가 기존 스태커에 부착 장치를 다는 쪽을 먼저 제안했습니다. 그래서 하중과 부착 위치의 구조 설계를 목표로 잡았고, 필요했던 기울이기 기능의 구조 분석까지 받아 다음 주에 직접 용접한다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "threads.com/@iljoon_park/post/Dg1A3jJk6oO",
+					"href": "https://www.threads.com/@iljoon_park/post/Dg1A3jJk6oO"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "AI 영상, 이미지, 음성 검수 (노아멍멍)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/24874502d7e6ae04e9e45dc6.jpg",
+			"width": 837,
+			"height": 640,
+			"alt": "AI 영상 오류 검수 결과 (노아멍멍)",
+			"caption": [
+				{
+					"text": "AI 영상 오류 검수 결과 (노아멍멍)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/0d6a6472e7bac3bf6542ed2f.jpg",
+			"width": 837,
+			"height": 389,
+			"alt": "AI 이미지 해부학 오류 검수 결과 (노아멍멍)",
+			"caption": [
+				{
+					"text": "AI 이미지 해부학 오류 검수 결과 (노아멍멍)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-12-gpt-63-astra-cases/7840e9454dd4c547de8183a0.jpg",
+			"width": 1172,
+			"height": 673,
+			"alt": "Ableton Live 작업 화면 (노아멍멍)",
+			"caption": [
+				{
+					"text": "Ableton Live 작업 화면 (노아멍멍)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 영상과 이미지를 만드는 노아멍멍 님은 Astra를 검수에 써 봤습니다. 일부러 어렵게 고른 AI 영상 7개에서 오류를 모두 찾아냈고, 수만 장의 생성 이미지에서 고른 해부학 오류 문제 8개도 모두 맞혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 음성의 발음 검수도 해 봤습니다. 보통은 받아쓰기(STT)를 돌려 의심 구간만 사람이 다시 듣는데, Astra가 직접 듣고 내린 판단이 그가 예전에 직접 걸러 낸 결과와 모두 같았다고 합니다. 다만 표본이 많지 않다고 덧붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "작곡가들이 쓰는 음악 프로그램 Ableton Live로 'Anyma의 Eternity 같은 음악'을 한 줄로 요청해 16분 50초 만에 곡을 받은 사례도 공유했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "threads.com/@noahmungmung/post/Dg00IzEE40V",
+					"href": "https://www.threads.com/@noahmungmung/post/Dg00IzEE40V"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "threads.com/@noahmungmung/post/Dg08rksk0H0",
+					"href": "https://www.threads.com/@noahmungmung/post/Dg08rksk0H0"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "따져 볼 점"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 점도 있습니다. OpenAI는 Astra 6.3이 경고를 넘어 작업을 이어 가거나 사용자가 요청한 것 이상의 행동을 할 가능성이 이전보다 높다고 직접 설명했습니다. Every의 시니어 엔지니어 평가에서도 Persistent 모드를 켜자 일을 과하게 벌여 점수가 오히려 떨어졌습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "또 위 사례 상당수는 출시 전에 미리 받아 쓴 사람이거나 개인이 직접 해 본 자체 테스트입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사례들을 보면 오래 걸리는 일을 빠르게 많이 해 주는 대신, 방향을 잡고 결과를 확인하는 일은 여전히 사람 몫으로 남는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출시 발표: "
+				},
+				{
+					"text": "Introducing GPT-6.3 Astra (OpenAI)",
+					"href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+				},
+				{
+					"text": ", 요금: "
+				},
+				{
+					"text": "OpenAI 모델 페이지",
+					"href": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Claude API 요금",
+					"href": "https://platform.claude.com/docs/en/about-claude/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gemini API 요금",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.3 Astra 출시 영상 (OpenAI)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/19d26a09d2b2ad1cbd08c04f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API 100만 토큰당 값 비교 (OpenAI, Anthropic, Google 요금표)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/3e922e2f3cb7dedd35ae7e4a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "GPT-6.3 Astra 벤치마크 점수 비교 (OpenAI 발표)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/3f8ea00555591473e52db50b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Claire Vo의 GPT-6.3 Astra 사용기 (Lenny's Newsletter)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/1d5439712865cc8377272d47.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Every의 주니어 엔지니어 평가 결과 (Every)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/31b44139f8a64a59d6c6122e.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "피아노 연주 영상으로 만든 손 해부학 3D (Michael Wall)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/4918f0d29bf1e78b68210d9f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "버그 화면 녹화 분석 결과 (Flavio Copes)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/118842ba15334ddaa5b25c27.png"
+		},
+		{
+			"kind": "png",
+			"caption": "20시간 대 1시간 성능 개선 댓글 (Reddit)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/e901b73fc54c504e67d6d23d.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "교육 슬라이드로 만든 영상 일부 (Louie Peters)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/4d7f035f751ce7c946777bbe.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "브라우저 게임 Slopwater (Theo)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/85acbad35a789785382a343a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Thariq의 화이트보드 시제품 사례 (X)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/c27ed8bc0ad07de2fe0351e0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "jason의 Persistent 모드 사례 (X)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/a8e99559697d2527faf33f20.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "골프 스윙 3D 재구성 영상 (Soo Lee)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/fb4019ad0f39806b5a2b0340.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "기관지 내시경 위치 추정 화면 (박형준)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/07be1e4f0d2028667395ba6c.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "KiCad 기판 설계 비교 마지막 장면 (큐브로이드 CEO)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/eec7a2f0083648b15ebe9954.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "작업실 스태커 3D 도면 (박일준)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/438fbff95c6a85f70c154faf.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI 영상 오류 검수 결과 (노아멍멍)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/24874502d7e6ae04e9e45dc6.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI 이미지 해부학 오류 검수 결과 (노아멍멍)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/0d6a6472e7bac3bf6542ed2f.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Ableton Live 작업 화면 (노아멍멍)",
+			"url": "/blog/2026-12-12-gpt-63-astra-cases/7840e9454dd4c547de8183a0.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-12-gpt-63-astra-cases",
+		"bodySha256": "864be14d71ccda3f3c0192aaf835e0417068a8454fbfe89c14be189245798373",
+		"source": "dashboard",
+		"savedAt": "2026-12-12T03:56:36.833+00:00"
+	}
+}
