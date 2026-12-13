@@ -1,0 +1,635 @@
+{
+	"slug": "2026-12-13-ai-3d-everyone",
+	"title": "사라진 크리스털 팰리스를 Blender로 되살린 사례부터, 일반인도 3D를 만드는 AI 사례 7개를 모았습니다",
+	"description": "1936년 불타 사라진 크리스털 팰리스를 프롬프트 한 번으로 Blender에 다시 지은 사례를 비롯해, 12월 3일 이후 열흘 사이 AI로 건물, 수묵 산수 영상, 게임 3D를 만든 사례와 AI 모델 15개의 같은 조건 비교, 매장 영상 하나로 리얼월드 성수 매장 2층을 Blender에 옮긴 직접 해 본 작업을 정리하고, 로컬 LLM이 늘린 일반인의 GPU 수요를 내년에는 3D 렌더링이 더 넓힐 것이라는 생각을 덧붙였습니다.",
+	"publishedAt": "2026-12-13T09:35:11.809Z",
+	"updatedAt": "2026-12-13T09:34:50.93+00:00",
+	"readingMinutes": 7,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg",
+		"width": 2048,
+		"height": 840,
+		"thumb": {
+			"src": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg",
+			"width": 2048,
+			"height": 840
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/449fae8fc50612bc5ebcac48.mp4",
+			"width": 1920,
+			"height": 804,
+			"alt": "AI가 Blender로 다시 지은 크리스털 팰리스 (X @Dimillian)",
+			"caption": [
+				{
+					"text": "AI가 Blender로 다시 지은 크리스털 팰리스 (X @Dimillian)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "최근 로컬 LLM 성능이 좋아지고 누구나 설치하기 쉬워지면서 GPU를 찾는 일반인이 늘었습니다. 내년에는 이 층이 정말 더 넓어질 것 같습니다. 일반인도 Blender로 3D 렌더링을 할 수 있는 시대가 오기 때문입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 1936년 불타 사라진 런던의 크리스털 팰리스를 AI가 무료 3D 프로그램 Blender로 다시 지은 장면입니다. OpenAI Codex 팀의 Thomas Ricouard는 12월 11일 GPT-6.3 Astra에 자료를 직접 찾아 사진처럼 사실적인 장면과 1분짜리 4K 예고편을 만들라는 프롬프트를 한 번 넣고, 끝에 '나는 자고 있겠다'고 덧붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "장면을 짓는 데 4시간, M5 Max 칩 맥으로 렌더링하는 데 10시간 넘게 걸렸고, 그가 손댄 건 지휘자 동작을 다시 시킨 한 번뿐이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프롬프트에는 참고 문서와 사진을 찾아볼 것, 사람이 나오면 자료를 참고하고 필요한 영상과 애니메이션을 공부할 것, 사진처럼 될 때까지 멈추지 말 것이 들어 있었습니다. 마지막에는 M5 Max 칩 맥에서 Blender Cycles로 4K, 초당 24프레임, 60초 영상을 렌더링해야 하니 시간을 잘 나눠 쓰라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "Thomas Ricouard (X)",
+					"href": "https://x.com/Dimillian/status/2131468152685121921"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프롬프트: "
+				},
+				{
+					"text": "프롬프트 전문 (X)",
+					"href": "https://x.com/Dimillian/status/2131471492412027075"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 OpenAI의 Sharif Shameem도 1966년 불타 영상이 거의 남지 않은 샌프란시스코의 실내 수영장 Sutro Baths를 GPT-6.3 Astra로 Blender에 되살렸습니다. 옛 설계도와 오래된 사진 수백 장을 AI가 직접 찾아 참고했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "Sharif Shameem (X)",
+					"href": "https://x.com/sharifshameem/status/2131470229683548483"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아래는 12월 3일 데모 7개를 모은 뒤 열흘 사이 나온 사례와 제 작업입니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "1. 실제 사진과 나란히 놓은 로열 파빌리온 (sermad)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-ai-3d-everyone/698e26c7476ed705045333c6.jpg",
+			"width": 2048,
+			"height": 840,
+			"alt": "실제 사진(왼쪽)과 Blender 렌더(오른쪽), 로열 파빌리온 주방 (X @sermad)",
+			"caption": [
+				{
+					"text": "실제 사진(왼쪽)과 Blender 렌더(오른쪽), 로열 파빌리온 주방 (X @sermad)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금도 있는 건물은 실제 사진과 나란히 놓고 비교할 수 있습니다. 영국 브라이턴의 왕실 별궁 로열 파빌리온입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "크리에이티브 디렉터 sermad가 12월 12일 공개했습니다. 크리스털 팰리스 영상을 보고 일부러 까다로운 건물로 시험해 봤다고 하고, GPT-6.3 Astra와 Blender로 지금까지 모델링부터 수정, 렌더링에 약 5시간이 걸렸다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1분 55초짜리 4K 영상의 2,760프레임을 렌더링하는 데 Apple M5 Pro 칩 맥으로 모두 10시간 41분이 걸렸습니다. 이미지 왼쪽이 실제 사진, 오른쪽이 Blender 렌더입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공개 페이지에서는 같은 건물을 브라우저에서 3D로 둘러볼 수 있고, Blender 원본 파일(459.6MB)도 내려받을 수 있습니다. 치수와 사진이 적은 곳, 일부 가구는 추정이라고 밝혀 두었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "페이지: "
+				},
+				{
+					"text": "로열 파빌리온 가상 방문 페이지",
+					"href": "https://brighton-pavilion-at-dawn.sermad767290.chatgpt.site/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "sermad (X)",
+					"href": "https://x.com/sermad/status/2131549140966691207"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "2. 평면도 한 장으로 1시간, 콘웨이 홀 (James O'Malley)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/ec47ae43051d1fde362e71c7.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "평면도 한 장으로 1시간 만에 만든 콘웨이 홀 (X @Psythor)",
+			"caption": [
+				{
+					"text": "평면도 한 장으로 1시간 만에 만든 콘웨이 홀 (X @Psythor)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/3d8976bf4c514117837895f9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "옛 평면도 한 장으로 1시간 만에 만든 건물도 있습니다. 런던 중심가의 강연장 콘웨이 홀입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프리랜서 기자 James O'Malley가 12월 11일 GPT-6.3 Astra에 준 자료는 인터넷에서 찾은 옛 평면도 한 장과 가상 투어 링크 하나뿐이었고, 나머지는 직접 찾아보라고 했습니다. 본당은 물론 도서관과 카페, 작은 방들까지 브라우저에서 클릭하며 둘러볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "둘러보는 영상도 AI가 만들었고, 피아노 음악은 시키지 않았는데 알아서 붙였다고 합니다. 이 사례는 Blender가 아니라 웹 3D 도구 three.js로 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "허술한 곳이 몇 군데 있어서 본당에 집중하라고 했다고 덧붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "페이지: "
+				},
+				{
+					"text": "콘웨이 홀 3D 페이지",
+					"href": "https://toys.jamesomalley.co.uk/conwayhall3d/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "James O'Malley (X)",
+					"href": "https://x.com/Psythor/status/2131533997901517224"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "3. 아무도 Blender를 열지 않은 수묵 산수 (Derek Nee)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/78f6a34dd6cf95250259a7f7.mp4",
+			"width": 1920,
+			"height": 804,
+			"alt": "봉우리 570개를 Blender로 렌더링한 수묵 산수 (X @DerekNee)",
+			"caption": [
+				{
+					"text": "봉우리 570개를 Blender로 렌더링한 수묵 산수 (X @DerekNee)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/1d4634504af134946cb1286f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아무도 Blender 화면을 열지 않고 만든 26초짜리 수묵 산수 영상입니다. 사용자 500만 명의 AI 서비스 Flowith의 CEO Derek Nee가 12월 11일 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이미지 모델 Nano Banana 3가 봉우리 16개와 거대한 산 하나를 그렸고, 코드가 이를 3D 공간의 봉우리 570개로 세운 뒤 Blender가 10km를 날아가는 장면을 렌더링했습니다. 코드는 Codex의 GPT-6.3 Astra와 Claude Code의 Claude Opus 5.5가 함께 짰습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 생성 모델은 한 프레임도 쓰지 않았고, 시험 작업까지 Flowith 크레딧 45달러(약 6만 원) 미만이 들었다고 합니다. 코드와 그림은 MIT 라이선스로 공개해 상업적으로 써도 되지만, 음악은 해당하지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코드는 Flowith 캔버스 위에서 짰고, 같은 비행 경로를 브라우저에서 직접 날아 볼 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "페이지: "
+				},
+				{
+					"text": "OpenShanshui 코드 (GitHub)",
+					"href": "https://github.com/flowith-ai/OpenShanshui"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "Derek Nee (X)",
+					"href": "https://x.com/DerekNee/status/2131346725185175783"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "4. 3D 모델 80개를 Blender로 만든 좀비 게임 (Token Gremlin)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/18095168fe4ceaf1f03cd3d9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "3D 모델 80개를 Blender로 만든 좀비 게임 (X @TokenGremlin)",
+			"caption": [
+				{
+					"text": "3D 모델 80개를 Blender로 만든 좀비 게임 (X @TokenGremlin)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/04c994849bc3db74af3d46d0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "게임에 들어가는 3D 모델도 AI가 Blender로 직접 만듭니다. 폭풍이 몰아치는 전쟁 속 유럽 도시에서 좀비 떼와 싸우는 브라우저 게임입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 소식을 다루는 X 계정 Token Gremlin이 12월 12일 공개했고, GPT-6.3 Astra가 50분 만에 만들었다고 합니다. 월 200달러(약 26만 원) ChatGPT Pro 요금제 사용량의 2%를 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra가 Python 스크립트로 Blender에서 3D 모델 80개를 만들었고, 외부 소재는 하나도 쓰지 않았습니다. 천둥소리도 코드로 실시간 합성했고, 게임 전체 용량은 9.86MB입니다. 이 영상은 조회수 160만 회를 넘었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "페이지: "
+				},
+				{
+					"text": "BLACK RAIN 게임 페이지",
+					"href": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "Token Gremlin (X)",
+					"href": "https://x.com/TokenGremlin/status/2131546330287784256"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "5. 같은 한 줄, 모델 15개의 보잉 747 (Caleb Fahlgren)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-ai-3d-everyone/390f03c8795cd15b0411d69e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "같은 한 줄로 모델 15개가 Blender에서 만든 보잉 747 (Hugging Face)",
+			"caption": [
+				{
+					"text": "같은 한 줄로 모델 15개가 Blender에서 만든 보잉 747 (Hugging Face)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델마다 차이는 아직 큽니다. Hugging Face의 Caleb Fahlgren은 AI 모델에 같은 한 줄을 줬습니다. '만들 수 있는 가장 좋은 보잉 747 3D 모델을 만들어 줘.' 12월 4일 모델 14개로 공개했고, 12월 11일 GPT-6.3 Astra를 더해 15개가 됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "빈 폴더와 화면 없는 Blender만 줬고, 모델은 내려받은 소재 없이 직접 렌더를 보며 고쳤습니다. 비용은 GPT-6 Luna 0.07달러(약 90원)부터 GPT-6.3 Astra 16.18달러(약 2만 1,000원)까지, 시간은 3분부터 87분까지 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그는 모델 사이 3D 실력 차이가 엄청나다면서도, 한 번씩 돌린 결과라 순위는 아니라고 설명했습니다. 작업 기록과 3D 파일은 모두 공개돼 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 모델은 Claude Code, GPT 모델은 Codex, 오픈소스 모델은 Pi에서 돌렸고, Claude와 GPT 비용은 API 정가로 환산한 값입니다. 증기기관차도 같은 방식으로 만들게 했는데, 바퀴를 잇는 막대가 한 바퀴 내내 붙어 있는지 검사한 결과 15개 모델 모두 통과했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "페이지: "
+				},
+				{
+					"text": "One-Shot 3D Bench (Hugging Face)",
+					"href": "https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원본: "
+				},
+				{
+					"text": "Caleb Fahlgren (X)",
+					"href": "https://x.com/calebfahlgren/status/2128876849803501776"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "6. 영상 하나로 옮긴 리얼월드 성수 매장 (직접 해 본 작업)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-ai-3d-everyone/eb5345405935df9483b12a4a.jpg",
+			"width": 2048,
+			"height": 1228,
+			"alt": "실제 영상(왼쪽)과 Blender 렌더(오른쪽), 리얼월드 성수 2층 세탁실과 컬렉팅 룸",
+			"caption": [
+				{
+					"text": "실제 영상(왼쪽)과 Blender 렌더(오른쪽), 리얼월드 성수 2층 세탁실과 컬렉팅 룸"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "저도 해 봤습니다. Claude Code의 Claude Fable 5.2에 리얼월드 성수 매장 2층을 Blender로 옮겨 달라고 맡겼습니다. 준 자료는 2024년 8월에 찍은 1분 56초짜리 매장 영상 하나였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI는 영상 3,492프레임에서 카메라가 지나간 길과 공간 좌표를 되살리고, 복도 바닥 타일 한 장(600mm)을 기준으로 치수를 쟀습니다. 맡긴 지 몇 시간 만에 벌써 Blender 안에서 매장을 걸어 볼 수 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "거울에 비친 모습을 액자로 착각하거나 의자를 거꾸로 놓은 곳 등 22곳을 짚어 주자 모두 고쳤고, 인테리어 자료 8.3GB를 더 주자 벽 그림을 인쇄 원본으로 바꿨습니다. 이미지 왼쪽이 실제 영상, 오른쪽이 같은 카메라 위치에서 렌더링한 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "스캔한 3D 데이터는 쓰지 않았고, 벽과 문, 가구, 조명은 치수 표 하나로 관리하는 스크립트로 지었습니다. 복도 길이는 21.3m로 쟀습니다. 영상의 카메라 위치와 렌즈를 그대로 옮겨 같은 프레임을 Blender Cycles로 렌더링한 뒤 원본과 나란히 놓고 비교했습니다."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "열흘 사이 기자와 크리에이티브 디렉터, 개발자가 프롬프트 한 번이나 평면도 한 장으로 건물 하나를 통째로 지었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "장면은 AI가 몇 시간 만에 짓지만, 렌더링은 내 컴퓨터의 GPU가 합니다. 크리스털 팰리스는 M5 Max 칩 맥, 로열 파빌리온은 M5 Pro 칩 맥에서 렌더링에만 10시간 넘게 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번 사례는 12월 11일 출시된 GPT-6.3 Astra로 만든 것이 많았지만, 같은 조건 비교에서 보듯 Claude와 오픈소스 모델도 Blender를 직접 다룹니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로컬 LLM이 늘린 일반인의 GPU 수요를, 내년에는 3D 렌더링이 더 넓힐 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 3일 정리: "
+				},
+				{
+					"text": "Claude, GPT, Gemini에 Blender를 맡긴 비교부터, AI가 3D 툴을 직접 다룬 데모 7개를 모았습니다",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-ai-3d-tool-demos"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "AI가 Blender로 다시 지은 크리스털 팰리스 (X @Dimillian)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "실제 사진(왼쪽)과 Blender 렌더(오른쪽), 로열 파빌리온 주방 (X @sermad)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/698e26c7476ed705045333c6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "평면도 한 장으로 1시간 만에 만든 콘웨이 홀 (X @Psythor)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/3d8976bf4c514117837895f9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "봉우리 570개를 Blender로 렌더링한 수묵 산수 (X @DerekNee)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/1d4634504af134946cb1286f.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "3D 모델 80개를 Blender로 만든 좀비 게임 (X @TokenGremlin)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/04c994849bc3db74af3d46d0.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "같은 한 줄로 모델 15개가 Blender에서 만든 보잉 747 (Hugging Face)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/390f03c8795cd15b0411d69e.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "실제 영상(왼쪽)과 Blender 렌더(오른쪽), 리얼월드 성수 2층 세탁실과 컬렉팅 룸",
+			"url": "/blog/2026-12-13-ai-3d-everyone/eb5345405935df9483b12a4a.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-13-ai-3d-everyone",
+		"bodySha256": "ad9d7bd54559bd84fa2576d10bdf725a1dea248cc4cb51788931c089c6b31a14",
+		"source": "dashboard",
+		"savedAt": "2026-12-13T09:34:50.93+00:00"
+	}
+}
