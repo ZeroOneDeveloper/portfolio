@@ -1,0 +1,353 @@
+{
+	"slug": "2026-12-13-openai-abc-riemann",
+	"title": "OpenAI, abc 추측과 확장 리만 가설 증명 공개, MIT 수학자가 돌린 Lean 검사도 통과했습니다",
+	"description": "OpenAI가 12월 12일 공개되지 않은 내부 모델이 쓴 abc 추측, 샤누엘 추측, 확장 리만 가설 증명을 Lean 증명과 함께 공개했습니다. MIT 수학자의 독립 검사에서 핵심 명제가 모두 통과했지만, 동료 심사는 아직입니다.",
+	"publishedAt": "2026-12-13T04:32:14.707Z",
+	"updatedAt": "2026-12-13T00:19:18.45+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI가 공개한 증명 세 가지와 MIT 검사 결과 (OpenAI, MIT)",
+			"caption": [
+				{
+					"text": "OpenAI가 공개한 증명 세 가지와 MIT 검사 결과 (OpenAI, MIT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 abc 추측과 확장 리만 가설의 증명을 한꺼번에 공개했습니다. MIT 수학자가 따로 돌린 컴퓨터 검사도 통과했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 12월 12일 수학 저장소에 원고 12편을 올렸습니다. 공개되지 않은 내부 모델이 쓴 원고들이고, 증명이 맞는지 컴퓨터가 한 단계씩 확인하는 증명 언어 Lean으로 옮긴 증명도 함께 올렸습니다. 그중 세 편이 수학자들이 수십 년 넘게 풀지 못한 추측을 다룹니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "abc 추측"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/deef3d85f1fc6a7c152a8e1d.png",
+			"width": 1530,
+			"height": 1211,
+			"alt": "abc 추측 원고 첫 쪽 (OpenAI)",
+			"caption": [
+				{
+					"text": "abc 추측 원고 첫 쪽 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공약수가 없는 세 자연수가 a+b=c를 만족할 때, 세 수에 든 서로 다른 소인수를 곱하면 대개 c보다 큽니다. 3+5=8이면 소인수 2, 3, 5의 곱은 30입니다. 1+8=9처럼 곱(6)이 더 작은 경우도 있지만, c가 이 곱보다 훨씬 커지는 경우는 아주 드물다는 게 1985년에 나온 abc 추측입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2012년 일본 수학자 모치즈키 신이치가 증명을 주장했지만 수학계 대부분은 아직 인정하지 않습니다. OpenAI는 그 이론과 상관없는 증명이라고 설명했고, c가 소인수 곱보다 얼마나 커질 수 있는지 그 한계를 엄청나게 크지만 계산할 수 있는 수로 제시했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원고가 제시한 한계는 2를 여섯 층 거듭제곱으로 쌓아 올린 탑 꼴의 수로, 쓰기도 어려울 만큼 크지만 식으로 정확히 정해진 수입니다. ‘훨씬’의 기준을 유리수로 정하면 가능한 가장 작은 한계도 계산할 수 있다고 원고는 설명합니다. 같은 원고는 모든 수체에서 abc 추측이 성립한다는 증명도 담았습니다. 원고는 82쪽이고, Lean 증명은 24만 8,201줄입니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "샤누엘 추측"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/0bf6fd1d933adff44f245dab.png",
+			"width": 1530,
+			"height": 1098,
+			"alt": "샤누엘 추측 원고 첫 쪽 (OpenAI)",
+			"caption": [
+				{
+					"text": "샤누엘 추측 원고 첫 쪽 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "샤누엘 추측이 맞으면 자연상수 e와 원주율 π를 정수 계수로 된 어떤 식에 넣어도 0이 나오지 않습니다. 그래서 e+π, eπ, e의 e제곱도 모두 무리수가 됩니다. 지금까지는 e+π가 무리수인지조차 증명되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 샤누엘 추측을 증명했다고 밝혔고, e와 π, e+π와 eπ, e의 e제곱에 대한 결과도 각각 Lean 명제로 따로 올렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원고는 e, π, log π, e의 π제곱, π의 e제곱 다섯 수가 서로 이런 식으로 묶이지 않는다는 결과도 따름정리로 들었습니다. 네 지수 추측(four exponentials conjecture)도 함께 증명했다고 밝혔습니다. 원고는 21쪽이지만, Lean 증명은 141만 20줄로 세 가지 가운데 가장 깁니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "확장 리만 가설"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/ac316493c9754d8a5718b7c3.png",
+			"width": 1530,
+			"height": 1032,
+			"alt": "확장 리만 가설 원고 첫 쪽 (OpenAI)",
+			"caption": [
+				{
+					"text": "확장 리만 가설 원고 첫 쪽 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "리만 가설은 1859년에 나온 문제로, 소수가 얼마나 고르게 퍼져 있는지와 이어진 밀레니엄 난제입니다. 확장 리만 가설은 이를 모든 수체(유리수에 √2 같은 수를 더해 넓힌 수 체계)로 넓힌 문제입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI 원고는 확장 리만 가설을 증명했고, 유리수에 적용하면 리만 가설의 새 증명이 된다고 설명했습니다. 리만 가설은 11월 수학자 레벤트 알푀게가 Claude와 함께 증명해 Lean 커뮤니티가 확인한 바 있는데, OpenAI는 증명 방법이 그것과 크게 다르다고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 리만 가설 증명은 "
+				},
+				{
+					"text": "앞선 글",
+					"href": "https://www.zero0ne.dev/blog/2026-11-21-riemann-lean-review"
+				},
+				{
+					"text": "에서 정리했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원고는 145쪽이고, Lean 증명은 19만 9,784줄입니다. 수체마다 붙는 Hecke L-함수와 Artin L-함수의 영점도 같은 직선 위에 있다는 결과를 따름정리로 들었습니다. 스테파노프가 곡선 위의 점 개수를 세던 방법을 본보기로 삼았고, OpenAI가 11월 24일 행렬 곱셈 원고와 함께 공개한 텐서 이론을 썼다고 설명합니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "따져 볼 포인트가 몇 가지 있습니다"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/11feacd68b31c74d74ceca84.png",
+			"width": 1383,
+			"height": 1387,
+			"alt": "확장 리만 가설 Lean 검증 기록 (MIT)",
+			"caption": [
+				{
+					"text": "확장 리만 가설 Lean 검증 기록 (MIT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MIT 수학과 선임연구원 앤드루 서덜랜드가 12월 12일 인터넷이 끊긴 환경에서 증명을 처음부터 다시 돌려 보고 독립된 검사기 여러 개로 확인했습니다. 확장 리만 가설과 샤누엘 추측의 명제는 모두, abc 추측은 핵심 명제 3개가 모든 검사를 통과했습니다. abc 쪽 부가 결과 하나는 보조 증명이 달라 비교 도구에서 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 검사기가 보는 건 Lean으로 옮긴 명제가 증명됐는지입니다. 그 명제가 논문이 말하는 추측과 같은 뜻인지는 별개 문제라고 서덜랜드도 밝혔습니다. abc 추측과 e, π에 대한 명제는 Google DeepMind가 모아 둔 Formal Conjectures의 명제를 고쳐 쓴 것입니다. 동료 심사도 아직입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서덜랜드는 AWS의 192코어 서버에서 증명을 처음부터 다시 돌리고, Lean 기본 커널 외에 nanoda, con-leche, con-ron 같은 별도 검사기와 Lean 공식 비교 도구(Comparator)를 모두 돌려 결과를 공개했습니다. 증명이 기댄 공리는 Lean의 표준 공리 세 가지뿐이었고, 쓰인 수학 라이브러리 Mathlib도 원본과 바이트 단위로 같았습니다. 샤누엘 추측은 증명이 너무 커서 모듈별 재검사를 메모리 문제로 끝까지 돌리지 못했지만, 증명 전체를 내보내 확인하는 검사는 모두 통과했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "제3자가 먼저 정리해 둔 명제를 바탕으로 했다는 점은 명제가 추측과 같은 뜻인지 따질 때 도움이 됩니다. OpenAI도 이 원고들을 다듬어진 논문이 아니라 가공 전 연구 자료로 봐 달라고 했고, 공로와 우선권 판단은 수학계에 전적으로 맡긴다고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Claude와의 경쟁, 그리고 검증"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "알푀게는 12월 7일 Claude로 abc 추측과 확장 리만 가설도 증명했다고 발표했지만, OpenAI 원고에 따르면 그 증명은 아직 공개되지 않았습니다. OpenAI는 우선권을 주장하지 않으며 그 발표와 상관없이 연구했다고 밝혔습니다. 저장소 결과 대부분은 결과 하나당 ChatGPT Pro 평균 3시간 분량의 연산으로 얻었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI 수학 저장소에는 원고 748편이 379개 묶음으로 올라와 있습니다. OpenAI는 내부 모델에 약 4,000개 문제를 냈고, 주요 결과의 약 42%를 Lean으로 옮겼다고 설명합니다. 미국 과학 매체 Quanta Magazine은 12월 들어 AI가 만든 수학 결과가 쏟아지고 있다고 전했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 증명을 내놓는 속도가 사람이 읽고 확인하는 속도를 앞지르면서, Lean처럼 컴퓨터가 증명을 확인하는 도구가 점점 더 중요해지는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "openai/math 저장소 (OpenAI)",
+					"href": "https://github.com/openai/math"
+				},
+				{
+					"text": ", 원고: "
+				},
+				{
+					"text": "abc 추측",
+					"href": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "샤누엘 추측",
+					"href": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "확장 리만 가설",
+					"href": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+				},
+				{
+					"text": ", 검증: "
+				},
+				{
+					"text": "Andrew Sutherland (MIT)",
+					"href": "https://math.mit.edu/~drew/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "OpenAI가 공개한 증명 세 가지와 MIT 검사 결과 (OpenAI, MIT)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "abc 추측 원고 첫 쪽 (OpenAI)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/deef3d85f1fc6a7c152a8e1d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "샤누엘 추측 원고 첫 쪽 (OpenAI)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/0bf6fd1d933adff44f245dab.png"
+		},
+		{
+			"kind": "png",
+			"caption": "확장 리만 가설 원고 첫 쪽 (OpenAI)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/ac316493c9754d8a5718b7c3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "확장 리만 가설 Lean 검증 기록 (MIT)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/11feacd68b31c74d74ceca84.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-13-openai-abc-riemann",
+		"bodySha256": "c6deacea12ed3801ee1b3cbf5b7af3e373494e88700cd7cd106ce4228bbbbf5d",
+		"source": "dashboard",
+		"savedAt": "2026-12-13T00:19:18.45+00:00"
+	}
+}
