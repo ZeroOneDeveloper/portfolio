@@ -1,0 +1,401 @@
+{
+	"slug": "2026-12-13-openai-abc-riemann",
+	"title": "OpenAI publishes proofs of the abc conjecture and the extended Riemann hypothesis that pass Lean checks run by an MIT mathematician",
+	"description": "On December 12, OpenAI published proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis, written by an unreleased internal model, along with Lean proofs. All the key statements passed an independent check by an MIT mathematician, but peer review has not happened yet.",
+	"publishedAt": "2026-12-13T04:32:14.707Z",
+	"updatedAt": "2026-12-13T00:19:18.45+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/cd1b892178c7b49f53cead72-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The three proofs OpenAI released and the MIT check results (OpenAI, MIT)",
+			"caption": [
+				{
+					"text": "The three proofs OpenAI released and the MIT check results (OpenAI, MIT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI has released proofs of the abc conjecture and the extended Riemann hypothesis together. They also passed a computer check that an MIT mathematician ran separately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 12, OpenAI posted 12 manuscripts to its math repository. An unreleased internal model wrote them. OpenAI also posted the proofs translated into Lean, a proof language in which a computer checks a proof step by step. Three of the manuscripts deal with conjectures that mathematicians have been unable to resolve for decades or longer."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The abc conjecture"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/deef3d85f1fc6a7c152a8e1d.png",
+			"width": 1530,
+			"height": 1211,
+			"alt": "First page of the abc conjecture manuscript (OpenAI)",
+			"caption": [
+				{
+					"text": "First page of the abc conjecture manuscript (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When three natural numbers with no common factor satisfy a+b=c, the product of the distinct prime factors in the three numbers is usually larger than c. For 3+5=8, the product of the prime factors 2, 3 and 5 is 30. In some cases, such as 1+8=9, the product (6) is smaller. The abc conjecture, proposed in 1985, says that cases where c is much larger than this product are very rare."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 2012, Japanese mathematician Shinichi Mochizuki claimed a proof, but most of the mathematical community still does not accept it. OpenAI says its proof is unrelated to that theory. It gives the limit on how much larger c can be than the product of the prime factors as a number that is enormous but computable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The limit in the manuscript is a number shaped like a tower of 2s raised to powers six levels high. It is so large it is hard even to write down, but a formula fixes it exactly. The manuscript explains that if the threshold for “much larger” is set as a rational number, the smallest possible limit can also be computed. The same manuscript also contains a proof that the abc conjecture holds in every number field. The manuscript is 82 pages, and the Lean proof is 248,201 lines."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Schanuel's conjecture"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/0bf6fd1d933adff44f245dab.png",
+			"width": 1530,
+			"height": 1098,
+			"alt": "First page of the Schanuel's conjecture manuscript (OpenAI)",
+			"caption": [
+				{
+					"text": "First page of the Schanuel's conjecture manuscript (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If Schanuel's conjecture is true, putting the constant e and pi (π) into any expression with integer coefficients never gives 0. Then e+π, eπ and e to the power of e would all be irrational. Until now, no one had even proved whether e+π is irrational."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said it has proved Schanuel's conjecture. It also posted the results for e and π, for e+π and eπ, and for e to the power of e as separate Lean statements."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As a corollary, the manuscript also gives the result that the five numbers e, π, log π, e to the power of π and π to the power of e are not tied to one another in this way. It says it proved the four exponentials conjecture as well. The manuscript is 21 pages, but its Lean proof, at 1,410,020 lines, is the longest of the three."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The extended Riemann hypothesis"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/ac316493c9754d8a5718b7c3.png",
+			"width": 1530,
+			"height": 1032,
+			"alt": "First page of the extended Riemann hypothesis manuscript (OpenAI)",
+			"caption": [
+				{
+					"text": "First page of the extended Riemann hypothesis manuscript (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Riemann hypothesis, posed in 1859, is a Millennium Prize Problem tied to how evenly the prime numbers are spread out. The extended Riemann hypothesis broadens it to every number field (a number system built by adding numbers such as √2 to the rational numbers)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The OpenAI manuscript proves the extended Riemann hypothesis and explains that applying it to the rational numbers gives a new proof of the Riemann hypothesis. In November, mathematician Levent Alpöge proved the Riemann hypothesis with Claude, and the Lean community verified that proof. OpenAI said its method differs substantially from that one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I covered the November proof of the Riemann hypothesis in "
+				},
+				{
+					"text": "an earlier post",
+					"href": "https://www.zero0ne.dev/blog/2026-11-21-riemann-lean-review"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The manuscript is 145 pages, and the Lean proof is 199,784 lines. As a corollary, it gives the result that the zeros of the Hecke L-functions and Artin L-functions attached to each number field also lie on the same line. The manuscript says it took Stepanov's method for counting points on curves as a model, and used the tensor theory OpenAI released with its matrix multiplication manuscript on November 24."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "A few points to weigh"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-openai-abc-riemann/11feacd68b31c74d74ceca84.png",
+			"width": 1383,
+			"height": 1387,
+			"alt": "Lean verification log for the extended Riemann hypothesis (MIT)",
+			"caption": [
+				{
+					"text": "Lean verification log for the extended Riemann hypothesis (MIT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 12, Andrew Sutherland, a principal research scientist in the MIT mathematics department, reran the proofs from scratch in an environment with no internet connection and checked them with several independent checkers. Every statement for the extended Riemann hypothesis and Schanuel's conjecture passed all checks, as did the three core statements for the abc conjecture. One secondary abc result was flagged by the comparison tool because its supporting proof differed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, what the checkers verify is whether the statements written in Lean have been proved. Sutherland also noted that whether those statements mean the same thing as the conjectures in the papers is a separate question. The statements for the abc conjecture and for e and π were adapted from statements in Formal Conjectures, a collection assembled by Google DeepMind. Peer review has not happened yet either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sutherland reran the proofs from scratch on a 192-core AWS server and published the results of every check: Lean's default kernel, separate checkers such as nanoda, con-leche and con-ron, and Lean's official comparison tool (Comparator). The proofs relied only on Lean's three standard axioms, and the Mathlib math library they used was byte-for-byte identical to the original. For Schanuel's conjecture, the proof was so large that the module-by-module recheck could not run to completion because of memory problems, but it passed every check that exports the full proof and verifies it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The work builds on statements that a third party had already formalized, which helps when judging whether the statements mean the same thing as the conjectures. OpenAI also asked readers to treat these manuscripts as raw research material rather than polished papers, and said it leaves questions of credit and priority entirely to the mathematical community."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The race with Claude, and verification"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 7, Alpöge announced proofs of the abc conjecture and the extended Riemann hypothesis, also made with Claude, but according to the OpenAI manuscript, that proof has not yet been released. OpenAI does not claim priority and said it did its research independently of that announcement. According to OpenAI, most results in the repository took an average of three hours' worth of ChatGPT Pro compute per result."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The OpenAI math repository holds 748 manuscripts in 379 groups. OpenAI says it gave its internal model about 4,000 problems and translated about 42% of the main results into Lean. Quanta Magazine, a US science publication, reported that AI-generated math results have been pouring out since December began."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI now produces proofs faster than people can read and check them. Because of that, I think tools like Lean, where a computer checks the proofs, are becoming more and more important."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "openai/math repository (OpenAI)",
+					"href": "https://github.com/openai/math"
+				},
+				{
+					"text": ", manuscripts: "
+				},
+				{
+					"text": "abc conjecture",
+					"href": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Schanuel's conjecture",
+					"href": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "extended Riemann hypothesis",
+					"href": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+				},
+				{
+					"text": ", verification: "
+				},
+				{
+					"text": "Andrew Sutherland (MIT)",
+					"href": "https://math.mit.edu/~drew/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The three proofs OpenAI released and the MIT check results (OpenAI, MIT)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First page of the abc conjecture manuscript (OpenAI)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/deef3d85f1fc6a7c152a8e1d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First page of the Schanuel's conjecture manuscript (OpenAI)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/0bf6fd1d933adff44f245dab.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First page of the extended Riemann hypothesis manuscript (OpenAI)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/ac316493c9754d8a5718b7c3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Lean verification log for the extended Riemann hypothesis (MIT)",
+			"url": "/blog/2026-12-13-openai-abc-riemann/11feacd68b31c74d74ceca84.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-13-openai-abc-riemann",
+	"sourceSha256": "a64d0cfde520f8caeaec0d2eafa943ceeee33d92840237d5e011a86f7870573d",
+	"sourceUpdatedAt": "2026-12-13T00:19:18.45+00:00",
+	"translationPublishedAt": "2026-12-13T04:38:53.025Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-13T04:38:53.025Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-13T04:39:03.255Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-13-openai-abc-riemann/48c12eff42ae77dd01cd400d.png",
+				"translated": "/blog/2026-12-13-openai-abc-riemann/cd1b892178c7b49f53cead72-en.png",
+				"sourceSha256": "48c12eff42ae77dd01cd400d6105aa6796efc61adf6c0a0f95e0f2c70feec616",
+				"translatedSha256": "cd1b892178c7b49f53cead7280fa30c719ec748bd9de0719d615f7968f32a8ad"
+			},
+			{
+				"source": "/blog/2026-12-13-openai-abc-riemann/deef3d85f1fc6a7c152a8e1d.png",
+				"translated": "/blog/2026-12-13-openai-abc-riemann/deef3d85f1fc6a7c152a8e1d.png",
+				"sourceSha256": "deef3d85f1fc6a7c152a8e1d6e14dd6756d25cbab7e9807246ae45dbcfdff8fc",
+				"translatedSha256": "deef3d85f1fc6a7c152a8e1d6e14dd6756d25cbab7e9807246ae45dbcfdff8fc"
+			},
+			{
+				"source": "/blog/2026-12-13-openai-abc-riemann/0bf6fd1d933adff44f245dab.png",
+				"translated": "/blog/2026-12-13-openai-abc-riemann/0bf6fd1d933adff44f245dab.png",
+				"sourceSha256": "0bf6fd1d933adff44f245dab933ff388f415e50960d3125f7cd50afe4678ca2b",
+				"translatedSha256": "0bf6fd1d933adff44f245dab933ff388f415e50960d3125f7cd50afe4678ca2b"
+			},
+			{
+				"source": "/blog/2026-12-13-openai-abc-riemann/ac316493c9754d8a5718b7c3.png",
+				"translated": "/blog/2026-12-13-openai-abc-riemann/ac316493c9754d8a5718b7c3.png",
+				"sourceSha256": "ac316493c9754d8a5718b7c31d56c4125aea621f03814c11437275cf4f40f95d",
+				"translatedSha256": "ac316493c9754d8a5718b7c31d56c4125aea621f03814c11437275cf4f40f95d"
+			},
+			{
+				"source": "/blog/2026-12-13-openai-abc-riemann/11feacd68b31c74d74ceca84.png",
+				"translated": "/blog/2026-12-13-openai-abc-riemann/11feacd68b31c74d74ceca84.png",
+				"sourceSha256": "11feacd68b31c74d74ceca84673e725a2246a630c0db195a3434c23624a6956a",
+				"translatedSha256": "11feacd68b31c74d74ceca84673e725a2246a630c0db195a3434c23624a6956a"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
