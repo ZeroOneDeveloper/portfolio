@@ -1,0 +1,670 @@
+{
+	"slug": "2026-12-13-ai-3d-everyone",
+	"title": "AI rebuilt the lost Crystal Palace in Blender: seven cases of ordinary people making 3D with AI",
+	"description": "Starting with the Crystal Palace, which burned down in 1936 and was rebuilt in Blender from a single prompt, I've gathered what people made with AI in the ten days since December 3: buildings, an ink-wash landscape video and 3D for a game. I also cover a comparison of 15 AI models under the same conditions, and my own attempt to move the second floor of Realworld's store in Seongsu, Seoul, into Blender from a single store video. I close with a thought: local LLMs have grown GPU demand among ordinary people, and next year 3D rendering will widen it further.",
+	"publishedAt": "2026-12-13T09:35:11.809Z",
+	"updatedAt": "2026-12-13T09:34:50.93+00:00",
+	"readingMinutes": 7,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg",
+		"width": 2048,
+		"height": 840,
+		"thumb": {
+			"src": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg",
+			"width": 2048,
+			"height": 840
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/449fae8fc50612bc5ebcac48.mp4",
+			"width": 1920,
+			"height": 804,
+			"alt": "The Crystal Palace rebuilt by AI in Blender (X @Dimillian)",
+			"caption": [
+				{
+					"text": "The Crystal Palace rebuilt by AI in Blender (X @Dimillian)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Local LLMs have recently become more capable and easier for anyone to install, and more ordinary people are now looking for GPUs. I think this group will grow much larger next year, because we are entering a time when ordinary people can do 3D rendering in Blender too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows AI rebuilding London's Crystal Palace, which burned down in 1936, in the free 3D program Blender. On December 11, Thomas Ricouard of OpenAI's Codex team gave GPT-6.3 Astra a single prompt: find the reference material itself, then make a photorealistic scene and a one-minute 4K trailer. The prompt ended with \"I'll be sleeping.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Building the scene took 4 hours, and rendering on a Mac with the M5 Max chip took more than 10 hours. Ricouard stepped in only once, to have the conductor's movements redone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The prompt told it to look up reference documents and photos; if people appeared, to consult references and study any video and animation it needed; and not to stop until the result looked photorealistic. At the end, it said the 60-second video had to be rendered in Blender Cycles at 4K and 24 frames per second on a Mac with the M5 Max chip, so it should manage its time well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Thomas Ricouard (X)",
+					"href": "https://x.com/Dimillian/status/2131468152685121921"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Prompt: "
+				},
+				{
+					"text": "Full prompt (X)",
+					"href": "https://x.com/Dimillian/status/2131471492412027075"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, Sharif Shameem of OpenAI also used GPT-6.3 Astra to bring Sutro Baths back to life in Blender. It was an indoor swimming facility in San Francisco that burned down in 1966, and almost no video of it remains. The AI reportedly found and referred to old blueprints and hundreds of old photos on its own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Sharif Shameem (X)",
+					"href": "https://x.com/sharifshameem/status/2131470229683548483"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Below are the cases that appeared in the ten days after I collected seven demos on December 3, plus my own work."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "1. The Royal Pavilion, side by side with real photos (sermad)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-ai-3d-everyone/978faa49527322020adc0160-en.jpg",
+			"width": 2048,
+			"height": 840,
+			"alt": "Real photo (left) and Blender render (right) of the Royal Pavilion kitchen (X @sermad)",
+			"caption": [
+				{
+					"text": "Real photo (left) and Blender render (right) of the Royal Pavilion kitchen (X @sermad)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A building that still stands can be compared side by side with real photos. This is the Royal Pavilion, a royal palace in Brighton, England."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Creative director sermad shared it on December 12. After seeing the Crystal Palace video, sermad deliberately chose a difficult building as a test. Modeling, revisions and rendering with GPT-6.3 Astra and Blender have taken about 5 hours so far, according to the post."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rendering the 2,760 frames of the 1-minute-55-second 4K video took 10 hours 41 minutes in total on a Mac with the Apple M5 Pro chip. In the image, the left is a real photo and the right is the Blender render."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the public page, you can explore the same building in 3D in your browser and download the original Blender file (459.6MB). The page notes that areas with few measurements or photos, and some furniture, are estimates."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Page: "
+				},
+				{
+					"text": "Royal Pavilion virtual visit page",
+					"href": "https://brighton-pavilion-at-dawn.sermad767290.chatgpt.site/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "sermad (X)",
+					"href": "https://x.com/sermad/status/2131549140966691207"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "2. Conway Hall in one hour from a single floor plan (James O'Malley)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/ec47ae43051d1fde362e71c7.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Conway Hall, built in one hour from a single floor plan (X @Psythor)",
+			"caption": [
+				{
+					"text": "Conway Hall, built in one hour from a single floor plan (X @Psythor)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/3d8976bf4c514117837895f9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One building was made in an hour from a single old floor plan. It is Conway Hall, a lecture venue in central London."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 11, freelance journalist James O'Malley gave GPT-6.3 Astra only an old floor plan found online and one virtual tour link, and told it to find the rest itself. You can click through not only the main hall but also the library, the café and the small rooms in your browser."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The walkthrough video was also made by the AI, which added piano music on its own without being asked, O'Malley says. This one was built not with Blender but with the web 3D tool three.js."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "O'Malley added that a few parts were rough, so the AI was told to focus on the main hall."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Page: "
+				},
+				{
+					"text": "Conway Hall 3D page",
+					"href": "https://toys.jamesomalley.co.uk/conwayhall3d/"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "James O'Malley (X)",
+					"href": "https://x.com/Psythor/status/2131533997901517224"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "3. An ink-wash landscape made without anyone opening Blender (Derek Nee)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/78f6a34dd6cf95250259a7f7.mp4",
+			"width": 1920,
+			"height": 804,
+			"alt": "An ink-wash landscape of 570 peaks rendered in Blender (X @DerekNee)",
+			"caption": [
+				{
+					"text": "An ink-wash landscape of 570 peaks rendered in Blender (X @DerekNee)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/1d4634504af134946cb1286f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a 26-second ink-wash landscape video made without anyone opening the Blender interface. Derek Nee, CEO of Flowith, an AI service with 5 million users, shared it on December 11."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The image model Nano Banana 3 drew 16 peaks and one giant mountain. Code then set them up as 570 peaks in 3D space, and Blender rendered a 10km flight through them. The code was written jointly by GPT-6.3 Astra in Codex and Claude Opus 5.5 in Claude Code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "No video generation model was used for any frame. Including test runs, the whole project cost less than $45 in Flowith credits, Nee says. The code and images are released under the MIT license and can be used commercially, but the music is not covered."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The code was written on the Flowith canvas, and you can fly the same route yourself in your browser."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Page: "
+				},
+				{
+					"text": "OpenShanshui code (GitHub)",
+					"href": "https://github.com/flowith-ai/OpenShanshui"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Derek Nee (X)",
+					"href": "https://x.com/DerekNee/status/2131346725185175783"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "4. A zombie game whose 80 3D models were made in Blender (Token Gremlin)"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-13-ai-3d-everyone/18095168fe4ceaf1f03cd3d9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A zombie game whose 80 3D models were made in Blender (X @TokenGremlin)",
+			"caption": [
+				{
+					"text": "A zombie game whose 80 3D models were made in Blender (X @TokenGremlin)"
+				}
+			],
+			"poster": "/blog/2026-12-13-ai-3d-everyone/04c994849bc3db74af3d46d0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI also makes the 3D models for games, working in Blender itself. This is a browser game where you fight zombie hordes in a war-torn European city during a raging storm."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Token Gremlin, an X account that covers AI news, shared it on December 12, saying GPT-6.3 Astra made it in 50 minutes. It used 2% of the usage on the $200-a-month ChatGPT Pro plan."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra made the 80 3D models in Blender with Python scripts and used no outside assets. Even the thunder is synthesized in real time in code, and the whole game is 9.86MB. The video has passed 1.6 million views."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Page: "
+				},
+				{
+					"text": "BLACK RAIN game page",
+					"href": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Token Gremlin (X)",
+					"href": "https://x.com/TokenGremlin/status/2131546330287784256"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "5. The same one line, Boeing 747s from 15 models (Caleb Fahlgren)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-ai-3d-everyone/6d73912df7f662caf11550c6-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Boeing 747s made in Blender by 15 models from the same one-line prompt (Hugging Face)",
+			"caption": [
+				{
+					"text": "Boeing 747s made in Blender by 15 models from the same one-line prompt (Hugging Face)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gap between models is still large. Caleb Fahlgren of Hugging Face gave AI models the same single line: \"Make the best Boeing 747 3D model you can.\" The comparison went up with 14 models on December 4, and adding GPT-6.3 Astra on December 11 brought it to 15."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Each model got only an empty folder and headless Blender. With no downloaded assets, the models checked their own renders and fixed things. Costs ranged from $0.07 for GPT-6 Luna to $16.18 for GPT-6.3 Astra, and times from 3 to 87 minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fahlgren says the gap in 3D skill between models is huge, but explains that each model ran only once, so the results are not a ranking. All work logs and 3D files are public."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude models ran in Claude Code, GPT models in Codex, and open-source models in Pi. The Claude and GPT costs are converted at list API prices. The models were also asked to build a steam locomotive the same way, and all 15 passed a check that the rods connecting the wheels stay attached through a full rotation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Page: "
+				},
+				{
+					"text": "One-Shot 3D Bench (Hugging Face)",
+					"href": "https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Caleb Fahlgren (X)",
+					"href": "https://x.com/calebfahlgren/status/2128876849803501776"
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "6. Realworld's Seongsu store, recreated from one video (my own work)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-13-ai-3d-everyone/3aaf6b5092104b076736f88a-en.jpg",
+			"width": 2048,
+			"height": 1228,
+			"alt": "Real video (left) and Blender render (right) of the laundry room and collecting room on the second floor of Realworld Seongsu",
+			"caption": [
+				{
+					"text": "Real video (left) and Blender render (right) of the laundry room and collecting room on the second floor of Realworld Seongsu"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I tried it too. I asked Claude Fable 5.2 in Claude Code to recreate the second floor of Realworld's store in Seongsu, Seoul, in Blender. The only material I gave it was a 1-minute-56-second video of the store, shot in August 2024."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From 3,492 frames of the video, the AI reconstructed the camera's path and the spatial coordinates, and took measurements using one corridor floor tile (600mm) as the reference. Within a few hours of handing it over, I could already walk through the store in Blender."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I pointed out 22 problems, such as a mirror reflection mistaken for a framed picture and a chair placed backwards, it fixed all of them. When I gave it another 8.3GB of interior design files, it replaced the wall art with the original print files. In the image, the left is the real video and the right is the scene rendered from the same camera position."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "No scanned 3D data was used. The walls, doors, furniture and lighting were built by a script driven by a single table of dimensions. The corridor measured 21.3m. The camera positions and lens from the video were carried over exactly, the same frames were rendered in Blender Cycles, and the results were compared side by side with the original."
+				}
+			]
+		},
+		{
+			"type": "hr"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In ten days, a journalist, a creative director and a developer each built an entire building from a single prompt or a single floor plan."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI builds the scene in a few hours, but the rendering is done by the GPU in your own computer. The Crystal Palace on a Mac with the M5 Max chip and the Royal Pavilion on a Mac with the M5 Pro chip each took more than 10 hours just to render."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Many of these cases were made with GPT-6.3 Astra, released on December 11. But as the same-conditions comparison shows, Claude and open-source models also operate Blender directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Local LLMs have grown GPU demand among ordinary people. I think 3D rendering will widen it further next year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "December 3 roundup: "
+				},
+				{
+					"text": "From a comparison of Claude, GPT and Gemini handling Blender, seven demos of AI working 3D tools directly",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-ai-3d-tool-demos"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "The Crystal Palace rebuilt by AI in Blender (X @Dimillian)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/30144c71f641e9f9d301f03a.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Real photo (left) and Blender render (right) of the Royal Pavilion kitchen (X @sermad)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/698e26c7476ed705045333c6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Conway Hall, built in one hour from a single floor plan (X @Psythor)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/3d8976bf4c514117837895f9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "An ink-wash landscape of 570 peaks rendered in Blender (X @DerekNee)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/1d4634504af134946cb1286f.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A zombie game whose 80 3D models were made in Blender (X @TokenGremlin)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/04c994849bc3db74af3d46d0.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Boeing 747s made in Blender by 15 models from the same one-line prompt (Hugging Face)",
+			"url": "/blog/2026-12-13-ai-3d-everyone/390f03c8795cd15b0411d69e.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Real video (left) and Blender render (right) of the laundry room and collecting room on the second floor of Realworld Seongsu",
+			"url": "/blog/2026-12-13-ai-3d-everyone/eb5345405935df9483b12a4a.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-13-ai-3d-everyone",
+	"sourceSha256": "86ddbbbe90c619a3f84a5268af09330230393b681e25500d8279fa6d03fbb058",
+	"sourceUpdatedAt": "2026-12-13T09:34:50.93+00:00",
+	"translationPublishedAt": "2026-12-13T09:46:02.683Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-13T09:46:02.683Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-13T09:46:12.835Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-13-ai-3d-everyone/698e26c7476ed705045333c6.jpg",
+				"translated": "/blog/2026-12-13-ai-3d-everyone/978faa49527322020adc0160-en.jpg",
+				"sourceSha256": "698e26c7476ed705045333c6542d07bc37b0a9880d9d8051a2463ec6df32ca86",
+				"translatedSha256": "978faa49527322020adc016016196eb73e18fb2be307b7e78de225669c772138"
+			},
+			{
+				"source": "/blog/2026-12-13-ai-3d-everyone/390f03c8795cd15b0411d69e.png",
+				"translated": "/blog/2026-12-13-ai-3d-everyone/6d73912df7f662caf11550c6-en.png",
+				"sourceSha256": "390f03c8795cd15b0411d69e883cffddc76472b03cff893a7fbfdac05ad202aa",
+				"translatedSha256": "6d73912df7f662caf11550c63f17ffd35ac6176e6c9b77cb1f7b16bcf1c2dd9d"
+			},
+			{
+				"source": "/blog/2026-12-13-ai-3d-everyone/eb5345405935df9483b12a4a.jpg",
+				"translated": "/blog/2026-12-13-ai-3d-everyone/3aaf6b5092104b076736f88a-en.jpg",
+				"sourceSha256": "eb5345405935df9483b12a4a37d8bbff971928cff1344ce51685eeef63467f05",
+				"translatedSha256": "3aaf6b5092104b076736f88a6fc44eec054e99c5e662098eeae93a45be5f5eb6"
+			}
+		]
+	}
+}
