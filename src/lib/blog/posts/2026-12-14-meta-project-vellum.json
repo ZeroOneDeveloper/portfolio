@@ -1,0 +1,271 @@
+{
+	"slug": "2026-12-14-meta-project-vellum",
+	"title": "Meta 'Project Vellum' 내부 문서, AI 학습용 종이책 최대 2,000만 권 스캔 계획",
+	"description": "Politico가 12월 14일 보도한 Meta 내부 문서에 따르면, Meta는 AI 학습용 종이책을 최대 2,000만 권까지 사서 책등을 잘라 스캔하려 했고, 그 데이터로 Muse Spark를 학습했습니다.",
+	"publishedAt": "2026-12-14T14:52:07.640Z",
+	"updatedAt": "2026-12-14T12:15:40.894+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Meta 'Project Vellum' 내부 문서의 숫자 (Politico 보도)",
+			"caption": [
+				{
+					"text": "Meta 'Project Vellum' 내부 문서의 숫자 (Politico 보도)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 AI 학습용으로 종이책을 최대 2,000만 권까지 사서 스캔하려 한 내부 문서가 공개됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 정치 전문 매체 Politico가 12월 14일 보도한 'Project Vellum'입니다. 작가와 출판사들이 Meta를 상대로 낸 저작권 소송에서 공개된 문서입니다. Meta는 100만 권을 1~2주 만에 2,000만~8,000만 달러(약 266억~1,062억 원)에 사들이는 안도 검토했습니다. 이렇게 만든 데이터는 Meta의 AI 모델 Muse Spark 학습에 쓰였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Project Vellum이라는 이름은 10월 19일 작가들이 Meta를 상대로 낸 소송장에도 나옵니다. 소송장은 Meta가 2025년 중반부터 종이책을 대량으로 사서 스캔하고, 문자 인식으로 글을 뽑아 2026년 4월 출시한 Muse Spark와 8월 출시한 Muse Glimmer 학습에 썼다고 주장합니다. 이번에 공개된 문서는 그 규모와 이유를 Meta 내부 자료로 보여 줍니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/54e37e742583b4b7591ffe95.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "'왜 책 스캔인가' 내부 슬라이드 문구 (Politico 보도)",
+			"caption": [
+				{
+					"text": "'왜 책 스캔인가' 내부 슬라이드 문구 (Politico 보도)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'왜 책 스캔인가'라는 내부 슬라이드는 이렇게 정리합니다. '해적 사이트의 책으로 학습: 안 됨. 책을 사서 책등을 잘라 내고 페이지를 스캔: 괜찮음.'"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "근거는 2025년 6월 미국 법원이 Anthropic 소송에서 내린 판단입니다. 산 책을 스캔해 학습한 건 공정이용으로 인정했고, 해적 사이트에서 내려받은 책은 인정하지 않았습니다. Anthropic은 그 부분을 15억 달러(약 2조 원)에 합의했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta는 Politico에 'Anthropic 사례에서 보듯 법원은 이 방식을 공정이용으로 판단했다'고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예산 같은 세부 질문에는 답하지 않았고, 대변인 성명으로 \"오픈소스 AI 모델은 개인과 기업의 혁신, 생산성, 창의성을 이끌고 있고, 저작물의 공정이용은 이 기술을 만드는 데 꼭 필요한 법적 틀\"이라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/cdb1bb09f08d04880854ff01.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "종이책을 스캔해 AI를 학습시킨 회사들 (소송 문서, 언론 보도)",
+			"caption": [
+				{
+					"text": "종이책을 스캔해 AI를 학습시킨 회사들 (소송 문서, 언론 보도)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "문서에는 스캔 업체를 통해 몇 달 안에 최대 2,000만 권을 모으는 계획, 텍사스의 대형 스캔 거점, 이공계 교재 위주의 '골든 리스트'까지 담겼습니다. 직원들은 Meta와 업체들이 앞으로 두 달 동안 나올 새 스캐너를 모두 사거나 예약해 '전 세계 스캐너 공급에도 영향을 주기 시작했다'고 보고했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic의 'Project Panama', Apple의 'Project Borders'도 소송 문서로 드러난 같은 종류의 프로젝트입니다. Amazon은 미국 IT 매체 404 Media가 희귀 책에 위치 추적기를 넣어, 제본을 잘라 스캔하는 라스베이거스 창고까지 따라가 확인했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "문서에 따르면 Meta는 서점과 스캔 업체 ARC Document Solutions, Innodata를 통해 책을 모으려 했고, 하버드 로스쿨의 Institutional Data Initiative(저작권이 없는 책을 디지털로 모아 둔 곳)나 미국 의회도서관과 손잡는 방법도 검토했습니다. 출판사들은 저커버그도 관여했다는 증거가 아직 봉인된 문서에 있다고 주장하고, Meta는 최고 AI 책임자 알렉산더 왕과 최고재무책임자 수전 리가 관여했다고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 포틀랜드에서 헌책방을 하는 스콧 브라운은 Politico에 \"시중에 5권밖에 없는 책을 SpaceX, Google, Meta, Anthropic, OpenAI가 한 권씩 사 가면 그 책은 시장에서 통째로 사라진다\"고 말했습니다. 저작권 소송에서 OpenAI와 Microsoft 쪽 의견을 내 온 단체 Authors Alliance의 데이브 핸슨 대표는 반대로, 책을 없앤다는 데만 초점을 맞춘 보도가 선정적이라며, 종이책을 디지털로 바꾸는 이점도 봐야 한다고 말했습니다. Google도 2000년대 초 세상의 책을 검색할 수 있게 스캔했지만, 책을 망가뜨리지 않는 특허 기술을 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/06d6ddecea63aaebc0edc569.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "K-Pub Data 첫 화면 (대한출판문화협회)",
+			"caption": [
+				{
+					"text": "K-Pub Data 첫 화면 (대한출판문화협회)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대한출판문화협회는 같은 12월 14일, 출판사가 저자 동의를 받은 책만 올려 AI 회사와 학습용 이용 계약을 맺는 'K-Pub Data'를 시범 운영하기 시작했습니다. 12월 14일 기준으로 출판사 172곳의 콘텐츠 2만 8,628건이 올라와 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "교보문고에 '한국어 책 10만 종을 한 권씩' 사겠다는 문의가 들어왔을 때 "
+				},
+				{
+					"text": "쓴 글",
+					"href": "https://www.threads.com/@zerone.ed/post/Desh1m-Eu_7"
+				},
+				{
+					"text": "입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 회사 상대 저작권 소송의 원고 측 변호사 매슈 버터릭은 이 판단이 아직 1심 법원 한 곳의 판결이라 다른 법원은 다르게 볼 수 있다고 설명했습니다. 실제로 몇 권을 스캔했는지, 지금도 이어지는지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "책 한 권 값으로 학습할지, 이용료를 내고 학습할지를 두고 다툼은 한동안 이어질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "'Project Vellum': Inside Meta's effort to train AI on millions of books (Politico)",
+					"href": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors"
+				},
+				{
+					"text": ", 소송장: "
+				},
+				{
+					"text": "Reno et al. v. Meta",
+					"href": "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/10/COMPLAINT-Oct-19-2026-Reno_et_al_v_Meta_Platforms_In.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Apple 소송 문서",
+					"href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.455858/gov.uscourts.cand.455858.130.0.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "404 Media",
+					"href": "https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "K-Pub Data",
+					"href": "https://www.kpubdata.ai"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "교수신문",
+					"href": "https://www.kyosu.net/news/articleView.html?idxno=213771"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Meta 'Project Vellum' 내부 문서의 숫자 (Politico 보도)",
+			"url": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png"
+		},
+		{
+			"kind": "png",
+			"caption": "'왜 책 스캔인가' 내부 슬라이드 문구 (Politico 보도)",
+			"url": "/blog/2026-12-14-meta-project-vellum/54e37e742583b4b7591ffe95.png"
+		},
+		{
+			"kind": "png",
+			"caption": "종이책을 스캔해 AI를 학습시킨 회사들 (소송 문서, 언론 보도)",
+			"url": "/blog/2026-12-14-meta-project-vellum/cdb1bb09f08d04880854ff01.png"
+		},
+		{
+			"kind": "png",
+			"caption": "K-Pub Data 첫 화면 (대한출판문화협회)",
+			"url": "/blog/2026-12-14-meta-project-vellum/06d6ddecea63aaebc0edc569.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-14-meta-project-vellum",
+		"bodySha256": "34e8b7eb66973ff957bc65353861f2be7813a9f2435de9e82acbdb6b9b8fe9c4",
+		"source": "dashboard",
+		"savedAt": "2026-12-14T12:15:40.894+00:00"
+	}
+}
