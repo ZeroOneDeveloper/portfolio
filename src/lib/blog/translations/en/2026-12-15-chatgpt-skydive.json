@@ -1,0 +1,428 @@
+{
+	"slug": "2026-12-15-chatgpt-skydive",
+	"title": "OpenAI launches ChatGPT Skydive, which operates your Mac as you speak and responds 17 times faster than before",
+	"description": "On December 14 (US time), OpenAI launched Skydive in the ChatGPT Mac app. It watches the screen as live video and clicks and types as you speak. According to OpenAI, it responds 17 times faster than the same model's existing computer use, and task time fell from 11 minutes to about 2 minutes. It is rolling out gradually to Pro users (from $100 a month) outside the European Economic Area, the UK and Switzerland.",
+	"publishedAt": "2026-12-14T19:45:33.572Z",
+	"updatedAt": "2026-12-14T19:42:12.178+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-skydive/412bebda40ae28e94a59111a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Skydive introduction video (OpenAI)",
+			"caption": [
+				{
+					"text": "Skydive introduction video (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT can now watch your Mac screen and click and type for you as you speak."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 14 (US time), OpenAI launched Skydive in the ChatGPT Mac app. According to OpenAI, it responds 17 times faster than the existing ChatGPT computer use running the same model (GPT-6.1 Terra). A task that used to take 11 minutes now takes about 2 minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is rolling out gradually to Pro users (from $100 a month) outside the European Economic Area (EEA), the UK and Switzerland, and to Business Premium users worldwide. Korea is included."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/4fccab71c1994bd889bd3fb6.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A hiking itinerary overlaid on an elevation chart (OpenAI)",
+			"caption": [
+				{
+					"text": "A hiking itinerary overlaid on an elevation chart (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The user in the video assigns work by voice. They have it move a review on the calendar to tomorrow, read a recipe to make an ingredient list, and then place the order online. Next, they have it open a hiking link in an email to bring up 3D terrain, overlay the five-day itinerary on an elevation chart, capture it, and attach it to a reply."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Earlier computer use took a screenshot, sent it to the model, made a move, and then took another screenshot. Skydive keeps watching the whole screen as live video, and your voice goes straight to the model as well. So it sometimes starts on the first step before you have finished your request."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/67b78edc0ad0b5b625056eac-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Skydive speed and usage time by plan (OpenAI)",
+			"caption": [
+				{
+					"text": "Skydive speed and usage time by plan (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The speed figures come from OpenAI's own tests. On OSWorld 2.1, a benchmark where a model completes tasks by operating computer programs directly, the time per task with the same model fell from about 11 minutes to about 2 minutes. Accuracy was similar. These are tasks that take people 1.6 hours on average."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The post I wrote when GPT-6.1 Terra first came out",
+					"href": "https://www.zero0ne.dev/blog/2026-10-27-gpt61-terra"
+				},
+				{
+					"text": " focused on the cost of computer use. This time, OpenAI has raised the speed with the same model."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-skydive/21ca58c3bf16997772b3029f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Clicking blue squares for 60 seconds, existing computer use vs. Skydive (OpenAI)",
+			"caption": [
+				{
+					"text": "Clicking blue squares for 60 seconds, existing computer use vs. Skydive (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-skydive/44320e52f1d8bf35d48d2e9c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI showed response speed with a test of clicking blue squares that appear on screen for 60 seconds. The existing ChatGPT computer use clicked 12 times in a minute. Skydive at its default speed clicked 210 times, and at its top speed (Fastest), 322 times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Average response time fell from 4.66 seconds to 0.28 seconds and 0.18 seconds. Dividing 4.66 seconds by 0.28 seconds gives about 17 times, and dividing by 0.18 seconds gives about 26 times. This matches the response speed gains OpenAI reported. The top speed is available only on Pro 500, at $500 a month."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-skydive/b5d2f8c898b3d55bc28d183e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Skydive pointing out where a tool is in a photo editing program (OpenAI)",
+			"caption": [
+				{
+					"text": "Skydive pointing out where a tool is in a photo editing program (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-skydive/a8cdebdce482a9015d247b39.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instead of answering out loud, it can also put text and drawings on the screen. In the video, the user asks \"Show me how to mask the branches\" in a photo editing program. Skydive points an arrow at the Quick Selection tool in the left toolbar and shows the steps as text. When the user says \"Change the text background to green,\" the guide box changes color right away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI gave the example of circling where to click when you are learning the features of a program you are using for the first time."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/85653a35cfa303199e4f22d2.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Editing in Premiere with Skydive (OpenAI)",
+			"caption": [
+				{
+					"text": "Editing in Premiere with Skydive (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI also released a video of Steve Way and Danny Kurtzman, co-founders of The Good Bad Things, a platform that rewrites the story of disability. The two use the video editing program Premiere by voice. Given instructions like \"Move the playhead to 15 minutes 50 seconds and cut\" and \"Set saturation to 130,\" Skydive makes the cuts and changes the values."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After an injury, Steve could no longer use a keyboard and assumed there was no getting back to the speed of the early days of editing. \"At 35, I'm truly grateful to have back something I had lost forever,\" Steve said."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/a62452386148d44cadbc1c5b.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The Skydive button at the bottom left of the ChatGPT app (OpenAI)",
+			"caption": [
+				{
+					"text": "The Skydive button at the bottom left of the ChatGPT app (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once you update the ChatGPT desktop app for Mac to the latest version, a new icon appears at the bottom left, to the right of your profile. The first time, turn Skydive on with this icon. After that, you can also start it from the Dock icon or with a keyboard shortcut."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To stop it, press the stop button on screen or press Esc twice. If you move the mouse, you take over at any time. You can also make Skydive move the mouse slower or faster."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/bbbfcbdfce06757fa6c2d42e.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The Skydive icon in the Dock (OpenAI)",
+			"caption": [
+				{
+					"text": "The Skydive icon in the Dock (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Skydive counts against your existing ChatGPT and Codex usage. If you spend all of that usage on Skydive alone, you get 5 hours a week on Pro 100 ($100 a month), 10 hours on Pro 200 ($200 a month), 25 hours on Pro 500, and 5 hours on Business Premium. Using only the top speed on Pro 500 gives 2.7 hours."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Plus plan is not included in this rollout."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also on December 14 (US time), Google launched its Gemini agent for free, and Anthropic's Claude Duet is available from Claude Pro at $20 a month. Both services handle the tasks you give them in the cloud, not on your computer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Skydive is different in that it works on your own Mac, where you can watch it. Its price of entry is also the highest of the three. "
+				},
+				{
+					"text": "I wrote about the Gemini agent when it launched",
+					"href": "https://www.zero0ne.dev/blog/2026-12-15-gemini-agent"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI says it built new safeguards to keep up with Skydive's speed. They check what Skydive is about to say and do in real time and block anything that looks risky. Before sending a message or permanently deleting a file, it pauses for a few seconds and asks for confirmation. Screen video and microphone audio are not stored. But if a safety check is triggered, the conversation history, a summary of the screen content and the action log may be kept."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, if an app or website is slow, Skydive has to wait just as long. OpenAI plans to bring it to Windows, and to Pro users in the European Economic Area, the UK and Switzerland, soon."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Given usage of 5 to 25 hours a week, I think people will reach for it first to pull up materials by voice during meetings or to learn an unfamiliar program, rather than leaving it on all day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Meet Skydive (OpenAI)",
+					"href": "https://openai.com/index/meet-skydive/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI X",
+					"href": "https://x.com/OpenAI/status/2132557293476823050"
+				},
+				{
+					"text": ", Plans: "
+				},
+				{
+					"text": "About ChatGPT Pro tiers (OpenAI help article)",
+					"href": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Skydive introduction video (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "A hiking itinerary overlaid on an elevation chart (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/4fccab71c1994bd889bd3fb6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Skydive speed and usage time by plan (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/f3fca6cf02106b9589baee9d.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Clicking blue squares for 60 seconds, existing computer use vs. Skydive (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/44320e52f1d8bf35d48d2e9c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Skydive pointing out where a tool is in a photo editing program (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/a8cdebdce482a9015d247b39.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Editing in Premiere with Skydive (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/85653a35cfa303199e4f22d2.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The Skydive button at the bottom left of the ChatGPT app (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/a62452386148d44cadbc1c5b.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The Skydive icon in the Dock (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/bbbfcbdfce06757fa6c2d42e.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-chatgpt-skydive",
+	"sourceSha256": "d5d04d85b5c3077c64bc9ec8af64c1c96f722857670efe78a2ae0d7303015559",
+	"sourceUpdatedAt": "2026-12-14T19:42:12.178+00:00",
+	"translationPublishedAt": "2026-12-14T19:56:21.781Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T19:56:21.781Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-14T19:56:30.354Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-15-chatgpt-skydive/4fccab71c1994bd889bd3fb6.jpg",
+				"translated": "/blog/2026-12-15-chatgpt-skydive/4fccab71c1994bd889bd3fb6.jpg",
+				"sourceSha256": "4fccab71c1994bd889bd3fb6a0680b2834baa2a1d07c3ce683beee2ca4e503cd",
+				"translatedSha256": "4fccab71c1994bd889bd3fb6a0680b2834baa2a1d07c3ce683beee2ca4e503cd"
+			},
+			{
+				"source": "/blog/2026-12-15-chatgpt-skydive/f3fca6cf02106b9589baee9d.png",
+				"translated": "/blog/2026-12-15-chatgpt-skydive/67b78edc0ad0b5b625056eac-en.png",
+				"sourceSha256": "f3fca6cf02106b9589baee9df7f4c249cf7eecefa1e2001265053ef3ad8ee591",
+				"translatedSha256": "67b78edc0ad0b5b625056eac68e8e3eb17e420af917b1c9e6cf65b40b927d592"
+			},
+			{
+				"source": "/blog/2026-12-15-chatgpt-skydive/85653a35cfa303199e4f22d2.jpg",
+				"translated": "/blog/2026-12-15-chatgpt-skydive/85653a35cfa303199e4f22d2.jpg",
+				"sourceSha256": "85653a35cfa303199e4f22d287f4d2230788249a50034fc8cfff3f42727a8250",
+				"translatedSha256": "85653a35cfa303199e4f22d287f4d2230788249a50034fc8cfff3f42727a8250"
+			},
+			{
+				"source": "/blog/2026-12-15-chatgpt-skydive/a62452386148d44cadbc1c5b.jpg",
+				"translated": "/blog/2026-12-15-chatgpt-skydive/a62452386148d44cadbc1c5b.jpg",
+				"sourceSha256": "a62452386148d44cadbc1c5bfd8ea49dc59e7d6fb5bbeb423ae202d49000548e",
+				"translatedSha256": "a62452386148d44cadbc1c5bfd8ea49dc59e7d6fb5bbeb423ae202d49000548e"
+			},
+			{
+				"source": "/blog/2026-12-15-chatgpt-skydive/bbbfcbdfce06757fa6c2d42e.jpg",
+				"translated": "/blog/2026-12-15-chatgpt-skydive/bbbfcbdfce06757fa6c2d42e.jpg",
+				"sourceSha256": "bbbfcbdfce06757fa6c2d42e5bad0ebed0179d360e6ef7095b599a0f1f7677cc",
+				"translatedSha256": "bbbfcbdfce06757fa6c2d42e5bad0ebed0179d360e6ef7095b599a0f1f7677cc"
+			}
+		]
+	}
+}
