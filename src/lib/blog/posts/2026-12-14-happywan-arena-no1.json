@@ -1,0 +1,197 @@
+{
+	"slug": "2026-12-14-happywan-arena-no1",
+	"title": "Alibaba 영상 AI HappyWan, Artificial Analysis 블라인드 투표 6개 순위에서 모두 1위",
+	"description": "AI 평가 기관 Artificial Analysis가 12월 14일, 어떤 모델인지 모른 채 고르는 영상 투표 6개 순위에서 Alibaba HappyWan이 모두 1위라고 발표했습니다. 1080p 1초 값은 Runway API에서 0.2달러로 Seedance 2.5의 3분의 1이 안 됩니다.",
+	"publishedAt": "2026-12-14T07:02:57.083Z",
+	"updatedAt": "2026-12-14T06:01:07.451+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "6개 순위에서 HappyWan과 2위 모델 점수 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "6개 순위에서 HappyWan과 2위 모델 점수 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어떤 AI가 만들었는지 모르는 영상 두 개를 보고 나은 쪽을 고르는 투표에서, Alibaba의 HappyWan이 6개 순위 모두 1위에 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 평가 기관 Artificial Analysis가 12월 14일 발표한 결과입니다. 글로 영상 만들기, 이미지로 영상 만들기, 영상 편집을 소리를 넣을 때와 뺄 때로 나눈 6개 순위입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "차이가 가장 큰 곳은 소리 없는 영상 편집으로, 2위 Google Gemini Omni Flash 1.1보다 68점 높았습니다. 소리 없이 글로 만드는 영상에서도 2위 Utopai X보다 50점 앞섰습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "점수는 같은 요청으로 만든 두 영상을 나란히 보여 주고 더 나은 쪽을 고르게 한 투표를 모아 매긴 Elo 점수입니다. 체스 등급처럼 상대를 이길수록 오르는 방식이라, 점수 차가 클수록 투표에서 더 자주 이겼다는 뜻입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 모든 순위에서 크게 앞선 건 아닙니다. 소리를 넣어 이미지로 영상을 만드는 순위에서는 아직 출시 전인 Kung Fu Santa Preview와 11점 차이로, 오차 범위 안입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-happywan-arena-no1/b7827e1f72536eaacd1ed414.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "1080p 영상 1초 값 비교 (Runway API 요금표)",
+			"caption": [
+				{
+					"text": "1080p 영상 1초 값 비교 (Runway API 요금표)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 12월 8일 공개 때와 같습니다. Runway API에서 1080p 영상 1초에 0.2달러(약 266원)로, 이 순위에서 3위인 ByteDance Seedance 2.5(0.68달러)의 3분의 1이 안 되고 소리까지 넣는 Google Veo 3.1(0.4달러)의 절반입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-happywan-arena-no1/a83b2cb13d7c0e8ab9a4e866.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "HappyWan 소개 영상 중 (Alibaba)",
+			"caption": [
+				{
+					"text": "HappyWan 소개 영상 중 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-14-happywan-arena-no1/4cc34937b935d14dc25256aa.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1위에 오른 HappyWan의 영상은 이렇습니다. 12월 8일 공개 때 Alibaba가 낸 소개 영상으로, 우주 헬멧을 쓴 배달원의 한국어 대사까지 한 번에 만든 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "처음 나왔을 때 쓴 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-08-alibaba-happywan"
+				},
+				{
+					"text": "입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "블라인드 투표 1위가 가장 비싼 모델이 아니라는 점이 눈에 띕니다. 영상 AI를 고를 때도 이름값보다 같은 조건에서 직접 뽑아 본 결과가 더 중요해진 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Artificial Analysis 발표",
+					"href": "https://x.com/ArtificialAnlys/status/2132296942969614590"
+				},
+				{
+					"text": ", 순위표 "
+				},
+				{
+					"text": "글로 영상",
+					"href": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "이미지로 영상",
+					"href": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "영상 편집",
+					"href": "https://artificialanalysis.ai/video/leaderboard/video-editing"
+				},
+				{
+					"text": ", 값: "
+				},
+				{
+					"text": "Runway API 요금표",
+					"href": "https://docs.dev.runwayml.com/guides/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "6개 순위에서 HappyWan과 2위 모델 점수 (Artificial Analysis)",
+			"url": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "1080p 영상 1초 값 비교 (Runway API 요금표)",
+			"url": "/blog/2026-12-14-happywan-arena-no1/b7827e1f72536eaacd1ed414.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "HappyWan 소개 영상 중 (Alibaba)",
+			"url": "/blog/2026-12-14-happywan-arena-no1/4cc34937b935d14dc25256aa.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-14-happywan-arena-no1",
+		"bodySha256": "0177b1771de427af3a242a06d18bfbe08d0e09cc952c6b565c33146cdd9099b2",
+		"source": "dashboard",
+		"savedAt": "2026-12-14T06:01:07.451+00:00"
+	}
+}
