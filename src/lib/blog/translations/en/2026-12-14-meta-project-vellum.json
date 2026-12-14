@@ -1,0 +1,313 @@
+{
+	"slug": "2026-12-14-meta-project-vellum",
+	"title": "Meta planned to scan up to 20 million print books for AI training, internal 'Project Vellum' documents show",
+	"description": "According to internal Meta documents reported by Politico on December 14, Meta planned to buy up to 20 million print books for AI training, cut off the spines and scan the pages. It used that data to train Muse Spark.",
+	"publishedAt": "2026-12-14T14:52:07.640Z",
+	"updatedAt": "2026-12-14T12:15:40.894+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/871d042d9900d560f23ef0df-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Figures from Meta's internal 'Project Vellum' documents (Politico)",
+			"caption": [
+				{
+					"text": "Figures from Meta's internal 'Project Vellum' documents (Politico)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Internal Meta documents have been made public showing that Meta planned to buy and scan up to 20 million print books for AI training."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The project is 'Project Vellum', reported on December 14 by Politico, a US political news outlet. The documents came out in a copyright lawsuit that authors and publishers brought against Meta. Meta also considered a plan to buy 1 million books within one to two weeks for $20 million to $80 million. The data produced this way was used to train Muse Spark, Meta's AI model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The name Project Vellum also appears in the complaint that authors filed against Meta on October 19. The complaint alleges that from mid-2025 Meta bought print books in bulk and scanned them. It then extracted the text with optical character recognition and used it to train Muse Spark, released in April 2026, and Muse Glimmer, released in August. The newly released documents use Meta's own internal material to show the scale of the effort and the reasons behind it."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/b18a358d6e1abf87dc767ee4-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Wording from the internal 'Why book scanning' slide (Politico)",
+			"caption": [
+				{
+					"text": "Wording from the internal 'Why book scanning' slide (Politico)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An internal slide titled 'Why book scanning' sums it up this way: 'Training on books from pirate sites: not OK. Buying books, cutting off the spines and scanning the pages: OK.'"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The basis is a June 2025 ruling by a US court in a lawsuit against Anthropic. The court found that training on purchased books that had been scanned was fair use. Training on books downloaded from pirate sites was not. Anthropic settled that part of the case for $1.5 billion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta told Politico that, as the Anthropic case shows, the court has found this approach to be fair use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta did not answer detailed questions, such as about the budget. In a statement, a spokesperson said, \"Open source AI models are driving innovation, productivity and creativity for individuals and companies, and fair use of copyrighted material is a vital legal framework for building this technology.\""
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/4be5714de62637f8f7f9f451-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Companies that trained AI by scanning print books (court filings, news reports)",
+			"caption": [
+				{
+					"text": "Companies that trained AI by scanning print books (court filings, news reports)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The documents also describe a plan to gather up to 20 million books within a few months through scanning vendors, a large scanning hub in Texas, and a 'golden list' focused on STEM textbooks. Staff reported that Meta and its vendors had bought or reserved every new scanner due out over the next two months. They said this had 'started to affect the global supply of scanners.'"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic's 'Project Panama' and Apple's 'Project Borders' are projects of the same kind, and court documents revealed both of them as well. In Amazon's case, the US tech outlet 404 Media put location trackers in rare books. It then followed them to a Las Vegas warehouse where the bindings are cut off and the pages scanned."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the documents, Meta planned to gather books through bookstores and through the scanning companies ARC Document Solutions and Innodata. It also considered partnering with Harvard Law School's Institutional Data Initiative (which holds a digital collection of out-of-copyright books) or with the Library of Congress. The publishers say that documents still under seal contain evidence that Zuckerberg was also involved. Meta has said that its chief AI officer, Alexandr Wang, and its chief financial officer, Susan Li, were involved."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Scott Brown, who runs a used bookstore in Portland in the US, told Politico, \"If SpaceX, Google, Meta, Anthropic and OpenAI each buy one copy of a book that has only five copies on the market, that book disappears from the market entirely.\" Dave Hansen, executive director of Authors Alliance, took the opposite view. His group has weighed in on the side of OpenAI and Microsoft in copyright lawsuits. He said coverage that focuses only on books being destroyed is sensational, and that the benefits of digitizing print books should also be considered. Google also scanned books in the early 2000s to make the world's books searchable, but it used patented technology that did not damage the books."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-meta-project-vellum/06d6ddecea63aaebc0edc569.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The K-Pub Data home page (Korean Publishers Association)",
+			"caption": [
+				{
+					"text": "The K-Pub Data home page (Korean Publishers Association)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, December 14, the Korean Publishers Association began a pilot of 'K-Pub Data' in Korea. On this service, publishers list only books whose authors have given consent, and they sign agreements with AI companies for use in training. As of December 14, 172 publishers had listed 28,628 items of content."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Kyobo Book Centre in Korea received an inquiry about buying 'one copy each of 100,000 Korean book titles', "
+				},
+				{
+					"text": "this piece was written",
+					"href": "https://www.threads.com/@zerone.ed/post/Desh1m-Eu_7"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Matthew Butterick, a lawyer for plaintiffs in copyright lawsuits against AI companies, said this ruling is still the decision of only one trial court, and other courts may see it differently. It is not yet known how many books were actually scanned, or whether the scanning is still going on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the dispute over whether to train AI for the price of one copy of a book or to pay a fee for that use will go on for some time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "'Project Vellum': Inside Meta's effort to train AI on millions of books (Politico)",
+					"href": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors"
+				},
+				{
+					"text": ", complaint: "
+				},
+				{
+					"text": "Reno et al. v. Meta",
+					"href": "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/10/COMPLAINT-Oct-19-2026-Reno_et_al_v_Meta_Platforms_In.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Apple lawsuit documents",
+					"href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.455858/gov.uscourts.cand.455858.130.0.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "404 Media",
+					"href": "https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "K-Pub Data",
+					"href": "https://www.kpubdata.ai"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Kyosu Shinmun",
+					"href": "https://www.kyosu.net/news/articleView.html?idxno=213771"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Figures from Meta's internal 'Project Vellum' documents (Politico)",
+			"url": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Wording from the internal 'Why book scanning' slide (Politico)",
+			"url": "/blog/2026-12-14-meta-project-vellum/54e37e742583b4b7591ffe95.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Companies that trained AI by scanning print books (court filings, news reports)",
+			"url": "/blog/2026-12-14-meta-project-vellum/cdb1bb09f08d04880854ff01.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The K-Pub Data home page (Korean Publishers Association)",
+			"url": "/blog/2026-12-14-meta-project-vellum/06d6ddecea63aaebc0edc569.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-14-meta-project-vellum",
+	"sourceSha256": "d37d3e0e137411ab5aee2d8537fe9cf14637c3f446596f765b1e2c87eeec6ec6",
+	"sourceUpdatedAt": "2026-12-14T12:15:40.894+00:00",
+	"translationPublishedAt": "2026-12-14T15:01:21.407Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T15:01:21.407Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-14T15:01:35.830Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-14-meta-project-vellum/9f2f6270d8027aa64834f896.png",
+				"translated": "/blog/2026-12-14-meta-project-vellum/871d042d9900d560f23ef0df-en.png",
+				"sourceSha256": "9f2f6270d8027aa64834f8962905167a1e9fdacfea79c76a79672047a8ef565c",
+				"translatedSha256": "871d042d9900d560f23ef0dfdd0b1ce5e1229daf4cc3bc75dbe08dcc59350fe1"
+			},
+			{
+				"source": "/blog/2026-12-14-meta-project-vellum/54e37e742583b4b7591ffe95.png",
+				"translated": "/blog/2026-12-14-meta-project-vellum/b18a358d6e1abf87dc767ee4-en.png",
+				"sourceSha256": "54e37e742583b4b7591ffe95346b9898cf73e06008a44b52925292f03e523782",
+				"translatedSha256": "b18a358d6e1abf87dc767ee456e9a89ee512b4bdd28b00db4ef700bef4277c36"
+			},
+			{
+				"source": "/blog/2026-12-14-meta-project-vellum/cdb1bb09f08d04880854ff01.png",
+				"translated": "/blog/2026-12-14-meta-project-vellum/4be5714de62637f8f7f9f451-en.png",
+				"sourceSha256": "cdb1bb09f08d04880854ff012fb58f6a06551ded27e23e9820bd0e17841f386f",
+				"translatedSha256": "4be5714de62637f8f7f9f451cb1d19e4ef126663a5ecf36cb9c64004ac413919"
+			},
+			{
+				"source": "/blog/2026-12-14-meta-project-vellum/06d6ddecea63aaebc0edc569.png",
+				"translated": "/blog/2026-12-14-meta-project-vellum/06d6ddecea63aaebc0edc569.png",
+				"sourceSha256": "06d6ddecea63aaebc0edc569c92a1a9edfeb2d6ffdb017ec71eef622fdfb86a8",
+				"translatedSha256": "06d6ddecea63aaebc0edc569c92a1a9edfeb2d6ffdb017ec71eef622fdfb86a8"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
