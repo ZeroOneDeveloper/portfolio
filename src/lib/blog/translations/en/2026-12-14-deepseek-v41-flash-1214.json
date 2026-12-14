@@ -1,0 +1,431 @@
+{
+	"slug": "2026-12-14-deepseek-v41-flash-1214",
+	"title": "DeepSeek releases DeepSeek-V4.1-Flash-1214 with GPT-6.2 Sol-level coding scores at about one-eighth the output price",
+	"description": "On December 14, DeepSeek released DeepSeek-V4.1-Flash-1214, which is better at computer use. It scored 61.1 on Terminal-Bench 4.1, close to GPT-6.2 Sol (61.5). Its output price stays at $1.20 per million tokens (according to DeepSeek's announcement).",
+	"publishedAt": "2026-12-14T16:02:21.746Z",
+	"updatedAt": "2026-12-14T14:53:16.364+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg",
+		"width": 3209,
+		"height": 1361,
+		"thumb": {
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg",
+			"width": 3209,
+			"height": 1361
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/7e4f9f2e11d5028776a4f47f.mp4",
+			"width": 1536,
+			"height": 1038,
+			"alt": "The model working directly in Blender and Photoshop (DeepSeek)",
+			"caption": [
+				{
+					"text": "The model working directly in Blender and Photoshop (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek has released a new model that operates a computer directly. Its coding score is on par with GPT-6.2 Sol, and its output price is about one-eighth as much."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14. It improves on 1017, which came out in October. On Terminal-Bench 4.1, a benchmark of coding tasks in the terminal, it scored 61.1, close to GPT-6.2 Sol (61.5) (according to DeepSeek's announcement)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available now on DeepSeek's web app, mobile app and API. API prices are unchanged at $0.30 per million input tokens and $1.20 per million output tokens. DeepSeek also released the model files as open source."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows the model furnishing a room in 3D in Blender, then switching to Photoshop to make a poster."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/0756141a006fe1fde94f95ae.png",
+			"width": 3209,
+			"height": 1361,
+			"alt": "DeepSeek-V4.1-Flash-1214 benchmark scores (DeepSeek)",
+			"caption": [
+				{
+					"text": "DeepSeek-V4.1-Flash-1214 benchmark scores (DeepSeek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These are the benchmark scores. In the table DeepSeek released, the model scored 61.1 on Terminal-Bench 4.1, a big jump from 1017 (39.2). That is close to GPT-6.2 Sol (61.5) but below Claude Opus 5.5 (66.4) and Kimi K3.1 Pro (68.2), an open-source model from China."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On OSWorld V2.1, a computer-use benchmark, it scored 83.3. That puts it ahead of GPT-6.2 Sol (75.5) and slightly behind Claude Opus 5.5 (87.2). All of these results come from DeepSeek's own testing."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/6258a5c9b3a20774b7c94040.mp4",
+			"width": 1776,
+			"height": 1080,
+			"alt": "Choosing and ordering peripherals on JD.com (DeepSeek)",
+			"caption": [
+				{
+					"text": "Choosing and ordering peripherals on JD.com (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/96bbe32b53044834b3cc888b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Computer use is the core of this update. You grant permission and describe the task. The model then reads the screen, clicks and types, and works through multi-step tasks in the background."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows it on JD.com, a Chinese shopping site. It picks a mouse, keyboard and monitor on a 3,000-yuan budget, reads reviews, asks customer service a question, and places the order, leaving only the payment step."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Besides DeepSeek's own DeepSeek Harness, it works in Codex, Claude Code and OpenCode. It runs on macOS 14 or later and on Windows 11. In DeepSeek Harness, it operates only the apps the user has allowed."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/53ec0bf0ac208bce6575d096.png",
+			"width": 3279,
+			"height": 1380,
+			"alt": "Scores and time per task, 1214 vs. 1017 (DeepSeek)",
+			"caption": [
+				{
+					"text": "Scores and time per task, 1214 vs. 1017 (DeepSeek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also finishes tasks faster. It used to call tools one at a time and wait for each result. Now it calls several tools at once, so it waits less often. Responses are about as long as before."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a graph DeepSeek released, the time per task on DeepSWE v1.1, a coding benchmark, is less than half that of 1017 at the highest setting, and the score actually went up. On Terminal-Bench 4.1, tasks that took close to 1.5 hours now take under an hour."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/9ac32940b9d2a967769e6f6a.mp4",
+			"width": 1920,
+			"height": 1006,
+			"alt": "A web page that recreates a scene from a video in 3D (DeepSeek)",
+			"caption": [
+				{
+					"text": "A web page that recreates a scene from a video in 3D (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/dc305bffa0fa2416e08feb3c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is also better at building projects from scratch. DeepSeek said that, given a short request and a few reference materials, it can recreate complex moving scenes from a video in 3D."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a 3D web page of a golden pelican riding a transparent bicycle."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/1c31170b55210613c8e8fd6b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A 3D scene of a robot hand turning a cube (DeepSeek)",
+			"caption": [
+				{
+					"text": "A 3D scene of a robot hand turning a cube (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/78209f2b800cd705a9c991e9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This 3D scene of a robot hand turning a cube is another result DeepSeek released with the model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, DeepSeek has not yet shared the prompts used for the two scenes or how long they took."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/bf3f70d7f084d7643181161f.png",
+			"width": 3030,
+			"height": 1628,
+			"alt": "Internal evaluations of tasks needed for the model's own training (DeepSeek)",
+			"caption": [
+				{
+					"text": "Internal evaluations of tasks needed for the model's own training (DeepSeek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek also measured how well the model handles work needed for its own training. In an internal evaluation on building server infrastructure for training, it scored 48.1%, up from 41.5% for 1017."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In an internal evaluation on writing core compute code (kernels) for Huawei's Ascend 950DT chip, the score rose from 50.0% to 65.3%. The code it wrote also ran 3.57 times faster on average than code from 1017. DeepSeek says the model was trained on both NVIDIA and Ascend 950DT GPUs."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/88316176c1f229ffac53ecf6-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Terminal-Bench 4.1 scores and API prices compared (DeepSeek, OpenAI, Anthropic)",
+			"caption": [
+				{
+					"text": "Terminal-Bench 4.1 scores and API prices compared (DeepSeek, OpenAI, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is unchanged. Through the API, it costs $0.30 per million input tokens and $1.20 per million output tokens. For output, that is about one-eighth the price of GPT-6.2 Sol ($10) and about one-seventeenth the price of Claude Opus 5.5 ($20)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Prices are half this on weekends and on weekdays outside 10 a.m. to 1 p.m. and 3 p.m. to 7 p.m. Korea time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The post I wrote when 1017 came out",
+					"href": "https://zero0ne.dev/blog/2026-10-19-deepseek-v4-1-flash-1017"
+				},
+				{
+					"text": " also named price as its biggest strength. This time, DeepSeek kept the price the same and raised the scores."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model files are open source on Hugging Face under the MIT license, so commercial use is allowed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek itself says the model is on par with open-source models several times its size but still trails the top commercial models. On THU-ResearchMath, a set of 65 research-level math problems, it scored 65.7, well behind GPT-6.2 Sol (86.2) and Claude Opus 5.5 (81.3). No external evaluations, such as Artificial Analysis or Arena, have come out yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At this price, I think even small teams can easily afford to try an agent that takes over whole computer tasks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "DeepSeek Change Log",
+					"href": "https://api-docs.deepseek.com/updates"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "DeepSeek X",
+					"href": "https://x.com/deepseek_ai/status/2132452693746864478"
+				},
+				{
+					"text": ", model card: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "DeepSeek pricing page",
+					"href": "https://api-docs.deepseek.com/quick_start/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "The model working directly in Blender and Photoshop (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "DeepSeek-V4.1-Flash-1214 benchmark scores (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/0756141a006fe1fde94f95ae.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Choosing and ordering peripherals on JD.com (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/96bbe32b53044834b3cc888b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Scores and time per task, 1214 vs. 1017 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/53ec0bf0ac208bce6575d096.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A web page that recreates a scene from a video in 3D (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/dc305bffa0fa2416e08feb3c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 3D scene of a robot hand turning a cube (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/78209f2b800cd705a9c991e9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Internal evaluations of tasks needed for the model's own training (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/bf3f70d7f084d7643181161f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Terminal-Bench 4.1 scores and API prices compared (DeepSeek, OpenAI, Anthropic)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/6a73e5cb3d59513cdcfcfbaa.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-14-deepseek-v41-flash-1214",
+	"sourceSha256": "5278242ff73aa53def7b36bf841b2388ee86a585fc7792375c1415890c37b00a",
+	"sourceUpdatedAt": "2026-12-14T14:53:16.364+00:00",
+	"translationPublishedAt": "2026-12-14T16:12:11.063Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T16:12:11.063Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-14T16:12:18.359Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-14-deepseek-v41-flash-1214/0756141a006fe1fde94f95ae.png",
+				"translated": "/blog/2026-12-14-deepseek-v41-flash-1214/0756141a006fe1fde94f95ae.png",
+				"sourceSha256": "0756141a006fe1fde94f95aec8c9663bd0c073efc3d8d9382f5d9a916e97bc39",
+				"translatedSha256": "0756141a006fe1fde94f95aec8c9663bd0c073efc3d8d9382f5d9a916e97bc39"
+			},
+			{
+				"source": "/blog/2026-12-14-deepseek-v41-flash-1214/53ec0bf0ac208bce6575d096.png",
+				"translated": "/blog/2026-12-14-deepseek-v41-flash-1214/53ec0bf0ac208bce6575d096.png",
+				"sourceSha256": "53ec0bf0ac208bce6575d0964900487cd1896142415c289e7e12776f5a57d258",
+				"translatedSha256": "53ec0bf0ac208bce6575d0964900487cd1896142415c289e7e12776f5a57d258"
+			},
+			{
+				"source": "/blog/2026-12-14-deepseek-v41-flash-1214/bf3f70d7f084d7643181161f.png",
+				"translated": "/blog/2026-12-14-deepseek-v41-flash-1214/bf3f70d7f084d7643181161f.png",
+				"sourceSha256": "bf3f70d7f084d7643181161f79210b92f1fbe614617c214b478dc0034c6188b8",
+				"translatedSha256": "bf3f70d7f084d7643181161f79210b92f1fbe614617c214b478dc0034c6188b8"
+			},
+			{
+				"source": "/blog/2026-12-14-deepseek-v41-flash-1214/6a73e5cb3d59513cdcfcfbaa.png",
+				"translated": "/blog/2026-12-14-deepseek-v41-flash-1214/88316176c1f229ffac53ecf6-en.png",
+				"sourceSha256": "6a73e5cb3d59513cdcfcfbaaeceb3050b8bfc5d7dae5c2f4264bf757c65ab34f",
+				"translatedSha256": "88316176c1f229ffac53ecf6ee1710150af36f290d7e281f92409f882b619d3e"
+			}
+		]
+	}
+}
