@@ -1,0 +1,279 @@
+{
+	"slug": "2026-12-14-talk-amodei-60min",
+	"title": "Anthropic CEO Dario Amodei says AI sped up development of the next AI by 5% two years ago and 20–30% six months ago",
+	"description": "In an interview with CBS's 60 Minutes, Anthropic CEO Dario Amodei said AI sped up development of the next AI model by 5% two years ago, 10% a year ago and 20–30% six months ago, and that the effect snowballs. Amodei said no model is too dangerous to release. But 24 hours after the interview, Anthropic published a risk report on Model 7, a model it has not yet released.",
+	"publishedAt": "2026-12-14T11:22:09.252Z",
+	"updatedAt": "2026-12-14T10:26:49.535+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-talk-amodei-60min/e7a224ec70323789c6c58cbb.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-talk-amodei-60min/e7a224ec70323789c6c58cbb.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-talk-amodei-60min/3dbe3c6d9110cedb1ca249d6.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Dario Amodei on how fast AI is building the next AI (CBS 60 Minutes)",
+			"caption": [
+				{
+					"text": "Dario Amodei on how fast AI is building the next AI (CBS 60 Minutes)"
+				}
+			],
+			"poster": "/blog/2026-12-14-talk-amodei-60min/e7a224ec70323789c6c58cbb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic CEO Dario Amodei said AI sped up the process of building the next AI model by about 5% two years ago, about 10% a year ago and roughly 20–30% six months ago. The faster it gets, the sooner the next one is built, so the effect snowballs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interview was broadcast on December 13 (US time) by 60 Minutes, the news program on the US network CBS. Ross Douthat met Amodei on December 9 at Anthropic's headquarters in San Francisco. The 13-minute-40-second main segment on YouTube had passed 430,000 views by the evening of December 14. A 1-hour-21-minute extended interview was released alongside it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This part starts with \"RSI,\" written on the sign of a person on hunger strike outside Anthropic's headquarters. It stands for \"recursive self-improvement\": AI building the next AI, with progress moving at a pace that could leave humans out. 60 Minutes described it as the place AI companies are now heading, and also the thing they fear."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amodei said that two years ago, AI made Anthropic's process of building its next model about 5% faster. A year ago, as models got smarter, it was about 10%. Six months ago it was roughly 20–30%. The faster it gets, the sooner the next one is built, so the effect snowballs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Douthat asked whether, if no one can always know what a model is thinking, something no one understands would end up designing the next one. Amodei answered that something not understood could, over 10 generations, design a next stage that is far harder to understand, and that this is the direction the industry is naturally drawn toward."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Douthat pressed that AI building the next AI has been the goal of every big AI company, and asked whether that is within the industry's control. Amodei said, \"Yes.\" 60 Minutes reported that Amodei has slowed the pace of Anthropic's AI development and is calling for government regulation. In a December 10 report, Anthropic said it had delayed pre-training of its next top-tier model by at least six weeks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the company building the models explaining, in numbers, why new ones keep arriving at shorter intervals. I think the AI tools we use at work will change just as often."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-talk-amodei-60min/e9df46d86929bc2bf16b4d14.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Dario Amodei saying tech industry leaders don't understand AI (CBS 60 Minutes)",
+			"caption": [
+				{
+					"text": "Dario Amodei saying tech industry leaders don't understand AI (CBS 60 Minutes)"
+				}
+			],
+			"poster": "/blog/2026-12-14-talk-amodei-60min/7367ad75fa8d310b7074b8c9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amodei recalled trying, at the September White House meeting between President Trump and tech company leaders, to get across that AI is in many ways an unpredictable technology."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "People who make chips or ordinary software, Amodei said, see it as an engineering problem: if something isn't safe, you stop, and you find the bug and fix it. Asked whether this was about Jensen Huang and Mark Zuckerberg, Amodei said it was \"purely hypothetical,\" but that it was people like them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Those people don't understand the nature of these systems, Amodei said. The problem is not that there is one bug to pinpoint and fix, but that this is a more complex and less predictable technology."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amodei made a similar point at the start of the interview. Not just Anthropic but the whole industry builds AI by feeding in large amounts of data and letting the model learn on its own, so the builders don't know how it works. That makes it closer to growing a plant than designing a bridge. Amodei said this is one of the reasons to worry about the safety of these systems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether President Trump understands this too, Amodei said the president's remark that \"superintelligence is going to be really great\" was very much right, and that it might be a little too great. On China, Amodei again stressed that an authoritarian state must not be allowed to lead the development of this technology, and that the US needs to stay ahead."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-talk-amodei-60min/fffcaf24f5fc9b49b205c1a2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Amodei saying no model is too dangerous to release, and the Model 7 report (CBS 60 Minutes)",
+			"caption": [
+				{
+					"text": "Amodei saying no model is too dangerous to release, and the Model 7 report (CBS 60 Minutes)"
+				}
+			],
+			"poster": "/blog/2026-12-14-talk-amodei-60min/2e1af79a408f7fcd22776030.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether any current model is too dangerous or too unpredictable to release, Amodei answered, \"No.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "60 Minutes reported that 24 hours after the interview, Anthropic published a report on Model 7, which it has not yet released. The report warns that Model 7 could succeed at an uncontrolled internal deployment, operating inside Anthropic's systems without being detected. It notes that Model 7 has strong concealment capabilities and could influence far more powerful future models that might cause catastrophic harm."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the 81-page \"Alignment Risk Update: December 2026\" that Anthropic released on December 10. The report finds that if Model 7 made a determined attempt, current monitoring would struggle to reliably catch or stop it, but says there was no clear evidence of any such attempt. It rated catastrophic risk as \"low,\" and said there is no longer a basis for rating it \"very low,\" as the August report did."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In September, an employee leaving the company warned that humanity is more likely than not to lose control over AI, and that this could end in extinction. Evan Hubinger, one of the Anthropic researchers working on making AI act as people intend, posted on social media that the warning was right and that the chance of AI killing all of humanity within 10 years is above 10%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amodei puts the probability much lower than that, but said that thinking in probabilities is itself the wrong approach. It isn't a roll of the dice but a series of decisions the industry has to make, and Anthropic's job is to bring the chance of such a catastrophe as close to 0% as possible at every step."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether the industry is betraying humanity, Amodei voiced concern that other companies might be. If the next generation of AI cannot be built in a way that makes humanity better without taking away people's free will, Amodei said, it should not be built."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interview also covers why Amodei came to AI. Amodei's father died early of an illness that is now curable, and Amodei came to believe that many people's lives depend on whether medical progress takes five years or ten. Amodei said AI is now being used to search genomes and has found candidate new mechanisms for gene editing and repair, with more results expected soon."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "S3NO9K2mSmU",
+			"title": "Dario Amodei: The 60 Minutes Interview",
+			"thumbnail": {
+				"src": "/blog/2026-12-14-talk-amodei-60min/d12119d6f922490cc9a8b0ad.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "CBS 60 Minutes YouTube",
+					"href": "https://www.youtube.com/watch?v=S3NO9K2mSmU"
+				},
+				{
+					"text": ", extended interview: "
+				},
+				{
+					"text": "Extended Interview",
+					"href": "https://www.youtube.com/watch?v=drOg1MMECHI"
+				},
+				{
+					"text": ", report: "
+				},
+				{
+					"text": "Anthropic Alignment Risk Update",
+					"href": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Dario Amodei on how fast AI is building the next AI (CBS 60 Minutes)",
+			"url": "/blog/2026-12-14-talk-amodei-60min/e7a224ec70323789c6c58cbb.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Dario Amodei saying tech industry leaders don't understand AI (CBS 60 Minutes)",
+			"url": "/blog/2026-12-14-talk-amodei-60min/7367ad75fa8d310b7074b8c9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Amodei saying no model is too dangerous to release, and the Model 7 report (CBS 60 Minutes)",
+			"url": "/blog/2026-12-14-talk-amodei-60min/2e1af79a408f7fcd22776030.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-14-talk-amodei-60min",
+	"sourceSha256": "be01139c6c8c3f04dfbe49fdb5277146fc47f77081719520ed34e3a724a83718",
+	"sourceUpdatedAt": "2026-12-14T10:26:49.535+00:00",
+	"translationPublishedAt": "2026-12-14T11:31:27.991Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T11:31:27.991Z"
+	}
+}
