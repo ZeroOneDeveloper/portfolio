@@ -1,0 +1,275 @@
+{
+	"slug": "2026-12-14-moduai-reveal",
+	"title": "SKT, 카카오, KT의 무료 '모두의 AI' 12월 15일 오전 10시 출시, 1532-1000 전화와 카카오톡으로 KTX 예매까지",
+	"description": "정부의 무료 AI '모두의 AI'가 12월 15일 오전 10시 문을 엽니다. SKT 에이닷올은 1532-1000 전화와 문자로, 카카오 톡톡박사는 카카오톡에서, KT 이음큐브는 전화 100번과 TV로 부르고, KTX 예매와 증명서 발급까지 맡길 수 있습니다.",
+	"publishedAt": "2026-12-14T06:33:32.030Z",
+	"updatedAt": "2026-12-14T06:23:20.172+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/01d3bdd16a3ef178dad8660a.mp4",
+			"width": 864,
+			"height": 1080,
+			"alt": "에이닷올 전화 대신 걸기 시연 (SKT)",
+			"caption": [
+				{
+					"text": "에이닷올 전화 대신 걸기 시연 (SKT)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 15일 오전 10시부터 정부의 무료 AI '모두의 AI'를 쓸 수 있습니다. 앱이 없어도 1532-1000에 전화나 문자만 보내면 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "과학기술정보통신부와 SKT, 카카오, KT가 12월 14일 출시 행사에서 세 서비스를 처음 공개했습니다. 영상은 SKT '에이닷올'에 \"엄마한테 토요일 저녁 식사 시간 되는지 물어봐 줘\"라고 보내자, 승인을 받은 뒤 AI가 내 번호로 대신 전화를 거는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 '엄마(010-0000-0000)에게 전화할게요. 용건: 토요일 저녁 식사 가능한지 확인'이라는 안내와 함께 거절, 승인 버튼이 뜨고, 승인하자 엄마 휴대폰에 딸의 번호로 전화가 걸립니다. AI는 받는 사람에게 \"안녕하세요, 지수님의 AI 에이닷올입니다\"라고 먼저 밝힙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이닷올에는 공공 증명서 발급과 KTX 예매도 맡길 수 있고, 실행 전에는 이용자 승인과 본인 인증을 거칩니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "카카오 톡톡박사, 카카오톡 대화창에서"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/a684e86d4f194e24cebd9bba.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "톡톡박사 KTX 예매 시연 (카카오)",
+			"caption": [
+				{
+					"text": "톡톡박사 KTX 예매 시연 (카카오)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/de0915b666dab627ee56a51b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "카카오 '톡톡박사'는 카카오톡 안에서 씁니다. 따로 앱을 깔지 않아도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상처럼 \"서울에서 부산 가는 KTX, 1월 8일 오전 9시쯤 찾아줘\"라고 하면 열차를 찾고, 예매와 결제까지 대화창에서 끝냅니다. 한글 문서 편집, 증명서 발급, 공공시설 예약도 되고, 놓치기 쉬운 혜택은 카카오톡으로 먼저 알려 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "답은 카카오 '카나나'와 LG AI연구원 '엑사원' 같은 국산 AI 모델이 합니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "KT 이음큐브, 전화 100번과 TV에서"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/03de9fa806ced36633df3f3c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "이음큐브 기능 소개 (KT)",
+			"caption": [
+				{
+					"text": "이음큐브 기능 소개 (KT)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/feaae3f4f2b88d965aff2036.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "KT '이음큐브'는 전화 100번, TV, 모바일 앱에서 부릅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "부동산, 금융, 교육, 복지, 공공행정 등 7개 생활 분야마다 전문 AI를 두고, 필요한 정보와 서비스로 이어 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에는 실시간 관심사에서 실제 부동산 매물을 찾고, 투자 코치 AI가 그날 시장을 읽어 주는 장면이 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "어디서 부르나"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-moduai-reveal/8629076e4b3339afd9f764a3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "세 서비스 부르는 곳과 할 수 있는 일 (과학기술정보통신부)",
+			"caption": [
+				{
+					"text": "세 서비스 부르는 곳과 할 수 있는 일 (과학기술정보통신부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "세 서비스 모두 앱과 웹으로도 쓸 수 있고, 앱은 공식 누리집 ai4all.go.kr에서 내려받습니다. 무료로 얼마나 쓸 수 있는지, 하루 사용 한도가 있는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국민체험단은 두 갈래입니다. 답의 정확성과 편향, 안전성을 따져 고칠 점을 내는 '모두의 AI 감정사'에는 11월에 꾸린 AI안전지킴이 80명이 참여하고(5만 원 상품권), 좋은 점과 활용 사례를 찾는 '모두의 AI 칭찬왕'에는 누구나 참여할 수 있습니다(뽑히면 3만 원 상품권). 기간은 12월 15일부터 30일까지 16일입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 초에는 에이닷올 번호를 출시일에 공개한다고 알려졌는데, 하루 앞서 1532-1000으로 공개됐습니다. "
+				},
+				{
+					"text": "이름이 처음 정해졌을 때 쓴 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-everyone-ai"
+				},
+				{
+					"text": "입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/21476cee9bddafa15028ea25.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "모두의 AI 홍보 영상 (과학기술정보통신부)",
+			"caption": [
+				{
+					"text": "모두의 AI 홍보 영상 (과학기술정보통신부)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/ef5dc5e9eb3288f0c8154d4b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 내 번호로 전화를 걸고 결제까지 하는 만큼, 실행 직전에 한 번 더 확인을 받는 단계가 들어간 점이 눈에 띕니다. AI에게 일을 처음 맡겨 보는 분들에게는 이 확인 단계가 가장 든든한 부분이 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "과학기술정보통신부 보도자료 (12월 14일)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188092"
+				},
+				{
+					"text": ", 서비스 안내: "
+				},
+				{
+					"text": "모두의 AI 공식 누리집",
+					"href": "https://ai4all.go.kr/page/service"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "에이닷올 전화 대신 걸기 시연 (SKT)",
+			"url": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "톡톡박사 KTX 예매 시연 (카카오)",
+			"url": "/blog/2026-12-14-moduai-reveal/de0915b666dab627ee56a51b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "이음큐브 기능 소개 (KT)",
+			"url": "/blog/2026-12-14-moduai-reveal/feaae3f4f2b88d965aff2036.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "세 서비스 부르는 곳과 할 수 있는 일 (과학기술정보통신부)",
+			"url": "/blog/2026-12-14-moduai-reveal/8629076e4b3339afd9f764a3.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-14-moduai-reveal",
+		"bodySha256": "68a68fe6b70a0ab7403f23cdc9638cc1d6261bfff31e55e755053554adae0a37",
+		"source": "dashboard",
+		"savedAt": "2026-12-14T06:23:20.172+00:00"
+	}
+}
