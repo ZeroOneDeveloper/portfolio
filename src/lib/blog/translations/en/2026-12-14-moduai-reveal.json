@@ -1,0 +1,298 @@
+{
+	"slug": "2026-12-14-moduai-reveal",
+	"title": "SKT, Kakao and KT launch the free 'AI for All' on December 15 at 10 a.m., with KTX booking by calling 1532-1000 or on KakaoTalk",
+	"description": "The government's free AI service 'AI for All' opens on December 15 at 10 a.m. You reach SKT's A.All by calling or texting 1532-1000. Kakao's Toktok Baksa works inside KakaoTalk, and KT's Ieum Cube answers when you dial 100 or use your TV. You can even have them book KTX trains and issue certificates.",
+	"publishedAt": "2026-12-14T06:33:32.030Z",
+	"updatedAt": "2026-12-14T06:23:20.172+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/01d3bdd16a3ef178dad8660a.mp4",
+			"width": 864,
+			"height": 1080,
+			"alt": "Demo of A.All making a call on the user's behalf (SKT)",
+			"caption": [
+				{
+					"text": "Demo of A.All making a call on the user's behalf (SKT)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From 10 a.m. on December 15, you can use 'AI for All,' the government's free AI service. You don't need an app. Just call or text 1532-1000."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Ministry of Science and ICT, SKT, Kakao and KT showed the three services for the first time at a launch event on December 14. In the video, a user sends SKT's 'A.All' the request \"Ask Mom if she's free for dinner on Saturday.\" After the user approves, the AI calls her from the user's own number."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, a notice appears that reads 'I'll call Mom (010-0000-0000). Purpose: check whether she's free for dinner on Saturday,' along with Decline and Approve buttons. Once the user approves, Mom's phone rings with a call from her daughter's number. The AI first tells the person who answers, \"Hello, this is A.All, Jisu's AI.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A.All can also handle public certificate issuance and KTX bookings. Before it acts, the user approves the task and verifies their identity."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Kakao Toktok Baksa, in the KakaoTalk chat window"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/a684e86d4f194e24cebd9bba.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Demo of Toktok Baksa booking a KTX ticket (Kakao)",
+			"caption": [
+				{
+					"text": "Demo of Toktok Baksa booking a KTX ticket (Kakao)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/de0915b666dab627ee56a51b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kakao's 'Toktok Baksa' is used inside KakaoTalk. You don't need to install a separate app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As in the video, if you say \"Find me a KTX from Seoul to Busan around 9 a.m. on January 8,\" it finds trains and completes the booking and payment in the chat window. It can also edit Hangul (HWP) documents, issue certificates and book public facilities. It also alerts you on KakaoTalk to benefits that are easy to miss."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The answers come from Korean-made AI models such as Kakao's 'Kanana' and LG AI Research's 'EXAONE'."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "KT Ieum Cube, by dialing 100 and on TV"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/03de9fa806ced36633df3f3c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Ieum Cube feature overview (KT)",
+			"caption": [
+				{
+					"text": "Ieum Cube feature overview (KT)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/feaae3f4f2b88d965aff2036.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You reach KT's 'Ieum Cube' by dialing 100, on TV, or through the mobile app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It has a specialist AI for each of seven areas of daily life, including real estate, finance, education, welfare and public administration. It connects you to the information and services you need."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows it finding actual property listings from real-time interests, and an investment coach AI walking through that day's market."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Where to reach them"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-moduai-reveal/3d628b8e0eccf3c422afa591-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Where to reach the three services and what they can do (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Where to reach the three services and what they can do (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All three services also work through an app and on the web. The app is downloaded from the official website, ai4all.go.kr. How much you can use for free, and whether there is a daily usage limit, has not been announced yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The public trial program has two tracks. 'AI for All Assessors' check the answers for accuracy, bias and safety and point out what to fix. The 80 AI Safety Guardians formed in November take part in this track (₩50,000 gift voucher). 'AI for All Praise Champions' look for strengths and use cases, and anyone can join (₩30,000 gift voucher if selected). The program runs for 16 days, from December 15 to 30."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In early December, reports said the A.All number would be revealed on launch day. It came out a day early, as 1532-1000. "
+				},
+				{
+					"text": "Here is my post from when the name was first decided",
+					"href": "https://www.zero0ne.dev/blog/2026-12-03-everyone-ai"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-moduai-reveal/21476cee9bddafa15028ea25.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "AI for All promotional video (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "AI for All promotional video (Ministry of Science and ICT)"
+				}
+			],
+			"poster": "/blog/2026-12-14-moduai-reveal/ef5dc5e9eb3288f0c8154d4b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AI calls from your own number and even makes payments. So what stands out to me is the extra confirmation step right before it acts. For people handing work to an AI for the first time, I think this step will be the most reassuring part."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Ministry of Science and ICT press release (December 14)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188092"
+				},
+				{
+					"text": ", service guide: "
+				},
+				{
+					"text": "AI for All official website",
+					"href": "https://ai4all.go.kr/page/service"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Demo of A.All making a call on the user's behalf (SKT)",
+			"url": "/blog/2026-12-14-moduai-reveal/3668cca98fbc12a14601343c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Demo of Toktok Baksa booking a KTX ticket (Kakao)",
+			"url": "/blog/2026-12-14-moduai-reveal/de0915b666dab627ee56a51b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Ieum Cube feature overview (KT)",
+			"url": "/blog/2026-12-14-moduai-reveal/feaae3f4f2b88d965aff2036.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Where to reach the three services and what they can do (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-14-moduai-reveal/8629076e4b3339afd9f764a3.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-14-moduai-reveal",
+	"sourceSha256": "31056a7337b7fa0650e7e1d4f4447877dae3f3f4a4ad5d3e090c490eef0d86cd",
+	"sourceUpdatedAt": "2026-12-14T06:23:20.172+00:00",
+	"translationPublishedAt": "2026-12-14T06:43:47.195Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T06:43:47.195Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-14T06:44:13.569Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-14-moduai-reveal/8629076e4b3339afd9f764a3.png",
+				"translated": "/blog/2026-12-14-moduai-reveal/3d628b8e0eccf3c422afa591-en.png",
+				"sourceSha256": "8629076e4b3339afd9f764a309d0b72ea7f9acfe6c90ef62d579ea5f4e471a1a",
+				"translatedSha256": "3d628b8e0eccf3c422afa591ed048cb44c112f3f6e12b4e8a5ed3ced54490fe0"
+			}
+		]
+	}
+}
