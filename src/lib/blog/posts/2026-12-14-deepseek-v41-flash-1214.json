@@ -1,0 +1,390 @@
+{
+	"slug": "2026-12-14-deepseek-v41-flash-1214",
+	"title": "DeepSeek-V4.1-Flash-1214 출시, GPT-6.2 Sol급 코딩 점수에 출력 값은 약 8분의 1",
+	"description": "DeepSeek가 12월 14일 컴퓨터 조작을 강화한 DeepSeek-V4.1-Flash-1214를 출시했습니다. Terminal-Bench 4.1 61.1점으로 GPT-6.2 Sol(61.5점)과 비슷하고, 출력 값은 100만 토큰당 1.2달러로 그대로입니다(DeepSeek 발표 기준).",
+	"publishedAt": "2026-12-14T16:02:21.746Z",
+	"updatedAt": "2026-12-14T14:53:16.364+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg",
+		"width": 3209,
+		"height": 1361,
+		"thumb": {
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg",
+			"width": 3209,
+			"height": 1361
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/7e4f9f2e11d5028776a4f47f.mp4",
+			"width": 1536,
+			"height": 1038,
+			"alt": "Blender와 Photoshop을 직접 다루는 장면 (DeepSeek)",
+			"caption": [
+				{
+					"text": "Blender와 Photoshop을 직접 다루는 장면 (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "컴퓨터를 직접 다루는 DeepSeek의 새 모델이 나왔습니다. 코딩 점수는 GPT-6.2 Sol 수준인데, 출력 값은 약 8분의 1입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek가 12월 14일 DeepSeek-V4.1-Flash-1214를 출시했습니다. 10월에 나온 1017을 개선한 모델로, 터미널 코딩 과제 평가 Terminal-Bench 4.1에서 61.1점을 받아 GPT-6.2 Sol(61.5점)과 비슷했습니다(DeepSeek 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek 웹과 앱, API에서 바로 쓸 수 있고, API 값은 100만 토큰당 입력 0.3달러(약 400원), 출력 1.2달러(약 1,590원)로 이전과 같습니다. 모델 파일도 오픈소스로 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 이 모델이 Blender에서 방 하나를 3D로 꾸미고, Photoshop으로 넘어가 포스터까지 만드는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/0756141a006fe1fde94f95ae.png",
+			"width": 3209,
+			"height": 1361,
+			"alt": "DeepSeek-V4.1-Flash-1214 벤치마크 점수 (DeepSeek)",
+			"caption": [
+				{
+					"text": "DeepSeek-V4.1-Flash-1214 벤치마크 점수 (DeepSeek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "벤치마크 점수입니다. DeepSeek가 공개한 표에서 Terminal-Bench 4.1은 61.1점으로 이전 1017(39.2점)보다 크게 올랐습니다. GPT-6.2 Sol(61.5점)과 비슷하고, Claude Opus 5.5(66.4점)와 중국 오픈소스 모델 Kimi K3.1 Pro(68.2점)보다는 낮습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "컴퓨터 조작 평가 OSWorld V2.1에서는 83.3점으로 GPT-6.2 Sol(75.5점)을 앞섰고, Claude Opus 5.5(87.2점)에는 조금 못 미쳤습니다. 모두 DeepSeek 자체 테스트 결과입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/6258a5c9b3a20774b7c94040.mp4",
+			"width": 1776,
+			"height": 1080,
+			"alt": "징둥닷컴에서 주변기기 골라 주문하기 (DeepSeek)",
+			"caption": [
+				{
+					"text": "징둥닷컴에서 주변기기 골라 주문하기 (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/96bbe32b53044834b3cc888b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번 업데이트의 중심은 컴퓨터 조작입니다. 권한을 주고 할 일을 말하면, 모델이 화면을 읽고 클릭하고 입력하며 여러 단계의 작업을 뒤에서 처리합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 중국 쇼핑몰 징둥닷컴에서 3,000위안 안으로 마우스, 키보드, 모니터를 고르고, 후기를 읽고, 고객센터에 묻고, 결제만 남긴 채 주문까지 넣는 장면입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek의 DeepSeek Harness 말고도 Codex, Claude Code, OpenCode에서 쓸 수 있고, macOS 14 이상과 Windows 11에서 돌아갑니다. DeepSeek Harness에서는 사용자가 허락한 앱만 조작합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/53ec0bf0ac208bce6575d096.png",
+			"width": 3279,
+			"height": 1380,
+			"alt": "점수와 과제당 걸린 시간, 1214와 1017 비교 (DeepSeek)",
+			"caption": [
+				{
+					"text": "점수와 과제당 걸린 시간, 1214와 1017 비교 (DeepSeek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일을 끝내는 속도도 빨라졌습니다. 도구를 하나씩 부르고 결과를 기다리던 방식에서, 여러 도구를 한꺼번에 불러 기다리는 횟수를 줄였습니다. 답의 길이는 이전과 비슷합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek가 공개한 그래프에서 코딩 평가 DeepSWE v1.1 과제 하나에 걸린 시간은 최고 설정 기준 이전 1017의 절반도 안 되고, 점수는 오히려 올랐습니다. Terminal-Bench 4.1에서도 1.5시간 가까이 걸리던 과제가 1시간 안쪽으로 줄었습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/9ac32940b9d2a967769e6f6a.mp4",
+			"width": 1920,
+			"height": 1006,
+			"alt": "영상 속 장면을 3D로 다시 만든 웹 페이지 (DeepSeek)",
+			"caption": [
+				{
+					"text": "영상 속 장면을 3D로 다시 만든 웹 페이지 (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/dc305bffa0fa2416e08feb3c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프로젝트를 처음부터 만드는 능력도 좋아졌습니다. DeepSeek는 짧은 요청과 참고 자료 몇 개만으로 영상 속 복잡하게 움직이는 장면을 3D로 다시 만들 수 있다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 금빛 펠리컨이 투명한 자전거를 타는 3D 웹 페이지입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/1c31170b55210613c8e8fd6b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "큐브를 돌리는 로봇 손 3D 장면 (DeepSeek)",
+			"caption": [
+				{
+					"text": "큐브를 돌리는 로봇 손 3D 장면 (DeepSeek)"
+				}
+			],
+			"poster": "/blog/2026-12-14-deepseek-v41-flash-1214/78209f2b800cd705a9c991e9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로봇 손이 큐브를 돌리는 이 3D 장면도 DeepSeek가 함께 공개한 결과물입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 두 장면을 만들 때 쓴 요청 문장과 걸린 시간은 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/bf3f70d7f084d7643181161f.png",
+			"width": 3030,
+			"height": 1628,
+			"alt": "자기 학습에 필요한 작업 사내 평가 (DeepSeek)",
+			"caption": [
+				{
+					"text": "자기 학습에 필요한 작업 사내 평가 (DeepSeek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek는 모델이 자기 학습에 필요한 일을 얼마나 해내는지도 따로 쟀습니다. 학습용 서버 인프라를 짜는 사내 평가에서는 48.1%로 1017(41.5%)보다 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "화웨이 Ascend 950DT 칩에서 돌아가는 핵심 연산 코드(커널)를 짜는 사내 평가는 50.0%에서 65.3%가 됐고, 짠 코드의 실행 속도도 1017보다 평균 3.57배 빨랐습니다. 이번 모델은 NVIDIA와 Ascend 950DT GPU에서 함께 학습했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-deepseek-v41-flash-1214/6a73e5cb3d59513cdcfcfbaa.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Terminal-Bench 4.1 점수와 API 값 비교 (DeepSeek, OpenAI, Anthropic)",
+			"caption": [
+				{
+					"text": "Terminal-Bench 4.1 점수와 API 값 비교 (DeepSeek, OpenAI, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 이전과 같습니다. API로 쓰면 100만 토큰당 입력 0.3달러(약 400원), 출력 1.2달러(약 1,590원)입니다. 출력 기준으로 GPT-6.2 Sol(10달러)의 약 8분의 1, Claude Opus 5.5(20달러)의 약 17분의 1입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국 시간 평일 오전 10시~오후 1시, 오후 3시~7시를 뺀 나머지 시간과 주말에는 이 값의 절반입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1017이 나왔을 때 쓴 글",
+					"href": "https://zero0ne.dev/blog/2026-10-19-deepseek-v4-1-flash-1017"
+				},
+				{
+					"text": "에서도 가장 큰 무기는 값이었는데, 이번에는 값을 그대로 두고 점수를 올렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델 파일은 Hugging Face에 오픈소스로 공개했고, MIT 라이선스라 상업적으로 써도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek도 몇 배 큰 오픈소스 모델과 비슷한 수준이지만 최상위 상용 모델과는 아직 차이가 있다고 설명했습니다. 연구 수준 수학 문제 65개로 된 THU-ResearchMath에서는 65.7점으로 GPT-6.2 Sol(86.2점), Claude Opus 5.5(81.3점)와 차이가 컸습니다. Artificial Analysis나 Arena 같은 외부 평가는 아직 나오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "컴퓨터 작업을 통째로 맡기는 에이전트가 이 값이면, 작은 팀도 부담 없이 시험해 볼 만할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "DeepSeek Change Log",
+					"href": "https://api-docs.deepseek.com/updates"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "DeepSeek X",
+					"href": "https://x.com/deepseek_ai/status/2132452693746864478"
+				},
+				{
+					"text": ", 모델 카드: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+				},
+				{
+					"text": ", 가격: "
+				},
+				{
+					"text": "DeepSeek 요금표",
+					"href": "https://api-docs.deepseek.com/quick_start/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Blender와 Photoshop을 직접 다루는 장면 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/8af413fa11f6262b93eadf41.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "DeepSeek-V4.1-Flash-1214 벤치마크 점수 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/0756141a006fe1fde94f95ae.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "징둥닷컴에서 주변기기 골라 주문하기 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/96bbe32b53044834b3cc888b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "점수와 과제당 걸린 시간, 1214와 1017 비교 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/53ec0bf0ac208bce6575d096.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "영상 속 장면을 3D로 다시 만든 웹 페이지 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/dc305bffa0fa2416e08feb3c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "큐브를 돌리는 로봇 손 3D 장면 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/78209f2b800cd705a9c991e9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "자기 학습에 필요한 작업 사내 평가 (DeepSeek)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/bf3f70d7f084d7643181161f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Terminal-Bench 4.1 점수와 API 값 비교 (DeepSeek, OpenAI, Anthropic)",
+			"url": "/blog/2026-12-14-deepseek-v41-flash-1214/6a73e5cb3d59513cdcfcfbaa.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-14-deepseek-v41-flash-1214",
+		"bodySha256": "1c5048952cd93bd5e65c72cf88b5943e31a192cead228a64fec02a2c6f0a252c",
+		"source": "dashboard",
+		"savedAt": "2026-12-14T14:53:16.364+00:00"
+	}
+}
