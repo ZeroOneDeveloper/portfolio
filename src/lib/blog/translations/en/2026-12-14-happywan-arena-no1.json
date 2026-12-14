@@ -1,0 +1,227 @@
+{
+	"slug": "2026-12-14-happywan-arena-no1",
+	"title": "Alibaba's video AI HappyWan ranks first in all six Artificial Analysis blind-vote rankings",
+	"description": "AI evaluation firm Artificial Analysis announced on December 14 that Alibaba's HappyWan ranked first in all six of its video rankings, where voters choose without knowing which model made each video. On the Runway API, one second of 1080p video costs $0.20, less than a third of the price of Seedance 2.5.",
+	"publishedAt": "2026-12-14T07:02:57.083Z",
+	"updatedAt": "2026-12-14T06:01:07.451+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-happywan-arena-no1/64ca2e20ba84a42491401d7f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Scores for HappyWan and the second-place model in each of the six rankings (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Scores for HappyWan and the second-place model in each of the six rankings (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a vote where people watch two videos without knowing which AI made them and pick the better one, Alibaba's HappyWan placed first in all six rankings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The results were published by AI evaluation firm Artificial Analysis on December 14. The six rankings cover text-to-video, image-to-video and video editing, each split into a version with audio and one without."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The widest gap was in video editing without audio, where it scored 68 points above second-place Google Gemini Omni Flash 1.1. In text-to-video without audio, it also led second-place Utopai X by 50 points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The scores are Elo ratings built from votes in which two videos made from the same prompt are shown side by side and voters pick the better one. Like chess ratings, a score rises as a model beats its opponents, so a larger gap means it won more often in the votes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, it did not lead by a wide margin in every ranking. In image-to-video with audio, only 11 points separate it from Kung Fu Santa Preview, a model not yet released, which is within the margin of error."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-14-happywan-arena-no1/cb76f0db2a4938a5cf2d6aad-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Price of one second of 1080p video, compared (Runway API pricing page)",
+			"caption": [
+				{
+					"text": "Price of one second of 1080p video, compared (Runway API pricing page)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pricing is the same as at the December 8 launch. On the Runway API, one second of 1080p video costs $0.20. That is less than a third of ByteDance Seedance 2.5 ($0.68), third in this ranking, and half of Google Veo 3.1 ($0.40), which also generates audio."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-happywan-arena-no1/a83b2cb13d7c0e8ab9a4e866.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From HappyWan's introduction video (Alibaba)",
+			"caption": [
+				{
+					"text": "From HappyWan's introduction video (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-14-happywan-arena-no1/4cc34937b935d14dc25256aa.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is what a video from the top-ranked HappyWan looks like. It is the introduction video Alibaba released at the December 8 launch, a scene generated in one pass, including the Korean dialogue of a delivery worker wearing a space helmet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is the post I wrote when it first came out",
+					"href": "https://www.zero0ne.dev/blog/2026-12-08-alibaba-happywan"
+				},
+				{
+					"text": "."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What stands out is that the winner of the blind vote is not the most expensive model. When choosing a video AI, too, I think results you generate yourself under the same conditions now matter more than a big name."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Artificial Analysis announcement",
+					"href": "https://x.com/ArtificialAnlys/status/2132296942969614590"
+				},
+				{
+					"text": ", leaderboards "
+				},
+				{
+					"text": "Text to video",
+					"href": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Image to video",
+					"href": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Video editing",
+					"href": "https://artificialanalysis.ai/video/leaderboard/video-editing"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "Runway API pricing page",
+					"href": "https://docs.dev.runwayml.com/guides/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Scores for HappyWan and the second-place model in each of the six rankings (Artificial Analysis)",
+			"url": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Price of one second of 1080p video, compared (Runway API pricing page)",
+			"url": "/blog/2026-12-14-happywan-arena-no1/b7827e1f72536eaacd1ed414.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "From HappyWan's introduction video (Alibaba)",
+			"url": "/blog/2026-12-14-happywan-arena-no1/4cc34937b935d14dc25256aa.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-14-happywan-arena-no1",
+	"sourceSha256": "faa29371dbf63654aeae6dc9c3d86dc1d9c89f399674aa6fb479208f136e712b",
+	"sourceUpdatedAt": "2026-12-14T06:01:07.451+00:00",
+	"translationPublishedAt": "2026-12-14T07:11:14.544Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T07:11:14.544Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-14T07:11:27.893Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-14-happywan-arena-no1/62a407d8dfe7dc2937e172c2.png",
+				"translated": "/blog/2026-12-14-happywan-arena-no1/64ca2e20ba84a42491401d7f-en.png",
+				"sourceSha256": "62a407d8dfe7dc2937e172c297d13879da8057817e3ceb5a79b00ee4b946bed8",
+				"translatedSha256": "64ca2e20ba84a42491401d7f97fa00317d9e4d4bad4acc296f5fc2427f2d2dc5"
+			},
+			{
+				"source": "/blog/2026-12-14-happywan-arena-no1/b7827e1f72536eaacd1ed414.png",
+				"translated": "/blog/2026-12-14-happywan-arena-no1/cb76f0db2a4938a5cf2d6aad-en.png",
+				"sourceSha256": "b7827e1f72536eaacd1ed414b38679f9971d25d4028069e145e5e3aece3be150",
+				"translatedSha256": "cb76f0db2a4938a5cf2d6aade14843a55d3bb40cd6c1b89a6369cdd62f9aa027"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
