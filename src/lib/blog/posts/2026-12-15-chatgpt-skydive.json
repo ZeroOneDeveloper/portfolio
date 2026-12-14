@@ -1,0 +1,381 @@
+{
+	"slug": "2026-12-15-chatgpt-skydive",
+	"title": "OpenAI ChatGPT Skydive 출시, 말하는 대로 Mac을 직접 조작하고 반응은 기존보다 17배",
+	"description": "OpenAI가 12월 14일(미국 시간) ChatGPT Mac 앱에 Skydive를 출시했습니다. 화면을 실시간 영상으로 보면서 말하는 대로 클릭하고 입력하며, OpenAI 발표 기준 같은 모델의 기존 컴퓨터 사용보다 반응은 17배, 과제 시간은 11분에서 약 2분으로 빨라졌습니다. 유럽경제지역, 영국, 스위스를 뺀 지역의 Pro 사용자(월 100달러부터)에게 순차 제공됩니다.",
+	"publishedAt": "2026-12-14T19:45:33.572Z",
+	"updatedAt": "2026-12-14T19:42:12.178+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-skydive/412bebda40ae28e94a59111a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Skydive 소개 영상 (OpenAI)",
+			"caption": [
+				{
+					"text": "Skydive 소개 영상 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT가 이제 내 Mac 화면을 보면서, 말하는 대로 직접 클릭하고 입력합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 14일(미국 시간) ChatGPT Mac 앱에 Skydive를 출시했습니다. OpenAI 발표 기준으로 같은 모델(GPT-6.1 Terra)을 쓰는 기존 ChatGPT 컴퓨터 사용보다 반응이 17배 빠르고, 과제 하나에 11분 걸리던 일을 약 2분에 끝냅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유럽경제지역(EEA), 영국, 스위스를 뺀 지역의 Pro 사용자(월 100달러, 약 13만 2,000원부터)와 전 세계 Business Premium 사용자에게 순차 제공되고, 한국도 여기에 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/4fccab71c1994bd889bd3fb6.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "하이킹 일정을 고도 차트 위에 겹친 화면 (OpenAI)",
+			"caption": [
+				{
+					"text": "하이킹 일정을 고도 차트 위에 겹친 화면 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 속 사용자는 말로 일을 시킵니다. 캘린더에서 리뷰 일정을 내일로 옮기고, 레시피를 읽혀 재료 목록을 만든 뒤 온라인 주문까지 맡깁니다. 이어서 메일 속 하이킹 링크를 열어 3D 지형을 띄우고, 5일 일정을 고도 차트 위에 겹쳐 캡처한 뒤 답장에 붙여 보냅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예전 컴퓨터 사용은 스크린샷을 찍어 모델에 보내고, 움직인 뒤 다시 찍는 방식이었습니다. Skydive는 화면 전체를 실시간 영상으로 계속 보고, 말소리도 그대로 모델에 들어갑니다. 그래서 요청을 다 말하기 전에 첫 단계부터 시작하기도 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/f3fca6cf02106b9589baee9d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Skydive 속도와 요금제별 사용 시간 (OpenAI)",
+			"caption": [
+				{
+					"text": "Skydive 속도와 요금제별 사용 시간 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "속도는 OpenAI 자체 테스트 결과입니다. 컴퓨터 프로그램을 직접 다뤄 과제를 끝내는 벤치마크 OSWorld 2.1에서, 같은 모델로 과제 하나에 걸린 시간이 약 11분에서 약 2분으로 줄었습니다. 정확도는 비슷했고, 사람은 평균 1.6시간 걸리는 과제들입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.1 Terra가 처음 나왔을 때 쓴 글",
+					"href": "https://www.zero0ne.dev/blog/2026-10-27-gpt61-terra"
+				},
+				{
+					"text": "에서는 컴퓨터 사용 비용이 화제였는데, 이번에는 같은 모델로 속도를 끌어올렸습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-skydive/21ca58c3bf16997772b3029f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "60초 동안 파란 칸 누르기, 기존 컴퓨터 사용과 Skydive 비교 (OpenAI)",
+			"caption": [
+				{
+					"text": "60초 동안 파란 칸 누르기, 기존 컴퓨터 사용과 Skydive 비교 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-skydive/44320e52f1d8bf35d48d2e9c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반응 속도는 60초 동안 화면에 뜨는 파란 칸을 누르는 테스트로 보여 줬습니다. 기존 ChatGPT 컴퓨터 사용은 1분에 12번, Skydive 기본 속도는 210번, 최고 속도(Fastest)는 322번 눌렀습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "평균 반응 시간은 4.66초에서 0.28초, 0.18초로 줄었습니다. 4.66초를 0.28초로 나누면 약 17배, 0.18초로 나누면 약 26배로, OpenAI가 밝힌 반응 속도 차이와 같습니다. 최고 속도는 월 500달러(약 66만 1,000원) Pro 500에서만 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-skydive/b5d2f8c898b3d55bc28d183e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "사진 편집 프로그램에서 도구 위치를 짚어 주는 Skydive (OpenAI)",
+			"caption": [
+				{
+					"text": "사진 편집 프로그램에서 도구 위치를 짚어 주는 Skydive (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-skydive/a8cdebdce482a9015d247b39.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말로 답하는 대신 화면 위에 글자와 그림을 띄우기도 합니다. 영상에서는 사진 편집 프로그램에서 \"가지를 마스킹하는 법 알려 줘\"라고 하자, 왼쪽 도구 막대의 빠른 선택 도구를 화살표로 짚고 할 일을 글로 띄웁니다. \"글자 배경을 초록색으로 바꿔 줘\"라고 하면 안내창 색도 바로 바뀝니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 처음 쓰는 프로그램의 기능을 배울 때 어디를 누르면 되는지 동그라미로 표시해 주는 예를 들었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/85653a35cfa303199e4f22d2.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Skydive로 Premiere를 편집하는 화면 (OpenAI)",
+			"caption": [
+				{
+					"text": "Skydive로 Premiere를 편집하는 화면 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 장애에 대한 이야기를 새로 쓰는 플랫폼 The Good Bad Things의 공동창업자 Steve Way와 Danny Kurtzman의 영상도 공개했습니다. 두 사람은 영상 편집 프로그램 Premiere를 말로 다룹니다. \"재생 위치를 15분 50초로 옮겨서 잘라 줘\", \"채도는 130으로\" 같은 말에 Skydive가 컷을 나누고 값을 바꿉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Steve는 부상 뒤로 키보드를 쓰지 못해, 처음 편집을 시작했을 때의 속도로는 돌아가지 못할 줄 알았다고 합니다. 그는 \"35살에, 영원히 잃었던 것을 다시 갖게 돼 정말 감사하다\"고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/a62452386148d44cadbc1c5b.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "ChatGPT 앱 왼쪽 아래의 Skydive 버튼 (OpenAI)",
+			"caption": [
+				{
+					"text": "ChatGPT 앱 왼쪽 아래의 Skydive 버튼 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mac용 ChatGPT 데스크톱 앱을 최신 버전으로 업데이트하면, 왼쪽 아래 프로필 오른쪽에 새 아이콘이 생깁니다. 처음 한 번 이 아이콘으로 켜고, 그다음부터는 Dock 아이콘이나 키보드 단축키로도 켭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "멈출 때는 화면의 정지 버튼을 누르거나 Esc를 두 번 누르면 되고, 마우스를 움직이면 언제든 사람이 넘겨받습니다. Skydive가 마우스를 움직이는 속도도 느리게, 빠르게 바꿀 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-skydive/bbbfcbdfce06757fa6c2d42e.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Dock의 Skydive 아이콘 (OpenAI)",
+			"caption": [
+				{
+					"text": "Dock의 Skydive 아이콘 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Skydive는 기존 ChatGPT와 Codex 사용량에서 차감됩니다. 사용량을 모두 Skydive에만 쓴다면 일주일에 Pro 100(월 100달러, 약 13만 2,000원)은 5시간, Pro 200(월 200달러, 약 26만 4,000원)은 10시간, Pro 500은 25시간, Business Premium은 5시간입니다. Pro 500에서 최고 속도로만 쓰면 2.7시간입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plus 요금제는 이번 제공 대상에 들어 있지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 12월 14일(미국 시간) Google은 Gemini 에이전트를 무료로 출시했고, Anthropic의 Claude Duet은 월 20달러(약 2만 6,000원) Claude Pro부터 씁니다. 두 서비스는 맡긴 일을 내 컴퓨터가 아니라 클라우드에서 처리합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Skydive는 내 Mac에서 내가 보는 앞에서 일한다는 점이 다르고, 쓰기 위한 요금 문턱은 셋 중 가장 높습니다. "
+				},
+				{
+					"text": "Gemini 에이전트가 나왔을 때 쓴 글",
+					"href": "https://www.zero0ne.dev/blog/2026-12-15-gemini-agent"
+				},
+				{
+					"text": "입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "안전장치는 Skydive의 속도에 맞춰 새로 만들었다고 합니다. 하려는 말과 행동을 실시간으로 검사해 위험해 보이면 막고, 메시지를 보내거나 파일을 영구 삭제하기 전에는 몇 초 멈추고 확인을 받습니다. 화면 영상과 마이크 소리는 저장하지 않지만, 안전 검사에 걸리면 대화 기록, 화면 내용 요약, 행동 기록은 보관할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 앱이나 웹사이트가 느리면 Skydive도 그만큼 기다립니다. Windows와 유럽경제지역, 영국, 스위스의 Pro 사용자에게도 곧 제공할 예정입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "주 5시간에서 25시간이라는 사용량을 보면, 하루 종일 켜 두기보다는 회의 중에 말로 자료를 띄우거나 손에 익지 않은 프로그램을 배울 때 먼저 쓰게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Meet Skydive (OpenAI)",
+					"href": "https://openai.com/index/meet-skydive/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI X",
+					"href": "https://x.com/OpenAI/status/2132557293476823050"
+				},
+				{
+					"text": ", 요금제: "
+				},
+				{
+					"text": "About ChatGPT Pro tiers (OpenAI 도움말)",
+					"href": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Skydive 소개 영상 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/9cf8f393ec3b40fd0cc485e3.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "하이킹 일정을 고도 차트 위에 겹친 화면 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/4fccab71c1994bd889bd3fb6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Skydive 속도와 요금제별 사용 시간 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/f3fca6cf02106b9589baee9d.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "60초 동안 파란 칸 누르기, 기존 컴퓨터 사용과 Skydive 비교 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/44320e52f1d8bf35d48d2e9c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "사진 편집 프로그램에서 도구 위치를 짚어 주는 Skydive (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/a8cdebdce482a9015d247b39.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Skydive로 Premiere를 편집하는 화면 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/85653a35cfa303199e4f22d2.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "ChatGPT 앱 왼쪽 아래의 Skydive 버튼 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/a62452386148d44cadbc1c5b.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Dock의 Skydive 아이콘 (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-skydive/bbbfcbdfce06757fa6c2d42e.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-15-chatgpt-skydive",
+		"bodySha256": "3d993d014f59aeb3191c48753f3f3b8203b0fc1d776253ca59b6a3b315f5df5e",
+		"source": "dashboard",
+		"savedAt": "2026-12-14T19:42:12.178+00:00"
+	}
+}
