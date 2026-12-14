@@ -1,0 +1,225 @@
+{
+	"slug": "2026-12-14-talk-gates",
+	"title": "Bill Gates says that even if he is off by a factor of two, the world will be completely different in 4 years for office work and 6 for manual labor",
+	"description": "In an interview with The Economist, Bill Gates said AI's impact on jobs does not show up in the statistics yet but is coming soon. Even if his forecast is off by a factor of two, and it takes 4 years for office work and 6 for manual labor, he said it will be a completely different world. He also said a period of upheaval lasting less than 20 years will come before a world of abundance, and that if he were in charge, he would slow things down.",
+	"publishedAt": "2026-12-14T07:23:08.535Z",
+	"updatedAt": "2026-12-14T06:02:57.573+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-14-talk-gates/b7b5d872665c751fc45daf0c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-14-talk-gates/b7b5d872665c751fc45daf0c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-talk-gates/24c0deb73684849ffb2c7a58.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Bill Gates on how fast AI will change jobs (The Economist)",
+			"caption": [
+				{
+					"text": "Bill Gates on how fast AI will change jobs (The Economist)"
+				}
+			],
+			"poster": "/blog/2026-12-14-talk-gates/b7b5d872665c751fc45daf0c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Bill Gates said the impact of AI on jobs is not visible in today's statistics but is coming soon, adding, \"I guarantee I'm right.\" Even if his forecast is off by a factor of two, and it takes 4 years for office work and 6 years for manual labor, it will still be a completely different world."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interview was conducted in Seattle by Zanny Minton Beddoes, editor-in-chief of the British weekly The Economist. Part of it was released first on December 3, and the full 1-hour-8-minute video went up on December 10 (US time). As of December 14, it had passed 810,000 views."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "His answer came after Minton Beddoes noted that no such change is visible yet, given his forecast that office work would become a major problem within 2 years and manual labor within 4."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gates said AI's coding ability reached the point where it could take over much of human coding around the end of last year, and he named coding as the first profession affected. He said today's AI writes better code than he did at his peak. In other professions, it is not yet common sense that AI should do most of the work of closing the books or handling phone support. But he believes even current models would do better than people if they were properly connected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once it becomes clear that AI is better and costs less than 10% of a person's wages, he said, that is when very large changes will show. He said he does not know why it is so hard to convey how big a deal it is that something smarter than humans is arriving. No past technology compares, he said. The only thing on that scale is the evolution of Homo sapiens."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What happened first in coding is now moving to accounting and customer support. It makes me think about where my own work sits on that list."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-talk-gates/d0a221d36175b459b427ca61.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Bill Gates on the period of upheaval before a world of abundance (The Economist)",
+			"caption": [
+				{
+					"text": "Bill Gates on the period of upheaval before a world of abundance (The Economist)"
+				}
+			],
+			"poster": "/blog/2026-12-14-talk-gates/a1d3b22782ab8713c18d1fc9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether people would still need to work once a world of abundance arrives, Gates replied that he has spent 71 years living in a world where everything is scarce. It is a world where Africa lacks doctors, farmers have no weather forecasts, and seeds that can withstand climate change are needed. So, he said, a world of abundance is hard to picture with his way of thinking."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Like most of the people building AI, including Elon Musk, he agrees that we will eventually reach that world. But he expects that before then we will go through a period of \"incredible turmoil\" lasting less than 20 years, and possibly longer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During that period, his concerns are order, stability and a sense of purpose. Talk of jobs disappearing badly saps motivation even before the jobs actually go, he said. Even if your own job is still there, watching other jobs vanish lets you see what is coming. He said this perception will become the biggest political issue ahead."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-14-talk-gates/9c7e9c3b62539fe027dd8383.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Bill Gates saying he would slow things down if he were in charge (The Economist)",
+			"caption": [
+				{
+					"text": "Bill Gates saying he would slow things down if he were in charge (The Economist)"
+				}
+			],
+			"poster": "/blog/2026-12-14-talk-gates/f2f5b97c110f30e7a263e9f1.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gates said failing to handle this transition well is close to the default outcome. If he were in charge, he said, he would definitely slow things down, and might even have a period where the pace drops to zero so things can be put in order first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He named hacking as the first danger to arrive. He said AI has already crossed a dangerous threshold for hacking and bioterrorism, yet there has been no regulation and no discussion between countries. Asked whether it is inevitable that facilities such as hospitals, banks and power grids will be breached by AI-driven attacks, he answered \"Yes,\" and said hacking will be in the news every week."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also talked about where he disagrees with Amodei. Giving AI moral status and showing it consideration is a big mistake, he said. AI should not have a human-like personality or independent decision-making authority, and human instructions should always take precedence over AI's judgment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether history books will judge that Elon Musk, Dario Amodei and Sam Altman held too much power, he said people will be surprised at how much power they had, and that governments will take back control."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The last question was whether he would get rid of AI if he could. He said that, if it is guided well, AI will solve nearly everything we lack today, such as new drug development and the eradication of disease, but that given the turmoil, it is a \"dilemma.\""
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "AMhMZsPBm-g",
+			"title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
+			"thumbnail": {
+				"src": "/blog/2026-12-14-talk-gates/d8c7b0f5550f5072515cbd9b.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "The Economist YouTube",
+					"href": "https://www.youtube.com/watch?v=AMhMZsPBm-g"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Bill Gates on how fast AI will change jobs (The Economist)",
+			"url": "/blog/2026-12-14-talk-gates/b7b5d872665c751fc45daf0c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Bill Gates on the period of upheaval before a world of abundance (The Economist)",
+			"url": "/blog/2026-12-14-talk-gates/a1d3b22782ab8713c18d1fc9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Bill Gates saying he would slow things down if he were in charge (The Economist)",
+			"url": "/blog/2026-12-14-talk-gates/f2f5b97c110f30e7a263e9f1.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-14-talk-gates",
+	"sourceSha256": "06a0a987443befb1861021e66a9269a94829a1b610fecc8f62264161e166d808",
+	"sourceUpdatedAt": "2026-12-14T06:02:57.573+00:00",
+	"translationPublishedAt": "2026-12-14T08:54:25.479Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T08:54:25.479Z"
+	}
+}
