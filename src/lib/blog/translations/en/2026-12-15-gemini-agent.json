@@ -1,0 +1,424 @@
+{
+	"slug": "2026-12-15-gemini-agent",
+	"title": "Google launches Gemini agent, an AI assistant that proactively checks your email and calendar, free in its first four countries including Korea",
+	"description": "On December 15 (Korea time), Google launched a new agent in the Gemini app. You hand off tasks within a single conversation, and it proactively checks your email and calendar and tells you what needs attention. It is rolling out free in the US, Canada, Australia and Korea. Phone calls and Google Pay checkout are not yet available in Korea.",
+	"publishedAt": "2026-12-14T17:16:46.485Z",
+	"updatedAt": "2026-12-14T17:13:56.474+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-gemini-agent/f8e151544d8b7264718bc9bb.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-gemini-agent/f8e151544d8b7264718bc9bb.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/4d6f44aa46a9f661fdeb112e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Handing off everything from a morning email check to finding a store for rain boots (Google)",
+			"caption": [
+				{
+					"text": "Handing off everything from a morning email check to finding a store for rain boots (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/f8e151544d8b7264718bc9bb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Gemini app now has an \"Agent\" tab for handing off tasks. Korea is one of the first four launch countries, and it is free."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 15 (Korea time), Google launched the new Gemini agent. It keeps questions, plans in progress and errands it runs in the background in a single conversation. It also looks through Gmail and Calendar and tells you first what needs your attention. It is opening over several days in the US, Canada, Australia and Korea, on Android, iOS, the web, macOS and Windows."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, it drafts a reply and creates a calendar event from a child's field trip confirmation email, finds a store to buy rain boots on the way home from school, and checks the items to pack using the camera."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/543b281bf6d370265a8bddbb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The Agent tab opened for the first time (Google)",
+			"caption": [
+				{
+					"text": "The Agent tab opened for the first time (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/182cfdfa2f05be221427a36e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using it is simple. Tap the new \"Agent\" tab in the left menu of the Gemini app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, you ask what time a museum opens, hand off buying tickets, and Gemini handles it in the background while you do something else. Because everything stays in one conversation, it remembers how far it got. Separate chats you used for deep thinking, coding or Notebooks remain as they were."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/b42980305a48ab13e1cce475.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Proactively flagging overlapping events (Google)",
+			"caption": [
+				{
+					"text": "Proactively flagging overlapping events (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/a963f2c229105deb902ad275.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The biggest change is that Gemini speaks first. Every morning, it sums up the day's priorities, overlapping events and important updates from your email and calendar in the chat."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During the day, it alerts you only when needed. It flags an unpaid bill before late fees are added, catches overlapping appointments, and spots emails that need a quick reply or a trip where the hotel is booked but the rental car is not. To change what it keeps track of, you just say so in everyday language."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/05723725ba92c41879ea8db6.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "The Gemini logo changing as it works (Google)",
+			"caption": [
+				{
+					"text": "The Gemini logo changing as it works (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/b5a16595b9595f8e567addb9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Gemini logo shows what it is doing. Its shape changes depending on whether it is listening, thinking, working in the background or waiting for your answer. When it works across apps, it turns into the Gmail, Calendar or shopping icon."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is the launch video Google posted on X."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/0dd2a974d1ad4303c8119eae.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Handing off a phone call, an email check and an order at once (Google)",
+			"caption": [
+				{
+					"text": "Handing off a phone call, an email check and an order at once (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/279dd0ea058e1283ecaaaafa.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It actually gets things done across apps and the web. It adds deadlines from emails to your calendar, leaves reply drafts in Gmail, and compares products and prices on the web without you opening multiple tabs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On sites that require a login, it signs in with Google Password Manager after asking your permission, and Google says it does not reveal the password. As in the video, you can also hand off checking a pharmacy's hours, checking an email about attending a Saturday game and ordering toilet paper all at once."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-gemini-agent/60a181ad48f04b217455be64-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What the Gemini agent can do in Korea and the US (Google, Anthropic)",
+			"caption": [
+				{
+					"text": "What the Gemini agent can do in Korea and the US (Google, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, some features are not yet available in Korea. Having it call on your behalf to compare repair quotes, check store inventory or make reservations works only in the US, Canada, Australia and New Zealand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Watching a product you want and paying with Google Pay when it goes on sale works only in the US. Reading and replying to text messages (Google Messages) on Android is coming soon in beta, but only for Google AI subscribers in the US."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/dd45e13efcd489ea085f2bb9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The new Gemini Live input bar (Google)",
+			"caption": [
+				{
+					"text": "The new Gemini Live input bar (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/97595657878485128bb46aaa.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Live, the voice conversation mode, has also changed. With the new Gemini 4 Live model, it handles several tasks at once while you talk and keeps up even if you change what you are saying midway. It finishes the work and sends a notification even after you hang up or lock the screen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google says the number of people using Gemini Live every day has doubled over the past six months, and voice responses have become more than 30% faster. It is free in more than 70 languages. The UK and the European Economic Area are still excluded."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "My post from when Gemini 4 Live first came out",
+					"href": "https://zero0ne.dev/blog/2026-12-03-gemini-4-live"
+				},
+				{
+					"text": " focused on its speed, answering in 0.39 seconds. This time, you hand it tasks within that conversation."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-gemini-agent/c2e095d741890d8ebb6321ef.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Turning boxes shown on camera into a spreadsheet and an email draft (Google)",
+			"caption": [
+				{
+					"text": "Turning boxes shown on camera into a spreadsheet and an email draft (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-15-gemini-agent/bdabe4ecbc32319a7c80b67b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Show it something through the camera or screen sharing, and it turns that into work. As in the video, if you point the camera at boxes for a food bank while talking, it builds a list in Google Sheets and even writes a Gmail draft to the drop-off location."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also share a screen comparing flights or gifts and ask it to collect only the good options in Google Docs. The documents and sheets it creates open right inside Gemini Live."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-gemini-agent/9bcc4bd7f154dc1124b054ef.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The first-run notice saying it asks before sending or booking (Google)",
+			"caption": [
+				{
+					"text": "The first-run notice saying it asks before sending or booking (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also explained the safeguards. You can follow progress in real time on the Activity screen and, if needed, take over the screen and control it yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For important actions such as sending a message or making a payment, it asks for confirmation by voice or a single tap. Web tasks it runs in the background run on dedicated, hardware-isolated virtual machines on Google Cloud's Agent Compute Engine."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A similar service is Claude Duet, which Anthropic officially launched on December 10. It is available in 153 countries including Korea, but it requires a paid Pro plan or higher, and it does not call or text other people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the biggest difference is that the Gemini agent is free, and if you already use Google for Gmail and Calendar, there is almost nothing extra to connect."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Meet the new Gemini agent (Google)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The biggest upgrade to Gemini Live yet (Google)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gemini app on X",
+					"href": "https://x.com/GeminiApp/status/2132521556450701476"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Handing off everything from a morning email check to finding a store for rain boots (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/f8e151544d8b7264718bc9bb.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The Agent tab opened for the first time (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/182cfdfa2f05be221427a36e.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Proactively flagging overlapping events (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/a963f2c229105deb902ad275.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The Gemini logo changing as it works (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/b5a16595b9595f8e567addb9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Handing off a phone call, an email check and an order at once (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/279dd0ea058e1283ecaaaafa.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "What the Gemini agent can do in Korea and the US (Google, Anthropic)",
+			"url": "/blog/2026-12-15-gemini-agent/9fb4db8261dc074a51235d13.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Turning boxes shown on camera into a spreadsheet and an email draft (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/bdabe4ecbc32319a7c80b67b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The new Gemini Live input bar (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/97595657878485128bb46aaa.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The first-run notice saying it asks before sending or booking (Google)",
+			"url": "/blog/2026-12-15-gemini-agent/9bcc4bd7f154dc1124b054ef.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-gemini-agent",
+	"sourceSha256": "60426ab2492917b87c98417730c96a700374cbb7aa9827ceae679e1b64b8f94d",
+	"sourceUpdatedAt": "2026-12-14T17:13:56.474+00:00",
+	"translationPublishedAt": "2026-12-14T17:26:51.593Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-14T17:26:51.593Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-14T17:26:59.676Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-15-gemini-agent/9fb4db8261dc074a51235d13.png",
+				"translated": "/blog/2026-12-15-gemini-agent/60a181ad48f04b217455be64-en.png",
+				"sourceSha256": "9fb4db8261dc074a51235d132dc5e379646a3626255a6b997502b29811c27b3e",
+				"translatedSha256": "60a181ad48f04b217455be6432b26c5d72010106e192af16d35859113d062d2b"
+			},
+			{
+				"source": "/blog/2026-12-15-gemini-agent/9bcc4bd7f154dc1124b054ef.jpg",
+				"translated": "/blog/2026-12-15-gemini-agent/9bcc4bd7f154dc1124b054ef.jpg",
+				"sourceSha256": "9bcc4bd7f154dc1124b054ef3f62d420abc191982b55c6ae23f2c0d90d0be375",
+				"translatedSha256": "9bcc4bd7f154dc1124b054ef3f62d420abc191982b55c6ae23f2c0d90d0be375"
+			}
+		]
+	}
+}
