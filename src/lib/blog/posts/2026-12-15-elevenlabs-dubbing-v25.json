@@ -1,0 +1,187 @@
+{
+	"slug": "2026-12-15-elevenlabs-dubbing-v25",
+	"title": "ElevenLabs Dubbing v2.5 출시, 30초 영어 노래를 10초 만에 한국어로 더빙",
+	"description": "ElevenLabs가 12월 15일 노래까지 부르는 더빙 AI Dubbing v2.5를 출시했습니다. 직접 만든 30초 영어 노래를 넣어 보니 약 10초 만에 한국어로 다시 부른 노래가 나왔고, 음 높이도 원곡을 따라갔습니다.",
+	"publishedAt": "2026-12-15T10:22:59.889Z",
+	"updatedAt": "2026-12-15T08:36:55.185+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/8f5a1ff39eddcbd3de3f8fd2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Dubbing v2.5 공식 소개 영상 중 노래 더빙 장면 (ElevenLabs)",
+			"caption": [
+				{
+					"text": "Dubbing v2.5 공식 소개 영상 중 노래 더빙 장면 (ElevenLabs)"
+				}
+			],
+			"poster": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "노래를 부른 사람 목소리 그대로 다른 언어로 바꿔 부르는 더빙 AI가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ElevenLabs가 12월 15일 Dubbing v2.5를 출시했습니다. ElevenLabs는 자신들이 아는 한 노래까지 부르는 첫 더빙 모델이라고 설명했습니다. 노래가 들어간 영상이나 음원을 통째로 넣으면 보컬만 90개가 넘는 언어로 바꿔 부르고, 반주는 그대로 둡니다. 팝, 힙합, 록, 컨트리, R&B 모두 박자와 음 높이를 맞춘다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부한 공식 영상에서는 한 가수가 같은 목소리로 프랑스어 소절에 이어 스페인어 소절을 부릅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ElevenLabs 설명으로는 노래 부분을 따로 떼어 낼 필요가 없습니다. 반주와 보컬이 섞인 파일을 그대로 넣으면 보컬만 바뀐 파일이 나오고, 반주와 다른 소리는 손대지 않습니다. 그래서 뮤직비디오나 영화, 광고를 한 번에 더빙할 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말하는 더빙에서는 억양이 바뀝니다. 스페인어로 더빙하면 목소리는 그대로 원래 사람인데, 억양과 발음, 말의 리듬은 스페인어 원어민처럼 들린다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말하는 더빙도 직전 모델 Dubbing v2보다 나아졌습니다. ElevenLabs 자체 평가에서 대본과 다르게 읽는 오류(단어 오류율)는 60%, 더빙되지 않고 원래 언어로 남는 구간은 64%, 더빙 음성이 중복되는 오류는 96%, 원래 언어의 억양이 남는 문제는 51% 줄었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ElevenCreative 앱과 API, ElevenMusic에서 바로 쓸 수 있고, Vimeo, monday.com, eToro가 출시와 함께 쓰고 있습니다. v2.5 요금은 아직 공개되지 않았습니다. 직전 Dubbing v2는 API 기준 1분에 2.20달러(약 2,960원)로, 구형 Dubbing v1(워터마크 없이 0.50달러, 약 670원)의 4배가 넘습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무료 요금제에서도 더빙을 만들 수 있지만, Dubbing v2 기준으로 무료 요금제 결과물에는 워터마크가 붙습니다. 유료 요금제는 월 6달러(약 8,100원) Starter부터입니다. 기업 API 고객은 번역 대본 고치기, 구간별로 다시 만들기, 목소리 복제 강도 조절, 여러 화자 처리 기능도 씁니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/22cbc37a0bf75be12298fdc9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "영어 노래를 Dubbing v2.5로 한국어 더빙한 결과 (직접 테스트)",
+			"caption": [
+				{
+					"text": "영어 노래를 Dubbing v2.5로 한국어 더빙한 결과 (직접 테스트)"
+				}
+			],
+			"poster": "/blog/2026-12-15-elevenlabs-dubbing-v25/72e41ca6746024dced170c4a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "직접 해 봤습니다. Eleven Music으로 만든 30초 영어 노래를 Dubbing API에 v2.5 모델로 넣고 한국어를 골랐습니다. 요청하고 약 10초 뒤 한국어 노래가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "더빙은 가사를 직역하지 않고 '내 손을 잡아, 우리 천천히 돌아서 집에 가자'처럼 노랫말로 옮겼습니다. 보컬만 떼어 음 높이를 재 보니, 두 버전이 함께 노래하는 12.8초 가운데 86%에서 차이가 반음 안쪽이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "노래는 Eleven Music으로 가사 네 줄을 직접 써서 만들었고, 더빙은 Dubbing API에서 모델을 v2.5로 지정했습니다. 음 높이는 두 버전 모두 ElevenLabs Voice Isolator로 반주를 걷어 내고 보컬만 남긴 뒤 쟀습니다. 영상 가운데 선이 그 음 높이로, 뒤쪽 절반에서는 회색 영어 원곡 위에 주황색 한국어 더빙이 겹쳐 지나갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 영어 원곡의 박자를 그대로 지키려다 보니 한국어 가사가 생각보다 어색하게 들리는 부분이 있습니다. 그래도 참고용으로나마 성능은 보여 준 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "ElevenLabs Dubbing v2.5 발표",
+					"href": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+				},
+				{
+					"text": ", 요금: "
+				},
+				{
+					"text": "ElevenLabs API 요금표",
+					"href": "https://elevenlabs.io/pricing/api"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ElevenLabs 요금제",
+					"href": "https://elevenlabs.io/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Dubbing v2.5 공식 소개 영상 중 노래 더빙 장면 (ElevenLabs)",
+			"url": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "영어 노래를 Dubbing v2.5로 한국어 더빙한 결과 (직접 테스트)",
+			"url": "/blog/2026-12-15-elevenlabs-dubbing-v25/72e41ca6746024dced170c4a.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-15-elevenlabs-dubbing-v25",
+		"bodySha256": "71ab648e50ec528c517e77d8f1253da88c24dc1f0b32683c3ced18854a499907",
+		"source": "dashboard",
+		"savedAt": "2026-12-15T08:36:55.185+00:00"
+	}
+}
