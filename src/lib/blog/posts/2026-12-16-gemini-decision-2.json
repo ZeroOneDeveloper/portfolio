@@ -1,0 +1,343 @@
+{
+	"slug": "2026-12-16-gemini-decision-2",
+	"title": "Google Gemini Decision 2 출시, 질문 1,000개를 한 번에 판정하는 AI가 독립 평가 공동 1위",
+	"description": "Google이 12월 15일(미국 시간) 글 대신 예/아니오, 객관식, 점수로만 답하는 판정 모델 Gemini Decision 2를 출시했습니다. Artificial Analysis Decision Index에서 79점으로 공동 1위이고, 판정 한 건에 약 0.12초, 값은 입력 100만 토큰당 0.10달러에 출력은 0원입니다.",
+	"publishedAt": "2026-12-15T22:13:16.501Z",
+	"updatedAt": "2026-12-15T22:10:48.989+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-gemini-decision-2/1e6e64716a650365b2f81bd8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Decision 2 데모 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Decision 2 데모 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글을 쓰지 않고 예/아니오, 객관식, 점수로만 답하는 AI가 Artificial Analysis 평가에서 공동 1위에 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 15일(미국 시간) 판정 전용 모델 Gemini Decision 2를 출시했습니다. 통화 녹음, 영상, 사진, PDF를 넣고 \"어느 부서로 보낼까\", \"서명이 다 됐나\" 같은 질문을 던지면 답을 확률로 돌려줍니다. 질문은 한 번에 최대 1,000개까지 묻고, 판정에 걸리는 시간은 Google 발표 기준 0.12~0.17초입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google AI Studio에서 무료로 써 볼 수 있고, 유료로 쓰면 입력 100만 토큰당 0.10달러(약 134원)에 출력은 0원입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/c07d0a9ab181175b507d2839.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Decisions API 구조 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Decisions API 구조 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보통의 AI는 답을 한 글자씩 써 내려갑니다. 판정 모델은 그 과정을 건너뛰고, 미리 정한 질문에 대한 답을 확률 숫자로만 냅니다. 질문은 예/아니오, 보기 중 하나 고르기, 기준에 맞춰 점수 매기기 세 가지입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 자료에 질문을 여러 개 붙여도 한 번에 처리해서, 질문이 늘어도 걸리는 시간은 거의 그대로라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 12월 10일 받아쓰기만 하는 "
+				},
+				{
+					"text": "Gemini Transcribe 1",
+					"href": "https://zero0ne.dev/blog/2026-12-11-gemini-transcribe-1"
+				},
+				{
+					"text": "을 출시했는데, Gemini Decision 2도 한 가지 일에 맞춘 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/2d4d5d12f1e88029e8354751.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "배달 로봇 영상 판정 데모 (Google)",
+			"caption": [
+				{
+					"text": "배달 로봇 영상 판정 데모 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 공개한 데모에서는 고객 통화 녹음을 듣고 결제, 배송, 기술 지원, 영업 가운데 결제 부서로 보낼 확률을 0.99로 냈습니다. 배달 로봇 카메라 영상에서는 앞을 지나가는 사람을 보고 \"양보하고 멈춤\"에 0.85를, 매장 선반 사진에서는 \"품절된 상품이 있나\"에 \"예\" 0.83을 냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사진과 영상을 글로 옮기지 않고 바로 판정하는 능력은 Google이 이번에 크게 좋아졌다고 꼽은 부분 중 하나입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/6c9ffba610169e3515baba23.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "계약서 서명 확인 데모 (Google)",
+			"caption": [
+				{
+					"text": "계약서 서명 확인 데모 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "긴 문서 검사도 좋아졌습니다. 계약서, PDF, 대화 기록을 최대 256K 토큰까지 나누지 않고 넣고, 규칙 수십 개에 맞는지 한 번에 확인합니다. 데모에서는 PDF 계약서 100개에 \"모든 당사자가 서명했나\"를 물어 97개를 통과시키고 3개를 걸러냈고, 서명란 하나가 빈 계약서에는 \"아니요\"를 0.998로 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis의 문서 분류와 추출 평가(AA-Paperclip)에서도 57점에서 80점으로 가장 크게 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/71ce94af4e7a2d2958e41585.jpg",
+			"width": 2464,
+			"height": 2088,
+			"alt": "Decision Index 순위와 처리 시간 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Decision Index 순위와 처리 시간 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis는 12월 15일, 판정 모델 21개를 비교한 Decision Index v2.1에서 Gemini Decision 2가 79점으로 Fastino의 GLiDE v1.3과 공동 1위라고 발표했습니다. 11월에 나온 Gemini Decision 1(66점)보다 13점 높고, OpenAI의 GPT-6 Luna (Decisions)는 60점입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지식 문제(AA-Omniscience-Decision)에서는 모르는 문제를 피해서가 아니라 실제로 더 많이 맞혀 점수가 올랐다고 평가했습니다. 정답률은 71%로 GLiDE v1.3(26%)보다 45%p 높습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/863987193b2b5f6267a1b879.png",
+			"width": 2000,
+			"height": 1126,
+			"alt": "Gemini Decision 2 벤치마크 점수 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Decision 2 벤치마크 점수 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google 발표 기준으로는 이미지와 글을 함께 보는 문제(MMMU-Pro)가 58.5%에서 70.9%로, 긴 문서 이해(LongBench v2)가 55.5%에서 64.0%로, 지식 문제(MMLU-Pro)가 71.5%에서 82.8%로 Gemini Decision 1보다 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 Google이 낸 표에서도 모든 항목 1위는 아닙니다. 답변 채점(RewardBench 2)과 도구를 부를지 고르는 평가(When2Call)는 Liquid d1.3-ultra가, 쇼핑 검색어와 상품이 맞는지 보는 평가(Amazon ESCI)는 Perplexity Decider v1.3이 앞섭니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/a2cb2702dea9a02d1d74bc81.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "판정 AI 순위와 처리 시간, 비용 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "판정 AI 순위와 처리 시간, 비용 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "속도와 값도 Artificial Analysis가 따로 쟀습니다. 과제 1건을 처리하는 데 0.123초로 Gemini Decision 1(0.211초)보다 약 40% 짧고, GLiDE v1.3(0.351초)보다 약 2.8배 빠릅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 Gemini Decision 1과 같은 입력 100만 토큰당 0.10달러(약 134원), 출력 0원입니다. 다만 GLiDE v1.3과 SubQ Snap 1.3의 0.04달러보다 비싸서, 과제 100만 건 비용은 341달러(약 45만 8,000원)로 GLiDE v1.3(142달러, 약 19만 1,000원)의 약 2.4배입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/1f7826ac7ae8d2e4a0d23597.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "매장 선반 품절 판정 데모 (Google)",
+			"caption": [
+				{
+					"text": "매장 선반 품절 판정 데모 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google 안에서는 이미 쓰고 있습니다. YouTube는 추천할 영상의 품질 신호 여러 개를 한 번에 확인하고, Google 쇼핑은 구매자가 따지는 조건 10가지 이상을 묶어 \"구매자에게 좋은 조건인가\"를 판정합니다. 11월 첫 모델이 나온 뒤 API로 처리한 판정은 300억 건이 넘는다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "고객 문의 분류나 서류 검사처럼 정해진 답 중에서 고르는 일을 AI에 맡기고 있다면, 긴 답변을 다시 해석할 필요 없이 숫자로 바로 나눌 수 있다는 점이 가장 큰 차이인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Gemini Decision 2: A frontier decision model (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+				},
+				{
+					"text": ", 평가: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://x.com/ArtificialAnlys/status/2132957138096152716"
+				},
+				{
+					"text": ", 문서: "
+				},
+				{
+					"text": "Gemini Decisions API",
+					"href": "https://aistudio.google.com/docs/decisions"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini Decision 2 데모 (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gemini Decisions API 구조 (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/c07d0a9ab181175b507d2839.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "배달 로봇 영상 판정 데모 (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/2d4d5d12f1e88029e8354751.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "계약서 서명 확인 데모 (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/6c9ffba610169e3515baba23.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Decision Index 순위와 처리 시간 (Artificial Analysis)",
+			"url": "/blog/2026-12-16-gemini-decision-2/71ce94af4e7a2d2958e41585.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini Decision 2 벤치마크 점수 (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/863987193b2b5f6267a1b879.png"
+		},
+		{
+			"kind": "png",
+			"caption": "판정 AI 순위와 처리 시간, 비용 (Artificial Analysis)",
+			"url": "/blog/2026-12-16-gemini-decision-2/a2cb2702dea9a02d1d74bc81.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "매장 선반 품절 판정 데모 (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/1f7826ac7ae8d2e4a0d23597.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-16-gemini-decision-2",
+		"bodySha256": "76943c89e665cb301d72d226514f75abf26e1d1c20a4cc587c3bf28d8d1138da",
+		"source": "dashboard",
+		"savedAt": "2026-12-15T22:10:48.989+00:00"
+	}
+}
