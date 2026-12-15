@@ -1,0 +1,402 @@
+{
+	"slug": "2026-12-16-gemini-decision-2",
+	"title": "Google releases Gemini Decision 2, an AI that judges 1,000 questions in one pass and ties for first in an independent evaluation",
+	"description": "On December 15 (US time), Google released Gemini Decision 2, a decision model that answers only with yes/no, multiple choice or scores instead of text. It ties for first on the Artificial Analysis Decision Index with 79 points. Each decision takes about 0.12 seconds, and the price is $0.10 per million input tokens, with output free.",
+	"publishedAt": "2026-12-15T22:13:16.501Z",
+	"updatedAt": "2026-12-15T22:10:48.989+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-gemini-decision-2/1e6e64716a650365b2f81bd8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Decision 2 demo (Google)",
+			"caption": [
+				{
+					"text": "Gemini Decision 2 demo (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI that answers only with yes/no, multiple choice or scores, without writing any text, has tied for first in an Artificial Analysis evaluation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 15 (US time), Google released Gemini Decision 2, a model built only for making decisions. You give it call recordings, videos, photos or PDFs and ask questions such as \"Which department should this go to?\" or \"Is everything signed?\", and it returns the answers as probabilities. You can ask up to 1,000 questions at once. According to Google, a decision takes 0.12 to 0.17 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can try it for free in Google AI Studio. Paid use costs $0.10 per million input tokens, and output is free."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/c07d0a9ab181175b507d2839.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Decisions API structure (Google)",
+			"caption": [
+				{
+					"text": "Gemini Decisions API structure (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A typical AI writes out its answer one word at a time. A decision model skips that step and returns only a probability for the answer to each question set in advance. There are three kinds of questions: yes/no, picking one of several options, and scoring against criteria."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even when you attach several questions to the same material, it handles them in one pass. Google says the time taken stays almost the same as the number of questions grows."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 10, Google released the transcription-only model "
+				},
+				{
+					"text": "Gemini Transcribe 1",
+					"href": "https://zero0ne.dev/blog/2026-12-11-gemini-transcribe-1"
+				},
+				{
+					"text": ". Gemini Decision 2 is likewise a model built for a single task."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/2d4d5d12f1e88029e8354751.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Delivery robot video decision demo (Google)",
+			"caption": [
+				{
+					"text": "Delivery robot video decision demo (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a demo Google released, the model listened to a customer call recording and, out of billing, shipping, technical support and sales, gave a probability of 0.99 for routing it to billing. From a delivery robot's camera video of a person passing in front, it gave 0.85 to \"yield and stop\". From a photo of a store shelf, it gave \"yes\" 0.83 for \"Is any product out of stock?\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Judging photos and videos directly, without first turning them into text, is one of the areas Google singles out as much improved in this release."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/6c9ffba610169e3515baba23.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Contract signature check demo (Google)",
+			"caption": [
+				{
+					"text": "Contract signature check demo (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Checking long documents has also improved. It takes contracts, PDFs and chat logs of up to 256K tokens without splitting them, and checks them against dozens of rules at once. In the demo, it was asked \"Have all parties signed?\" for 100 PDF contracts. It passed 97 and flagged 3. For a contract with one empty signature field, it answered \"no\" with 0.998."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also posted its biggest gain on Artificial Analysis's document classification and extraction evaluation (AA-Paperclip), rising from 57 to 80 points."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/71ce94af4e7a2d2958e41585.jpg",
+			"width": 2464,
+			"height": 2088,
+			"alt": "Decision Index rankings and processing time (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Decision Index rankings and processing time (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 15, the independent evaluator Artificial Analysis announced that in Decision Index v2.1, which compares 21 decision models, Gemini Decision 2 scored 79 points and tied for first with Fastino's GLiDE v1.3. That is 13 points higher than Gemini Decision 1 (66 points), released in November. OpenAI's GPT-6 Luna (Decisions) scored 60."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On knowledge questions (AA-Omniscience-Decision), Artificial Analysis found that the score rose because the model actually answered more questions correctly, not because it avoided questions it did not know. Its accuracy was 71%, 45 percentage points higher than GLiDE v1.3 (26%)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/863987193b2b5f6267a1b879.png",
+			"width": 2000,
+			"height": 1126,
+			"alt": "Gemini Decision 2 benchmark scores (Google)",
+			"caption": [
+				{
+					"text": "Gemini Decision 2 benchmark scores (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By Google's own figures, compared with Gemini Decision 1, it improved from 58.5% to 70.9% on questions that combine images and text (MMMU-Pro), from 55.5% to 64.0% on long-document understanding (LongBench v2), and from 71.5% to 82.8% on knowledge questions (MMLU-Pro)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even in Google's own table, though, it does not lead every category. Liquid d1.3-ultra comes out ahead on grading answers (RewardBench 2) and on deciding whether to call a tool (When2Call). Perplexity Decider v1.3 leads on matching shopping queries to products (Amazon ESCI)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/902595c8e86ffb6d963f2b7a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Decision model rankings, processing time and cost (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Decision model rankings, processing time and cost (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis also measured speed and price separately. It took 0.123 seconds per task, about 40% less than Gemini Decision 1 (0.211 seconds) and about 2.8 times faster than GLiDE v1.3 (0.351 seconds)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is the same as Gemini Decision 1: $0.10 per million input tokens, with output free. But it costs more than the $0.04 of GLiDE v1.3 and SubQ Snap 1.3, so 1 million tasks cost $341, about 2.4 times the cost of GLiDE v1.3 ($142)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-gemini-decision-2/1f7826ac7ae8d2e4a0d23597.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Store shelf out-of-stock decision demo (Google)",
+			"caption": [
+				{
+					"text": "Store shelf out-of-stock decision demo (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google already uses it internally. YouTube checks several quality signals at once for videos it may recommend. Google Shopping bundles more than 10 conditions that buyers weigh to judge \"Is this a good deal for the buyer?\" Google says the API has handled more than 30 billion decisions since the first model came out in November."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you already hand AI tasks that mean choosing from a fixed set of answers, such as sorting customer inquiries or checking documents, I think the biggest difference is that you can route items directly by a number, without having to interpret a long answer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Gemini Decision 2: A frontier decision model (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+				},
+				{
+					"text": ", Evaluation: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://x.com/ArtificialAnlys/status/2132957138096152716"
+				},
+				{
+					"text": ", Documentation: "
+				},
+				{
+					"text": "Gemini Decisions API",
+					"href": "https://aistudio.google.com/docs/decisions"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini Decision 2 demo (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/f2d83aac765af293247cdcbe.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gemini Decisions API structure (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/c07d0a9ab181175b507d2839.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Delivery robot video decision demo (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/2d4d5d12f1e88029e8354751.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Contract signature check demo (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/6c9ffba610169e3515baba23.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Decision Index rankings and processing time (Artificial Analysis)",
+			"url": "/blog/2026-12-16-gemini-decision-2/71ce94af4e7a2d2958e41585.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini Decision 2 benchmark scores (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/863987193b2b5f6267a1b879.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Decision model rankings, processing time and cost (Artificial Analysis)",
+			"url": "/blog/2026-12-16-gemini-decision-2/a2cb2702dea9a02d1d74bc81.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Store shelf out-of-stock decision demo (Google)",
+			"url": "/blog/2026-12-16-gemini-decision-2/1f7826ac7ae8d2e4a0d23597.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-gemini-decision-2",
+	"sourceSha256": "f408075d9d8843ad12bea7f7f462bb39b40a5b60fba5635c414d965a0522e1f2",
+	"sourceUpdatedAt": "2026-12-15T22:10:48.989+00:00",
+	"translationPublishedAt": "2026-12-15T22:21:56.231Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-15T22:21:56.231Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-15T22:22:06.808Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/c07d0a9ab181175b507d2839.jpg",
+				"translated": "/blog/2026-12-16-gemini-decision-2/c07d0a9ab181175b507d2839.jpg",
+				"sourceSha256": "c07d0a9ab181175b507d283933150df7354c91f2ac43f4444209aa7cd4b8f0fc",
+				"translatedSha256": "c07d0a9ab181175b507d283933150df7354c91f2ac43f4444209aa7cd4b8f0fc"
+			},
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/2d4d5d12f1e88029e8354751.jpg",
+				"translated": "/blog/2026-12-16-gemini-decision-2/2d4d5d12f1e88029e8354751.jpg",
+				"sourceSha256": "2d4d5d12f1e88029e83547511948112be3721342bffd677505bd0b0e64219fb5",
+				"translatedSha256": "2d4d5d12f1e88029e83547511948112be3721342bffd677505bd0b0e64219fb5"
+			},
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/6c9ffba610169e3515baba23.jpg",
+				"translated": "/blog/2026-12-16-gemini-decision-2/6c9ffba610169e3515baba23.jpg",
+				"sourceSha256": "6c9ffba610169e3515baba2374bcf95eb7d87360901ad900d9a1ca50a107b446",
+				"translatedSha256": "6c9ffba610169e3515baba2374bcf95eb7d87360901ad900d9a1ca50a107b446"
+			},
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/71ce94af4e7a2d2958e41585.jpg",
+				"translated": "/blog/2026-12-16-gemini-decision-2/71ce94af4e7a2d2958e41585.jpg",
+				"sourceSha256": "71ce94af4e7a2d2958e41585d67d50fa53b7acb8fd31dbfdc228b7a1b81c3e05",
+				"translatedSha256": "71ce94af4e7a2d2958e41585d67d50fa53b7acb8fd31dbfdc228b7a1b81c3e05"
+			},
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/863987193b2b5f6267a1b879.png",
+				"translated": "/blog/2026-12-16-gemini-decision-2/863987193b2b5f6267a1b879.png",
+				"sourceSha256": "863987193b2b5f6267a1b8797d57d065c4bda498bf8bc6d2939f6188f874464b",
+				"translatedSha256": "863987193b2b5f6267a1b8797d57d065c4bda498bf8bc6d2939f6188f874464b"
+			},
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/a2cb2702dea9a02d1d74bc81.png",
+				"translated": "/blog/2026-12-16-gemini-decision-2/902595c8e86ffb6d963f2b7a-en.png",
+				"sourceSha256": "a2cb2702dea9a02d1d74bc8150c7eca7ef8c11719f0b67fc5ced28a6aa3f18e3",
+				"translatedSha256": "902595c8e86ffb6d963f2b7ac233649a303422f8fac49594c0be67eb95fdda97"
+			},
+			{
+				"source": "/blog/2026-12-16-gemini-decision-2/1f7826ac7ae8d2e4a0d23597.jpg",
+				"translated": "/blog/2026-12-16-gemini-decision-2/1f7826ac7ae8d2e4a0d23597.jpg",
+				"sourceSha256": "1f7826ac7ae8d2e4a0d23597527b3c114d7f81fd9d0b9924ee1efe14706584ae",
+				"translatedSha256": "1f7826ac7ae8d2e4a0d23597527b3c114d7f81fd9d0b9924ee1efe14706584ae"
+			}
+		]
+	}
+}
