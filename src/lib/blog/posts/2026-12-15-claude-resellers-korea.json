@@ -1,0 +1,153 @@
+{
+	"slug": "2026-12-15-claude-resellers-korea",
+	"title": "Anthropic, 한국과 일본에서 Claude 리셀러 프로그램 시작, 삼성SDS와 LG CNS 등 4곳에서 원화로 계약",
+	"description": "Anthropic이 12월 15일 Claude 리셀러 프로그램을 한국과 일본에서 처음 시작했습니다. 한국에서는 삼성SDS, LG CNS, SK AX, 메가존클라우드가 Claude를 팔고, 기업은 원화로 계약 하나와 청구서 하나로 살 수 있습니다.",
+	"publishedAt": "2026-12-15T02:32:11.065Z",
+	"updatedAt": "2026-12-15T02:26:21.317+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude 리셀러 프로그램 참여사와 기업이 얻는 것 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude 리셀러 프로그램 참여사와 기업이 얻는 것 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude를 회사에 들이려는 기업은 이제 삼성SDS, LG CNS, SK AX, 메가존클라우드와 원화로 계약할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 15일 Claude 리셀러 프로그램을 한국과 일본에서 처음 시작했습니다. 리셀러는 Claude를 직접 팔고 계약과 청구까지 맡는 공식 판매사입니다. 한국 4곳과 일본 5곳(NEC, 노무라종합연구소 등)이 먼저 참여했고, Anthropic은 앞으로 몇 달 동안 참여 파트너사와 국가를 늘릴 계획입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 한국 대표 최기영은 '국내 기업들은 AI를 시험적으로 도입하는 단계를 넘어 사업 전반에 걸쳐 실질적으로 활용하는 단계로 빠르게 전환하고 있다'고 설명했습니다. 일본 파트너는 클래스메소드, KDDI 아이렛, NEC, 노무라종합연구소, 서버웍스입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-claude-resellers-korea/864202b9db97f5c818964918.png",
+			"width": 1568,
+			"height": 1400,
+			"alt": "리셀러 프로그램의 기업 지원 내용 (Anthropic)",
+			"caption": [
+				{
+					"text": "리셀러 프로그램의 기업 지원 내용 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "리셀러와는 계약 하나, 청구서 하나로 거래하고 결제는 원화로 합니다. 이미 이 회사들과 거래하고 있다면 그 기존 계약으로 Claude를 들일 수 있고, 기술 지원도 리셀러가 Anthropic의 지원을 받아 맡습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AWS의 AI 모델 서비스인 Amazon Bedrock을 통한 재판매도 됩니다. AWS와 이미 약정한 클라우드 사용 금액을 Claude에 쓸 수 있다는 뜻입니다. Anthropic에서 직접 사거나 Google Cloud, Microsoft Foundry로 사는 방법은 그대로이고, 리셀러를 통한 가격이나 할인 여부는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "삼성SDS는 Amazon Bedrock으로 Claude를 팔면서 도입 컨설팅부터 구축, 운영, 기술 지원까지 맡겠다고 설명했습니다. 코리아타임스에 따르면 SK AX도 Amazon Bedrock으로 판매하고, 메가존클라우드는 Claude 전담 영업 조직을 꾸렸습니다. Anthropic은 참여 파트너사 한 곳이 건설 회사의 20년 된 프로젝트 관리 시스템을 7개월 만에 다시 만든 사례도 소개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코리아타임스에 따르면 삼성SDS는 이미 삼성 관계사 26곳에 Claude Enterprise(기업용 요금제)를 공급하고 있고, LG CNS는 LG전자와 LG화학 등으로 넓히고 있습니다. 일본에서는 2025년 10월 이후 Claude를 쓰는 기업 수가 약 10배가 됐다고 Anthropic은 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기업용 AI 경쟁이 모델 성능만큼이나, 회사가 익숙한 방식으로 계약하고 돈을 낼 수 있느냐로도 갈리는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Claude Partner Network 리셀러 프로그램 (Anthropic)",
+					"href": "https://claude.com/ko/resources/articles/introducing-reseller-program"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "삼성SDS 보도자료",
+					"href": "https://www.samsungsds.com/kr/news/an-261215.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "코리아타임스",
+					"href": "https://www.koreatimes.co.kr/business/companies/20261215/samsung-sds-lg-cns-megazone-become-official-reseller-of-anthropics-claude"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Claude 리셀러 프로그램 참여사와 기업이 얻는 것 (Anthropic)",
+			"url": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png"
+		},
+		{
+			"kind": "png",
+			"caption": "리셀러 프로그램의 기업 지원 내용 (Anthropic)",
+			"url": "/blog/2026-12-15-claude-resellers-korea/864202b9db97f5c818964918.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-15-claude-resellers-korea",
+		"bodySha256": "ca9e37e65ab78c9eecfe34216f49befaa0b5948ed3e5b4197ebd60cbddb2d626",
+		"source": "dashboard",
+		"savedAt": "2026-12-15T02:26:21.317+00:00"
+	}
+}
