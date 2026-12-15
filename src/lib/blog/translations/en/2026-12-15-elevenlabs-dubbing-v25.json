@@ -1,0 +1,195 @@
+{
+	"slug": "2026-12-15-elevenlabs-dubbing-v25",
+	"title": "ElevenLabs releases Dubbing v2.5, which dubbed a 30-second English song into Korean in 10 seconds",
+	"description": "On December 15, ElevenLabs released Dubbing v2.5, a dubbing AI that can also sing. I put in a 30-second English song I made myself, and in about 10 seconds it returned the song sung again in Korean. The pitch also followed the original.",
+	"publishedAt": "2026-12-15T10:22:59.889Z",
+	"updatedAt": "2026-12-15T08:36:55.185+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/8f5a1ff39eddcbd3de3f8fd2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Song dubbing scene from the official Dubbing v2.5 introduction video (ElevenLabs)",
+			"caption": [
+				{
+					"text": "Song dubbing scene from the official Dubbing v2.5 introduction video (ElevenLabs)"
+				}
+			],
+			"poster": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A dubbing AI is now available that re-sings a song in another language in the singer's own voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ElevenLabs released Dubbing v2.5 on December 15. ElevenLabs described it as, to its knowledge, the first dubbing model that can also sing. You put in a whole video or audio track that contains a song. It re-sings only the vocals in more than 90 languages and leaves the accompaniment as it is. The company says it matches rhythm and pitch across pop, hip-hop, rock, country and R&B."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the attached official video, a singer sings a French passage and then a Spanish passage in the same voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to ElevenLabs, there is no need to separate out the sung parts. If you put in a file with the accompaniment and vocals mixed together, you get back a file in which only the vocals have changed. The accompaniment and other sounds are left untouched. The company says this means music videos, films and ads can be dubbed in one pass."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In spoken dubbing, the accent changes. When dubbed into Spanish, the voice is still the original speaker's, but the accent, pronunciation and rhythm of speech are said to sound like a native Spanish speaker."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Spoken dubbing has also improved over the previous model, Dubbing v2. In ElevenLabs' own evaluation, errors where the dub reads differently from the script (word error rate) fell by 60%. Segments left undubbed in the original language fell by 64%, errors with duplicated dub audio by 96%, and leftover accent from the original language by 51%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available now in the ElevenCreative app, the API and ElevenMusic, and Vimeo, monday.com and eToro are using it from launch. Pricing for v2.5 has not been announced yet. The previous Dubbing v2 costs $2.20 per minute on the API. That is more than four times the older Dubbing v1 ($0.50 without a watermark)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can create dubs on the free plan too, but with Dubbing v2, free-plan output carries a watermark. Paid plans start with Starter at $6 a month. Enterprise API customers also get features for editing the translated script, regenerating individual segments, adjusting voice-cloning strength and handling multiple speakers."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-elevenlabs-dubbing-v25/22cbc37a0bf75be12298fdc9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "An English song dubbed into Korean with Dubbing v2.5 (my own test)",
+			"caption": [
+				{
+					"text": "An English song dubbed into Korean with Dubbing v2.5 (my own test)"
+				}
+			],
+			"poster": "/blog/2026-12-15-elevenlabs-dubbing-v25/72e41ca6746024dced170c4a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I tried it myself. I put a 30-second English song made with Eleven Music into the Dubbing API with the v2.5 model and chose Korean. About 10 seconds after the request, a Korean song came back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The dub did not translate the lyrics literally. It rewrote them as song lyrics, for example 'Take my hand, let's slowly turn back and go home.' I isolated the vocals and measured the pitch. Over the 12.8 seconds where both versions are singing, they were within a semitone of each other 86% of the time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I made the song with Eleven Music from four lines of lyrics I wrote myself. For the dub, I set the model to v2.5 in the Dubbing API. To measure pitch, I ran both versions through ElevenLabs Voice Isolator to remove the accompaniment and keep only the vocals. The line in the middle of the video shows that pitch. In the second half, the orange Korean dub runs over the gray English original."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, because the dub tries to keep the beat of the English original, some of the Korean lyrics sound more awkward than I expected. Still, I think it shows what the model can do, at least as a reference."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "ElevenLabs Dubbing v2.5 announcement",
+					"href": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+				},
+				{
+					"text": ", pricing: "
+				},
+				{
+					"text": "ElevenLabs API pricing",
+					"href": "https://elevenlabs.io/pricing/api"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ElevenLabs plans",
+					"href": "https://elevenlabs.io/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Song dubbing scene from the official Dubbing v2.5 introduction video (ElevenLabs)",
+			"url": "/blog/2026-12-15-elevenlabs-dubbing-v25/46e1a249b1f7ab1543e6148b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "An English song dubbed into Korean with Dubbing v2.5 (my own test)",
+			"url": "/blog/2026-12-15-elevenlabs-dubbing-v25/72e41ca6746024dced170c4a.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-elevenlabs-dubbing-v25",
+	"sourceSha256": "a7a166652c11aef4a2416d651734638e2e34d2ea0ca48db5fadd772a1576c4e1",
+	"sourceUpdatedAt": "2026-12-15T08:36:55.185+00:00",
+	"translationPublishedAt": "2026-12-15T10:30:14.785Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-15T10:30:14.785Z"
+	}
+}
