@@ -1,0 +1,257 @@
+{
+	"slug": "2026-12-15-talk-hoffman",
+	"title": "LinkedIn co-founder Reid Hoffman says AI is coming to every industry, down to plumbing companies, but at different speeds",
+	"description": "LinkedIn co-founder Reid Hoffman said on the a16z podcast that spending on AI will grow in every industry, down to plumbing companies, but at a different speed in each. He pointed to a plumbing company that gives quotes in under an hour instead of the usual four to five days. He also said he was sure that the claim that developers will disappear is wrong.",
+	"publishedAt": "2026-12-15T03:22:07.566Z",
+	"updatedAt": "2026-12-14T20:46:40.314+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-talk-hoffman/97f4bcec05fb21460989af1b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-talk-hoffman/97f4bcec05fb21460989af1b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-talk-hoffman/19de048994bf3054b41ee471.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Reid Hoffman on AI coming to every industry, down to plumbing companies (a16z)",
+			"caption": [
+				{
+					"text": "Reid Hoffman on AI coming to every industry, down to plumbing companies (a16z)"
+				}
+			],
+			"poster": "/blog/2026-12-15-talk-hoffman/97f4bcec05fb21460989af1b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reid Hoffman expects spending on AI to grow in every industry, down to plumbing companies. But it will not grow all at once. It will grow at a different pace in each industry. In his view, it is not a case of \"everything is AI by next year.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "LinkedIn co-founder Reid Hoffman appeared on the podcast of a16z (Andreessen Horowitz), the US venture capital firm, in a conversation with hosts Erik Torenberg and Josh Elman. The hour-long video was posted on December 14 (US time)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Looking back on the past year, Hoffman said he had expected most companies, not only startups, to start organizing their work around AI agents (AI that handles set tasks on its own). In practice, he said, this has stayed small and scattered, and it happens at the level of individuals rather than teams. His point is that the tech industry already works this way, while the rest of the world is taking it up very slowly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One host noted that inside AI companies, spending on AI is high enough to exceed payroll, while at ordinary companies it is still very small. Asked whether this gap will keep widening, Hoffman answered that AI spending will grow in every industry."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "His example was a machine learning engineer who bought a plumbing company. Plumbing is not a field most people would expect AI to speed up, but the engineer used AI to prepare quotes. A typical plumbing company takes four to five days to produce a quote. This one promises a quote within an hour, and the plumber only checks that the quote is correct."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hoffman said this might even let the company charge more. As a customer, he would choose to pay 10% more if it meant the job was scheduled that same day and he knew what would happen. Among 20 plumbing companies with about 20 employees each, he expects the winning brand to be the one that moves faster, lets its plumbers spend more time on actual plumbing, and uses AI to price differently."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why, he said, AI spending will grow everywhere, but not in an \"everything is AI by next year\" way. The further you move from digital work into life sciences and then the physical world, the more cautious he is. Robots will come, he said, but look at how long self-driving cars took. He was sure that robots on every street are still years away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It does not have to be grand automation. I think using AI to shorten just one step where customers wait could make a real difference."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-talk-hoffman/4f26817473079b259ed89d0a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Reid Hoffman on why the claim that developers will disappear is wrong (a16z)",
+			"caption": [
+				{
+					"text": "Reid Hoffman on why the claim that developers will disappear is wrong (a16z)"
+				}
+			],
+			"poster": "/blog/2026-12-15-talk-hoffman/0a4d6c1727e304b027007c6f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To the claim that developers will all disappear, he said, \"I'm sure that's wrong.\" For the past three years, everyone has said developers would go away and coding agents would do everything. He sees human work as changing rather than being replaced. When host Josh Elman said developers are busier now than ever, he said again that he was sure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But a developer who does not use coding agents, AI that writes code for you, is like someone writing programs on a manual typewriter, he said. Asked whether people should study computer science, he said it helps to know a little of a programming language, but that is no longer the skill. The skill now is directing multiple agents, evaluating their output, and judging what to fix and whether it is good enough."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also gave an example. A person who spends three weeks can write better code than a coding agent. But if an agent produces code in 10 minutes and you refine it over the next 30 minutes, it ends up as good as the three-week version. Redesigning work from the start around AI like this, he said, does not replace people. It changes the whole process of how work gets done."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hoffman said this is also why he co-founded Manas AI, a drug discovery startup. Pharmaceutical companies are built around brilliant PhDs coming up with ideas in the lab. He argues the process has to be redesigned around AI, from target discovery through proposing and evaluating drug candidates to clinical analysis. If you just hand tools to existing companies, they keep doing what they did and do not use the tools. So he chose to develop drug candidates directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He sees startups following the same trend. Ten years ago it took six months to test a single app idea. Now you can build an app that actually works in about two weeks, so it is better to build it and show it than to go around pitching it. That is why, he said, when a founder only talks about having an app idea, he asks why they have not shown it."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-talk-hoffman/61e10fe96631963ee1896722.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Reid Hoffman on taking responsibility for what you send (a16z)",
+			"caption": [
+				{
+					"text": "Reid Hoffman on taking responsibility for what you send (a16z)"
+				}
+			],
+			"poster": "/blog/2026-12-15-talk-hoffman/0f86d394bdff37b36eb114f9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said there is some merit to the worry about AI slop, meaning text churned out carelessly with AI. Whether it is an email or a pitch to investors, you have to take responsibility for what you send. Sending something says that you have looked at it yourself and that it is worth the other person's time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using AI to make something much better is perfectly fine, he said. But not even caring what you are putting on the other person is irresponsible. So even as AI agents multiply, he believes connections between people will still matter."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hoffman said he would like to see founders use AI to do extensive research on competitors and show him the results. But he can tell right away when an investment memo was written with AI. It is not because of giveaways like em dashes. It is because the competitive analysis reads like something business school professors would put together, which is far from what real investors look at. AI thinks the way business journals do, so you have to dig deeper, he said. He added that you should still keep using it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "His standing advice to founders is to ask the smartest person they know, \"What's wrong with my idea?\" Now, he said, anyone can easily tap that kind of expert."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He called the trend of disliking AI among college-age people \"a big mistake.\" You can tell your friends over a beer that you hate AI, but that will not slow the shift toward AI deciding who stays competitive."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "-UcrbIE1Mu0",
+			"title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+			"thumbnail": {
+				"src": "/blog/2026-12-15-talk-hoffman/60512cefbc24f068808e71e3.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "a16z YouTube",
+					"href": "https://www.youtube.com/watch?v=-UcrbIE1Mu0"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Reid Hoffman on AI coming to every industry, down to plumbing companies (a16z)",
+			"url": "/blog/2026-12-15-talk-hoffman/97f4bcec05fb21460989af1b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Reid Hoffman on why the claim that developers will disappear is wrong (a16z)",
+			"url": "/blog/2026-12-15-talk-hoffman/0a4d6c1727e304b027007c6f.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Reid Hoffman on taking responsibility for what you send (a16z)",
+			"url": "/blog/2026-12-15-talk-hoffman/0f86d394bdff37b36eb114f9.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-talk-hoffman",
+	"sourceSha256": "6812164750181f232858c6fb6304b93c8b887ab78cdc8f784b5ac439fa680c09",
+	"sourceUpdatedAt": "2026-12-14T20:46:40.314+00:00",
+	"translationPublishedAt": "2026-12-15T03:29:38.714Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-15T03:29:38.714Z"
+	}
+}
