@@ -1,0 +1,182 @@
+{
+	"slug": "2026-12-15-claude-widgets",
+	"title": "Anthropic launches Claude widgets in beta: describe one and it appears on your iPhone or Android home screen",
+	"description": "Anthropic has released home-screen widget creation in the Claude app as a beta. You describe the widget you want, Claude builds it, and the widget refreshes content from a connected app every 15 to 60 minutes. It is available on Pro and higher plans.",
+	"publishedAt": "2026-12-15T03:02:06.682Z",
+	"updatedAt": "2026-12-14T22:27:51.575+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-claude-widgets/7cb232b18b71f7b6f7bcdef1.jpg",
+		"width": 1920,
+		"height": 960,
+		"thumb": {
+			"src": "/blog/2026-12-15-claude-widgets/7cb232b18b71f7b6f7bcdef1.jpg",
+			"width": 1920,
+			"height": 960
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-claude-widgets/319da3490c36dfe12417da2e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Video introducing Claude widgets (Anthropic)",
+			"caption": [
+				{
+					"text": "Video introducing Claude widgets (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-15-claude-widgets/7cb232b18b71f7b6f7bcdef1.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can now make a phone home-screen widget by describing it to Claude."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 14 (US time), Anthropic released widget creation in the Claude app as a beta. It works on iPhone, iPad and Android."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, if you write \"Make a widget with my next meeting, what I should know beforehand, and a join button,\" Claude builds a widget showing the meeting title, the time left until it starts, things to prepare, and a join button. Once you add it to your home screen, it shows up right away."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-claude-widgets/981009fc9e7e025f3e3ba372.png",
+			"width": 1920,
+			"height": 960,
+			"alt": "Next-meeting prep widget example (Anthropic)",
+			"caption": [
+				{
+					"text": "Next-meeting prep widget example (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A widget pulls content from one app you have connected to Claude (such as your calendar, email or Google Sheets) and refreshes every 15 to 60 minutes, even when the app is closed. You can also have Claude summarize things inside the widget. Each widget can call Claude up to 30 times a day per device."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The examples Anthropic showed are a countdown of days and remaining tasks until a launch date, a store order sheet, and a pickleball win-loss scoreboard. The video also shows a widget that compares this week's sign-ups with last week's, and one that drafts a reply when you tap an unread email."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-claude-widgets/fa604828da7c6938d9c6d6bd.png",
+			"width": 1920,
+			"height": 960,
+			"alt": "Launch-date countdown widget example (Anthropic)",
+			"caption": [
+				{
+					"text": "Launch-date countdown widget example (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available as a beta on the Pro ($20 a month), Max and Ultra plans. Free plan users can't create widgets yet. iPhones need iOS 26.4 or later, and Android devices need Android 12 or later. The usage spent creating or editing a widget, and when a widget queries Claude, counts toward your plan's usage limits. Most health and finance apps can't be connected yet, and widgets you make can't be shared with other people yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before a widget can use a connected app or an outside website, you first have to tap 'Allow' in the Claude app. If you don't open the app for more than a week, updates from connected apps and from Claude stop. They resume when you open the app again. On Android, you can scroll through lists or type text directly inside a widget, and you can match the widget's colors to your wallpaper."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic noted that Claude may not build the widget you want on the first try, and said results are best when you build with the latest Opus or Sonnet models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, home-screen widgets meant picking from the few that app makers had built. I think things are now moving toward describing and building your own widgets, fitted to your schedule and to-do list."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Make your own phone widgets with Claude (Anthropic)",
+					"href": "https://claude.com/resources/articles/make-widgets"
+				},
+				{
+					"text": ", help article: "
+				},
+				{
+					"text": "iOS",
+					"href": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Android",
+					"href": "https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video introducing Claude widgets (Anthropic)",
+			"url": "/blog/2026-12-15-claude-widgets/7cb232b18b71f7b6f7bcdef1.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Launch-date countdown widget example (Anthropic)",
+			"url": "/blog/2026-12-15-claude-widgets/fa604828da7c6938d9c6d6bd.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-claude-widgets",
+	"sourceSha256": "3a7928ef2c3a6ab2b3172686afbfcc2c541802f318a29bbe84b6562594ab2525",
+	"sourceUpdatedAt": "2026-12-14T22:27:51.575+00:00",
+	"translationPublishedAt": "2026-12-15T03:08:46.041Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-15T03:08:46.041Z"
+	}
+}
