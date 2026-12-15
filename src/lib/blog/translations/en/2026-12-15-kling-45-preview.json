@@ -1,0 +1,219 @@
+{
+	"slug": "2026-12-15-kling-45-preview",
+	"title": "Kling releases Kling 4.5 Preview, generating 45-second videos with dialogue and music in one pass",
+	"description": "Kuaishou's video AI Kling released Kling 4.5 Preview on December 15. A single generation now runs 45 seconds, up from 30. The new 480p draft mode starts at $0.014 per second at the launch-week discount for subscribers.",
+	"publishedAt": "2026-12-15T02:02:09.360Z",
+	"updatedAt": "2026-12-14T22:41:16.537+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-kling-45-preview/a016c54bf7c0e8b7fd1ca3df.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "A scene at a Korean street food tent made with Kling 4.5 Preview (@snowy_mandu)",
+			"caption": [
+				{
+					"text": "A scene at a Korean street food tent made with Kling 4.5 Preview (@snowy_mandu)"
+				}
+			],
+			"poster": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a 45-second scene of two people talking in Korean at a street food tent on a rainy night. It was not filmed with a camera. It was made with Kling 4.5 Preview."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kling, the video AI from China's Kuaishou, released Kling 4.5 Preview on December 15. A single generation can now run 45 seconds, up from 30 seconds in Kling 4.0. Prompts can lay out the order of scenes, what the characters do, and the pacing all at once, and they now take up to 16,000 tokens, up from 8,000."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It supports both text-to-video and image-to-video. For image-to-video, you can give it just the first frame, or both the first and last frames. Length can be set from 3 to 45 seconds in one-second steps, and aspect ratios range from 21:9 to 9:16."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-kling-45-preview/015cd8b0227f675850251473.mp4",
+			"width": 1888,
+			"height": 1072,
+			"alt": "A 45-second video made in one pass: the paper dragon (@山音)",
+			"caption": [
+				{
+					"text": "A 45-second video made in one pass: the paper dragon (@山音)"
+				}
+			],
+			"poster": "/blog/2026-12-15-kling-45-preview/28ae59e41c17156e390e7286.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is one of the pieces Kling presented as a \"45-second video made in one pass.\" One side of a glass office tower outside the window folds like paper into a dragon. A man holding the pizza the dragon is after runs between the buildings. At the end, the dragon has shrunk and sits inside the pizza box. The cuts change many times, but the man, the office, and the pizza box stay consistent to the end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also generates dialogue, music, and sound effects together with the video. Kling said it now supports 18 new languages, including Arabic, Thai, and Vietnamese, and keeps lip movements in sync even when the language changes mid-conversation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to Kling, when a speaker switches languages within the same conversation, the reply still follows on from the previous line. The music changes its melody, backing, and even vocals as the story unfolds. The languages supported before were Chinese, English, Japanese, Korean, Spanish, German, Portuguese, and Hindi."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The new draft mode lets you generate a cheap 480p version first, then remake the same scene in 1080p once the direction is settled."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-kling-45-preview/54bbe42afc97643b2212334f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cost per second of video, compared (Runway API pricing)",
+			"caption": [
+				{
+					"text": "Cost per second of video, compared (Runway API pricing)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For Kling subscribers, at the launch-week discount of up to 50%, prices start at $0.014 per second for a 480p draft and $0.072 per second for 1080p. On a pricing table shared with other models, the Runway API, 1080p costs $0.246 per second. That is close to Kling 4.0 ($0.235) and a little over a third of ByteDance Seedance 2.5 ($0.68). It is slightly more expensive than Alibaba HappyWan ($0.20)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same Runway API pricing table, Kling 4.5's 480p draft costs $0.066 per second, about a quarter of the 1080p price. Enterprise customers with a fixed script or storyboard can choose Precision Mode in the API, which follows the prompt more closely."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available to all subscribers on the Kling website and desktop app, and mobile app support is coming soon. The two videos in this post are creator works that Kling picked for its announcement, so they are probably better than average results."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Forty-five seconds is the length of a full ad or short-form video. I think it is worth changing the workflow: instead of making each cut separately and stitching them together, run a few 480p drafts and then generate the whole video in one pass."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Kling 4.5 Preview announcement",
+					"href": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview?type=dialog"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Kling 4.0 announcement",
+					"href": "https://kling.ai/release-note/release-notes/Kling_4?type=dialog"
+				},
+				{
+					"text": ", price comparison: "
+				},
+				{
+					"text": "Runway API pricing",
+					"href": "https://docs.dev.runwayml.com/guides/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A scene at a Korean street food tent made with Kling 4.5 Preview (@snowy_mandu)",
+			"url": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 45-second video made in one pass: the paper dragon (@山音)",
+			"url": "/blog/2026-12-15-kling-45-preview/28ae59e41c17156e390e7286.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Cost per second of video, compared (Runway API pricing)",
+			"url": "/blog/2026-12-15-kling-45-preview/340e88004bd62db2142933b0.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-kling-45-preview",
+	"sourceSha256": "644ff3f0d2e1f3be321f164681d38651f635917cfa52c59831ccc53ee75bff3b",
+	"sourceUpdatedAt": "2026-12-14T22:41:16.537+00:00",
+	"translationPublishedAt": "2026-12-15T02:09:07.260Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-15T02:09:07.260Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-15T02:09:17.197Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-15-kling-45-preview/340e88004bd62db2142933b0.png",
+				"translated": "/blog/2026-12-15-kling-45-preview/54bbe42afc97643b2212334f-en.png",
+				"sourceSha256": "340e88004bd62db2142933b0e02c1509511afb4edd3f2bb10d904858183cfb51",
+				"translatedSha256": "54bbe42afc97643b2212334f917c94a295e8a3569b7bc4b1cdb725669f477430"
+			}
+		]
+	}
+}
