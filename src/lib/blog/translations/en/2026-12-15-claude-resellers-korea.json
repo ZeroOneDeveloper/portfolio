@@ -1,0 +1,183 @@
+{
+	"slug": "2026-12-15-claude-resellers-korea",
+	"title": "Anthropic launches a Claude reseller program in Korea and Japan, with contracts in won through four partners including Samsung SDS and LG CNS",
+	"description": "Anthropic launched its Claude reseller program on December 15, with Korea and Japan as the first countries. In Korea, Samsung SDS, LG CNS, SK AX and Megazone Cloud sell Claude, and companies can buy it in won with one contract and one invoice.",
+	"publishedAt": "2026-12-15T02:32:11.065Z",
+	"updatedAt": "2026-12-15T02:26:21.317+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-claude-resellers-korea/34181c45e7f210a2b3f13b78-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What partners and businesses get from the Claude reseller program (Anthropic)",
+			"caption": [
+				{
+					"text": "What partners and businesses get from the Claude reseller program (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Companies that want to bring Claude into their organization can now sign contracts in won with Samsung SDS, LG CNS, SK AX and Megazone Cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic launched its Claude reseller program on December 15, with Korea and Japan as the first countries. A reseller is an official sales partner that sells Claude directly and also handles contracts and billing. Four companies in Korea and five in Japan (including NEC and Nomura Research Institute) joined first, and Anthropic plans to add more partners and countries over the coming months."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kiyoung Choi, head of Anthropic Korea, said that \"Korean companies are quickly moving beyond trial adoption of AI to putting it to real use across their businesses.\" The partners in Japan are Classmethod, KDDI iret, NEC, Nomura Research Institute and Serverworks."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-claude-resellers-korea/47c85ab947ca2cd0aebf4029-en.png",
+			"width": 1568,
+			"height": 1400,
+			"alt": "Reseller program support for businesses (Anthropic)",
+			"caption": [
+				{
+					"text": "Reseller program support for businesses (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Companies deal with a reseller through one contract and one invoice, and pay in won. If they already work with one of these companies, they can bring in Claude under that existing contract. The reseller also handles technical support, backed by Anthropic."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Resale through Amazon Bedrock, AWS's AI model service, is also available. This means cloud spending already committed to AWS can be used on Claude. Buying directly from Anthropic or through Google Cloud or Microsoft Foundry is still an option. Pricing through resellers, and whether any discounts apply, has not been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Samsung SDS said it will sell Claude through Amazon Bedrock and handle everything from adoption consulting to implementation, operations and technical support. According to The Korea Times, SK AX will also sell through Amazon Bedrock, and Megazone Cloud has set up a sales team dedicated to Claude. Anthropic also described a case in which one partner rebuilt a construction company's 20-year-old project management system in seven months."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to The Korea Times, Samsung SDS already supplies Claude Enterprise (the business plan) to 26 Samsung affiliates, and LG CNS is expanding it to LG Electronics, LG Chem and others. In Japan, Anthropic said the number of companies using Claude has grown about tenfold since October 2025."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It seems to me that enterprise AI competition turns as much on whether companies can sign contracts and pay in ways they are used to as on model performance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Claude Partner Network reseller program (Anthropic)",
+					"href": "https://claude.com/ko/resources/articles/introducing-reseller-program"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Samsung SDS press release",
+					"href": "https://www.samsungsds.com/kr/news/an-261215.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Korea Times",
+					"href": "https://www.koreatimes.co.kr/business/companies/20261215/samsung-sds-lg-cns-megazone-become-official-reseller-of-anthropics-claude"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "What partners and businesses get from the Claude reseller program (Anthropic)",
+			"url": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Reseller program support for businesses (Anthropic)",
+			"url": "/blog/2026-12-15-claude-resellers-korea/864202b9db97f5c818964918.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-claude-resellers-korea",
+	"sourceSha256": "27dd1d3d0077b84b9c04accd53dacff5ac36bfb3a0f8cd4d7a2df45baac1919f",
+	"sourceUpdatedAt": "2026-12-15T02:26:21.317+00:00",
+	"translationPublishedAt": "2026-12-15T02:37:59.566Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-15T02:37:59.566Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-15T02:38:11.248Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-15-claude-resellers-korea/e22f2aaf141c532177a1b905.png",
+				"translated": "/blog/2026-12-15-claude-resellers-korea/34181c45e7f210a2b3f13b78-en.png",
+				"sourceSha256": "e22f2aaf141c532177a1b905dd1ef9c9e4bfba7c73d99c881adafcf6464b93dd",
+				"translatedSha256": "34181c45e7f210a2b3f13b782493719673228b5d1ac8f5af25b978fcea252e42"
+			},
+			{
+				"source": "/blog/2026-12-15-claude-resellers-korea/864202b9db97f5c818964918.png",
+				"translated": "/blog/2026-12-15-claude-resellers-korea/47c85ab947ca2cd0aebf4029-en.png",
+				"sourceSha256": "864202b9db97f5c818964918d598840b077d85767f5f7f4c09bd5a36414f5d05",
+				"translatedSha256": "47c85ab947ca2cd0aebf4029cd3f6f36d11b751d0e9da6843b99bd31025288e6"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
