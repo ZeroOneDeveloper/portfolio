@@ -1,0 +1,196 @@
+{
+	"slug": "2026-12-15-kling-45-preview",
+	"title": "Kling 4.5 Preview 출시, 대사와 음악을 넣은 영상 한 번에 45초",
+	"description": "Kuaishou의 영상 AI Kling이 12월 15일 Kling 4.5 Preview를 출시했습니다. 한 번에 만드는 영상이 30초에서 45초로 늘었고, 새 480p 초안 모드는 구독자 출시 주간 할인가로 1초 0.014달러부터입니다.",
+	"publishedAt": "2026-12-15T02:02:09.360Z",
+	"updatedAt": "2026-12-14T22:41:16.537+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-kling-45-preview/a016c54bf7c0e8b7fd1ca3df.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "Kling 4.5 Preview로 만든 포장마차 장면 (@snowy_mandu)",
+			"caption": [
+				{
+					"text": "Kling 4.5 Preview로 만든 포장마차 장면 (@snowy_mandu)"
+				}
+			],
+			"poster": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비 오는 밤 포장마차에서 두 사람이 한국어로 대화를 주고받는 45초 장면입니다. 카메라로 찍은 영상이 아니라 Kling 4.5 Preview로 만든 영상입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "중국 Kuaishou의 영상 AI Kling이 12월 15일 Kling 4.5 Preview를 출시했습니다. 한 번에 만드는 영상 길이가 Kling 4.0의 30초에서 45초로 늘었고, 장면 순서와 인물의 행동, 전개 속도까지 한꺼번에 적는 프롬프트도 8,000토큰에서 16,000토큰까지 받습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글로 영상을 만드는 것과 이미지로 영상을 만드는 것을 모두 지원하고, 이미지로 만들 때는 첫 장면만 주거나 첫 장면과 마지막 장면을 함께 줄 수 있습니다. 길이는 3초부터 45초까지 1초 단위로 고르고, 화면 비율은 21:9부터 9:16까지 고릅니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-kling-45-preview/015cd8b0227f675850251473.mp4",
+			"width": 1888,
+			"height": 1072,
+			"alt": "한 번에 만든 45초 영상, 종이 용 (@山音)",
+			"caption": [
+				{
+					"text": "한 번에 만든 45초 영상, 종이 용 (@山音)"
+				}
+			],
+			"poster": "/blog/2026-12-15-kling-45-preview/28ae59e41c17156e390e7286.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kling이 '한 번에 만든 45초 영상'으로 소개한 작품 중 하나입니다. 창밖 유리 빌딩의 한 면이 종이처럼 접혀 용이 되고, 용이 노리는 피자를 든 남자가 빌딩 사이를 뛰어다닙니다. 마지막에는 작아진 용이 피자 상자 안에 들어가 있습니다. 컷이 여러 번 바뀌어도 인물과 사무실, 피자 상자가 끝까지 이어집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대사와 음악, 효과음도 영상과 함께 만듭니다. Kling은 아랍어, 태국어, 베트남어 등 18개 언어를 새로 지원하고, 대화 중간에 언어가 바뀌어도 입 모양을 맞춘다고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 대화 안에서 말하는 사람이 언어를 바꿔도 앞 대사에 이어서 답하고, 음악은 이야기 흐름에 따라 멜로디와 반주, 보컬까지 바뀐다고 합니다. 이전에 지원하던 언어는 중국어, 영어, 일본어, 한국어, 스페인어, 독일어, 포르투갈어, 힌디어였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새로 생긴 초안 모드는 480p로 먼저 싸게 뽑아 보고, 방향이 정해지면 같은 장면을 1080p로 다시 만드는 방식입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-kling-45-preview/340e88004bd62db2142933b0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "영상 1초를 만드는 값 비교 (Runway API 요금표)",
+			"caption": [
+				{
+					"text": "영상 1초를 만드는 값 비교 (Runway API 요금표)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 Kling 구독자 기준 출시 주간 최대 50% 할인가로 1초에 480p 초안 0.014달러(약 19원), 1080p 0.072달러(약 95원)부터입니다. 다른 모델과 같은 요금표로 비교하면 Runway API에서 1080p 1초 0.246달러(약 325원)로, Kling 4.0(0.235달러)과 비슷하고 ByteDance Seedance 2.5(0.68달러)의 3분의 1 남짓입니다. Alibaba HappyWan(0.2달러)보다는 조금 비쌉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 Runway API 요금표에서 Kling 4.5의 480p 초안은 1초 0.066달러로, 1080p의 4분의 1 정도입니다. 대본이나 콘티가 정해진 기업 고객은 API에서 프롬프트를 더 그대로 따르는 Precision Mode를 고를 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Kling 웹사이트와 데스크톱 앱에서 모든 구독자가 쓸 수 있고, 모바일 앱은 곧 지원할 예정입니다. 첨부한 두 영상은 Kling이 공개 글에 고른 크리에이터 작품이라, 평균적인 결과물보다는 잘 나온 쪽일 겁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "45초면 광고나 숏폼 한 편 길이입니다. 컷마다 따로 만들어 이어 붙이던 작업을, 480p 초안으로 몇 번 돌려 보고 한 번에 뽑는 쪽으로 바꿔 볼 만한 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Kling 4.5 Preview 공개 글",
+					"href": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview?type=dialog"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Kling 4.0 공개 글",
+					"href": "https://kling.ai/release-note/release-notes/Kling_4?type=dialog"
+				},
+				{
+					"text": ", 값 비교: "
+				},
+				{
+					"text": "Runway API 요금표",
+					"href": "https://docs.dev.runwayml.com/guides/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Kling 4.5 Preview로 만든 포장마차 장면 (@snowy_mandu)",
+			"url": "/blog/2026-12-15-kling-45-preview/4d0982260f4f962bf5849ac8.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "한 번에 만든 45초 영상, 종이 용 (@山音)",
+			"url": "/blog/2026-12-15-kling-45-preview/28ae59e41c17156e390e7286.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "영상 1초를 만드는 값 비교 (Runway API 요금표)",
+			"url": "/blog/2026-12-15-kling-45-preview/340e88004bd62db2142933b0.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-15-kling-45-preview",
+		"bodySha256": "02c20691030d372080c1d33d21af3f02b59dbaa6de587cb0b0fc4adc3fa3e167",
+		"source": "dashboard",
+		"savedAt": "2026-12-14T22:41:16.537+00:00"
+	}
+}
