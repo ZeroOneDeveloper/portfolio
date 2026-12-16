@@ -1,0 +1,558 @@
+{
+	"slug": "2026-12-17-meta-muse-video-2",
+	"title": "Meta releases Muse Video 2, ranks first in three Arena video categories at $0.08 a second",
+	"description": "Meta released its video generation model Muse Video 2 on December 16 (US time). It makes videos of up to 30 seconds with sound, and it edits footage you have already shot from plain-language instructions. It ranks first in all three Arena categories: text-to-video (1,595 points), image-to-video, and video editing. The API costs $0.08 per second.",
+	"publishedAt": "2026-12-16T23:11:27.581Z",
+	"updatedAt": "2026-12-16T23:09:02.925+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-meta-muse-video-2/f894f11bbe29398c54689763.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-meta-muse-video-2/f894f11bbe29398c54689763.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/997e672142ebfb9a449a8c6e.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Video 2 introduction video (Meta)",
+			"caption": [
+				{
+					"text": "Muse Video 2 introduction video (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/f894f11bbe29398c54689763.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A video AI built by Meta has passed Google Gemini Omni to take first place in an independent evaluation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta released its video generation model Muse Video 2 on December 16 (US time). From a single prompt, it makes videos of up to 30 seconds with dialogue and sound effects. It also edits footage you have already shot from plain-language instructions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Arena, where people compare two videos blind and score them, it ranks first in all three categories: text-to-video, image-to-video, and video editing. Its text-to-video score is 1,595, which is 56 points above second-place Gemini Omni 1.2 Flash."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available in the Muse app and on Instagram. Developers can use it through the Meta Model API for $0.08 per second. The video is Meta's introduction video for Muse Video 2."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-meta-muse-video-2/da94be238f979847bf837808-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Arena video category rankings (Arena)",
+			"caption": [
+				{
+					"text": "Arena video category rankings (Arena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Arena, people choose between two videos made from the same request without knowing which model made which, and the models are scored from those choices. As of December 16, Muse Video 2 scores 1,595 in text-to-video, 1,580 in image-to-video, and 1,451 in video editing. In the text and image categories it leads Gemini Omni 1.2 Flash by 56 and 72 points. In video editing it leads Wan 3.0 by 27 points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The previous model, Muse Video, which Meta previewed in July, ranked third at the time. It now sits in 12th place with 1,457 points. The new model scores 138 points higher."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-meta-muse-video-2/ccd5b906ad152ef35dee816a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Per-second video API price comparison (Meta, Runway)",
+			"caption": [
+				{
+					"text": "Per-second video API price comparison (Meta, Runway)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is $0.08 per second for both input video and generated video. A 30-second video costs $2.40, and the resolution is 720p."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Runway's API price list at the same 720p, Gemini Omni 1.2 Flash is slightly cheaper at $0.07. Muse Video 2 is cheaper than Wan 3.0 ($0.10), Kling 4.0 ($0.157), Grok Imagine Video 1.5 ($0.16), and Seedance 2.5 ($0.30). It is the top-ranked model, yet its price is close to that of the second-place model."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/b9f69af2f3a0f68f1ebb46b6.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "Monster fight scene, a single 24-second shot (Meta)",
+			"caption": [
+				{
+					"text": "Monster fight scene, a single 24-second shot (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/b824c9c79d0dddd4df412892.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A single prompt produces a video of up to 30 seconds with dialogue and sound effects. This monster fight scene is a single 24-second shot. A woman taking a selfie sees a monster, hides in a doorway, and keeps filming."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The prompt set out, second by second, the woman's two lines of dialogue, the sound of breaking glass, and the monster's roar in the last two seconds. You can also add images, video, and audio as references."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/c83d4474107bf25c183e0153.mp4",
+			"width": 720,
+			"height": 808,
+			"alt": "Video edit turning a living room into the sea, original on top (Meta)",
+			"caption": [
+				{
+					"text": "Video edit turning a living room into the sea, original on top (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/d22618ada6977884a8e54e75.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also edits footage you have already shot from plain-language instructions. The top is the original video, and the bottom is the edited one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The request was: \"Keep the camera movement as it is and fill the living room with a stormy sea. Have the orange cat escape onto the chair, and have an ancient Greek sailing ship pass outside the window.\" According to Meta, it can change appearance, camera, motion, and sound."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/c2e88ab1e9b99bcf75fa3d9f.mp4",
+			"width": 720,
+			"height": 808,
+			"alt": "Video edit changing a person into the coat from a photo, original on top (Meta)",
+			"caption": [
+				{
+					"text": "Video edit changing a person into the coat from a photo, original on top (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/ab32a47902dfa52c298f6590.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Add a single photo as a reference, and it changes only the clothes of the person in the video. The top is the original video. In the bottom, the person is now wearing the dark reddish-brown leather coat from the photo."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The face, the way of walking, the moment the hood is pushed back, the lighting in the rain, and the original sound all stay the same. In the same way, you can also put yourself into a different scene."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/7257b5b934cb360a24956d21.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "A 6-second video extended by 14 more seconds (Meta)",
+			"caption": [
+				{
+					"text": "A 6-second video extended by 14 more seconds (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/f992ed857d996f1d5938c340.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It continues a video seamlessly from its last frame. The first 6 seconds are the original video, and the next 14 seconds are the scene Muse Video 2 added."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As the wingsuit flyer passes a ridge and flies over a canyon, the sound of the wind continues without a break. With a reference image, it can also bring back a character who appeared earlier."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/d14358638ef14fad496dfade.mp4",
+			"width": 720,
+			"height": 808,
+			"alt": "A 3D scene turned into live-action video, 3D on top (Meta)",
+			"caption": [
+				{
+					"text": "A 3D scene turned into live-action video, 3D on top (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/48c88ebe687aeb1b28c89365.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It turns rough 3D scenes into live-action video. The top is a 3D scene in which only two boxes, one orange and one blue, move. The bottom is a sparring scene between a Muse character and a person, made from that 3D scene."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This takes previsualization, the work of planning movement and camera before filming, and carries it straight through to a finished scene."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/b20984c363443b529434c265.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Claymation made from a single storyboard (Meta)",
+			"caption": [
+				{
+					"text": "Claymation made from a single storyboard (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/f2b75ad86b91ae88f728db1a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Give it a single six-panel storyboard, and it produces a 20-second claymation. In the story, two mice sneak past a sleeping cat, steal some cheese, and run off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also generated the cat's snoring, the ticking of a clock, and the mice's footsteps."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/4cef1ae6afdd7446b38391e6.mp4",
+			"width": 960,
+			"height": 976,
+			"alt": "Making a video in the Muse app (Meta)",
+			"caption": [
+				{
+					"text": "Making a video in the Muse app (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/5b6ecb1e16e50ab8586e9054.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Regular users make videos in the Muse app as if they were chatting. Ask for \"a video of me and my Muse DJing at a 1990s warehouse rave,\" and Muse takes care of the scenes, the camera work, and the editing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For longer stories, it makes several scenes from one request and then joins them into a single video."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/1a4ddd3656a5506fc00af063.mp4",
+			"width": 960,
+			"height": 976,
+			"alt": "Editing a video with comments at specific moments (Meta)",
+			"caption": [
+				{
+					"text": "Editing a video with comments at specific moments (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/04ba960467481cf7dba8d429.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You edit a finished video by picking specific moments and leaving comments on them. When the comments \"a party hat on the person wearing glasses\" at 0 seconds and \"turn the steam into confetti\" at 1 second were left, it fixed both spots at once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The example Meta gives is \"warmer lighting here, then a wide shot that shows the whole room.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-meta-muse-video-2/acdc6781a353d8be7b3e28b3.mp4",
+			"width": 960,
+			"height": 976,
+			"alt": "Making a video with Muse in Instagram Stories (Meta)",
+			"caption": [
+				{
+					"text": "Making a video with Muse in Instagram Stories (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-17-meta-muse-video-2/cf3d2677482139647ed7cb4c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Muse Video 2 is in the Muse app. It is also used in the Restyle effect in Instagram Stories and in Edits, Meta's video editing app. It will also be added to video generation in Meta's ad creation tools. Developers can use it through the Meta Model API and Muse Code. It is also available on fal, Higgsfield, and Runway, and it is set to come to Adobe Firefly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Generated videos carry Content Seal, an invisible watermark that marks them as AI-generated. On December 10, Meta "
+				},
+				{
+					"text": "launched its AI assistant Muse in Korea",
+					"href": "https://zero0ne.dev/blog/2026-12-10-meta-muse-korea"
+				},
+				{
+					"text": ", but it has not yet said when Muse Video 2 will be available in the Muse app in Korea."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-meta-muse-video-2/1920b77dafea1497fb6fd41b.jpg",
+			"width": 2048,
+			"height": 2048,
+			"alt": "Arena text-to-video rankings (Arena)",
+			"caption": [
+				{
+					"text": "Arena text-to-video rankings (Arena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think people who post Instagram Stories every day will notice this before people who went out of their way to use video AI tools. The model ranked first in an independent evaluation has come into an app they already use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Tell Your Story With New Muse Image and Video Features (Meta)",
+					"href": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+				},
+				{
+					"text": ", Demo: "
+				},
+				{
+					"text": "Meta AI Research",
+					"href": "https://research.meta.ai/blog/muse-video2-and-image2"
+				},
+				{
+					"text": ", Evaluation: "
+				},
+				{
+					"text": "Arena",
+					"href": "https://x.com/arena/status/2133330905263702017"
+				},
+				{
+					"text": ", Pricing: "
+				},
+				{
+					"text": "Meta developer docs",
+					"href": "https://dev.meta.ai/models/muse-video"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Runway API price list",
+					"href": "https://docs.dev.runwayml.com/guides/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Video 2 introduction video (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/f894f11bbe29398c54689763.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Arena video category rankings (Arena)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/11c4f717aa193c0cd7a96082.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Per-second video API price comparison (Meta, Runway)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/08a2354b06b5172ddfbffdf4.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Monster fight scene, a single 24-second shot (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/b824c9c79d0dddd4df412892.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Video edit turning a living room into the sea, original on top (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/d22618ada6977884a8e54e75.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Video edit changing a person into the coat from a photo, original on top (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/ab32a47902dfa52c298f6590.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 6-second video extended by 14 more seconds (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/f992ed857d996f1d5938c340.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 3D scene turned into live-action video, 3D on top (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/48c88ebe687aeb1b28c89365.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Claymation made from a single storyboard (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/f2b75ad86b91ae88f728db1a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Making a video in the Muse app (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/5b6ecb1e16e50ab8586e9054.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Editing a video with comments at specific moments (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/04ba960467481cf7dba8d429.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Making a video with Muse in Instagram Stories (Meta)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/cf3d2677482139647ed7cb4c.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Arena text-to-video rankings (Arena)",
+			"url": "/blog/2026-12-17-meta-muse-video-2/1920b77dafea1497fb6fd41b.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-meta-muse-video-2",
+	"sourceSha256": "dbdd325a37f2a6aa0fd206ac5fb15a4a553359e56233fa1c97aa63b477db10cd",
+	"sourceUpdatedAt": "2026-12-16T23:09:02.925+00:00",
+	"translationPublishedAt": "2026-12-16T23:17:52.776Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T23:17:52.776Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T23:17:58.655Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-17-meta-muse-video-2/11c4f717aa193c0cd7a96082.png",
+				"translated": "/blog/2026-12-17-meta-muse-video-2/da94be238f979847bf837808-en.png",
+				"sourceSha256": "11c4f717aa193c0cd7a9608249e91f178b044eed343ca0a7d50c8cf18fa5890a",
+				"translatedSha256": "da94be238f979847bf837808225b89bc7892ca5c7bbc550af629d1a064119635"
+			},
+			{
+				"source": "/blog/2026-12-17-meta-muse-video-2/08a2354b06b5172ddfbffdf4.png",
+				"translated": "/blog/2026-12-17-meta-muse-video-2/ccd5b906ad152ef35dee816a-en.png",
+				"sourceSha256": "08a2354b06b5172ddfbffdf482e46d8cae5920f54225837f561820b2e8018f05",
+				"translatedSha256": "ccd5b906ad152ef35dee816a0197b52b1a4b1767557cea7ca86609223bdea419"
+			},
+			{
+				"source": "/blog/2026-12-17-meta-muse-video-2/1920b77dafea1497fb6fd41b.jpg",
+				"translated": "/blog/2026-12-17-meta-muse-video-2/1920b77dafea1497fb6fd41b.jpg",
+				"sourceSha256": "1920b77dafea1497fb6fd41bc8cac34002ab953fdc0ccac7fd84cc2127a8755f",
+				"translatedSha256": "1920b77dafea1497fb6fd41bc8cac34002ab953fdc0ccac7fd84cc2127a8755f"
+			}
+		]
+	}
+}
