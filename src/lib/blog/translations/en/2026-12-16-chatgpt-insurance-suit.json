@@ -1,0 +1,167 @@
+{
+	"slug": "2026-12-16-chatgpt-insurance-suit",
+	"title": "Korean woman wins full ₩4.88 million claim against major insurer at first instance, in a case prepared with ChatGPT and no lawyer",
+	"description": "A woman in her 30s won her full ₩4.88 million insurance claim against a major insurer at first instance, in a case prepared with help from ChatGPT and no lawyer. The insurer has appealed.",
+	"publishedAt": "2026-12-16T13:52:04.735Z",
+	"updatedAt": "2026-12-16T04:15:51.399+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-chatgpt-insurance-suit/9664492aeb684e849e240496-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Key points of the first-instance ruling in an insurance suit prepared with ChatGPT and no lawyer",
+			"caption": [
+				{
+					"text": "Key points of the first-instance ruling in an insurance suit prepared with ChatGPT and no lawyer"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A lawsuit prepared with help from ChatGPT, without a lawyer, has won at first instance against a major insurer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The case, reported by Yonhap News on December 16, was a small-claims civil trial at the Incheon District Court. A woman in her 30s, referred to as A, sued a non-life insurer for ₩4.88 million in insurance benefits. The court ordered the insurer to pay the full amount plus damages for late payment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A had breast reduction surgery in 2021 because of ongoing pain in her neck, shoulders and lower back. The insurer refused to pay her actual-loss medical insurance claim, saying the surgery was meant to improve her appearance. Relying on a written opinion from her medical team that the surgery was for treatment, the court read the policy's \"purpose of improving appearance\" clause narrowly, as covering only cases where improving appearance is the sole purpose."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Her legal representative was her husband. In small-claims cases of ₩30 million or less, a spouse, lineal blood relative or sibling can act as legal representative without the court's permission (Article 8 of the Small Claims Trial Act)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The husband told Yonhap that lawyer's fees were a burden. So he asked ChatGPT to list the legal provisions that would support their arguments, then reviewed each one himself. He said ChatGPT also helped him decide which words and expressions to use in the documents filed with the court."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the insurer has appealed, and the second-instance trial is under way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the US in 2023, lawyers who submitted six court cases made up by ChatGPT, unchanged, to a court were ordered to pay a $5,000 sanction."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The point worth noting in this case is that the legal provisions the AI suggested were not submitted as they were, but checked one by one. The ruling turned on the medical opinion and the wording of the policy. ChatGPT seems to have helped put that evidence into language fit for the court."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Article: "
+				},
+				{
+					"text": "Yonhap News (December 16)",
+					"href": "https://www.yna.co.kr/view/AKR20261215171600065"
+				},
+				{
+					"text": ", Laws: "
+				},
+				{
+					"text": "Small Claims Trial Act",
+					"href": "https://www.law.go.kr/법령/소액사건심판법"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Small Claims Trial Rules",
+					"href": "https://www.law.go.kr/법령/소액사건심판규칙"
+				},
+				{
+					"text": ", US case: "
+				},
+				{
+					"text": "Mata v. Avianca sanctions order (June 22, 2023)",
+					"href": "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Key points of the first-instance ruling in an insurance suit prepared with ChatGPT and no lawyer",
+			"url": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-chatgpt-insurance-suit",
+	"sourceSha256": "3878288ec0cde35b5ad44bb8583232fdf5dee716374bd5988722f69bd50f0714",
+	"sourceUpdatedAt": "2026-12-16T04:15:51.399+00:00",
+	"translationPublishedAt": "2026-12-16T13:56:13.471Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T13:56:13.471Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T13:56:18.573Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png",
+				"translated": "/blog/2026-12-16-chatgpt-insurance-suit/9664492aeb684e849e240496-en.png",
+				"sourceSha256": "a478694ad400e3b27fb415102561427b9b666cd55933f8e991a9ae67f0a32bd5",
+				"translatedSha256": "9664492aeb684e849e240496f0e7a370a65ba75848bbe1aa49ae397c46aac4a5"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
