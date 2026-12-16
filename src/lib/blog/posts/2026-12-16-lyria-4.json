@@ -1,0 +1,284 @@
+{
+	"slug": "2026-12-16-lyria-4",
+	"title": "Google 음악 AI Lyria 4 출시, 흥얼거린 멜로디로 곡을 만들고 구간과 악기만 골라 수정",
+	"description": "Google 딥마인드가 12월 15일(미국 시각) 음악 AI Lyria 4를 공개했습니다. 흥얼거린 멜로디나 녹음으로 45초에서 5분짜리 곡을 만들고, 다 만든 곡의 한 구간이나 악기, 장르, 가사 언어만 바꿀 수 있습니다. Flow Music에서 무료로 시작하고, API는 곡당 0.10달러입니다.",
+	"publishedAt": "2026-12-16T03:09:10.579Z",
+	"updatedAt": "2026-12-16T03:06:54.793+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/6f394db44a6e830fdf889c36.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Lyria 4 공개 영상 (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Lyria 4 공개 영상 (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google 딥마인드가 12월 15일(미국 시각) 음악 생성 AI Lyria 4를 공개했습니다. 흥얼거린 멜로디나 짧은 녹음을 주면 45초에서 5분짜리 곡을 만들고, 다 만든 곡에서 마음에 들지 않는 구간이나 악기만 골라 고칠 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 짧은 곡을 뒤로 이어 늘리고, 장르를 바꾸고, 같은 노래를 프랑스어, 포르투갈어, 스페인어로 바꿔 부릅니다. 목소리 톤과 멜로디는 그대로 둡니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/722fe6c3bc8f52f5e03492e5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "흥얼거린 녹음으로 만든 곡 (Google DeepMind)",
+			"caption": [
+				{
+					"text": "흥얼거린 녹음으로 만든 곡 (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/70eafec551e42a5a869bbc54.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시작은 내 녹음이어도 됩니다. 영상처럼 흥얼거린 멜로디를 올리면 그 선율을 살려 곡을 만듭니다. 악기 하나만 녹음한 파일도 되고, 5초에서 20초짜리 음악을 올려 분위기의 기준으로 삼을 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소리를 만들기 전에는 곡의 계획표부터 짭니다. 구간마다 시작 시각, 빠르기(BPM), 악기, 스타일, 가사를 적은 표이고, 들어 본 뒤 이 표를 고쳐 다시 만들 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-lyria-4/fb39449bb97c1fc87109eaa9.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Lyria 4의 곡 계획표, 구간별 시간과 악기, 가사 (Google)",
+			"caption": [
+				{
+					"text": "Lyria 4의 곡 계획표, 구간별 시간과 악기, 가사 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "위 계획표는 48초짜리 곡의 예입니다. 맨 위에 길이, 빠르기, 악기 구성을 적고, 1절(0초에서 16초), 프리코러스(16초에서 32초), 후렴(32초에서 48초)마다 드럼과 베이스, 보컬을 어떻게 쌓을지와 가사를 적습니다. Google은 Lyria 4를 \"스튜디오의 협업자처럼\" 일하도록 만들었다고 설명합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/1e185689f61d120d367e4c66.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "고른 구간만 다시 만들기 (Google DeepMind)",
+			"caption": [
+				{
+					"text": "고른 구간만 다시 만들기 (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/3290841167dea677427125da.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다 만든 곡에서 한 구간만 다시 만들 수도 있습니다. 영상에서는 1분 4초부터 1분 12초까지를 고르고 \"이 구간에 현악 파트를 넣어 줘\"라고 적자, 그 구간만 새로 만들고 앞뒤는 그대로 둡니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "고른 구간의 가사만 바꾸거나 악기만 바꾸는 것도 됩니다. 한 소절이 마음에 들지 않을 때 곡 전체를 다시 만들지 않아도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/b2b6e84ccca44ebecd37dbd2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "보컬 목소리와 드럼만 바꾸기 (Google DeepMind)",
+			"caption": [
+				{
+					"text": "보컬 목소리와 드럼만 바꾸기 (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/350fa296eeb4a85a7a178f86.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보컬은 그대로 두고 악기만 빼거나 바꿀 수 있습니다. 영상에서는 같은 곡에서 보컬 목소리를 메조소프라노, 바리톤, 테너로 바꾸고, 드럼을 하우스 비트, 묵직한 바운스, 타블라(인도의 손북) 리듬으로 차례로 바꿉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "곡 전체의 장르도 바꿉니다. Google은 아일랜드 팝을 R&B로, 어쿠스틱 발라드를 클럽용 전자음악으로 바꾸는 예를 들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가사 번역은 영어, 스페인어, 프랑스어, 이탈리아어, 포르투갈어, 일본어를 지원하고, 한국어는 목록에 없습니다. Google은 일부 언어의 가사 발음은 아직 다듬는 중이라고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 밝힌 한계도 있습니다. 악기가 빽빽하게 겹친 부분을 아주 짧게 고치는 일, 세밀한 믹싱, 복잡한 박자 변화는 아직 어렵습니다. 프롬프트에 가수 이름을 적으면 넓은 분위기 참고로만 쓰고, API에서는 특정 가수나 곡을 흉내 내는 요청 일부를 막습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google의 음악 앱 Flow Music에서 씁니다. 12월 16일 한국에서 접속하니 한국어 화면으로 열렸습니다. 무료로 시작할 수 있고 매일 크레딧이 채워집니다. 유료는 연간 결제 시 월 6달러(약 8,000원), 매달 내면 8달러(약 1만 700원)부터입니다. Suno의 가장 싼 유료 요금제는 매달 내면 10달러(약 1만 3,400원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱에서는 Google AI Ultra 구독자에게 미리 보기로 먼저 열리고, 개발자는 Gemini API에서 곡당 0.10달러(약 130원)에 씁니다. 만든 곡에는 모두 SynthID 워터마크가 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nano Banana 3가 사진에서 물체 하나만 골라 고치게 했다면, Lyria 4는 곡에서 구간 하나, 악기 하나를 골라 고치게 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini API와 AI Studio에서는 지금 악기 녹음만 올릴 수 있고, 목소리 녹음은 곧 지원합니다. 결과는 48kHz 스테레오로 나오고, 곡을 고칠 때마다 요금이 붙습니다. YouTube에서는 Shorts의 Dream Track에 차례로 들어가고, YouTube Studio에도 곧 들어갑니다. 만든 곡이 AI로 만든 것인지는 Gemini 앱에서 SynthID로 확인할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google 딥마인드는 이탈리아 밀라노에서 전자음악 듀오 Mathame와 세션 연주자들이 하루 동안 Lyria 4로 곡을 만든 4분짜리 영상도 공개했습니다. 휴대폰에 흥얼거려 둔 멜로디와 가사 한두 줄에서 시작해, 실제 악기와 보컬, 모델을 오가며 곡을 키웁니다."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "7xRooahzm-8",
+			"title": "Mathame와 Lyria 4로 곡 만들기 (Google DeepMind, YouTube)",
+			"thumbnail": {
+				"src": "/blog/2026-12-16-lyria-4/e26e2ecc85b1c4d939ea8939.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Lyria 4 (Google 블로그)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Lyria 4 API 문서 (Google AI Studio)",
+					"href": "https://aistudio.google.com/docs/models/lyria-4"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Flow Music",
+					"href": "https://flowmusic.app"
+				},
+				{
+					"text": ", 비교: "
+				},
+				{
+					"text": "Suno 요금제",
+					"href": "https://suno.com/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Lyria 4 공개 영상 (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "흥얼거린 녹음으로 만든 곡 (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/70eafec551e42a5a869bbc54.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "고른 구간만 다시 만들기 (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/3290841167dea677427125da.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "보컬 목소리와 드럼만 바꾸기 (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/350fa296eeb4a85a7a178f86.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-16-lyria-4",
+		"bodySha256": "8a4c7e2397aa10482c1edd39126e3d1c0fbbd836413f06958259cd6cdbdc0d8d",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T03:06:54.793+00:00"
+	}
+}
