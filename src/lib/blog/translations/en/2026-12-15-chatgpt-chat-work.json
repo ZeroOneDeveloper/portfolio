@@ -1,0 +1,209 @@
+{
+	"slug": "2026-12-15-chatgpt-chat-work",
+	"title": "OpenAI merges ChatGPT's Chat and Work tabs, so 'cancel my subscription' now opens a browser on its own",
+	"description": "On December 14 (US time), OpenAI merged ChatGPT's Chat and Work tabs into a single conversation. For complex requests, ChatGPT moves up to a deeper thinking level on its own and can even use a built-in browser. Usage limits are now shared with Codex.",
+	"publishedAt": "2026-12-16T01:52:10.466Z",
+	"updatedAt": "2026-12-15T10:14:12.006+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-chatgpt-chat-work/c49244564664a0ae350439fe.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-chatgpt-chat-work/c49244564664a0ae350439fe.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-chatgpt-chat-work/d72efadd0cbc17e1d2a0df40.mp4",
+			"width": 1920,
+			"height": 960,
+			"alt": "Video introducing ChatGPT with Chat and Work combined (OpenAI)",
+			"caption": [
+				{
+					"text": "Video introducing ChatGPT with Chat and Work combined (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-15-chatgpt-chat-work/c49244564664a0ae350439fe.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In ChatGPT, you no longer have to choose between the Chat tab for conversation and the Work tab for handing off tasks. In the same chat window where you ask questions, you can now build websites and slides and hand off tasks on the web."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI merged the two tabs on December 14 (US time). Conversations start with Instant, the default model. When a task is complex, ChatGPT moves up to a deeper thinking level on its own or asks whether to do so. For example, if you say \"Cancel my streaming subscription,\" it opens the built-in browser and starts the cancellation. If you ask \"How do I cancel?\", it explains the steps and then asks whether it should do it for you."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It applies to the Pro plan first and will expand to the Plus (₩29,000 a month) and Business plans within this week. It has not yet been announced whether it will come to the Free and Go plans."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model and level in use during a conversation are shown in the chat window. OpenAI said ChatGPT will also get better over time at recognizing which requests need a higher level. Codex is still used separately inside the ChatGPT desktop app, as before."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-chatgpt-chat-work/b87f8193c5a03574c59e8921-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The new ChatGPT reasoning-level slider and Work tools (OpenAI)",
+			"caption": [
+				{
+					"text": "The new ChatGPT reasoning-level slider and Work tools (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You choose the level with a slider that appears when you click the model name in the input box. The Plus plan has five levels: Instant, Medium and High for GPT-6.2 Sol, and Light and Medium for GPT-6.3 Astra. The Pro plan adds one more, Astra's Pro level."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At Medium or above, any model can use the tools that used to be available only in Work. It can build slides and websites, create or edit files in the cloud, and handle tasks on the web with the built-in browser. If you don't want ChatGPT to raise the level on its own, you can turn off Higher Intelligence under General in Settings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Pro level is what Work called Ultra. Its performance is the same; only the name has changed. GPT-6.2 Sol Work, the model used in Work, can still be selected under legacy models in the model list. Turning off Higher Intelligence does not bring back the Work tab. When ChatGPT suggests a task, the user decides whether to start it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The built-in browser in the chat window handles tasks on the web. Skydive, which OpenAI launched the same day, instead looks at your Mac screen and operates it directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Usage limits have changed too. On the Plus, Pro and Business plans, ChatGPT and Codex now share a single limit. Higher levels, top-tier models, voice conversations and image generation count against this limit. Instant text chats are unlimited, even with web search or questions about files, so you can keep using them after the limit runs out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI said most users will not hit the limit more often than before. However, on November 25, when it previewed the merger, it told the US tech outlet TechCrunch that some of the heaviest users may reach the limit sooner."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All activity in ChatGPT and Codex counts toward this limit. For example, getting logo ideas as text from Instant is unlimited, but turning that logo into an image counts against the limit. The Plus plan and Business Standard seats have separate five-hour and weekly limits, while the Pro plan and Business Premium seats have only a weekly limit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you also use Codex for coding, I think it is worth keeping in mind that tasks the chat moves to a higher level on its own also reduce the limit you have left for coding. You can check your remaining limit in the Usage menu in Settings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Bringing Chat and Work together in ChatGPT (OpenAI help article)",
+					"href": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT announcement (X)",
+					"href": "https://x.com/ChatGPT/status/2132537083780825269"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video introducing ChatGPT with Chat and Work combined (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-chat-work/c49244564664a0ae350439fe.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "The new ChatGPT reasoning-level slider and Work tools (OpenAI)",
+			"url": "/blog/2026-12-15-chatgpt-chat-work/97e32df858b88ce46001f776.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-chatgpt-chat-work",
+	"sourceSha256": "abc6e6554fd2302c6e3f256f96a81241f19b342c79eb2afd37c3e971be253767",
+	"sourceUpdatedAt": "2026-12-15T10:14:12.006+00:00",
+	"translationPublishedAt": "2026-12-16T01:59:15.878Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T01:59:15.878Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T01:59:26.191Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-15-chatgpt-chat-work/97e32df858b88ce46001f776.png",
+				"translated": "/blog/2026-12-15-chatgpt-chat-work/b87f8193c5a03574c59e8921-en.png",
+				"sourceSha256": "97e32df858b88ce46001f77627e79ab1376564068df07639d59f401db0e27676",
+				"translatedSha256": "b87f8193c5a03574c59e89217b00b86f3c88ae60f29e4a86580d9921d2b9e25c"
+			}
+		]
+	}
+}
