@@ -1,0 +1,145 @@
+{
+	"slug": "2026-12-16-gemini-mac-free",
+	"title": "Google makes Gemini computer use, which operates your Mac for you, free in four countries including Korea",
+	"description": "Google has made the computer use feature in the Gemini app for Mac free in the US, India, Japan and Korea. It works on a separate virtual screen, so you can keep using your own screen. For now it is available only in English.",
+	"publishedAt": "2026-12-16T13:42:04.320Z",
+	"updatedAt": "2026-12-16T04:15:51.417+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-gemini-mac-free/8456f42ca3ec029be014c95f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini computer use demo on Mac (Google)",
+			"caption": [
+				{
+					"text": "Gemini computer use demo on Mac (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini's computer use feature, which clicks and types through repetitive tasks on your Mac for you, is now free. Korea is included."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 15 (US time), Google opened computer use in the Gemini app for Mac beyond its paid plans. It is free for personal Google accounts of users aged 18 or older in the US, India, Japan and Korea. For now it is available only in English."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is an official Google demo. Gemini turns a child's drawing of a butterfly into a 3D model in Blender, then goes on to build an AR web app that places the model in a real space and a ring to print on a 3D printer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini works on a separate virtual screen of its own. Meanwhile, you can keep using your own screen and mouse. You choose which apps Gemini may use, you can watch its progress live in the chat window, and you can stop it with one click. It asks for confirmation before sensitive actions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The use cases Google gives are pulling specifications from a PDF to fill in a shipping quote form, retouching portrait photos in bulk in a photo editing program, and looking up prices for items in a photo folder to draft listings for selling them secondhand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When it first launched on November 19, only Google AI Plus, Pro and Ultra subscribers in the US could use it. According to the guidance at the time, it requires a Mac with Apple silicon (M-series chip) and macOS Sequoia 15.0 or later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT Skydive, which OpenAI released on December 14, also operates the Mac directly, but individuals need Pro ($100 a month) or higher to use it. Another difference is that Skydive works directly on your screen, while Gemini works separately in the background."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Within a single day, the same kind of feature became $100 a month on one side and free on the other. Still, I think the fact that you can give it tasks only in English for now will be a hurdle for Korean users."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Gemini release notes (December 15)",
+					"href": "https://gemini.google/release-notes/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google blog (November 19)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+				},
+				{
+					"text": ", comparison: "
+				},
+				{
+					"text": "OpenAI Skydive announcement",
+					"href": "https://openai.com/index/meet-skydive/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini computer use demo on Mac (Google)",
+			"url": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-gemini-mac-free",
+	"sourceSha256": "b57c599be8fc340f93cc48e8ad8b73ffac68faf403067094db113f4f5281fa4f",
+	"sourceUpdatedAt": "2026-12-16T04:15:51.417+00:00",
+	"translationPublishedAt": "2026-12-16T13:45:45.907Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T13:45:45.907Z"
+	}
+}
