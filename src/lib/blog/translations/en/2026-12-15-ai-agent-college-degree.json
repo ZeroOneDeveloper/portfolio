@@ -1,0 +1,210 @@
+{
+	"slug": "2026-12-15-ai-agent-college-degree",
+	"title": "An AI agent attended a US online college in a student's place and earned a diploma after passing 22 courses and 22 video interviews with professors",
+	"description": "Riley Walz, a developer at a US AI company, wrote in a New York Times essay on December 14 about handing a US online college program to an AI agent, passing 22 courses and receiving a diploma. In the video interviews with professors, Walz read out the answers the agent put on screen. The school said its academic committee will review the case.",
+	"publishedAt": "2026-12-16T02:12:10.880Z",
+	"updatedAt": "2026-12-15T04:13:30.933+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-15-ai-agent-college-degree/612ca5717c72be68f0c90f22.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-15-ai-agent-college-degree/612ca5717c72be68f0c90f22.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-15-ai-agent-college-degree/c77a6e34fc08af8a57cf80a4.mp4",
+			"width": 720,
+			"height": 1080,
+			"alt": "A video interview with a professor, answered by reading the AI agent's on-screen replies (The New York Times)",
+			"caption": [
+				{
+					"text": "A video interview with a professor, answered by reading the AI agent's on-screen replies (The New York Times)"
+				}
+			],
+			"poster": "/blog/2026-12-15-ai-agent-college-degree/612ca5717c72be68f0c90f22.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI agent was handed an entire college degree, and it came back with a real diploma."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Riley Walz, a developer at a US AI company, made the experiment public in a New York Times essay on December 14. Walz enrolled in a two-year associate degree in general studies at Newlane, an online college that received full US accreditation in May 2025. Classes, assignments and exams all went to an AI agent Walz built. The agent passed all 22 courses, the diploma came in September 2026, and cheating was never once flagged."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows the 30-minute video interview with a professor that comes at the end of each course. The agent listened to the questions and put answers on screen, and Walz read them out word for word."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Walz dropped out of college a few weeks after ChatGPT came out in 2022. In the past, Walz also created a fake congressional candidate and got it a verification badge on Twitter. With friends, Walz listed a Manhattan apartment on Google Maps as a steakhouse, and when the waitlist grew long, actually opened it as a restaurant for one night. This time, Walz wanted to know how little a student could do and still get a degree."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Newlane is an online college in Utah, accredited by the Distance Education Accrediting Commission (DEAC), which the US Department of Education recognizes. Students finish courses at their own pace, and tuition for the two-year degree is $1,500 in total. Walz chose the school because it was cheap and the schedule was flexible, and said it would probably have worked much the same at other online schools."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-15-ai-agent-college-degree/b2fa14d1d273b4cf71743e3a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How an AI agent earned a diploma (The New York Times essay)",
+			"caption": [
+				{
+					"text": "How an AI agent earned a diploma (The New York Times essay)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To avoid detection, the agent worked only from morning to evening, one assignment at a time, and took breaks at irregular intervals. For papers, it was told to 'write like a below-average college student, not too smoothly', so it mixed in typos and slang on purpose."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The anthropology professor said one of those papers was too casual in tone, but still wrote, \"With AI writing so common these days, it was really good to meet a human voice.\" After a video interview, the European history professor noted that the student \"saw exactly what the question was asking and answered concisely but with depth.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Walz also learned later that many other students had picked the same paper topics the agent chose. AI tends to gravitate toward certain topics when given open-ended questions, so Walz took this as a sign that those students had used AI too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Walz called the anthropology professor in November to confess, the professor said the paper now came back to mind, and was deeply disappointed but not very surprised. The professor added that ten years ago a conversational style would have cost points, but this time it was the very thing that made the paper seem written by a person."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Newlane president Ben Blair said the experiment broke the school's academic integrity standards and that its academic committee will review it. The school allows AI for brainstorming or outlining as long as students disclose how they used it, but it bans handing over the whole job. Partway through the experiment, the school introduced a way to report how much AI was used, and the agent answered falsely."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A year and a half ago, Walz spent a weekend building the agent. Recently, Walz gave an assignment on a fake college website to Muse, Meta's free agent, and it handled everything from logging in to submitting in a few minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Princeton decided to put proctors in classroom exams for the first time since 1893, and the University of Chicago Law School now has students meet professors in person to explain their research papers. Walz said, \"The diploma is real, but the education is not.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the experiment shows that any assessment that only checks finished work through a screen can now be done by AI from start to finish."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "I Enrolled an A.I. Agent in College. It Just Graduated. (The New York Times)",
+					"href": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+				},
+				{
+					"text": ", School: "
+				},
+				{
+					"text": "Newlane University",
+					"href": "https://newlane.edu/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A video interview with a professor, answered by reading the AI agent's on-screen replies (The New York Times)",
+			"url": "/blog/2026-12-15-ai-agent-college-degree/612ca5717c72be68f0c90f22.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How an AI agent earned a diploma (The New York Times essay)",
+			"url": "/blog/2026-12-15-ai-agent-college-degree/1115039a60f278fc38d1a50d.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-15-ai-agent-college-degree",
+	"sourceSha256": "a872c14b54cbb307eec11ec175720f13a6ae0287b63b1c97f3986c7b079e134f",
+	"sourceUpdatedAt": "2026-12-15T04:13:30.933+00:00",
+	"translationPublishedAt": "2026-12-16T02:17:26.939Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T02:17:26.939Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T02:17:37.286Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-15-ai-agent-college-degree/1115039a60f278fc38d1a50d.png",
+				"translated": "/blog/2026-12-15-ai-agent-college-degree/b2fa14d1d273b4cf71743e3a-en.png",
+				"sourceSha256": "1115039a60f278fc38d1a50d7142dc06740fe88ef505794e6df116ffc336042c",
+				"translatedSha256": "b2fa14d1d273b4cf71743e3a47d7cda4d5a62933c6acdb3c6cbaeded8c5d713d"
+			}
+		]
+	}
+}
