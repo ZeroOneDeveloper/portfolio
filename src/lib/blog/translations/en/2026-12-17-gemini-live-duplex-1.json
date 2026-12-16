@@ -1,0 +1,528 @@
+{
+	"slug": "2026-12-17-gemini-live-duplex-1",
+	"title": "Google releases Gemini Live Duplex 1, a voice AI that listens, sees and speaks at once and ranks first in an independent evaluation",
+	"description": "On December 16 (US time), Google released Gemini Live Duplex 1, which listens and speaks at the same time, and Gemini Live 1 for voice agents. On Artificial Analysis's overall voice conversation index, Duplex 1 ranks first with 90.9 points and Gemini Live 1 third with 89.6. The Duplex 1 API costs $0.09 per minute of conversation.",
+	"publishedAt": "2026-12-16T20:44:05.065Z",
+	"updatedAt": "2026-12-16T20:39:48.969+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0a35c19beafc41b7b71b308e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Live Duplex 1 introduction video (Google)",
+			"caption": [
+				{
+					"text": "Gemini Live Duplex 1 introduction video (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A voice AI that doesn't wait for you to finish speaking has arrived. While you talk, it chimes in with short acknowledgments, and when needed, it cuts in to push back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 16 (US time), Google released Gemini Live Duplex 1 and Gemini Live 1. Duplex 1 is Google's first model that listens and speaks at the same time, and it also watches the camera feed. On the overall voice conversation index from the independent evaluator Artificial Analysis, Duplex 1 ranks first with 90.9 points and Gemini Live 1 third with 89.6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both models can be tried right away in Google AI Studio. Duplex 1's API costs $0.09 per minute of conversation, and Gemini Live 1 is priced the same as Gemini 4 Live. Gemini Live 1 is also rolling out gradually to Gemini Live in the Gemini app."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/4b8d60308d7ddb8f1fe4ecc6-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Voice conversation AI rankings and benchmark scores (Artificial Analysis, Google)",
+			"caption": [
+				{
+					"text": "Voice conversation AI rankings and benchmark scores (Artificial Analysis, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 16, Artificial Analysis announced that on its overall voice conversation index, Duplex 1 ranked first with 90.9 points, Phonic 1.1 second with 90.2 and Gemini Live 1 third with 89.6. The previous model, Gemini 4 Live, scored 86.6, and OpenAI's GPT-Live-1 (Astra) scored 83.6."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the Speech Agent Arena, where people talk with models without knowing which one they are using and then pick the one they prefer, Duplex 1 ranks second. Gemini Live 1 is 10th, but its task success rate of 95.8% is the highest."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Released on December 2, "
+				},
+				{
+					"text": "Gemini 4 Live",
+					"href": "https://zero0ne.dev/blog/2026-12-03-gemini-4-live"
+				},
+				{
+					"text": " ranked fourth on the overall index at the time but 19th in this preference ranking."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/6031d9c7dd8f83794a5cce37.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini cutting in to give feedback during presentation practice (Google)",
+			"caption": [
+				{
+					"text": "Gemini cutting in to give feedback during presentation practice (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/ca6e9a9787d98b2bfdda390c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, voice AI waited until you finished speaking, and if you said even a single \"uh-huh\" while it was talking, it stopped. Duplex 1 gives short acknowledgments while it listens, and cuts in while you are still speaking when needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, Gemini has been asked to cut in right away whenever the speaker uses difficult language. As soon as the phrase \"native full-duplex multimodal architecture\" comes up, it cuts in and points out that there is too much jargon. It then suggests introducing it as \"a model that sees, hears and speaks at the same time.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/bb6b90a4adcd703699afcb22.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A debate over whether a hot dog is a sandwich (Google)",
+			"caption": [
+				{
+					"text": "A debate over whether a hot dog is a sandwich (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/c316f6913103b73fdf33d65b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also keeps up fast back-and-forth arguments. In a debate over whether a hot dog is a sandwich, Gemini fires back immediately, even when the user cuts in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As the user holds up a sub sandwich, a taco and a flatbread one after another, Gemini sticks to its claim to the end: \"For a real sandwich, the bread has to be completely separate.\" At the end, it says, \"100%. I'm never backing down.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/77a18b95b4870a58b080388a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini guessing a pirate ship from a drawing (Google)",
+			"caption": [
+				{
+					"text": "Gemini guessing a pirate ship from a drawing (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/809968d654204757b9bcbaef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It keeps watching while it talks, too. Both models can see the camera and screen if you allow it, but Google says Duplex 1 keeps watching the screen even while it is speaking."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As a picture is drawn on a whiteboard, Gemini changes its guesses from \"a boat on waves\" to \"a sailboat\" to \"a steamboat,\" then gets the pirate ship the moment a skull flag is drawn. When someone nearby asks if it is a sailboat, Gemini also replies that it can't be a sailboat, because the person drawing hasn't said that guess was right."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/8e7eef3700ad5c901b40b832.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini guessing Isaac Newton from a drawing (Google)",
+			"caption": [
+				{
+					"text": "Gemini guessing Isaac Newton from a drawing (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/919494af108850c380679493.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This time it guesses a person. At first it misses with \"An angry mustache?\" But as a line extends upward it says a tree, when a circle appears an apple tree, and then it links the clues one by one, down to a person sitting underneath and an apple falling on their head."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After saying \"Gravity,\" it gets \"Isaac Newton\" while someone nearby is asking what the arrow is."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/4027e1969bf457114c402686.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "How the user's video, the user's voice and Gemini's voice flow at the same time (Google)",
+			"caption": [
+				{
+					"text": "How the user's video, the user's voice and Gemini's voice flow at the same time (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/1dc0d1de87a559ce47a46c66.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google explained that the model handles three streams, the user's video, the user's voice and Gemini's own voice, together as one stream instead of passing them back and forth in turns. In the video, when the user calls an orange a \"red apple,\" Gemini corrects them right away. It suggests eating the grapes first, but when the user picks the orange, it goes along immediately."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Full-Duplex-Bench v1.5, which covers interruptions, acknowledgments, background speech and conversations with people nearby, it scored 88.4%, higher than GPT-Live-1 (80.1%), according to Google's figures. On LiveAV-Bench, a new video conversation benchmark released by Google, it scored 72.8, higher than Gemini 4 Live (62.3)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0656707929d0ea0b3241261e.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "Tau Voice 3.0 scores on voice customer support tasks (Google)",
+			"caption": [
+				{
+					"text": "Tau Voice 3.0 scores on voice customer support tasks (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Live 1, released alongside it, is a model for companies that run voice agents, such as customer support, in real services. It supports more than 70 languages and more than 2,000 voices, and Google says it has raised voice quality to the level of its speech synthesis models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Tau Voice 3.0, which tests voice customer support tasks in multiple languages, it scored 88.0%, up 8.8 percentage points from Gemini 4 Live (79.2%) and higher than Phonic 1.1 (87.3%) and GPT-Live-1 (79.9%), according to Google's figures. Google also says that while it works through multiple steps, it keeps talking naturally without repeating phrases like \"Let me look that up.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0cf861b83e1c9003d9c507a0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Live building an expense sheet from receipts (Google)",
+			"caption": [
+				{
+					"text": "Gemini Live building an expense sheet from receipts (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/7c3f436688531a96ef749472.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Live in the Gemini app is also changing significantly with Gemini Live 1. Google says it can act right away on what you show it, finish the tasks you gave it even after you hang up, and take several to-dos at once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, the user shows three business-trip receipts to the camera and asks Gemini to organize them in Google Sheets, then asks it to add the flight, ride-hailing and hotel receipts from their inbox as well. When asked to get compensation because the in-flight Wi-Fi didn't work, Gemini even wrote the reply to the airline, and the user reportedly received a $10 credit and 2,500 points."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/7a186fabba006806006a16bc-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Per-minute API price comparison (Google, OpenAI)",
+			"caption": [
+				{
+					"text": "Per-minute API price comparison (Google, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Each model is priced differently. Gemini Live 1 costs the same as Gemini 4 Live: $0.005 per minute of audio input and $0.018 per minute of output. Duplex 1 is billed by conversation time, at $0.09 per minute, or $0.105 with the camera on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's GPT-Live-1, which is billed the same way, costs $0.05 per minute, so Duplex 1 is 1.8 times more expensive. On top of that, Duplex 1 charges separately for the tokens it uses to think, and GPT-Live-1 charges separately for the model that builds answers in the background. Both Gemini models support caching, which gives a 95% discount on repeated input in long conversations."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/acc2b69afebdfa05a030d093.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Hume Real World VoiceEQ scores (Google)",
+			"caption": [
+				{
+					"text": "Hume Real World VoiceEQ scores (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Real World VoiceEQ, from the voice AI company Hume, where human listeners score the voices directly, Duplex 1 and Gemini Live 1 also took first and second place with 4.09 and 4.01. GPT-Live-1 scored 3.93 (out of 5, according to Google's figures)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It looks at five areas, including whether the voice stays natural in difficult situations, whether the model picks up on emotions and responds to match, and whether it can bring a conversation that has gone off track back on course."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/b95a149dfd58e7bb0f971af8.jpg",
+			"width": 2200,
+			"height": 1237,
+			"alt": "Gemini Live 1 and Gemini Live Duplex 1 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Live 1 and Gemini Live Duplex 1 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every voice the two models produce carries an inaudible SynthID watermark, so it can be identified as AI-generated. However, Duplex 1 was built for English, so its quality in Korean conversations is not yet known, and Google has not yet said when the Gemini app update will come to Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If conversations no longer break down when people talk over each other, I think it will reduce the most awkward part of bringing AI into conversations that used to happen only between people, such as phone support or meetings. That said, at $0.09 a minute, I think it is still too costly to leave on all day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Gemini Live 1 and Gemini Live Duplex 1 (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+				},
+				{
+					"text": ", Evaluation: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://x.com/ArtificialAnlys/status/2133291149771334036"
+				},
+				{
+					"text": ", Pricing: "
+				},
+				{
+					"text": "Gemini API pricing",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini Live Duplex 1 introduction video (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Voice conversation AI rankings and benchmark scores (Artificial Analysis, Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/9bb463494cbd50d390ecd367.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini cutting in to give feedback during presentation practice (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/ca6e9a9787d98b2bfdda390c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A debate over whether a hot dog is a sandwich (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/c316f6913103b73fdf33d65b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini guessing a pirate ship from a drawing (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/809968d654204757b9bcbaef.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini guessing Isaac Newton from a drawing (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/919494af108850c380679493.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "How the user's video, the user's voice and Gemini's voice flow at the same time (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/1dc0d1de87a559ce47a46c66.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Tau Voice 3.0 scores on voice customer support tasks (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/0656707929d0ea0b3241261e.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini Live building an expense sheet from receipts (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/7c3f436688531a96ef749472.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Per-minute API price comparison (Google, OpenAI)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/0cff4a944125b147ec5476e5.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Hume Real World VoiceEQ scores (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/acc2b69afebdfa05a030d093.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gemini Live 1 and Gemini Live Duplex 1 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/b95a149dfd58e7bb0f971af8.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-gemini-live-duplex-1",
+	"sourceSha256": "8adcf9e7a9daf0abd34db9140088c2360adf31f9c6ec298cb204409e6b0d9bb5",
+	"sourceUpdatedAt": "2026-12-16T20:39:48.969+00:00",
+	"translationPublishedAt": "2026-12-16T20:51:31.244Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T20:51:31.244Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T20:51:41.638Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-17-gemini-live-duplex-1/9bb463494cbd50d390ecd367.png",
+				"translated": "/blog/2026-12-17-gemini-live-duplex-1/4b8d60308d7ddb8f1fe4ecc6-en.png",
+				"sourceSha256": "9bb463494cbd50d390ecd36744c0dd84093829c4c646567a99bcf07f234e6992",
+				"translatedSha256": "4b8d60308d7ddb8f1fe4ecc6c05460b32bc3a1e38b0599c21aa2eb468b7fe935"
+			},
+			{
+				"source": "/blog/2026-12-17-gemini-live-duplex-1/0656707929d0ea0b3241261e.jpg",
+				"translated": "/blog/2026-12-17-gemini-live-duplex-1/0656707929d0ea0b3241261e.jpg",
+				"sourceSha256": "0656707929d0ea0b3241261e85ef2b95432cf176df0ca93bcefc25d9315f2abf",
+				"translatedSha256": "0656707929d0ea0b3241261e85ef2b95432cf176df0ca93bcefc25d9315f2abf"
+			},
+			{
+				"source": "/blog/2026-12-17-gemini-live-duplex-1/0cff4a944125b147ec5476e5.png",
+				"translated": "/blog/2026-12-17-gemini-live-duplex-1/7a186fabba006806006a16bc-en.png",
+				"sourceSha256": "0cff4a944125b147ec5476e58a672345e071eff604fef83a6f9d65028619910a",
+				"translatedSha256": "7a186fabba006806006a16bc5b25ccbff7274946e71c6a99aea03490aaf8cd24"
+			},
+			{
+				"source": "/blog/2026-12-17-gemini-live-duplex-1/acc2b69afebdfa05a030d093.jpg",
+				"translated": "/blog/2026-12-17-gemini-live-duplex-1/acc2b69afebdfa05a030d093.jpg",
+				"sourceSha256": "acc2b69afebdfa05a030d09399c1f60732b151099442d9042873947087c59705",
+				"translatedSha256": "acc2b69afebdfa05a030d09399c1f60732b151099442d9042873947087c59705"
+			},
+			{
+				"source": "/blog/2026-12-17-gemini-live-duplex-1/b95a149dfd58e7bb0f971af8.jpg",
+				"translated": "/blog/2026-12-17-gemini-live-duplex-1/b95a149dfd58e7bb0f971af8.jpg",
+				"sourceSha256": "b95a149dfd58e7bb0f971af896b71aef648c0b5c47694e9d4e96aec3a1ee382e",
+				"translatedSha256": "b95a149dfd58e7bb0f971af896b71aef648c0b5c47694e9d4e96aec3a1ee382e"
+			}
+		]
+	}
+}
