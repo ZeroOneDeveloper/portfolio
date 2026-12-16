@@ -1,0 +1,234 @@
+{
+	"slug": "2026-12-16-lyria-4-songs",
+	"title": "Google's Lyria 4 makes a Korean song and video background music for $0.10 a track",
+	"description": "Using Lyria 4 in the Gemini API, we made a 50-second song with eight lines of Korean lyrics and a 45-second instrumental to run under a news video. Each track took 23 seconds and cost $0.10, and all of the lyrics written in Korean were sung in order. For 30 seconds of background music, ElevenLabs is slightly cheaper. Past one minute, Lyria 4 is cheaper.",
+	"publishedAt": "2026-12-16T07:07:09.909Z",
+	"updatedAt": "2026-12-16T06:59:51.435+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-lyria-4-songs/a5903256dbdc61e2ed784002.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-lyria-4-songs/a5903256dbdc61e2ed784002.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google DeepMind released its music AI Lyria 4 on December 15 (US time). We used it through the Gemini API to make two tracks. One is a song with lyrics written in Korean. The other is an instrumental to run under a news video."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4-songs/983120fcd86fb2e5608617fc.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "A 50-second song made with Lyria 4, with eight lines of Korean lyrics we wrote",
+			"caption": [
+				{
+					"text": "A 50-second song made with Lyria 4, with eight lines of Korean lyrics we wrote"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4-songs/a5903256dbdc61e2ed784002.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a 50-second song with Korean lyrics. We wrote eight lines about the way home late at night and asked for acoustic indie pop at 90 BPM with a female vocal."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean is not among the supported languages for lyric translation. But when we wrote the lyrics in Korean from the start, all eight lines were sung in order. One track took 23 seconds to make and cost $0.10."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The prompt we used is below. We gave the length, tempo, mood and lyrics all at once."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": ""
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4-songs/f912b678b5a9e7fcd3b70e45.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "45 seconds of background music made with Lyria 4, with its track plan",
+			"caption": [
+				{
+					"text": "45 seconds of background music made with Lyria 4, with its track plan"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4-songs/fab99d504f0fc424792e1517.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "We also made a 45-second instrumental to run under a news video. We asked for 100 BPM in C major, a step up in intensity around 0:20, and a clean ending at 0:45."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The plan that came with the track says drums and bass come in at 0:05 and arpeggios and hi-hats at 0:20, and that the music thins out from 0:35 and ends at 0:45. The track came out at 45.4 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "We made this request in English."
+				}
+			]
+		},
+		{
+			"type": "code",
+			"text": ""
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-lyria-4-songs/4ba1e6ca989f332a5ec2bcc9-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Music generation cost by track length, Lyria 4 vs. the ElevenLabs music API",
+			"caption": [
+				{
+					"text": "Music generation cost by track length, Lyria 4 vs. the ElevenLabs music API"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price is $0.10 a track, whatever the length. The ElevenLabs music API, which we use for video background music, costs $0.15 a minute, so the two cost the same at around 40 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For 30 seconds of background music, ElevenLabs is slightly cheaper at $0.075. A 3-minute track costs $0.10 on Lyria 4 and $0.45 on ElevenLabs. Lyria 4 does not make tracks shorter than 45 seconds, and every revision costs another $0.10."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On price, ElevenLabs has the edge for short background music cut to an exact length. Lyria 4 has the edge for tracks over a minute and for songs with lyrics."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A request is a single call to the Gemini API with the model name lyria-4 and a prompt. The result came back as a 48kHz stereo WAV. A plan and the lyrics come back as text along with the track. Both tracks came out loud, so we turned the volume down a little when putting them into videos."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Lyria 4 API docs (Google AI Studio)",
+					"href": "https://aistudio.google.com/docs/models/lyria-4"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Music generation guide (Google AI Studio)",
+					"href": "https://aistudio.google.com/docs/music-generation"
+				},
+				{
+					"text": ", comparison: "
+				},
+				{
+					"text": "ElevenLabs API pricing",
+					"href": "https://elevenlabs.io/pricing/api"
+				},
+				{
+					"text": ", previous post: "
+				},
+				{
+					"text": "Google releases its music AI Lyria 4",
+					"href": "https://www.zero0ne.dev/blog/2026-12-16-lyria-4"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A 50-second song made with Lyria 4, with eight lines of Korean lyrics we wrote",
+			"url": "/blog/2026-12-16-lyria-4-songs/a5903256dbdc61e2ed784002.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "45 seconds of background music made with Lyria 4, with its track plan",
+			"url": "/blog/2026-12-16-lyria-4-songs/fab99d504f0fc424792e1517.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Music generation cost by track length, Lyria 4 vs. the ElevenLabs music API",
+			"url": "/blog/2026-12-16-lyria-4-songs/59c540c5b6f8c9c5a05cde8e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-lyria-4-songs",
+	"sourceSha256": "cb84c50664ef1e55f3a28b454a74bde337ed1d30e7bc34be82af0ad4cc42f409",
+	"sourceUpdatedAt": "2026-12-16T06:59:51.435+00:00",
+	"translationPublishedAt": "2026-12-16T07:12:48.987Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T07:12:48.987Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T07:12:58.649Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-16-lyria-4-songs/59c540c5b6f8c9c5a05cde8e.png",
+				"translated": "/blog/2026-12-16-lyria-4-songs/4ba1e6ca989f332a5ec2bcc9-en.png",
+				"sourceSha256": "59c540c5b6f8c9c5a05cde8e4e957cbca5f2e76eaa9cfc68b16b27982f7d33d9",
+				"translatedSha256": "4ba1e6ca989f332a5ec2bcc9c963706f46691562bbc373bda6922d053a6c5f72"
+			}
+		]
+	}
+}
