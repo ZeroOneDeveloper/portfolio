@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Offline/direct richcontent importer. Caller supplies the freshly saved dashboard row.
 // node scripts/import-dashboard.mjs /absolute/path/post.json [--published-at ISO]
+// A post's files are written to static/blog/<id>/ (ignored by git): the publishing script uploads them to the CDN bucket
+// (s3://zerone-media/blog/<id>/, src/lib/blog/media.ts) and commits only the post's JSON.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';

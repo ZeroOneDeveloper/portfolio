@@ -1,8 +1,6 @@
 // The posts of the blog, read from src/lib/blog/posts/ at build time. Every page of the blog
 // is prerendered, so none of this ever reaches the browser except as the pages themselves.
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
 import {
 	eligibleTranslation,
 	translationDisplayCover,
@@ -10,6 +8,8 @@ import {
 	type Translation
 } from '$lib/blog/translation-policy';
 import type { Post, PostSummary } from '$lib/blog/types';
+import { isPostFile, mediaUrl } from '$lib/blog/media';
+import legacyMedia from '$lib/blog/legacy-media-sha256.json';
 
 const files = import.meta.glob<Post>('/src/lib/blog/posts/*.json', {
 	eager: true,
@@ -30,7 +30,11 @@ export const summarize = (post: Post): PostSummary => ({
 	updatedAt: post.updatedAt,
 	readingMinutes: post.readingMinutes,
 	tags: post.tags,
-	cover: post.cover,
+	cover: post.cover && {
+		...post.cover,
+		src: mediaUrl(post.cover.src),
+		thumb: post.cover.thumb && { ...post.cover.thumb, src: mediaUrl(post.cover.thumb.src) }
+	},
 	language: post.language ?? 'ko',
 	draft: post.draft ?? false
 });
@@ -52,6 +56,15 @@ const translations = import.meta.glob<Translation>('/src/lib/blog/translations/e
 // Vite embeds only this boolean, never the build environment or its secrets.
 declare const __BLOG_DRAFT_PREVIEW__: boolean;
 export const draftPreview = __BLOG_DRAFT_PREVIEW__;
+// A post's files are on the CDN ($lib/blog/media), not in this build, so they are checked by name: the
+// importers name each file by its own hash (the first 24 hex digits of its SHA-256, then -en for an English
+// copy), and the older files named otherwise were hashed when they moved (legacy-media-sha256.json).
+// The publishing scripts fetch every new file back from the CDN and compare the whole hash.
+const legacyHashes: Record<string, string> = legacyMedia;
+function fileMatches(url: string, sha256: string) {
+	const named = /^([0-9a-f]{24})(?:-en)?\./.exec(url.slice(url.lastIndexOf('/') + 1));
+	return named ? sha256.startsWith(named[1]) : legacyHashes[url] === sha256;
+}
 function localizedAssetsVerified(translation: Translation) {
 	if (!translation.localizedMedia) return false;
 	try {
@@ -68,12 +81,8 @@ function localizedAssetsVerified(translation: Translation) {
 				] as const
 			).every(([path, hash]) => {
 				const url = entry[path];
-				if (!url.startsWith(`/blog/${translation.slug}/`) || url.includes('..')) return false;
-				return (
-					createHash('sha256')
-						.update(readFileSync(resolve('static', url.slice(1))))
-						.digest('hex') === entry[hash]
-				);
+				if (!url.startsWith(`/blog/${translation.slug}/`) || !isPostFile(url)) return false;
+				return fileMatches(url, entry[hash]);
 			})
 		);
 	} catch {

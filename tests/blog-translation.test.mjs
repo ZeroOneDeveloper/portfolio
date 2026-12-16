@@ -9,6 +9,9 @@ import {
 	previewEnabled
 } from '../src/lib/blog/translation-policy.ts';
 import { languageForPath } from '../src/lib/blog/locale.ts';
+const legacy = JSON.parse(
+	readFileSync(new URL('../src/lib/blog/legacy-media-sha256.json', import.meta.url))
+);
 
 const slug = '2026-07-25-ax-for-good-session';
 const raw = readFileSync(new URL(`../src/lib/blog/posts/${slug}.json`, import.meta.url));
@@ -88,11 +91,11 @@ test('localized cover is opt-in and requires full approval, source binding and v
 			['source', 'sourceSha256'],
 			['translated', 'translatedSha256']
 		]) {
-			assert.equal(
-				createHash('sha256')
-					.update(readFileSync(new URL(`../static${entry[path]}`, import.meta.url)))
-					.digest('hex'),
-				entry[digest]
+			// The files are on the CDN now (src/lib/blog/media.ts); a file named by its own hash checks itself.
+			const named = /^([0-9a-f]{24})(?:-en)?\./.exec(entry[path].split('/').at(-1));
+			assert.ok(
+				named ? entry[digest].startsWith(named[1]) : legacy[entry[path]] === entry[digest],
+				entry[path]
 			);
 		}
 	}

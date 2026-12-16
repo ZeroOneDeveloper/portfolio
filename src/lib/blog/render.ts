@@ -1,5 +1,6 @@
 // A post's blocks as HTML, for its page and for the RSS feed. Every piece of text and every
 // address is escaped here, so the result is safe to place as it is.
+import { mediaUrl } from './media';
 import type { Block, Span } from './types';
 
 const escape = (text: string): string =>
@@ -21,6 +22,12 @@ function address(href: string, { base }: Options): string | undefined {
 	if (href.startsWith('/')) return base ? new URL(href, base).href : href;
 	if (/^(https?:|mailto:)/i.test(href)) return href;
 	return undefined;
+}
+
+/** A picture or video: a post's own file on the CDN ($lib/blog/media), anything else as an address. */
+function media(src: string, options: Options): string | undefined {
+	const url = mediaUrl(src);
+	return url === src ? address(src, options) : url;
 }
 
 function inline(spans: Span[], options: Options): string {
@@ -73,11 +80,11 @@ function block(entry: Block, options: Options, index: number): string {
 			// The first picture may be in the first view: it loads at once, the rest as they near.
 			const loading = index < 3 ? '' : ' loading="lazy"';
 			const sizing = entry.intrinsic ? ' class="figure-intrinsic"' : '';
-			return `<figure${sizing}><img src="${escape(address(entry.src, options) ?? '')}" width="${entry.width}" height="${entry.height}" alt="${escape(entry.alt)}"${loading} decoding="async">${caption(entry.caption, options)}</figure>`;
+			return `<figure${sizing}><img src="${escape(media(entry.src, options) ?? '')}" width="${entry.width}" height="${entry.height}" alt="${escape(entry.alt)}"${loading} decoding="async">${caption(entry.caption, options)}</figure>`;
 		}
 		case 'video': {
-			const src = escape(address(entry.src, options) ?? '');
-			const poster = escape(address(entry.poster || '', options) ?? '');
+			const src = escape(media(entry.src, options) ?? '');
+			const poster = escape(media(entry.poster || '', options) ?? '');
 			if (options.base) {
 				// Feed readers seldom play video: the first frame, linking to the clip.
 				return `<figure><a href="${src}"><img src="${poster}" width="${entry.width}" height="${entry.height}" alt="${escape(entry.alt)}"></a>${caption(entry.caption, options)}</figure>`;
@@ -90,7 +97,7 @@ function block(entry: Block, options: Options, index: number): string {
 			// place instead (src/routes/blog/[slug]/+page.svelte); nothing loads from YouTube
 			// before that.
 			const watch = escape(`https://www.youtube.com/watch?v=${entry.id}`);
-			const thumbnail = escape(address(entry.thumbnail.src, options) ?? '');
+			const thumbnail = escape(media(entry.thumbnail.src, options) ?? '');
 			const image = `<img src="${thumbnail}" width="${entry.thumbnail.width}" height="${entry.thumbnail.height}" alt="" loading="lazy" decoding="async">`;
 			if (options.base) {
 				return `<figure><a href="${watch}">${image}</a>${caption(entry.caption, options)}</figure>`;
@@ -100,7 +107,7 @@ function block(entry: Block, options: Options, index: number): string {
 		case 'bookmark': {
 			const href = escape(address(entry.href, options) ?? '#');
 			const image = entry.image
-				? `<img src="${escape(address(entry.image, options) ?? '')}" alt="" loading="lazy" decoding="async">`
+				? `<img src="${escape(media(entry.image, options) ?? '')}" alt="" loading="lazy" decoding="async">`
 				: '';
 			const description = entry.description
 				? `<span class="bookmark-description">${escape(entry.description)}</span>`

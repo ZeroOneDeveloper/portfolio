@@ -26,3 +26,10 @@ vite.config.ts.timestamp-*
 
 # Agent worktrees
 .claude/worktrees/
+
+# Blog pictures and videos are served from the CDN (src/lib/blog/media.ts, S3 zerone-media/blog/), not
+# from this repository. scripts/import-dashboard.mjs still writes a post's files here for the publishing
+# script to upload. The report of 2026-11-27-the-judgment-layer (PDFs and page previews) stays here.
+/static/blog/*
+!/static/blog/2026-11-27-the-judgment-layer/
+/static/blog/2026-11-27-the-judgment-layer/*.png

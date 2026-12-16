@@ -10,7 +10,7 @@
 
 ## 블로그
 
-- `/blog`에 Medium(@zeroone-dev)에 올린 글을 옮겨 둡니다. 글 하나가 `src/lib/blog/posts/<slug>.json` 파일 하나이고, 그림은 `static/blog/<slug>/`에 있습니다. Medium의 GIF는 MP4로 바꿔 둡니다.
+- `/blog`에 Medium(@zeroone-dev)에 올린 글을 옮겨 둡니다. 글 하나가 `src/lib/blog/posts/<slug>.json` 파일 하나입니다. 글의 그림과 영상은 이 저장소가 아니라 CDN(CloudFront, S3 `zerone-media`의 `blog/<slug>/`)에 있고, 글 JSON에는 원래 경로(`/blog/<slug>/<파일>`)가 그대로 남아 페이지를 만들 때 CDN 주소로 바뀝니다(`src/lib/blog/media.ts`). 2026-12-16에 옮겼습니다. 배포마다 2.6GB가 실려 Vercel 용량을 넘었기 때문입니다. 옛 주소로 오는 요청은 CDN으로 넘겨 줍니다. 「판단의 층」 보고서 PDF만 `static/blog/2026-11-27-the-judgment-layer/`에 남아 있습니다. Medium의 GIF는 MP4로 바꿔 둡니다.
 - Medium 글 id, Medium 주소, 블로그 slug, 대시보드 id의 짝은 `src/lib/blog/medium-map.json`에 있습니다.
 - 새 글 가져오기(Node 22, ffmpeg 필요):
 
