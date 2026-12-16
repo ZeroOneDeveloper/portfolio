@@ -1,0 +1,481 @@
+{
+	"slug": "2026-12-17-gemini-live-duplex-1",
+	"title": "Google Gemini Live Duplex 1 출시, 듣고 보고 말하기를 동시에 하는 음성 AI가 독립 평가 1위",
+	"description": "Google이 12월 16일(미국 시간) 듣기와 말하기를 동시에 하는 Gemini Live Duplex 1과 음성 에이전트용 Gemini Live 1을 출시했습니다. Artificial Analysis 음성 대화 종합 지수에서 Duplex 1이 90.9점으로 1위, Gemini Live 1이 89.6점으로 3위이고, Duplex 1의 API 값은 대화 1분에 0.09달러입니다.",
+	"publishedAt": "2026-12-16T20:44:05.065Z",
+	"updatedAt": "2026-12-16T20:39:48.969+00:00",
+	"readingMinutes": 6,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0a35c19beafc41b7b71b308e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Live Duplex 1 소개 영상 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Live Duplex 1 소개 영상 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말을 끝까지 기다리지 않는 음성 AI가 나왔습니다. 내가 말하는 동안 맞장구를 치고, 필요하면 중간에 끼어들어 반박합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 16일(미국 시간) Gemini Live Duplex 1과 Gemini Live 1을 출시했습니다. Duplex 1은 듣기와 말하기를 동시에 하는 Google의 첫 모델로, 카메라 화면도 함께 봅니다. 독립 평가 기관 Artificial Analysis의 음성 대화 종합 지수에서는 Duplex 1이 90.9점으로 1위, Gemini Live 1이 89.6점으로 3위입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 모델 모두 Google AI Studio에서 바로 써 볼 수 있고, API 값은 Duplex 1이 대화 1분에 0.09달러(약 122원), Gemini Live 1은 Gemini 4 Live와 같습니다. Gemini Live 1은 Gemini 앱의 Gemini Live에도 차례로 적용됩니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/9bb463494cbd50d390ecd367.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "음성 대화 AI 순위와 벤치마크 점수 (Artificial Analysis, Google)",
+			"caption": [
+				{
+					"text": "음성 대화 AI 순위와 벤치마크 점수 (Artificial Analysis, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis는 12월 16일, 음성 대화 종합 지수에서 Duplex 1이 90.9점으로 1위, Phonic 1.1이 90.2점으로 2위, Gemini Live 1이 89.6점으로 3위라고 발표했습니다. 이전 모델 Gemini 4 Live는 86.6점, OpenAI의 GPT-Live-1(Astra)은 83.6점입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어느 모델인지 모른 채 대화해 보고 고르는 Speech Agent Arena에서는 Duplex 1이 2위입니다. Gemini Live 1은 10위지만 과제 성공률은 95.8%로 가장 높습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 2일 출시된 "
+				},
+				{
+					"text": "Gemini 4 Live",
+					"href": "https://zero0ne.dev/blog/2026-12-03-gemini-4-live"
+				},
+				{
+					"text": "는 당시 종합 지수 4위였지만 이 선호도 순위에서는 19위였습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/6031d9c7dd8f83794a5cce37.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "발표 연습 중 끼어들어 지적하는 Gemini (Google)",
+			"caption": [
+				{
+					"text": "발표 연습 중 끼어들어 지적하는 Gemini (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/ca6e9a9787d98b2bfdda390c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금까지 음성 AI는 내가 말을 마칠 때까지 기다렸고, AI가 말하는 중에 \"응\" 한마디만 해도 말을 멈췄습니다. Duplex 1은 듣는 동안 짧게 맞장구를 치고, 필요하면 내 말 중간에 끼어듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 어려운 말을 쓰면 바로 끊어 달라는 부탁을 받은 Gemini가 \"네이티브 풀 듀플렉스 멀티모달 아키텍처\"라는 말이 나오자마자 끼어들어 전문 용어가 너무 많다고 지적합니다. 그리고 \"보고, 듣고, 말하는 걸 동시에 하는 모델\"이라고 소개하라고 제안합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/bb6b90a4adcd703699afcb22.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "핫도그는 샌드위치인가 토론 (Google)",
+			"caption": [
+				{
+					"text": "핫도그는 샌드위치인가 토론 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/c316f6913103b73fdf33d65b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "빠르게 주고받는 말싸움도 이어 갑니다. \"핫도그는 샌드위치인가\"를 두고 토론하는데, 사용자가 말을 끊고 들어와도 Gemini는 곧바로 받아칩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사용자가 서브 샌드위치, 타코, 플랫브레드를 차례로 꺼내 들어도 Gemini는 \"진짜 샌드위치라면 빵이 완전히 따로 떨어져 있어야 한다\"는 주장을 끝까지 지킵니다. 마지막에는 \"100%요. 절대 안 물러서요\"라고 답합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/77a18b95b4870a58b080388a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "그림을 보며 해적선을 맞히는 Gemini (Google)",
+			"caption": [
+				{
+					"text": "그림을 보며 해적선을 맞히는 Gemini (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/809968d654204757b9bcbaef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말하는 동안에도 계속 봅니다. 두 모델 모두 허락하면 카메라와 화면을 보지만, Duplex 1은 자기가 말하는 중에도 화면을 계속 지켜본다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "화이트보드에 그림이 그려지는 동안 Gemini는 \"물결 위의 배\", \"돛단배\", \"증기선\"으로 추측을 바꿔 가다가, 해골 깃발이 그려지는 순간 해적선을 맞힙니다. 옆 사람이 돛단배냐고 묻자, 그린 사람이 아직 맞혔다고 하지 않았으니 돛단배는 아니라고 답하기도 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/8e7eef3700ad5c901b40b832.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "그림을 보며 아이작 뉴턴을 맞히는 Gemini (Google)",
+			"caption": [
+				{
+					"text": "그림을 보며 아이작 뉴턴을 맞히는 Gemini (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/919494af108850c380679493.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번에는 사람을 맞힙니다. 처음에는 \"화난 콧수염인가요?\"라며 헛짚지만, 선이 위로 뻗자 나무, 동그라미가 생기자 사과나무, 그 아래 앉은 사람과 머리 위로 떨어지는 사과까지 단서를 하나씩 이어 갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "\"중력이요\"라고 말한 뒤, 옆 사람이 화살표는 뭐냐고 묻는 사이에 \"아이작 뉴턴\"을 맞힙니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/4027e1969bf457114c402686.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "내 영상, 내 목소리, Gemini 목소리가 동시에 흐르는 구조 (Google)",
+			"caption": [
+				{
+					"text": "내 영상, 내 목소리, Gemini 목소리가 동시에 흐르는 구조 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/1dc0d1de87a559ce47a46c66.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 내 영상, 내 목소리, Gemini의 목소리 세 흐름을 차례로 주고받지 않고 한 흐름으로 함께 처리한다고 설명했습니다. 영상에서는 사용자가 오렌지를 \"빨간 사과\"라고 하자 곧장 바로잡고, 포도를 먼저 먹으라고 권하다가도 사용자가 오렌지를 고르자 곧바로 따릅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "끼어들기, 맞장구, 주변 말소리, 옆 사람과의 대화를 다루는 Full-Duplex-Bench v1.5에서는 88.4%로 GPT-Live-1(80.1%)보다 높았습니다(Google 발표 기준). Google이 새로 공개한 영상 대화 평가 LiveAV-Bench에서는 72.8점으로 Gemini 4 Live(62.3점)보다 높습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0656707929d0ea0b3241261e.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "Tau Voice 3.0 음성 상담 과제 점수 (Google)",
+			"caption": [
+				{
+					"text": "Tau Voice 3.0 음성 상담 과제 점수 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "함께 나온 Gemini Live 1은 고객 상담 같은 음성 에이전트를 실제 서비스로 돌리는 기업을 위한 모델입니다. 70개가 넘는 언어와 2,000개가 넘는 목소리를 지원하고, 목소리 품질은 Google의 음성 합성 모델 수준으로 올렸다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "여러 언어로 음성 상담 과제를 푸는 Tau Voice 3.0에서는 88.0%로 Gemini 4 Live(79.2%)보다 8.8%p 올랐고, Phonic 1.1(87.3%)과 GPT-Live-1(79.9%)보다 높습니다(Google 발표 기준). 여러 단계를 처리하는 동안에도 \"찾아볼게요\" 같은 말을 되풀이하지 않고 자연스럽게 이어 말한다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0cf861b83e1c9003d9c507a0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "영수증으로 경비 시트를 만드는 Gemini Live (Google)",
+			"caption": [
+				{
+					"text": "영수증으로 경비 시트를 만드는 Gemini Live (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-live-duplex-1/7c3f436688531a96ef749472.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱의 Gemini Live도 Gemini Live 1로 크게 바뀝니다. 보여 준 것을 보고 바로 일을 처리하고, 통화를 끊은 뒤에도 맡긴 일을 마치고, 할 일 몇 가지를 한꺼번에 넘길 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 출장 영수증 세 장을 카메라로 보여 주며 Google 시트로 정리해 달라고 하고, 메일함의 항공, 차량 호출, 호텔 영수증도 넣어 달라고 합니다. 기내 와이파이가 안 됐으니 보상을 받아 달라고 하자 항공사에 보낼 답장까지 써 줬고, 10달러 크레딧과 2,500포인트를 받았다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/0cff4a944125b147ec5476e5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API 1분 가격 비교 (Google, OpenAI)",
+			"caption": [
+				{
+					"text": "API 1분 가격 비교 (Google, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 모델마다 매기는 방식이 다릅니다. Gemini Live 1은 Gemini 4 Live와 같은 음성 입력 1분 0.005달러(약 7원), 출력 1분 0.018달러(약 24원)입니다. Duplex 1은 대화 시간으로 매겨 1분에 0.09달러(약 122원), 카메라까지 켜면 0.105달러(약 142원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 방식인 OpenAI GPT-Live-1은 1분에 0.05달러(약 68원)라 Duplex 1이 1.8배 비쌉니다. 여기에 Duplex 1은 생각하는 데 쓰는 토큰이, GPT-Live-1은 뒤에서 답을 만드는 모델 사용료가 따로 붙습니다. 긴 대화에서 반복되는 입력을 95% 할인하는 캐시는 두 Gemini 모델 모두 지원합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/acc2b69afebdfa05a030d093.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Hume Real World VoiceEQ 점수 (Google)",
+			"caption": [
+				{
+					"text": "Hume Real World VoiceEQ 점수 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사람이 직접 듣고 점수를 매기는 음성 AI 회사 Hume의 Real World VoiceEQ에서도 Duplex 1이 4.09점, Gemini Live 1이 4.01점으로 1, 2위입니다. GPT-Live-1은 3.93점입니다(5점 만점, Google 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "까다로운 상황에서도 목소리가 자연스러운지, 감정을 알아듣고 거기에 맞춰 반응하는지, 엇나간 대화를 다시 돌려놓는지 등 5가지를 봅니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-gemini-live-duplex-1/b95a149dfd58e7bb0f971af8.jpg",
+			"width": 2200,
+			"height": 1237,
+			"alt": "Gemini Live 1과 Gemini Live Duplex 1 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Live 1과 Gemini Live Duplex 1 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 모델이 내는 모든 음성에는 귀로는 들리지 않는 SynthID 워터마크가 들어가, AI가 만든 목소리인지 가려낼 수 있습니다. 다만 Duplex 1은 영어에 맞춰 만든 모델이라 한국어 대화 품질은 아직 알려지지 않았고, Gemini 앱 업데이트가 한국에 언제 들어올지도 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말이 겹쳐도 대화가 끊기지 않으면, 전화 상담이나 회의처럼 사람끼리 하던 대화에 AI를 넣을 때 가장 어색했던 부분이 줄어들 것 같습니다. 다만 1분에 0.09달러라 하루 종일 켜 두기에는 아직 부담스러운 값인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Gemini Live 1 and Gemini Live Duplex 1 (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+				},
+				{
+					"text": ", 평가: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://x.com/ArtificialAnlys/status/2133291149771334036"
+				},
+				{
+					"text": ", 요금: "
+				},
+				{
+					"text": "Gemini API 요금표",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini Live Duplex 1 소개 영상 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/025364a063f59094c082c32a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "음성 대화 AI 순위와 벤치마크 점수 (Artificial Analysis, Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/9bb463494cbd50d390ecd367.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "발표 연습 중 끼어들어 지적하는 Gemini (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/ca6e9a9787d98b2bfdda390c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "핫도그는 샌드위치인가 토론 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/c316f6913103b73fdf33d65b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "그림을 보며 해적선을 맞히는 Gemini (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/809968d654204757b9bcbaef.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "그림을 보며 아이작 뉴턴을 맞히는 Gemini (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/919494af108850c380679493.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "내 영상, 내 목소리, Gemini 목소리가 동시에 흐르는 구조 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/1dc0d1de87a559ce47a46c66.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Tau Voice 3.0 음성 상담 과제 점수 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/0656707929d0ea0b3241261e.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "영수증으로 경비 시트를 만드는 Gemini Live (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/7c3f436688531a96ef749472.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API 1분 가격 비교 (Google, OpenAI)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/0cff4a944125b147ec5476e5.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Hume Real World VoiceEQ 점수 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/acc2b69afebdfa05a030d093.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Gemini Live 1과 Gemini Live Duplex 1 (Google)",
+			"url": "/blog/2026-12-17-gemini-live-duplex-1/b95a149dfd58e7bb0f971af8.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-17-gemini-live-duplex-1",
+		"bodySha256": "748f28d0737e394d76ac3395d39d2f7be616dfbc8ab62504c2a3014db812ebb5",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T20:39:48.969+00:00"
+	}
+}
