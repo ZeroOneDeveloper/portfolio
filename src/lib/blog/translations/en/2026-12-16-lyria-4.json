@@ -1,0 +1,292 @@
+{
+	"slug": "2026-12-16-lyria-4",
+	"title": "Google releases Lyria 4, a music AI that builds songs from a hummed melody and edits only the sections and instruments you pick",
+	"description": "Google DeepMind released its music AI Lyria 4 on December 15 (US time). It makes songs 45 seconds to 5 minutes long from a hummed melody or a recording. In a finished song, it can change just one section, instrument, genre or lyric language. You can start for free in Flow Music, and the API costs $0.10 per song.",
+	"publishedAt": "2026-12-16T03:09:10.579Z",
+	"updatedAt": "2026-12-16T03:06:54.793+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/6f394db44a6e830fdf889c36.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Lyria 4 launch video (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Lyria 4 launch video (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google DeepMind released its music generation AI Lyria 4 on December 15 (US time). Give it a hummed melody or a short recording, and it makes a song 45 seconds to 5 minutes long. In a finished song, you can pick out only the sections or instruments you don't like and fix them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, a short song is extended at the end, its genre is changed, and the same song is sung again in French, Portuguese and Spanish. The voice tone and the melody stay the same."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/722fe6c3bc8f52f5e03492e5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A song made from a hummed recording (Google DeepMind)",
+			"caption": [
+				{
+					"text": "A song made from a hummed recording (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/70eafec551e42a5a869bbc54.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can start from your own recording. As in the video, upload a hummed melody and it builds a song around that tune. A recording of a single instrument also works. You can also upload 5 to 20 seconds of music to use as a reference for the mood."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Before it makes any sound, it first draws up a plan for the song. The plan is a table that lists the start time, tempo (BPM), instruments, style and lyrics for each section. After listening, you can edit this table and generate the song again."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-lyria-4/fb39449bb97c1fc87109eaa9.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Lyria 4's song plan, with timing, instruments and lyrics for each section (Google)",
+			"caption": [
+				{
+					"text": "Lyria 4's song plan, with timing, instruments and lyrics for each section (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The plan above is an example for a 48-second song. At the top, it lists the length, tempo and instrumentation. Then, for the first verse (0 to 16 seconds), the pre-chorus (16 to 32 seconds) and the chorus (32 to 48 seconds), it sets out how to layer the drums, bass and vocals, along with the lyrics. Google says it built Lyria 4 to work \"like a collaborator in the studio.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/1e185689f61d120d367e4c66.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Regenerating only a selected section (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Regenerating only a selected section (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/3290841167dea677427125da.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also regenerate just one section of a finished song. In the video, the user selects 1:04 to 1:12 and types \"add a string part to this section.\" The model regenerates only that section and leaves the parts before and after it unchanged."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also change only the lyrics or only the instruments in a selected section. If one bar doesn't work for you, you don't have to regenerate the whole song."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-lyria-4/b2b6e84ccca44ebecd37dbd2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Changing only the vocal voice and the drums (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Changing only the vocal voice and the drums (Google DeepMind)"
+				}
+			],
+			"poster": "/blog/2026-12-16-lyria-4/350fa296eeb4a85a7a178f86.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can keep the vocals and remove or replace only the instruments. In the video, the vocal voice in the same song changes to mezzo-soprano, baritone and tenor. The drums then switch in turn to a house beat, a heavy bounce and a tabla (Indian hand drum) rhythm."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also changes the genre of a whole song. Google gave examples of turning Irish pop into R&B and an acoustic ballad into electronic club music."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lyric translation supports English, Spanish, French, Italian, Portuguese and Japanese. Korean is not on the list. Google said it is still refining lyric pronunciation in some languages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also named some limits. Very short edits in parts where many instruments are densely layered, fine-grained mixing and complex time-signature changes are still difficult. If you put an artist's name in the prompt, it is used only as a broad reference for the mood. The API also blocks some requests to imitate a specific artist or song."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You use it in Flow Music, Google's music app. When I opened it from Korea on December 16, the interface came up in Korean. You can start for free, and credits refill every day. Paid plans start at $6 a month with annual billing, or $8 a month with monthly billing. Suno's cheapest paid plan is $10 a month with monthly billing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the Gemini app, it opens first as a preview for Google AI Ultra subscribers. Developers can use it in the Gemini API for $0.10 per song. Every song it makes carries a SynthID watermark."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Where Nano Banana 3 let you pick one object in a photo and edit it, Lyria 4 lets you pick one section or one instrument in a song and edit it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the Gemini API and AI Studio, you can currently upload only instrument recordings. Support for voice recordings is coming soon. Output is 48kHz stereo, and you are charged each time you edit a song. On YouTube, it is being added in stages to Dream Track in Shorts, and it is coming to YouTube Studio soon. In the Gemini app, you can use SynthID to check whether a song was made with AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google DeepMind also released a 4-minute video in which the electronic music duo Mathame and session musicians spent a day making a song with Lyria 4 in Milan, Italy. They start from a melody hummed into a phone and a line or two of lyrics, then build up the song by moving between real instruments, vocals and the model."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "7xRooahzm-8",
+			"title": "Making a song with Mathame and Lyria 4 (Google DeepMind, YouTube)",
+			"thumbnail": {
+				"src": "/blog/2026-12-16-lyria-4/e26e2ecc85b1c4d939ea8939.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Lyria 4 (Google blog)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Lyria 4 API docs (Google AI Studio)",
+					"href": "https://aistudio.google.com/docs/models/lyria-4"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Flow Music",
+					"href": "https://flowmusic.app"
+				},
+				{
+					"text": ", compare: "
+				},
+				{
+					"text": "Suno pricing",
+					"href": "https://suno.com/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Lyria 4 launch video (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/24b30d5b54ab0d036f685560.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A song made from a hummed recording (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/70eafec551e42a5a869bbc54.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Regenerating only a selected section (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/3290841167dea677427125da.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Changing only the vocal voice and the drums (Google DeepMind)",
+			"url": "/blog/2026-12-16-lyria-4/350fa296eeb4a85a7a178f86.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-lyria-4",
+	"sourceSha256": "03525010cd8ed3e0973101b23576c9e623e2c0664a34c67063e92b1bdb319a36",
+	"sourceUpdatedAt": "2026-12-16T03:06:54.793+00:00",
+	"translationPublishedAt": "2026-12-16T03:32:05.262Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T03:32:05.262Z"
+	}
+}
