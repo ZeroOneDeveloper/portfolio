@@ -1,0 +1,276 @@
+{
+	"slug": "2026-12-16-naver-bird",
+	"title": "Naver launches free AI assistant Bird, with direct access to the Naver Shopping and reservations Pickle is blocked from",
+	"description": "Naver released its AI assistant app Bird for free on December 16. It uses Naver's own APIs to connect Naver Shopping, reservations, maps, calendar and mail and handle tasks for you, and it asks for the user's approval before payments and booking confirmations. Users aged 19 and over get access in turn through a waitlist and friend invitations.",
+	"publishedAt": "2026-12-16T14:02:05.256Z",
+	"updatedAt": "2026-12-16T02:32:25.307+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-naver-bird/da7370c7464e77cf5516d6c2.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-16-naver-bird/da7370c7464e77cf5516d6c2.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-naver-bird/da7370c7464e77cf5516d6c2.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "AI assistant app Bird (Naver)",
+			"caption": [
+				{
+					"text": "AI assistant app Bird (Naver)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver launched its AI assistant app Bird at 10 a.m. on December 16. It is Naver's own assistant, released two weeks after Naver blocked outside AI assistants such as Pickle from logging in to Naver. It is free and available on the App Store and Google Play."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tell it what you need, and it works across Naver Shopping, reservations, maps, calendar and mail to get it done for you. For example, for someone who goes to the hair salon every two months, it suggests a booking when the time comes. If they accept, it finds open slots at their usual salon. Once they approve the booking, it adds it to their calendar and gives directions on the day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Bird connects to Naver services through Naver's own APIs (direct links that let services exchange data with each other)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-naver-bird/98315caebc90cd8432bb482b.jpg",
+			"width": 1600,
+			"height": 1120,
+			"alt": "Bird app screens: morning briefing, plans with friends and shopping (Naver)",
+			"caption": [
+				{
+					"text": "Bird app screens: morning briefing, plans with friends and shopping (Naver)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver gave more examples. It can sum up a child's school notices on a single page and put the supplies they need in the shopping cart. It alerts you when airfares change for dates you are watching. It organizes e-tickets and receipts for flights you have booked and recommends local hotels that fit your schedule. According to the app description, it keeps working on tasks you have handed over, such as checking airfares or the morning briefing, even after you close the app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver said Bird was up to about 8 times faster than other agents at tasks such as comparing lowest prices with coupons applied and looking up available rooms and rates. These are Naver's own measurements as of the time of testing, and it did not disclose which agents it compared against."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is also a friends feature. When a friend accepts an invitation, your Bird and theirs are connected. The two Birds agree on a time, then look at each other's saved restaurant lists and pick a place. Naver says your Bird shares only the information you choose, such as your free time or neighborhood, with your friend's Bird."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is for Naver members aged 19 and over who have completed real-name verification, and they also verify their identity by mobile phone. It is not open to everyone from the start. The app takes waitlist sign-ups (Electronic Times), and access expands as people who have joined invite up to 10 friends each (Bloter). On iPhone, it requires iOS 26 or later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is free, but there is a daily usage limit. The limit resets at 4 a.m. every day, and it is also topped up when a friend you invited signs up (Newsis). How many times you can use it per day has not been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Bird does not handle payments, booking confirmations, logins or identity verification on its own. It always gets the user's final approval. According to the app description, the information you give it is not used for AI training."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-naver-bird/156aed926367a9408cd2be72.jpg",
+			"width": 1206,
+			"height": 2622,
+			"alt": "Bird app screen with its data protection notice (Naver)",
+			"caption": [
+				{
+					"text": "Bird app screen with its data protection notice (Naver)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver built its own storage for conversations, memory and connection data, and its own key management system to encrypt them. Each user has a separate encryption key. Login details for other sites are stored only if the user chooses to keep them, and sites that support Naver ID login can be used without storing a separate ID and password. Before launch, Bird also went through red teaming, in which testers look for weaknesses from an attacker's point of view."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-naver-bird/0c2b28dccbf452266801c830-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI assistants available in Korea in December: prices and directly connected services",
+			"caption": [
+				{
+					"text": "AI assistants available in Korea in December: prices and directly connected services"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Several AI assistants that can be used in Korea came out in December: Meta Muse (December 10), the Google Gemini agent and the Korean government's 'AI for Everyone' (December 15), and Bird. According to The Chosun Ilbo, daily users on December 13 passed 1.2 million for Pickle and 460,000 for Muse (WiseApp Retail data)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Other AI assistants log in with your ID the way a person would, and they were blocked by Coupang, Naver and Musinsa. Bird starts from inside Naver. For people who shop and book through Naver, I think it is likely the assistant that needs the least extra connecting. What remains is how far it reaches into services outside Naver, such as Coupang, that have blocked AI access."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Naver launches Bird, an AI agent for everyday life (Naver)",
+					"href": "https://www.navercorp.com/media/pressReleasesDetail?seq=10035002"
+				},
+				{
+					"text": ", app: "
+				},
+				{
+					"text": "Bird - AI Early Bird (App Store)",
+					"href": "https://apps.apple.com/kr/app/id6838129845"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261216_0003910842"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Electronic Times",
+					"href": "https://www.etnews.com/20261216000029"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bloter",
+					"href": "https://www.bloter.net/news/articleView.html?idxno=681499"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Chosun Ilbo",
+					"href": "https://www.chosun.com/economy/tech_it/2026/12/16/ZBYN42SPWBGZ7LUVJ6OLN3IW4M/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Bird app screens: morning briefing, plans with friends and shopping (Naver)",
+			"url": "/blog/2026-12-16-naver-bird/98315caebc90cd8432bb482b.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Bird app screen with its data protection notice (Naver)",
+			"url": "/blog/2026-12-16-naver-bird/156aed926367a9408cd2be72.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI assistants available in Korea in December: prices and directly connected services",
+			"url": "/blog/2026-12-16-naver-bird/5e3f165edadca3fd6e82660e.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-naver-bird",
+	"sourceSha256": "8bd4624304bdf436b61adc1f378155f84ccec90ea5a9355140fadf65320efb3c",
+	"sourceUpdatedAt": "2026-12-16T02:32:25.307+00:00",
+	"translationPublishedAt": "2026-12-16T14:05:07.148Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T14:05:07.148Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T14:05:12.216Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-16-naver-bird/da7370c7464e77cf5516d6c2.jpg",
+				"translated": "/blog/2026-12-16-naver-bird/da7370c7464e77cf5516d6c2.jpg",
+				"sourceSha256": "da7370c7464e77cf5516d6c2dabdabe024c5ed0c5d7271a030e5151579700db2",
+				"translatedSha256": "da7370c7464e77cf5516d6c2dabdabe024c5ed0c5d7271a030e5151579700db2"
+			},
+			{
+				"source": "/blog/2026-12-16-naver-bird/98315caebc90cd8432bb482b.jpg",
+				"translated": "/blog/2026-12-16-naver-bird/98315caebc90cd8432bb482b.jpg",
+				"sourceSha256": "98315caebc90cd8432bb482b41267507c4d2683a7f2258971f73c59e0c1d70ef",
+				"translatedSha256": "98315caebc90cd8432bb482b41267507c4d2683a7f2258971f73c59e0c1d70ef"
+			},
+			{
+				"source": "/blog/2026-12-16-naver-bird/156aed926367a9408cd2be72.jpg",
+				"translated": "/blog/2026-12-16-naver-bird/156aed926367a9408cd2be72.jpg",
+				"sourceSha256": "156aed926367a9408cd2be723188929e6af5de405350742d4405b667597ab464",
+				"translatedSha256": "156aed926367a9408cd2be723188929e6af5de405350742d4405b667597ab464"
+			},
+			{
+				"source": "/blog/2026-12-16-naver-bird/5e3f165edadca3fd6e82660e.png",
+				"translated": "/blog/2026-12-16-naver-bird/0c2b28dccbf452266801c830-en.png",
+				"sourceSha256": "5e3f165edadca3fd6e82660e09e0e6275a25df2025e75fca5c6539599b673478",
+				"translatedSha256": "0c2b28dccbf452266801c830d44cd6068435cc983ba4624ac857676cc9eb78da"
+			}
+		]
+	}
+}
