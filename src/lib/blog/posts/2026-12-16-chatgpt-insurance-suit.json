@@ -1,0 +1,143 @@
+{
+	"slug": "2026-12-16-chatgpt-insurance-suit",
+	"title": "변호사 없이 ChatGPT로 준비한 소송, 대형 보험사 상대 488만원 1심 전액 승소",
+	"description": "변호사 없이 ChatGPT의 도움을 받아 준비한 488만원 보험금 소송에서 30대 여성이 대형 보험사를 상대로 1심 전액 승소했습니다. 보험사는 항소했습니다.",
+	"publishedAt": "2026-12-16T13:52:04.735Z",
+	"updatedAt": "2026-12-16T04:15:51.399+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "변호사 없이 ChatGPT로 준비한 보험금 소송, 1심 판결 요지",
+			"caption": [
+				{
+					"text": "변호사 없이 ChatGPT로 준비한 보험금 소송, 1심 판결 요지"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "변호사 없이 ChatGPT의 도움으로 준비한 소송에서 대형 보험사를 상대로 1심을 이겼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연합뉴스가 12월 16일 보도한 인천지법 민사소액 재판입니다. 30대 여성 A씨가 손해보험사를 상대로 낸 488만원 보험금 청구 소송에서, 법원은 보험금 전액과 지연손해금을 주라고 판결했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A씨는 목, 어깨, 허리 통증이 계속돼 2021년 유방 축소술을 받았습니다. 보험사는 외모 개선 목적의 수술이라며 실손보험금을 주지 않았고, 법원은 치료 목적이라는 의료진 소견서를 근거로 약관의 '외모 개선 목적'을 오로지 외모 개선만이 목적일 때로 좁게 해석했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소송대리인은 남편이었습니다. 3,000만원 이하 소액사건은 배우자, 직계혈족, 형제자매가 법원 허가 없이 소송대리인이 될 수 있습니다(소액사건심판법 8조)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "남편은 변호사 비용이 부담돼 ChatGPT에 주장을 뒷받침할 법 조항을 나열해 달라고 한 뒤 하나씩 직접 검토했고, 법원에 낼 서류에 어떤 단어와 표현을 쓸지도 도움을 받았다고 연합뉴스에 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 보험사가 항소해 2심이 진행 중입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2023년 미국에서는 ChatGPT가 지어낸 판례 6건을 그대로 법원에 낸 변호사들이 5,000달러(약 675만 원)의 제재금을 물었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번 사례에서 눈여겨볼 부분은 AI가 내놓은 법 조항을 그대로 내지 않고 하나씩 확인했다는 점입니다. 판결을 가른 건 의료진 소견서와 약관 문구였고, ChatGPT는 그 근거를 법원에 낼 말로 정리하는 일을 도운 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기사: "
+				},
+				{
+					"text": "연합뉴스 (12월 16일)",
+					"href": "https://www.yna.co.kr/view/AKR20261215171600065"
+				},
+				{
+					"text": ", 법령: "
+				},
+				{
+					"text": "소액사건심판법",
+					"href": "https://www.law.go.kr/법령/소액사건심판법"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "소액사건심판규칙",
+					"href": "https://www.law.go.kr/법령/소액사건심판규칙"
+				},
+				{
+					"text": ", 미국 사례: "
+				},
+				{
+					"text": "Mata v. Avianca 제재 결정 (2023년 6월 22일)",
+					"href": "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "변호사 없이 ChatGPT로 준비한 보험금 소송, 1심 판결 요지",
+			"url": "/blog/2026-12-16-chatgpt-insurance-suit/a478694ad400e3b27fb41510.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-16-chatgpt-insurance-suit",
+		"bodySha256": "c0600959a0e837e117bd0ceb520281d292cfd2332eba2654c694f2ab86ea3aa0",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T04:15:51.399+00:00"
+	}
+}
