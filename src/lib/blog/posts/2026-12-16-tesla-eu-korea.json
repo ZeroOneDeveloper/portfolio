@@ -1,0 +1,176 @@
+{
+	"slug": "2026-12-16-tesla-eu-korea",
+	"title": "테슬라 FSD EU 27개국 승인 표결 통과, 국내 중국산 테슬라 18만 대는 아직 서류 검토",
+	"description": "테슬라 FSD(유럽 이름 Tesla Assisted Driving)의 EU 27개국 승인안이 12월 15일 회원국 표결을 반대 없이 통과했습니다. 국내 테슬라의 76.7%인 중국산 모델 3와 Y는 아직 국토교통부의 서류 검토 단계입니다.",
+	"publishedAt": "2026-12-16T13:32:04.061Z",
+	"updatedAt": "2026-12-16T08:26:15.763+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-tesla-eu-korea/b0682defb49661ca5b07680b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Tesla Assisted Driving 유럽 주행 장면 (Tesla)",
+			"caption": [
+				{
+					"text": "Tesla Assisted Driving 유럽 주행 장면 (Tesla)"
+				}
+			],
+			"poster": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테슬라 FSD를 유럽연합(EU) 27개국 전체에서 승인하는 안이 12월 15일 회원국 표결을 통과했습니다. 반대한 회원국은 없었다고 EU 집행위원회가 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유럽에서는 이름을 'Tesla Assisted Driving'으로 바꿨습니다. 독일 교통부가 '완전 자율주행'이라는 이름이 운전자를 오해하게 할 수 있다고 지적한 뒤입니다. 차가 조향과 가속, 제동을 맡고 운전대에서 손을 떼도 되지만, 운전자는 계속 앞을 봐야 하는 레벨2 주행 보조입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 테슬라 유럽이 12월 10일 공개한 주행 장면입니다. 덴마크 밤길에서 도로로 나오는 아이를, 독일에서 주차된 차에 가려 있던 킥보드 탑승자를 보고 멈춥니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 4월에 먼저 승인한 네덜란드를 포함해 12개국에서만 쓸 수 있습니다. 나머지 나라에는 EU 집행위원회가 정식 승인을 발표하면 배포가 시작되고, 로이터에 따르면 정식 승인은 1월 말까지 나올 것으로 전망됩니다. 테슬라는 소프트웨어가 준비됐다고 밝혔고, 요금은 월 99유로(약 14만 3,000원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "승인에는 조건이 붙었습니다. 제한속도보다 빠르게 설정할 수 있는 폭을 50%에서 10%로 줄였고, 시속 130km를 넘으면 운전대를 잡아야 합니다. 시스템이 차로를 바꾸는 중에 운전자가 한눈을 팔면 기능을 쓸 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-tesla-eu-korea/7f7aceab37413097b70ef251.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "테슬라 주행 보조 승인, 유럽과 한국 (국토교통부, Reuters, BBC)",
+			"caption": [
+				{
+					"text": "테슬라 주행 보조 승인, 유럽과 한국 (국토교통부, Reuters, BBC)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국에서는 미국에서 만든 테슬라만 FSD를 씁니다. 한미 FTA로 미국 안전기준을 인정받아 2025년 말 모델 S와 X, 2026년 7월 모델 3와 Y에 적용됐습니다. 국회 국토교통위원회 장종태 의원실 자료로는 국내 테슬라 23만 8,968대 가운데 18만 3,407대(76.7%)가 중국 상하이 공장에서 만든 모델 3와 Y이고, 이 차들은 아직 쓸 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국토교통부의 12월 16일 설명자료에 따르면, 테슬라코리아가 10월 22일 중국산 차량에 대한 특례를 신청했고, 처음 낸 자료가 부족해 12월 7일 보완 서류를 냈습니다. 지금은 서류를 검토하는 단계이고, 자료가 충분하면 네덜란드처럼 시험 코스와 실제 도로에서 차를 몰아 검증할 예정입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반론도 있습니다. 비영리단체 유럽교통안전위원회(ETSC)는 운전대에서 손을 떼는 주행 보조가 안전을 높인다는 독립적인 근거가 공개된 적이 없다며, 네덜란드 당국에 안전 자료를 공개하라고 요구했습니다. 테슬라는 4월부터 유럽 12개국에서 2억 2,600만km를 달린 자체 자료를 들어, 사람이 직접 운전할 때보다 3배 넘게 안전했다고 설명합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유럽은 이름, 속도, 운전대 규칙을 바꾸는 조건을 붙여 길을 열었습니다. 국내 검토도 허용하느냐보다 어떤 조건을 붙이느냐가 관건이 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Tesla Europe (X, 12월 15일)",
+					"href": "https://x.com/teslaeurope/status/2132784551839637855"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "국토교통부 설명자료 (12월 16일)",
+					"href": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978143"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "Reuters",
+					"href": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "BBC",
+					"href": "https://www.bbc.com/news/articles/cmd61d5d6dvxo"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "국제뉴스",
+					"href": "https://www.gukjenews.com/news/articleView.html?idxno=3782291"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Tesla Assisted Driving 유럽 주행 장면 (Tesla)",
+			"url": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "테슬라 주행 보조 승인, 유럽과 한국 (국토교통부, Reuters, BBC)",
+			"url": "/blog/2026-12-16-tesla-eu-korea/7f7aceab37413097b70ef251.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-16-tesla-eu-korea",
+		"bodySha256": "9b272cdb5d05a2b4f542778cc90ed072ae7440670b54a21691ed1071645c3569",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T08:26:15.763+00:00"
+	}
+}
