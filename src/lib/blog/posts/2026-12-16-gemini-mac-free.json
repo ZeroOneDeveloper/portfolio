@@ -1,0 +1,137 @@
+{
+	"slug": "2026-12-16-gemini-mac-free",
+	"title": "Google, Mac을 대신 조작하는 Gemini 컴퓨터 사용 무료 개방, 한국 포함 4개국",
+	"description": "Google이 Mac용 Gemini 앱의 컴퓨터 사용 기능을 미국, 인도, 일본, 한국에서 무료로 열었습니다. 가상 화면에서 따로 일해 내 화면은 그대로 쓰고, 지금은 영어로만 제공됩니다.",
+	"publishedAt": "2026-12-16T13:42:04.320Z",
+	"updatedAt": "2026-12-16T04:15:51.417+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-gemini-mac-free/8456f42ca3ec029be014c95f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Mac 컴퓨터 사용 데모 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Mac 컴퓨터 사용 데모 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mac에서 반복 작업을 대신 클릭하고 입력해 주는 Gemini의 컴퓨터 사용 기능이 무료가 됐습니다. 한국도 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 15일(미국 시간) Mac용 Gemini 앱의 컴퓨터 사용을 유료 요금제 밖으로 넓혔습니다. 미국, 인도, 일본, 한국의 만 18세 이상 개인 Google 계정이면 무료이고, 지금은 영어로만 제공됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 아이가 그린 나비 그림을 Gemini가 Blender에서 3D 모델로 만들고, 실제 공간에 띄우는 AR 웹 앱과 3D 프린터로 뽑을 반지까지 만드는 Google 공식 데모입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini는 따로 만든 가상 화면에서 일합니다. 그동안 내 화면과 마우스는 그대로 쓸 수 있습니다. Gemini가 쓸 앱은 내가 고르고, 진행 과정은 채팅창에서 실시간으로 보고, 클릭 한 번으로 멈출 수 있으며, 민감한 작업은 확인을 받습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 든 활용 사례는 PDF에서 사양을 뽑아 배송 견적 양식 채우기, 사진 편집 프로그램에서 인물 사진 한꺼번에 보정하기, 사진 폴더 속 물건 값을 찾아 중고 판매 글 초안 쓰기입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 19일 처음 나왔을 때는 미국에서 Google AI Plus, Pro, Ultra 구독자만 쓸 수 있었습니다. 당시 안내 기준으로 Apple 실리콘(M 시리즈 칩) Mac과 macOS Sequoia 15.0 이상이 필요합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 14일 출시한 ChatGPT Skydive도 Mac을 직접 다루지만, 개인은 Pro(월 100달러, 약 13만 5,000원)부터 씁니다. Skydive는 내 화면에서 직접 움직이고, Gemini는 뒤에서 따로 일한다는 점도 다릅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 종류의 기능이 하루 사이에 한쪽은 월 100달러, 한쪽은 무료가 됐습니다. 다만 아직 영어로만 맡길 수 있다는 점은 한국 사용자에게 걸림돌일 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Gemini 릴리스 노트 (12월 15일)",
+					"href": "https://gemini.google/release-notes/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google 블로그 (11월 19일)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+				},
+				{
+					"text": ", 비교: "
+				},
+				{
+					"text": "OpenAI Skydive 발표",
+					"href": "https://openai.com/index/meet-skydive/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini Mac 컴퓨터 사용 데모 (Google)",
+			"url": "/blog/2026-12-16-gemini-mac-free/0b9684304618e81565825dbf.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-16-gemini-mac-free",
+		"bodySha256": "9cd543dafbd71f429f2115e53d64dad8cdbce23c3e16063cba8165997c603984",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T04:15:51.417+00:00"
+	}
+}
