@@ -1,0 +1,199 @@
+{
+	"slug": "2026-12-16-tesla-eu-korea",
+	"title": "Tesla FSD passes EU vote for approval in 27 countries, while 180,000 China-made Teslas in Korea are still under document review",
+	"description": "A proposal to approve Tesla FSD (called Tesla Assisted Driving in Europe) in all 27 EU countries passed a member-state vote on December 15 with no objections. In Korea, China-made Model 3 and Model Y cars, which make up 76.7% of Teslas in the country, are still at the document review stage at the Ministry of Land, Infrastructure and Transport.",
+	"publishedAt": "2026-12-16T13:32:04.061Z",
+	"updatedAt": "2026-12-16T08:26:15.763+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-16-tesla-eu-korea/b0682defb49661ca5b07680b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Tesla Assisted Driving on European roads (Tesla)",
+			"caption": [
+				{
+					"text": "Tesla Assisted Driving on European roads (Tesla)"
+				}
+			],
+			"poster": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A proposal to approve Tesla FSD across all 27 European Union (EU) countries passed a member-state vote on December 15. The European Commission said no member state voted against it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Europe, the name was changed to 'Tesla Assisted Driving'. This came after Germany's transport ministry said the name 'Full Self-Driving' could mislead drivers. The car handles steering, acceleration and braking, and the driver may take their hands off the wheel. But it is a Level 2 driver-assistance system, and the driver must keep watching the road."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows driving footage Tesla Europe released on December 10. On a night road in Denmark, the car stops for a child coming into the road. In Germany, it stops for a kick scooter rider who had been hidden behind a parked car."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now, it is available in only 12 countries, including the Netherlands, which approved it first in April. Rollout to the remaining countries will begin once the European Commission announces formal approval. According to Reuters, formal approval is expected by the end of January. Tesla says the software is ready, and the price is €99 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The approval comes with conditions. The margin by which drivers can set the speed above the limit was cut from 50% to 10%, and above 130 km/h the driver must hold the wheel. If the driver looks away while the system is changing lanes, the feature cannot be used."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-tesla-eu-korea/ef22a813e7710983ffb020d3-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Tesla driver-assistance approval in Europe and Korea (Ministry of Land, Infrastructure and Transport, Reuters, BBC)",
+			"caption": [
+				{
+					"text": "Tesla driver-assistance approval in Europe and Korea (Ministry of Land, Infrastructure and Transport, Reuters, BBC)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, only US-built Teslas can use FSD. Because US safety standards are recognized under the Korea-US FTA, FSD came to the Model S and X at the end of 2025 and to the Model 3 and Y in July 2026. According to data from the office of Jang Jong-tae, a member of the National Assembly's Land, Infrastructure and Transport Committee, 183,407 (76.7%) of the 238,968 Teslas in Korea are Model 3 and Model Y cars made at the Shanghai plant in China. These cars cannot use it yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to an explanatory note from the Ministry of Land, Infrastructure and Transport on December 16, Tesla Korea applied for a special exemption for its China-made cars on October 22. Its first submission was incomplete, so it filed supplementary documents on December 7. The ministry is now reviewing the documents. If they are sufficient, it plans to verify the cars by driving them on a test course and on public roads, as the Netherlands did."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are objections. The European Transport Safety Council (ETSC), a nonprofit, said no independent evidence has been published showing that hands-off driver assistance improves safety, and asked the Dutch authorities to release their safety data. Tesla points to its own data from 226 million km driven in 12 European countries since April, saying the system was more than three times safer than people driving themselves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Europe opened the way with conditions that changed the name, the speed settings and the steering wheel rules. I think the key question in Korea's review will also be not whether to allow it, but what conditions to attach."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Tesla Europe (X, December 15)",
+					"href": "https://x.com/teslaeurope/status/2132784551839637855"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ministry of Land, Infrastructure and Transport explanatory note (December 16)",
+					"href": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978143"
+				},
+				{
+					"text": ", Reference: "
+				},
+				{
+					"text": "Reuters",
+					"href": "https://www.reuters.com/markets/europe/eu-countries-approve-tesla-assisted-driving-across-europe-2026-12-15/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "BBC",
+					"href": "https://www.bbc.com/news/articles/cmd61d5d6dvxo"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gukje News",
+					"href": "https://www.gukjenews.com/news/articleView.html?idxno=3782291"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Tesla Assisted Driving on European roads (Tesla)",
+			"url": "/blog/2026-12-16-tesla-eu-korea/5715cd52ed78f2413c1a096e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Tesla driver-assistance approval in Europe and Korea (Ministry of Land, Infrastructure and Transport, Reuters, BBC)",
+			"url": "/blog/2026-12-16-tesla-eu-korea/7f7aceab37413097b70ef251.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-16-tesla-eu-korea",
+	"sourceSha256": "4a16ed7116be2bf5d6cd81c59f0b4ebcd446d53530070717e1e6cbb84b58f290",
+	"sourceUpdatedAt": "2026-12-16T08:26:15.763+00:00",
+	"translationPublishedAt": "2026-12-16T13:36:22.476Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-16T13:36:22.476Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-16T13:36:31.998Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-16-tesla-eu-korea/7f7aceab37413097b70ef251.png",
+				"translated": "/blog/2026-12-16-tesla-eu-korea/ef22a813e7710983ffb020d3-en.png",
+				"sourceSha256": "7f7aceab37413097b70ef2510157e77debc3f21b84dbf31255dddc3a93d54eaa",
+				"translatedSha256": "ef22a813e7710983ffb020d39f6495121c4aeda18f7d641dc04d923c8ec744cb"
+			}
+		]
+	}
+}
