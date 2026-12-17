@@ -1,0 +1,208 @@
+{
+	"slug": "2026-12-17-ai-shredded-docs",
+	"title": "GPT-6.3 Astra가 20분 만에 보안 파쇄기 조각에서 되살린 문서 4장, 영상 조회수 4,600만 회",
+	"description": "스탠퍼드 학생 Thijs Simonian이 P-4 보안 파쇄기로 자른 문서 4장을 GPT-6.3 Astra로 20분 만에 맞추는 영상을 올렸습니다. 20분은 모델이 맞춘 시간이고 조각을 펼치고 찍는 일은 사람이 했으며, 다른 사람이 재현했는지는 아직 알려지지 않았습니다.",
+	"publishedAt": "2026-12-17T03:02:06.733Z",
+	"updatedAt": "2026-12-17T02:19:12.943+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-ai-shredded-docs/6281a968371d273c86aa06aa.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "파쇄 문서 복원 실험 영상 (Thijs Simonian)",
+			"caption": [
+				{
+					"text": "파쇄 문서 복원 실험 영상 (Thijs Simonian)"
+				}
+			],
+			"poster": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보안 파쇄기로 잘게 자른 문서 4장을 GPT-6.3 Astra가 20분 만에 다시 맞췄다는 영상이 X에서 조회수 4,600만 회를 넘었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "뉴욕포스트에 따르면 영상을 올린 사람은 OpenAI 인턴 출신인 스탠퍼드 컴퓨터과학 전공 학생 Thijs Simonian입니다. 12월 15일(미국 시간) 가짜 사회보장카드(미국의 주민등록증 격), W-9 세금 서류, 청구서, 강아지 사진을 P-4 등급 파쇄기에 넣고, 뒤섞인 조각을 아이폰으로 찍어 Astra에 맡겼습니다. 문서가 몇 장인지, 무슨 문서인지는 알려 주지 않았다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 속 결과에는 빈 곳이 군데군데 보이지만 카드의 이름과 번호, 서류의 주소까지 읽힙니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-ai-shredded-docs/f898134aed2d5d61f12c4b38.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "조각을 펼쳐 놓고 아이폰으로 찍는 장면 (Thijs Simonian)",
+			"caption": [
+				{
+					"text": "조각을 펼쳐 놓고 아이폰으로 찍는 장면 (Thijs Simonian)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 포인트가 몇 가지 있습니다. 먼저 20분은 모델이 조각을 맞춘 시간입니다. 조각을 겹치지 않게 손으로 하나씩 펼치고 앞뒷면을 찍는 준비 시간은 들어 있지 않고, 미국 IT 매체 TechRadar도 이 점을 짚었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그리고 아직 한 사람의 실험입니다. 다른 사람이 같은 결과를 냈는지는 아직 알려지지 않았습니다. Simonian은 '이건 파쇄한 조각 더미'라고만 알려 줬다고 했지만 전체 요청문은 공개되지 않았고, OpenAI의 입장도 아직 나오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-ai-shredded-docs/d89a22f07960f56b0623ddb2.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "파쇄기 보안 등급별 조각 최대 크기 (HSM, 뉴욕포스트)",
+			"caption": [
+				{
+					"text": "파쇄기 보안 등급별 조각 최대 크기 (HSM, 뉴욕포스트)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "P-4는 독일 표준 DIN 66399의 7개 종이 파쇄 등급 가운데 4번째로, 조각 하나가 160mm² 이하입니다. 독일 파쇄기 회사 HSM은 급여 명세서 같은 특히 민감한 개인정보에 쓰는 등급으로 분류합니다. 이번 실험의 조각은 폭 약 4mm, 길이 약 13mm였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Simonian은 P-4가 민감한 개인정보와 금융 정보를 버릴 때 회사와 정부가 가장 흔히 권하는 등급이라며, 스캔 품질과 시간만 충분하면 30mm² 이하인 P-5, 어쩌면 10mm² 이하인 P-6도 가능할 것이라고 했습니다. 이 부분은 아직 실험으로 보여 준 결과가 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "파쇄한 문서를 되살리는 일 자체는 새롭지 않습니다. 2011년 미국 국방부 연구기관 DARPA의 파쇄 문서 복원 대회에서는 컴퓨터 비전 프로그램을 직접 만들고 사람이 확인까지 한 팀이 33일 동안 약 600시간을 들여 문서 5개를 맞춰 우승했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "달라진 건 전용 프로그램 없이 ChatGPT Plus(한국 월 2만 9,000원) 이상이면 쓰는 AI 모델로 했다는 점입니다. 법과학 문서 감정사 Kevin Kulbacki는 뉴욕포스트에 예전보다 높은 보안 수준이 필요할 수 있다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개인정보가 적힌 종이는 파쇄기에 넣으면 끝이라고 여겼는데, 그 생각도 다시 해 볼 때가 된 것 같습니다. GPT-6.3 Astra는 OpenAI가 12월 11일 출시한 모델로, 영상과 소리까지 그대로 이해합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Thijs Simonian X (12월 15일)",
+					"href": "https://x.com/thijs/status/2132926162313920640"
+				},
+				{
+					"text": ", 보도: "
+				},
+				{
+					"text": "뉴욕포스트",
+					"href": "https://nypost.com/2026/12/16/business/new-chatgpt-model-reconstructs-shredded-documents-including-a-social-security-card-and-an-irs-form-raising-security-alarms/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechRadar",
+					"href": "https://tech.yahoo.com/ai/chatgpt/articles/gpt-6-3-astra-just-120005452.html"
+				},
+				{
+					"text": ", 파쇄 등급: "
+				},
+				{
+					"text": "HSM",
+					"href": "https://uk.hsm.eu/en/shredding/other/information-about-data-protection/legal/security-levels"
+				},
+				{
+					"text": ", DARPA 대회: "
+				},
+				{
+					"text": "DARPA 보고서",
+					"href": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/DARPA/15-F-0059_SHREDDER_CHALLENGE_FISCAL_YEAR_2012_RPT.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/?p=462673"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "파쇄 문서 복원 실험 영상 (Thijs Simonian)",
+			"url": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "조각을 펼쳐 놓고 아이폰으로 찍는 장면 (Thijs Simonian)",
+			"url": "/blog/2026-12-17-ai-shredded-docs/f898134aed2d5d61f12c4b38.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "파쇄기 보안 등급별 조각 최대 크기 (HSM, 뉴욕포스트)",
+			"url": "/blog/2026-12-17-ai-shredded-docs/d89a22f07960f56b0623ddb2.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-17-ai-shredded-docs",
+		"bodySha256": "e1a8644c8200d65536f95567929a5fa78ab818ac17a8299c5c5d766f176f4958",
+		"source": "dashboard",
+		"savedAt": "2026-12-17T02:19:12.943+00:00"
+	}
+}
