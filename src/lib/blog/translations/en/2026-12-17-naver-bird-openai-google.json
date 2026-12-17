@@ -1,0 +1,201 @@
+{
+	"slug": "2026-12-17-naver-bird-openai-google",
+	"title": "Naver's AI assistant 'Bud' also hands requests to US models from OpenAI and Google",
+	"description": "The privacy notice for Naver's AI assistant 'Bud' lists US-based OpenAI and Google as companies it entrusts with processing personal information. What users type or ask for also goes to the two companies' models while Bud produces an answer.",
+	"publishedAt": "2026-12-17T10:14:09.256Z",
+	"updatedAt": "2026-12-17T10:12:01.866+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-naver-bird-openai-google/aa38887c35ba0ea88f45e234.png",
+		"width": 1328,
+		"height": 635,
+		"thumb": {
+			"src": "/blog/2026-12-17-naver-bird-openai-google/aa38887c35ba0ea88f45e234.png",
+			"width": 1328,
+			"height": 635
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-naver-bird-openai-google/aa38887c35ba0ea88f45e234.png",
+			"width": 1328,
+			"height": 635,
+			"alt": "Section 6 of Bud's privacy notice, on outsourcing and overseas transfer (Naver)",
+			"caption": [
+				{
+					"text": "Section 6 of Bud's privacy notice, on outsourcing and overseas transfer (Naver)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Requests you give Naver's AI assistant 'Bud' are also processed by AI models from US-based OpenAI and Google."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Section 6 of Bud's privacy notice, 'Outsourcing of personal information processing and overseas transfer', lists the two companies as parties entrusted with processing personal information. The information passed on is what users enter or request, plus information created while processing it. The task they are given is to process requests and produce answers and results. Both companies must destroy this information immediately each time they finish a task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver told The Elec that the information sent is not stored and is not used for AI training."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-naver-bird-openai-google/02cb700a2e69f3944089a8cb.png",
+			"width": 1328,
+			"height": 747,
+			"alt": "What Bud collects and how long it keeps it (Naver)",
+			"caption": [
+				{
+					"text": "What Bud collects and how long it keeps it (Naver)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Bud handles connected Naver Mail and MYBOX, your phone's calendar and location, information it sees on websites it visits on your behalf, and even conversations with friends' Buds. How much of this goes to the US has not been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, if you ask it to plan a trip from a flight ticket you received by email, the notice alone does not tell you whether the full email is sent or only the flight and times are pulled out and sent (The Elec). It is also not known whether identifying details such as names are removed before sending."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Conversations are kept while you use the service, and files you create or attach are kept for one year. If you delete them yourself, they are removed right away. When you disconnect a linked service, Bud no longer accesses that information, but information used before you disconnected stays in your conversations and has to be deleted separately. You can disconnect services under Connected services in Settings, delete memories under Memory in Settings, and delete all data or close your account under Account management in Settings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Money Today found that images are made by an OpenAI model. When it ran an image created with Bud through OpenAI's provenance-checking tool, the result read 'API / gpt-image', and an image returned after an edit request showed the same. Naver explained that it combines the right model for each task, and that which models it uses may change as it runs the service."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-naver-bird-openai-google/f6fed39c64dd950a510b5a34.png",
+			"width": 1328,
+			"height": 511,
+			"alt": "Bud's notice on human review of conversations (Naver)",
+			"caption": [
+				{
+					"text": "Bud's notice on human review of conversations (Naver)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The notice also says Naver's internal staff can view conversations. This happens when they check reports or policy violations, and when they review service metrics and search quality. For quality reviews, Naver says it de-identifies the data and automatically removes personal information from conversations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Naver launched Bud on December 16, it presented its own storage and a separate encryption key for each user as strengths. But even if Naver does the storing, requests can pass through US models when answers are produced."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver, which has long stressed 'sovereign AI' that does not depend on foreign AI, also mixes OpenAI and Google models in its assistant. For an AI assistant that reads even your mail and calendar, I think telling users which model sees what now matters more than whether models are mixed. Korea's Personal Information Protection Commission plans to release guidelines on personal information processing by AI agents in December (The Elec)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Bud privacy notice (Naver)",
+					"href": "https://bird.naver.com/terms/policy"
+				},
+				{
+					"text": ", Coverage: "
+				},
+				{
+					"text": "The Elec",
+					"href": "https://www.thelec.kr/news/articleView.html?idxno=66986"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Money Today",
+					"href": "https://www.mt.co.kr/tech/2026/12/17/2026121712562322556"
+				},
+				{
+					"text": ", Launch announcement: "
+				},
+				{
+					"text": "Naver press release (December 16)",
+					"href": "https://www.navercorp.com/media/pressReleasesDetail?seq=10035002"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Section 6 of Bud's privacy notice, on outsourcing and overseas transfer (Naver)",
+			"url": "/blog/2026-12-17-naver-bird-openai-google/aa38887c35ba0ea88f45e234.png"
+		},
+		{
+			"kind": "png",
+			"caption": "What Bud collects and how long it keeps it (Naver)",
+			"url": "/blog/2026-12-17-naver-bird-openai-google/02cb700a2e69f3944089a8cb.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Bud's notice on human review of conversations (Naver)",
+			"url": "/blog/2026-12-17-naver-bird-openai-google/f6fed39c64dd950a510b5a34.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-naver-bird-openai-google",
+	"sourceSha256": "e4ec59907e634dc5a7c245be075a3845fd4a4d4a0bd0b8cf124f722378235d02",
+	"sourceUpdatedAt": "2026-12-17T10:12:01.866+00:00",
+	"translationPublishedAt": "2026-12-17T10:17:59.356Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T10:17:59.356Z"
+	}
+}
