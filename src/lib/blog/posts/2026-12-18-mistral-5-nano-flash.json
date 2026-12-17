@@ -1,0 +1,279 @@
+{
+	"slug": "2026-12-18-mistral-5-nano-flash",
+	"title": "Mistral 5 Flash와 Nano 오픈소스 출시, Flash는 PDF 업무 평가에서 Claude Opus 5.5보다 높은 점수에 출력 값은 33분의 1",
+	"description": "Mistral이 NVIDIA와 함께 학습한 오픈소스 모델 Mistral 5 Flash와 Nano를 출시했습니다. Flash는 GDP.pdf에서 Claude Opus 5.5보다 높은 27.0%를 받았고 출력 값은 100만 토큰당 0.60달러, Nano는 GPU 한 장에서 돌아갑니다.",
+	"publishedAt": "2026-12-17T18:49:35.271Z",
+	"updatedAt": "2026-12-17T18:45:25.04+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg",
+		"width": 1660,
+		"height": 1036,
+		"thumb": {
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg",
+			"width": 1660,
+			"height": 1036
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/4685bc3a30324582efe212d9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Mistral 5 출시 영상 (Mistral)",
+			"caption": [
+				{
+					"text": "Mistral 5 출시 영상 (Mistral)"
+				}
+			],
+			"poster": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mistral이 오픈소스 AI 모델 Mistral 5 Flash와 Nano를 출시했습니다. 긴 PDF 문서로 업무를 처리하는 평가에서 Flash는 Claude Opus 5.5보다 높은 점수를 받았고, 출력 값은 Opus 5.5의 33분의 1입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 17일(현지 시각) 미리보기로 공개한 두 모델은 NVIDIA와 함께 학습했습니다. 작은 Nano는 GPU 한 장에서 돌아가고, 종합 점수는 Claude Haiku 5.5와 비슷합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델 파일은 Hugging Face에서 받을 수 있고, Mistral API와 OpenRouter, Mistral의 AI 앱 Vibe 유료 요금제에서 바로 쓸 수 있습니다. Flash의 API 값은 100만 토큰당 입력 0.21달러(약 280원), 출력 0.60달러(약 810원)입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/5e906be8fad060170e50c864.jpg",
+			"width": 1660,
+			"height": 1036,
+			"alt": "Artificial Analysis 지능 지수 v5.0.2 비교 (Mistral)",
+			"caption": [
+				{
+					"text": "Artificial Analysis 지능 지수 v5.0.2 비교 (Mistral)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "종합 점수는 AI 모델 평가 회사 Artificial Analysis의 지능 지수(v5.0.2) 기준으로 Flash 40.4점, Nano 35.7점입니다. Flash는 DeepSeek V4.1 Flash 1214(40.6점)와 거의 같고, Nano는 Claude Haiku 5.5(36.5점)에 가깝습니다. Mistral은 비슷한 점수의 DeepSeek, GLM, Qwen 최신 모델보다 Flash가 약 33% 작다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 오픈소스 1위 Kimi K3.1 Pro(46.5점), 전체 1위 Claude Fable 5.2(65점)와는 아직 거리가 있습니다. 이 점수는 Mistral이 모델 카드에 공개한 값으로 Artificial Analysis가 측정했다고 하며, 12월 18일 새벽 기준 Artificial Analysis 순위표에는 아직 올라오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/8577b1790ace3431792686d9.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "Mistral 5 벤치마크 영상, GDP.pdf와 지능 지수 (Mistral)",
+			"caption": [
+				{
+					"text": "Mistral 5 벤치마크 영상, GDP.pdf와 지능 지수 (Mistral)"
+				}
+			],
+			"poster": "/blog/2026-12-18-mistral-5-nano-flash/ede71ab9a0df6fe670cb0328.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Flash가 Claude를 앞선 평가는 GDP.pdf입니다. AI 데이터 회사 Surge AI가 만든 평가로, 10개 분야 100개 과제에 원본 PDF가 모두 4,592쪽입니다. 과제마다 다섯 번씩 풀게 하고, 세부 채점 기준을 모두 통과한 풀이의 비율을 점수로 씁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "여기서 Flash는 27.0%로 Claude Opus 5.5(26.2%), Sonnet 5.5(25.8%), Fable 5.2(24.2%)보다 높았습니다. Claude 점수는 Artificial Analysis 순위표와 같습니다. 1위는 Gemini 4 Neon(High)과 GPT-6.3 Astra(Low)의 33.4%입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/3115cbab3d55b303d08dda5a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Mistral 5 Flash와 Nano의 점수와 값 비교 (Mistral, 각 사 요금표)",
+			"caption": [
+				{
+					"text": "Mistral 5 Flash와 Nano의 점수와 값 비교 (Mistral, 각 사 요금표)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 점수가 비슷한 모델보다 싼 편입니다. 100만 토큰당 Flash는 입력 0.21달러, 출력 0.60달러, Nano는 입력 0.105달러(약 140원), 출력 0.30달러(약 400원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nano와 점수가 비슷한 Claude Haiku 5.5는 출력 0.50달러라 Nano가 40% 쌉니다. Claude Opus 5.5는 입력 4달러, 출력 20달러(약 2만 7,000원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek은 12월 14일 V4.1 Flash 1214를 출력 1.20달러에 출시했는데(한산한 시간대에는 절반), 점수가 거의 같은 Mistral 5 Flash는 출력 값이 그 절반입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/1119058be3e2f70a5b007663.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Mistral 5 Nano 모델 카드 (Hugging Face)",
+			"caption": [
+				{
+					"text": "Mistral 5 Nano 모델 카드 (Hugging Face)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "직접 돌리려면 Nano는 NVIDIA H100이나 H200 GPU 한 장이면 되고, Flash는 H100 8장이나 B200 2장이 필요합니다. 둘 다 한 번에 100만 토큰까지 읽고, 이미지도 입력으로 받습니다. 한국어를 포함해 49개 언어를 지원합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "MIT 라이선스를 고친 Mistral 라이선스로 공개해 상업적으로 써도 되고 사용료도 없습니다. 다만 연매출 10억 달러(약 1조 3,450억 원)가 넘는 회사나 이 모델을 API로 파는 사업자는 Mistral과 따로 계약해야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon은 12월 1일 첫 오픈소스 모델 Ergo를 출시했는데, Mistral은 Flash가 Ergo(38.0점)를 포함해 미국에서 만든 오픈소스 모델을 모두 앞선다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/39f40451ec059baecdf9a9eb.jpg",
+			"width": 830,
+			"height": 518,
+			"alt": "CyberSecEval 4 공격 요청 거절률 (Mistral)",
+			"caption": [
+				{
+					"text": "CyberSecEval 4 공격 요청 거절률 (Mistral)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "안전성은 Mistral 자체 테스트 결과입니다. 모델 카드에 따르면 StrongREJECT, JailbreakBench, AgentHarm의 사이버 공격 요청에서 97.7~100%를 거절했고, CyberSecEval 4에서는 Flash가 82.3%를 거절해 DeepSeek V4.1 Flash 1214(54.5%)보다 높았습니다. 외부 전문가의 공격 테스트 결과는 1월 초에 공개될 예정입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사 서버에 직접 올릴 오픈소스 모델을 찾는 곳이라면, GPU 한 장에 들어가는 Nano가 먼저 시험해 볼 만한 후보가 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Mistral 5. Nano and Flash (Mistral)",
+					"href": "https://mistral.ai/news/mistral-5/"
+				},
+				{
+					"text": ", 모델 카드: "
+				},
+				{
+					"text": "Flash",
+					"href": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Nano",
+					"href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Mistral 5 출시 영상 (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Artificial Analysis 지능 지수 v5.0.2 비교 (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/5e906be8fad060170e50c864.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Mistral 5 벤치마크 영상, GDP.pdf와 지능 지수 (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/ede71ab9a0df6fe670cb0328.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Mistral 5 Flash와 Nano의 점수와 값 비교 (Mistral, 각 사 요금표)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/3115cbab3d55b303d08dda5a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Mistral 5 Nano 모델 카드 (Hugging Face)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/1119058be3e2f70a5b007663.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "CyberSecEval 4 공격 요청 거절률 (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/39f40451ec059baecdf9a9eb.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-18-mistral-5-nano-flash",
+		"bodySha256": "936fbbed64fc72ae4acea0393b798d8558fda150c2255363e9fb61493262cf9f",
+		"source": "dashboard",
+		"savedAt": "2026-12-17T18:45:25.04+00:00"
+	}
+}
