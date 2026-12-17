@@ -1,0 +1,246 @@
+{
+	"slug": "2026-12-17-elevenlabs-dubbing-languages",
+	"title": "ElevenLabs Dubbing v2.5 turns a Korean song into English and Japanese, 17 seconds per dub",
+	"description": "I made a 30-second Korean song with Eleven Music and used Dubbing v2.5 to turn it into English and Japanese. Every lyric in the English version was intelligible, and the Japanese was mostly clear. When I dubbed only the 13-second chorus of the December 15 English song, the lyrics came closer to the original meaning, and it followed the melody just as closely.",
+	"publishedAt": "2026-12-17T04:09:15.810Z",
+	"updatedAt": "2026-12-17T04:09:01.285+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-elevenlabs-dubbing-languages/24710704f25eaae1570728eb.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-elevenlabs-dubbing-languages/24710704f25eaae1570728eb.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "My December 15 post on ElevenLabs Dubbing v2.5 got comments asking two things: does the pronunciation get mushy when a Korean original is turned into Japanese or English, and is it less awkward if only a short section, like the chorus, is dubbed? I put both questions to Dubbing v2.5."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-elevenlabs-dubbing-languages/f2715226b8bce9ed767957fd.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "30-second Korean song made with Eleven Music, with English and Japanese dubs (Dubbing v2.5)",
+			"caption": [
+				{
+					"text": "30-second Korean song made with Eleven Music, with English and Japanese dubs (Dubbing v2.5)"
+				}
+			],
+			"poster": "/blog/2026-12-17-elevenlabs-dubbing-languages/24710704f25eaae1570728eb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I made a 30-second Korean song with Eleven Music and turned it into English and Japanese with Dubbing v2.5. I gave it the same mood as the December 15 English song, and wrote the four lines of lyrics in Korean from the start. Each dub took 17 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The English dub sang all four lines intelligibly, and the Japanese was mostly clear too. In English, though, one 12-syllable Korean line shrank to 8 syllables, so the dub sang 'Take' one extra time to fill the beat."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Original Korean lyrics"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "White snow falls beneath the streetlight"
+					}
+				],
+				[
+					{
+						"text": "A night when yellow lights come on in every window"
+					}
+				],
+				[
+					{
+						"text": "Take my hand, let's walk slowly"
+					}
+				],
+				[
+					{
+						"text": "Because under the winter sky, it's the two of us"
+					}
+				]
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "English dub lyrics"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "White snow is falling under the streetlight"
+					}
+				],
+				[
+					{
+						"text": "Late at night, with yellow lights glowing in every window"
+					}
+				],
+				[
+					{
+						"text": "Take my hand and let's walk slowly"
+					}
+				],
+				[
+					{
+						"text": "Beneath this winter sky, it's just the two of us"
+					}
+				]
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "Japanese dub lyrics"
+				}
+			]
+		},
+		{
+			"type": "ul",
+			"items": [
+				[
+					{
+						"text": "街灯の下 白い雪が降る"
+					}
+				],
+				[
+					{
+						"text": "窓ごとに黄色い灯りがともる 遅い夜"
+					}
+				],
+				[
+					{
+						"text": "手をつないで ゆっくり歩こう"
+					}
+				],
+				[
+					{
+						"text": "冬の空の下 僕たち二人だから"
+					}
+				]
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-elevenlabs-dubbing-languages/7fedc4f9c5d6e67e227f7ae6.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Chorus of the December 15 English song: dubbing all 30 seconds vs. dubbing only the chorus",
+			"caption": [
+				{
+					"text": "Chorus of the December 15 English song: dubbing all 30 seconds vs. dubbing only the chorus"
+				}
+			],
+			"poster": "/blog/2026-12-17-elevenlabs-dubbing-languages/26efad00decabdc440a70869.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I also cut just the 13-second chorus from the December 15 English song, dubbed it into Korean, and compared it with the same chorus from the full 30-second dub."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With only the chorus dubbed, the first line changed from 'Take my hand, let's slowly head back home' (17 syllables in Korean) to 'Take my hand, let's go the long way around' (15 syllables), which is closer to the original's 'walk the long way home.' It followed the melody just as closely. In both cases, 90% of the sung notes were within a semitone of the original."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I made the song with the Eleven Music API, giving it the lyrics and a plan split into a 13-second verse, a 13-second chorus and a 4-second ending. For the dubs, I gave the Dubbing API only the model dubbing_v2.5, the source language and the target language. I did not supply the lyrics separately. To compare melodies, I isolated the vocals and measured their pitch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Eleven Dubbing v2.5 (ElevenLabs)",
+					"href": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Dubbing docs (ElevenLabs)",
+					"href": "https://elevenlabs.io/docs/capabilities/dubbing"
+				},
+				{
+					"text": ", previous post: "
+				},
+				{
+					"text": "ElevenLabs releases Dubbing v2.5, dubbing a 30-second English song into Korean in 10 seconds",
+					"href": "https://www.zero0ne.dev/blog/2026-12-15-elevenlabs-dubbing-v25"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "30-second Korean song made with Eleven Music, with English and Japanese dubs (Dubbing v2.5)",
+			"url": "/blog/2026-12-17-elevenlabs-dubbing-languages/24710704f25eaae1570728eb.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Chorus of the December 15 English song: dubbing all 30 seconds vs. dubbing only the chorus",
+			"url": "/blog/2026-12-17-elevenlabs-dubbing-languages/26efad00decabdc440a70869.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-elevenlabs-dubbing-languages",
+	"sourceSha256": "a14f514b6ae1435ea8898880beb46b8a9c1722fab79726ad49e415286f94fb45",
+	"sourceUpdatedAt": "2026-12-17T04:09:01.285+00:00",
+	"translationPublishedAt": "2026-12-17T04:12:52.770Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T04:12:52.770Z"
+	}
+}
