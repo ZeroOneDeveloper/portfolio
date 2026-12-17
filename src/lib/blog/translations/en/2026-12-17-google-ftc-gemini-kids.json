@@ -1,0 +1,235 @@
+{
+	"slug": "2026-12-17-google-ftc-gemini-kids",
+	"title": "Google agrees to pay the FTC $1 billion for turning on Gemini by default in children's accounts, a record for children's privacy",
+	"description": "Google will pay the US FTC $1 billion for turning on Gemini by default in the accounts of children under 13 without parental consent. Schools and parents will be able to choose search without AI Overviews and AI Mode.",
+	"publishedAt": "2026-12-17T01:22:09.408Z",
+	"updatedAt": "2026-12-16T22:32:04.281+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+		"width": 2000,
+		"height": 1125,
+		"thumb": {
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+			"width": 2000,
+			"height": 1125
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "Search settings screen for school administrators (Google)",
+			"caption": [
+				{
+					"text": "Search settings screen for school administrators (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google will pay the US Federal Trade Commission (FTC) $1 billion after turning on Gemini by default in the accounts of children under 13 without parental consent. It is the largest settlement ever for a violation of the US Children's Online Privacy Protection Act (COPPA)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the complaint the FTC released on December 16, Gemini had been turned on in the accounts of about 4.7 million children in the US by the end of May 2025. By early September, more than 600,000 children had chatted with Gemini."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Under the settlement, schools and parents will be able to choose search without AI Overviews and AI Mode."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The FTC found that Google did not properly inform parents. In the sign-up notice Google changed in April 2025, Gemini appeared only in a list that parents had to click 'See more' to view. Parents who had already created accounts received a single email that did not say Gemini would be on by default. Even Google employees reportedly expected that \"most parents will not read this email.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Gemini opened to children was the same version as the one for teens. In internal testing, it answered questions on topics such as vaping and sexual experience. Parents could turn off the app, but neither parents nor schools could turn off AI Mode in Search."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Under the proposed settlement, Google will delete children's data collected through Gemini without parental consent and give parents a setting to turn Gemini on and off. If parents and schools choose 'Web mode' search, which has no AI chat features, Google cannot charge more or penalize them for it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If the court approves it, the changes apply to school accounts after 120 days, and to children's accounts used at home within 90 days after that. The previous major case was the $400 million settlement TikTok reached with the US Department of Justice in August 2026."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/755ae6678234a610c4129463-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Comparison of settlements for violations of the US children's privacy law (FTC, US Department of Justice)",
+			"caption": [
+				{
+					"text": "Comparison of settlements for violations of the US children's privacy law (FTC, US Department of Justice)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After the FTC investigation began, Google switched on October 6, 2025 to a setup where parents have to turn Gemini on themselves. According to the complaint, daily users among US children then fell from more than 7,000 three days earlier to 279 on October 8."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a blog post the same day, Google said that within a few months, K-12 administrators worldwide will be able to choose search without AI Overviews, AI Mode and Lens. Parents will get the same setting through Family Link. It is not yet known whether this will be available in Korea."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/c97ab28186b47cdfe9d704f7.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "Web search with AI features turned off (Google)",
+			"caption": [
+				{
+					"text": "Web search with AI features turned off (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Turning AI on first and explaining how to turn it off later became a $1 billion mistake in children's accounts. I think who sets the defaults for AI features will become a point of dispute more often."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "FTC press release (December 16)",
+					"href": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Complaint",
+					"href": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Proposed settlement",
+					"href": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google blog",
+					"href": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+				},
+				{
+					"text": ", TikTok settlement: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/08/21/tiktok-reaches-400m-settlement-over-childrens-privacy-lawsuit/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Search settings screen for school administrators (Google)",
+			"url": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Comparison of settlements for violations of the US children's privacy law (FTC, US Department of Justice)",
+			"url": "/blog/2026-12-17-google-ftc-gemini-kids/27e13b2f25b09dbcc30c6133.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Web search with AI features turned off (Google)",
+			"url": "/blog/2026-12-17-google-ftc-gemini-kids/c97ab28186b47cdfe9d704f7.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-google-ftc-gemini-kids",
+	"sourceSha256": "6e7409891ecd2200666d71c11fa487d5b38d1750977e9b4cfcf5f7dd4528c477",
+	"sourceUpdatedAt": "2026-12-16T22:32:04.281+00:00",
+	"translationPublishedAt": "2026-12-17T01:24:56.653Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T01:24:56.653Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-17T01:25:02.553Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+				"translated": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+				"sourceSha256": "ef1976fa6b7c25b83a5b6edf33eadb681b5fecfd7034b8a28840eb8bd34d0123",
+				"translatedSha256": "ef1976fa6b7c25b83a5b6edf33eadb681b5fecfd7034b8a28840eb8bd34d0123"
+			},
+			{
+				"source": "/blog/2026-12-17-google-ftc-gemini-kids/27e13b2f25b09dbcc30c6133.png",
+				"translated": "/blog/2026-12-17-google-ftc-gemini-kids/755ae6678234a610c4129463-en.png",
+				"sourceSha256": "27e13b2f25b09dbcc30c6133643d5cbc236b1c56fc20eb1c42178ebf566dc30e",
+				"translatedSha256": "755ae6678234a610c4129463fe98fca3ac2af2fa033b85992593e8150b0143f5"
+			},
+			{
+				"source": "/blog/2026-12-17-google-ftc-gemini-kids/c97ab28186b47cdfe9d704f7.jpg",
+				"translated": "/blog/2026-12-17-google-ftc-gemini-kids/c97ab28186b47cdfe9d704f7.jpg",
+				"sourceSha256": "c97ab28186b47cdfe9d704f7865b366369d2ce4f093357c09c6749449f314305",
+				"translatedSha256": "c97ab28186b47cdfe9d704f7865b366369d2ce4f093357c09c6749449f314305"
+			}
+		]
+	}
+}
