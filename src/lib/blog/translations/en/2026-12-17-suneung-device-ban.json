@@ -1,0 +1,244 @@
+{
+	"slug": "2026-12-17-suneung-device-ban",
+	"title": "Korea bars six smart-device cheaters from its college entrance exam for 10 years, and a test-taker who used AI on essay exams is indicted in custody",
+	"description": "On December 17, Korea's Ministry of Education notified six people who used smart devices to cheat on the College Scholastic Ability Test (CSAT), the national college entrance exam, that they are barred from the CSAT and university-run admissions exams for 10 years from the 2028 admissions year. The same day, a 28-year-old university student who used AI to write answers in university essay exams was indicted while in custody.",
+	"publishedAt": "2026-12-17T12:22:03.150Z",
+	"updatedAt": "2026-12-17T12:14:22.317+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-suneung-device-ban/1a5bbe63d415d68bc5703165.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-suneung-device-ban/1a5bbe63d415d68bc5703165.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-suneung-device-ban/27ae127015eec2d3e618b475-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Penalty decisions for cheating on the 2027 CSAT (Ministry of Education)",
+			"caption": [
+				{
+					"text": "Penalty decisions for cheating on the 2027 CSAT (Ministry of Education)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The six people who cheated on the CSAT with smart devices cannot take the exam through the 2037 admissions year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 17, the ministry voided the results in all 475 cheating cases from the 2027 CSAT. It notified the six who used smart devices that they cannot take the exam for 10 years from the 2028 admissions year. It applied the revised Higher Education Act, which took effect on December 16, directly to this year's exam, which had already been held."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 88 people who only had a device with communication functions, such as a mobile phone, on them cannot take the 2028 CSAT. For the remaining 381, only this year's exam is voided."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cheating cases on this year's CSAT reached 475, up 70.3% from 279 last year (Electronic Times). To catch cheaters, the government sent an emergency disaster alert during the exam. In 57 cases, a hidden phone rang at that moment and the test-taker was caught."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-suneung-device-ban/9dc7642d6f67abcc95a3f6eb.png",
+			"width": 644,
+			"height": 750,
+			"alt": "Press material on the results of the CSAT cheating review (Ministry of Education)",
+			"caption": [
+				{
+					"text": "Press material on the results of the CSAT cheating review (Ministry of Education)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The six used four smartphones, one pair of smart glasses and one micro camera (Electronic Times). Three of them reportedly used a smartphone in the restroom during the exam (JTBC)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The revised law also covers university-administered exams, such as the essay tests universities hold on their own, and the Ministry of Education manages a shared list of names. According to JTBC, during the same period these six also cannot enter Korean universities through admission tracks that do not use CSAT scores. Universities abroad are not covered."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The revised Higher Education Act passed the National Assembly on December 10 (JTBC). It was approved by the Cabinet on December 15, then promulgated and put into effect on December 16. Under its supplementary provisions, it also applies to the 2027 CSAT, which had already been held. The ministry said that during the parliamentary review it judged that, given the fairness of the exam, the public interest gained from retroactive application outweighs the harm to private interests (Electronic Times)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The ministry explained that retroactive application is possible because this is an administrative sanction, not a criminal penalty. Test-takers who received a penalty can file an objection within 30 days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, the Seoul Eastern Prosecution Service indicted a 28-year-old university student, held in custody, on charges of obstruction of business. The student had used AI to write answers in essay exams at three universities."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On November 22 at Sungkyunkwan University, the student handed in a broken phone, photographed the exam paper with a second phone hidden in a coat, and solved the questions with AI. On November 29 at Gachon University, the student built and used an app that sent AI-written answers to a tiny monitor. The same day at Hanyang University, the student photographed the exam paper with a micro camera and had AI solve it on a phone hidden in the restroom, and was caught by a proctor."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The student had reportedly considered cheating with AI on this year's CSAT as well, but switched to essay exams run by the universities themselves after seeing the government's crackdown plans (Hankook Ilbo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 13, a candidate wearing smart glasses was also caught by a proctor during a written exam for medical residents and removed from the exam room (JTBC)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Now you only need to photograph an exam paper and feed it to AI to get the answers. As smart glasses become harder to tell apart from ordinary glasses, I think exam sites will have more to check, alongside tougher penalties."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Ministry of Education press material (December 17)",
+					"href": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794258"
+				},
+				{
+					"text": ", coverage: "
+				},
+				{
+					"text": "Electronic Times",
+					"href": "https://www.etnews.com/20261217000179"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "JTBC",
+					"href": "https://news.jtbc.co.kr/article/NB12333521"
+				},
+				{
+					"text": ", essay exam cheating indictment: "
+				},
+				{
+					"text": "Hankook Ilbo",
+					"href": "https://www.hankookilbo.com/news/article/A2026121715050002609"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "JTBC",
+					"href": "https://news.jtbc.co.kr/article/NB12333554"
+				},
+				{
+					"text": ", medical residents' exam: "
+				},
+				{
+					"text": "JTBC",
+					"href": "https://news.jtbc.co.kr/article/NB12333487"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Penalty decisions for cheating on the 2027 CSAT (Ministry of Education)",
+			"url": "/blog/2026-12-17-suneung-device-ban/1a5bbe63d415d68bc5703165.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Press material on the results of the CSAT cheating review (Ministry of Education)",
+			"url": "/blog/2026-12-17-suneung-device-ban/9dc7642d6f67abcc95a3f6eb.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-suneung-device-ban",
+	"sourceSha256": "c9c558763610a16b84aed2e68a95290f5ba5d48f5677e50eb2167c9678df2bc0",
+	"sourceUpdatedAt": "2026-12-17T12:14:22.317+00:00",
+	"translationPublishedAt": "2026-12-17T12:25:19.158Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T12:25:19.158Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-17T12:25:34.875Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-17-suneung-device-ban/1a5bbe63d415d68bc5703165.png",
+				"translated": "/blog/2026-12-17-suneung-device-ban/27ae127015eec2d3e618b475-en.png",
+				"sourceSha256": "1a5bbe63d415d68bc5703165a47780c02f9b6b7d2a86a235b421c48281f36c0f",
+				"translatedSha256": "27ae127015eec2d3e618b475435f4ed31866abe2bbd379c972b5ac15f1a4d6c3"
+			},
+			{
+				"source": "/blog/2026-12-17-suneung-device-ban/9dc7642d6f67abcc95a3f6eb.png",
+				"translated": "/blog/2026-12-17-suneung-device-ban/9dc7642d6f67abcc95a3f6eb.png",
+				"sourceSha256": "9dc7642d6f67abcc95a3f6eb974abaaaf674e15f4e163e3604441e4fd11f0b33",
+				"translatedSha256": "9dc7642d6f67abcc95a3f6eb974abaaaf674e15f4e163e3604441e4fd11f0b33"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
