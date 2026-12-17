@@ -1,0 +1,235 @@
+{
+	"slug": "2026-12-17-astra-ecc-paper",
+	"title": "Tsinghua researcher uses GPT-6.3 Astra to publish a new attack on elliptic-curve cryptography, but Bitcoin keys would take about 8.4 million times more computation than existing methods",
+	"description": "Kaiyi Zhang, a postdoctoral researcher at Tsinghua University in China, used GPT-6.3 Astra in Codex to write a paper on a new attack against elliptic-curve cryptography. The attack gains on existing attacks as keys get longer. But on the 256-bit keys Bitcoin uses, it needs about 8.4 million times more computation than existing methods, and the paper has not yet been independently reviewed.",
+	"publishedAt": "2026-12-17T05:42:07.277Z",
+	"updatedAt": "2026-12-17T04:14:33.138+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png",
+		"width": 1600,
+		"height": 1118,
+		"thumb": {
+			"src": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png",
+			"width": 1600,
+			"height": 1118
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-astra-ecc-paper/4ab7803593ea15500df4e845.png",
+			"width": 1600,
+			"height": 1118,
+			"alt": "First page of the elliptic-curve cryptography attack paper (Kaiyi Zhang)",
+			"caption": [
+				{
+					"text": "First page of the elliptic-curve cryptography attack paper (Kaiyi Zhang)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A paper on an attack against elliptic-curve cryptography, written mostly by AI, has been published. This cryptography is used to sign Bitcoin transactions and to secure website connections (HTTPS). But breaking the 256-bit keys Bitcoin uses still takes about 8.4 million times more computation than existing methods."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 37-page paper was posted on GitHub on December 16 by Kaiyi Zhang, a postdoctoral researcher at Tsinghua University in China. Zhang used OpenAI's GPT-6.3 Astra, released on December 11, in Codex and handed it the algorithm design, the proofs and even the writing of the paper. According to Zhang, this produced three new results on cryptographic math problems in four days."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-astra-ecc-paper/27e665e052b63d6cba797559-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Computation needed to break one 256-bit key (Kaiyi Zhang's estimate)",
+			"caption": [
+				{
+					"text": "Computation needed to break one 256-bit key (Kaiyi Zhang's estimate)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The new method gains on existing attacks as keys get longer. The author says this is the first attack of its kind published for general elliptic curves. Bitcoin Core developer Matt Corallo called it \"a very large theoretical crack in the armor of elliptic-curve cryptography.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "But for the 256-bit keys in use today, the author's own estimate is about 2¹⁵¹ operations. The fastest attack today (Pollard rho) takes 2¹²⁸. Blockstream CEO Adam Back estimated that keys would need to be longer than 20,000 bits for the new method to come out ahead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are caveats as well. The paper's repository states that the paper was mostly written by AI and that no part of it has yet been checked and understood by a human. It is also still awaiting independent review."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The part checked with Lean, a tool that verifies mathematical proofs by computer, goes only as far as showing that an algorithm exists that gains an edge as keys get longer. The specific figures behind the 2¹⁵¹ estimate have only a written proof and have not been checked by computer. Paul Miller, a developer of cryptography libraries, examined the Lean proof and said it \"looks real.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Zhang says 32 subagents (helper AIs that each take on part of the work) were running, and the work used about nine times the normal weekly usage limit of the $200-a-month Pro plan. Earlier GPT versions made no progress on the same problem. This time, the first new algorithm came in 10 hours. Zhang says the most important personal contribution was asking the model not to use the existing approach at all, because it was a dead end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Zhang says the OpenAI account in use was suspended on the morning of December 15, and the work was finished on a different account. The reason for the suspension is not yet known. In a joint statement on December 5, OpenAI and Anthropic said they would add safeguards to keep their models from being used to attack widely used cryptography."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Scott Aaronson, a quantum computing researcher and professor at the University of Texas, said, \"Bitcoin is not in danger right now,\" but added, \"Do you realize how little more improvement it would now take for it to be in danger?\" Zhang recommended using longer keys within the same schemes for now (RSA-3072, P-384), and in the longer term moving to post-quantum cryptography (cryptography built on different mathematical principles so that it stays hard to break even with quantum computers)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Upbit, a cryptocurrency exchange in Korea, said in a December 15 report, published before this paper came out, that as of December 10 there was no publicly confirmed case of Bitcoin signatures being broken by a practical method. It also said that, as a precaution, it had moved the bitcoin in its cold wallets to new addresses whose public keys have not been exposed on the blockchain."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic and OpenAI have said they found "
+				},
+				{
+					"text": "a weakness in elliptic-curve cryptography using unreleased models",
+					"href": "https://www.zero0ne.dev/blog/2026-12-08-nyt-ecc-weakness"
+				},
+				{
+					"text": ". Whether it is the same weakness has not been confirmed. Still, this result came from a single researcher in four days, using a model anyone can subscribe to. I don't think we can put off replacing our cryptography until quantum computers arrive."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Kaiyi Zhang's explainer",
+					"href": "https://kaiyizhang.com/articles/discrete-logarithms.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Paper and Lean proof (CC BY 4.0)",
+					"href": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "Scott Aaronson",
+					"href": "https://scottaaronson.blog/?p=10496"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bitcoin Magazine",
+					"href": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI Times",
+					"href": "https://www.aitimes.com/news/articleView.html?idxno=218549"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Upbit report",
+					"href": "https://static.dunamu.com/assets/esg/archive/Upbit_Security_Report_KOR.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "First page of the elliptic-curve cryptography attack paper (Kaiyi Zhang)",
+			"url": "/blog/2026-12-17-astra-ecc-paper/4ab7803593ea15500df4e845.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Computation needed to break one 256-bit key (Kaiyi Zhang's estimate)",
+			"url": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-astra-ecc-paper",
+	"sourceSha256": "941f22a1f6073291318d94604cd951df7e5433a8cf8a4e76e1e8ca8bc61db2ab",
+	"sourceUpdatedAt": "2026-12-17T04:14:33.138+00:00",
+	"translationPublishedAt": "2026-12-17T05:45:44.838Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T05:45:44.838Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-17T05:45:55.667Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-17-astra-ecc-paper/4ab7803593ea15500df4e845.png",
+				"translated": "/blog/2026-12-17-astra-ecc-paper/4ab7803593ea15500df4e845.png",
+				"sourceSha256": "4ab7803593ea15500df4e845b3f74e62dd2261a2212bbed7db1d10fac3820180",
+				"translatedSha256": "4ab7803593ea15500df4e845b3f74e62dd2261a2212bbed7db1d10fac3820180"
+			},
+			{
+				"source": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png",
+				"translated": "/blog/2026-12-17-astra-ecc-paper/27e665e052b63d6cba797559-en.png",
+				"sourceSha256": "e314c82d6de91a1143b4acb70cd4684a3b22a39b7608f68ef620ad75ef6b0971",
+				"translatedSha256": "27e665e052b63d6cba79755944a54cafefa17a187eab5848c19ef906ea0362a7"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
