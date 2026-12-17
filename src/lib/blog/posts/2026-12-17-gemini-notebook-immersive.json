@@ -1,0 +1,107 @@
+{
+	"slug": "2026-12-17-gemini-notebook-immersive",
+	"title": "Google Gemini Notebook 몰입형 오디오 개요 공개, 음악과 효과음 넣고 목소리는 최대 10명",
+	"description": "Google이 Gemini Notebook의 오디오 개요에 음악, 효과음, 최대 10명의 목소리를 넣는 몰입형 형식을 베타로 공개했습니다. 앞으로 몇 주에 걸쳐 만 18세 이상 계정에 열립니다.",
+	"publishedAt": "2026-12-17T05:32:07.183Z",
+	"updatedAt": "2026-12-16T22:32:04.302+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-notebook-immersive/7c3b6aa77c60c85109376b95.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "몰입형 오디오 개요 소개 영상 (Google)",
+			"caption": [
+				{
+					"text": "몰입형 오디오 개요 소개 영상 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Notebook(옛 NotebookLM)의 오디오 개요에 음악과 효과음이 들어갑니다. 목소리도 최대 10명까지 넣을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 16일(미국 시간) 몰입형 오디오 개요를 베타로 공개했습니다. 지금까지 만들어진 오디오 개요는 2억 5,000만 개가 넘고, 두 진행자가 대화하는 기존 Deep Dive와 짧은 Brief 형식도 그대로 남습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 단어장은 어학 수업으로, 수업 노트는 다큐멘터리로 바꿀 수 있습니다. 영상에서는 19세기 유럽사 자료를 여러 목소리의 낭독과 시대 음악이 깔린 오디오 다큐멘터리로 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "오디오 개요에서 '몰입형'을 고른 뒤, Notebook이 자료에 맞춰 추천하는 프로그램을 고르거나 원하는 구성을 직접 적으면 됩니다. 공식 영상은 80개가 넘는 언어와 여러 억양을 지원한다고 소개합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "앞으로 몇 주에 걸쳐 웹과 모바일의 개인, Workspace, 교육용 계정(만 18세 이상)에 열립니다. 한국어가 들어가는지, 따로 요금이 붙을지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보고서를 출퇴근길에 오디오 개요로 듣던 사람에게는, 두 진행자의 대화 말고도 해설이나 다큐멘터리 같은 형식을 고를 수 있다는 점이 가장 큰 변화일 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Google 블로그 (12월 16일)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "몰입형 오디오 개요 소개 영상 (Google)",
+			"url": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-17-gemini-notebook-immersive",
+		"bodySha256": "9f3e5993e58da68e7e452923d06ccc3f3d9c7a8e91834911ad43ce905c9ea410",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T22:32:04.302+00:00"
+	}
+}
