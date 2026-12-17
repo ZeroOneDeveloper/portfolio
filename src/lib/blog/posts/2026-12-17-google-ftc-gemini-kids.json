@@ -1,0 +1,200 @@
+{
+	"slug": "2026-12-17-google-ftc-gemini-kids",
+	"title": "Google, 아이 계정에 Gemini를 기본으로 켰다가 FTC 합의금 10억 달러, 아동 개인정보 역대 최대",
+	"description": "Google이 만 13세 미만 아이 계정에 Gemini를 부모 동의 없이 기본으로 켠 일로 미국 FTC에 10억 달러를 냅니다. 학교와 부모는 AI 개요와 AI 모드가 없는 검색을 고를 수 있게 됩니다.",
+	"publishedAt": "2026-12-17T01:22:09.408Z",
+	"updatedAt": "2026-12-16T22:32:04.281+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+		"width": 2000,
+		"height": 1125,
+		"thumb": {
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+			"width": 2000,
+			"height": 1125
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "학교 관리자의 검색 설정 화면 (Google)",
+			"caption": [
+				{
+					"text": "학교 관리자의 검색 설정 화면 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 만 13세 미만 아이 계정에 Gemini를 부모 동의 없이 기본으로 켰다가 미국 연방거래위원회(FTC)에 10억 달러(약 1조 3,500억 원)를 냅니다. 미국 아동 개인정보 보호법(COPPA) 위반 합의금으로는 역대 최대입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "FTC가 12월 16일 공개한 소장에 따르면 2025년 5월 말까지 미국 아이 약 470만 명의 계정에 Gemini가 켜졌고, 9월 초까지 60만 명이 넘는 아이가 Gemini와 대화했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "합의로 학교와 부모는 AI 개요와 AI 모드가 없는 검색을 고를 수 있게 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "FTC는 부모에게 제대로 알리지 않았다고 봤습니다. 2025년 4월 바꾼 가입 안내문에서 Gemini는 '더 보기'를 눌러야 보이는 목록 속에만 있었고, 이미 계정을 만든 부모에게는 기본으로 켜진다는 말이 없는 이메일 한 통이 갔습니다. Google 직원들도 \"부모 대부분은 이 메일을 읽지 않을 것\"이라고 봤다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아이에게 연 Gemini는 10대용과 같은 버전이었고, 내부 테스트에서는 전자담배나 성 경험 같은 주제에도 답했습니다. 앱은 부모가 끌 수 있었지만, 검색 속 AI 모드는 부모도 학교도 끌 수 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "합의안에 따라 Google은 부모 동의 없이 Gemini로 모은 아이 정보를 지우고, 부모에게 Gemini를 켜고 끄는 설정을 줍니다. 부모와 학교가 AI 대화 기능 없는 '웹 모드' 검색을 고르면, 값을 더 받거나 불이익을 줄 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "법원이 승인하면 학교 계정은 120일 뒤, 집에서 쓰는 아이 계정은 그로부터 90일 안에 적용됩니다. 이전 큰 사례로는 2026년 8월 TikTok이 미국 법무부와 합의한 4억 달러가 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/27e13b2f25b09dbcc30c6133.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "미국 아동 개인정보 보호법 위반 합의금 비교 (FTC, 미국 법무부)",
+			"caption": [
+				{
+					"text": "미국 아동 개인정보 보호법 위반 합의금 비교 (FTC, 미국 법무부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "FTC 조사가 시작된 뒤 Google은 2025년 10월 6일부터 부모가 직접 켜야 쓰는 방식으로 바꿨습니다. 그러자 사흘 전 7,000명이 넘던 미국 아이 하루 이용자가 10월 8일 279명이 됐다고 소장은 설명합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 같은 날 블로그에서 몇 달 안에 전 세계 초중고 관리자가 AI 개요, AI 모드, 렌즈가 없는 검색을 고를 수 있다고 밝혔습니다. 부모도 Family Link로 같은 설정을 하게 되는데, 한국에서도 열릴지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-google-ftc-gemini-kids/c97ab28186b47cdfe9d704f7.jpg",
+			"width": 2000,
+			"height": 1125,
+			"alt": "AI 기능을 끈 웹 검색 화면 (Google)",
+			"caption": [
+				{
+					"text": "AI 기능을 끈 웹 검색 화면 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI를 먼저 켜 두고 끄는 법은 나중에 알려 주는 방식이 아이 계정에서는 10억 달러짜리 실수가 됐습니다. 앞으로 AI 기능의 기본값을 누가 정하느냐가 더 자주 쟁점이 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "FTC 보도자료 (12월 16일)",
+					"href": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "소장",
+					"href": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "합의안",
+					"href": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google 블로그",
+					"href": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+				},
+				{
+					"text": ", TikTok 합의: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/08/21/tiktok-reaches-400m-settlement-over-childrens-privacy-lawsuit/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "학교 관리자의 검색 설정 화면 (Google)",
+			"url": "/blog/2026-12-17-google-ftc-gemini-kids/ef1976fa6b7c25b83a5b6edf.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "미국 아동 개인정보 보호법 위반 합의금 비교 (FTC, 미국 법무부)",
+			"url": "/blog/2026-12-17-google-ftc-gemini-kids/27e13b2f25b09dbcc30c6133.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI 기능을 끈 웹 검색 화면 (Google)",
+			"url": "/blog/2026-12-17-google-ftc-gemini-kids/c97ab28186b47cdfe9d704f7.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-17-google-ftc-gemini-kids",
+		"bodySha256": "b86b115e38d83ed35e304840966c22eba26fd1690230297d412c045f72cf68d3",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T22:32:04.281+00:00"
+	}
+}
