@@ -1,0 +1,115 @@
+{
+	"slug": "2026-12-17-gemini-notebook-immersive",
+	"title": "Google releases immersive Audio Overviews for Gemini Notebook, with music, sound effects and up to 10 voices",
+	"description": "Google has released a beta of an immersive format for Gemini Notebook's Audio Overviews that adds music, sound effects and up to 10 voices. It will roll out to accounts of users aged 18 and older over the next few weeks.",
+	"publishedAt": "2026-12-17T05:32:07.183Z",
+	"updatedAt": "2026-12-16T22:32:04.302+00:00",
+	"readingMinutes": 1,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-gemini-notebook-immersive/7c3b6aa77c60c85109376b95.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Video introducing immersive Audio Overviews (Google)",
+			"caption": [
+				{
+					"text": "Video introducing immersive Audio Overviews (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini Notebook (formerly NotebookLM) is adding music and sound effects to its Audio Overviews. They can also include up to 10 voices."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google released immersive Audio Overviews in beta on December 16 (US time). More than 250 million Audio Overviews have been created so far. The existing formats remain: Deep Dive, a conversation between two hosts, and the shorter Brief."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, a vocabulary list can become a language lesson, and class notes can become a documentary. In the video, material on 19th-century European history becomes an audio documentary with narration by several voices and period music in the background."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Audio Overviews, choose 'Immersive'. Then pick a program that Notebook suggests based on your sources, or write out the format you want. The official video says it supports more than 80 languages and a range of accents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It will roll out over the next few weeks to personal, Workspace and education accounts (ages 18 and older) on web and mobile. It is not yet known whether Korean will be supported or whether there will be an extra charge."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For people who already listen to reports as Audio Overviews on their commute, I think the biggest change is the choice of formats such as commentary or documentary, not just a conversation between two hosts."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Google blog (December 16)",
+					"href": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video introducing immersive Audio Overviews (Google)",
+			"url": "/blog/2026-12-17-gemini-notebook-immersive/52cfde2493e9019aa43b532b.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-gemini-notebook-immersive",
+	"sourceSha256": "713337cb18cf69b463c2fcb40bd3f101f484f66c1adf2a2e8daf352cbda11e8f",
+	"sourceUpdatedAt": "2026-12-16T22:32:04.302+00:00",
+	"translationPublishedAt": "2026-12-17T05:35:01.509Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T05:35:01.509Z"
+	}
+}
