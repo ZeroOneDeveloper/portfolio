@@ -1,0 +1,205 @@
+{
+	"slug": "2026-12-17-astra-ecc-paper",
+	"title": "칭화대 연구원, GPT-6.3 Astra로 타원곡선 암호 새 공격법 공개, 비트코인 키에는 기존 방법보다 약 840만 배 많은 계산",
+	"description": "중국 칭화대 박사후연구원 Kaiyi Zhang이 GPT-6.3 Astra를 Codex에서 써서, 키가 길수록 기존 공격보다 유리해지는 타원곡선 암호 공격법을 논문으로 공개했습니다. 다만 비트코인이 쓰는 256비트 키에는 기존 방법보다 약 840만 배 많은 계산이 들고, 논문은 아직 독립 검토 전입니다.",
+	"publishedAt": "2026-12-17T05:42:07.277Z",
+	"updatedAt": "2026-12-17T04:14:33.138+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png",
+		"width": 1600,
+		"height": 1118,
+		"thumb": {
+			"src": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png",
+			"width": 1600,
+			"height": 1118
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-astra-ecc-paper/4ab7803593ea15500df4e845.png",
+			"width": 1600,
+			"height": 1118,
+			"alt": "타원곡선 암호 공격 논문 첫 장 (Kaiyi Zhang)",
+			"caption": [
+				{
+					"text": "타원곡선 암호 공격 논문 첫 장 (Kaiyi Zhang)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 대부분을 쓴 타원곡선 암호 공격 논문이 공개됐습니다. 비트코인 거래 서명과 웹사이트 보안 연결(HTTPS)에 쓰는 암호입니다. 다만 비트코인이 쓰는 256비트 키를 푸는 데는 아직 기존 방법보다 약 840만 배 많은 계산이 듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "중국 칭화대 박사후연구원 Kaiyi Zhang이 12월 16일 GitHub에 올린 37쪽짜리 논문입니다. 12월 11일 출시된 OpenAI GPT-6.3 Astra를 Codex에서 쓰며 알고리즘 설계와 증명, 논문 작성까지 맡겼고, 나흘 동안 암호 수학 문제에서 새 결과 3개를 얻었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "256비트 키 하나를 푸는 데 드는 계산 (Kaiyi Zhang 추정)",
+			"caption": [
+				{
+					"text": "256비트 키 하나를 푸는 데 드는 계산 (Kaiyi Zhang 추정)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새 방법은 키가 길어질수록 기존 공격보다 유리해지는 방식입니다. 저자는 일반 타원곡선에서 이런 공격법이 공개된 건 처음이라고 설명했고, 비트코인 코어 개발자 Matt Corallo는 \"타원곡선 암호의 갑옷에 생긴 아주 큰 이론적 틈\"이라고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "하지만 지금 쓰는 256비트 키에서는 저자 스스로 2¹⁵¹번쯤 계산해야 한다고 추정했습니다. 지금 가장 빠른 공격법(Pollard rho)은 2¹²⁸번입니다. 블록스트림 CEO Adam Back은 새 방법이 앞서려면 키가 2만 비트는 넘어야 한다고 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 포인트도 있습니다. 논문 저장소는 이 논문을 대부분 AI가 썼고, 사람이 확인하고 이해까지 한 부분은 아직 없다고 밝혔습니다. 독립 검토도 기다리는 중입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "수학 증명을 컴퓨터로 검사하는 도구(Lean)로 확인한 건 키가 길수록 유리해지는 알고리즘이 존재한다는 부분까지입니다. 2¹⁵¹번이라는 추정의 바탕인 구체적인 수치는 글로 쓴 증명만 있고, 컴퓨터 검사는 거치지 않았습니다. 암호 라이브러리 개발자 Paul Miller는 Lean 증명을 검사해 보고 \"진짜로 보인다\"고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Zhang은 일을 나눠 맡는 보조 AI(서브에이전트) 32개를 켜고, 월 200달러(약 27만 원) Pro 요금제에서 평소 주간 사용 한도의 약 9배를 썼다고 합니다. 이전 GPT 버전으로는 같은 문제에서 성과가 없었는데, 이번에는 첫 새 알고리즘이 10시간 만에 나왔습니다. 자신의 가장 큰 기여로는 기존 방식은 막다른 길이니 아예 쓰지 말라고 요청한 것을 꼽았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그는 12월 15일 아침 OpenAI 계정이 정지돼 다른 계정으로 바꿔 마무리했다고 합니다. 정지 이유는 아직 알려지지 않았습니다. OpenAI와 Anthropic은 12월 5일 공동성명에서 널리 쓰이는 암호를 공격하는 데 모델이 쓰이지 않도록 안전장치를 늘리겠다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "양자컴퓨팅 연구자인 텍사스대 Scott Aaronson 교수는 \"비트코인이 지금 당장 위험한 건 아니다\"라면서도 \"위험해지려면 이제 얼마나 조금만 더 나아지면 되는지 아느냐\"고 했습니다. Zhang은 당장은 같은 방식에서 키를 더 길게 쓰고(RSA-3072, P-384), 길게는 양자내성암호(양자컴퓨터로도 풀기 어렵게 다른 수학 원리로 만든 암호)로 옮기라고 권했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국내 거래소 업비트는 이 논문이 나오기 전인 12월 15일 보고서에서, 12월 10일 기준으로 비트코인 서명을 실용적인 방법으로 무력화한 사례는 공개적으로 확인되지 않았다고 설명했습니다. 예방 조치로 콜드월렛의 비트코인을 공개키가 블록체인에 드러나지 않은 새 주소로 옮겼다고도 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic과 OpenAI가 "
+				},
+				{
+					"text": "미공개 모델로 찾았다는 타원곡선 암호의 약점",
+					"href": "https://www.zero0ne.dev/blog/2026-12-08-nyt-ecc-weakness"
+				},
+				{
+					"text": "과 같은 것인지는 확인되지 않았습니다. 다만 이번에는 누구나 구독할 수 있는 모델에서 연구자 한 명이 나흘 만에 낸 결과라, 암호를 바꾸는 일을 양자컴퓨터가 나올 때까지 미뤄 둘 수는 없을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Kaiyi Zhang 해설 글",
+					"href": "https://kaiyizhang.com/articles/discrete-logarithms.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "논문과 Lean 증명 (CC BY 4.0)",
+					"href": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "Scott Aaronson",
+					"href": "https://scottaaronson.blog/?p=10496"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bitcoin Magazine",
+					"href": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI타임스",
+					"href": "https://www.aitimes.com/news/articleView.html?idxno=218549"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "업비트 보고서",
+					"href": "https://static.dunamu.com/assets/esg/archive/Upbit_Security_Report_KOR.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "타원곡선 암호 공격 논문 첫 장 (Kaiyi Zhang)",
+			"url": "/blog/2026-12-17-astra-ecc-paper/4ab7803593ea15500df4e845.png"
+		},
+		{
+			"kind": "png",
+			"caption": "256비트 키 하나를 푸는 데 드는 계산 (Kaiyi Zhang 추정)",
+			"url": "/blog/2026-12-17-astra-ecc-paper/e314c82d6de91a1143b4acb7.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-17-astra-ecc-paper",
+		"bodySha256": "7e2497db3530e411783342eb72b850260fa52d2408b97a200b1f1ad5afe458cf",
+		"source": "dashboard",
+		"savedAt": "2026-12-17T04:14:33.138+00:00"
+	}
+}
