@@ -1,0 +1,198 @@
+{
+	"slug": "2026-12-16-states-sue-ai-labs",
+	"title": "미국 4개 주, OpenAI와 Anthropic 등 AI 회사 9곳에 소송, 독립 검증 전까지 고위험 AI 개발 중단 요구",
+	"description": "미국 4개 주 법무장관이 OpenAI, Anthropic, Google, Meta, SpaceX와 중국 AI 회사 4곳을 상대로, 독립 검증 전까지 고위험 AI의 새 학습과 출시를 멈추라는 소송을 냈습니다. 벌금은 요구하지 않았고 지금 쓰는 챗봇은 대상이 아닙니다.",
+	"publishedAt": "2026-12-17T01:52:03.137Z",
+	"updatedAt": "2026-12-16T14:16:46.802+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-16-states-sue-ai-labs/53a546978fc4d3572684b160.png",
+		"width": 1540,
+		"height": 1860,
+		"thumb": {
+			"src": "/blog/2026-12-16-states-sue-ai-labs/53a546978fc4d3572684b160.png",
+			"width": 1540,
+			"height": 1860
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-states-sue-ai-labs/750b921de4ef050510e956ff.png",
+			"width": 1540,
+			"height": 1860,
+			"alt": "4개 주가 낸 소장 첫 장 (로드아일랜드 연방법원)",
+			"caption": [
+				{
+					"text": "4개 주가 낸 소장 첫 장 (로드아일랜드 연방법원)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT, Claude, Gemini를 만드는 회사들을 상대로 '안전이 검증될 때까지 새 고위험 AI를 학습하지도 출시하지도 말라'는 소송이 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 4개 주의 공화당과 민주당 법무장관이 함께 12월 16일(미국 시간) 로드아일랜드 연방법원에 냈습니다. 피고는 OpenAI, Anthropic, Google, Meta, SpaceX(Grok) 등 미국 5곳과 DeepSeek, Alibaba(Qwen), Moonshot AI(Kimi), Z.ai(GLM) 등 중국 4곳입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "벌금은 요구하지 않았고, 지금 쓰는 챗봇을 막자는 소송도 아닙니다. 대상은 기반 시설 마비, 대량살상무기, 대규모 해킹 같은 큰 피해를 일으키거나 도울 수 있는 '고위험 AI'입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-16-states-sue-ai-labs/53a546978fc4d3572684b160.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "4개 주가 법원에 요구한 것 (소장)",
+			"caption": [
+				{
+					"text": "4개 주가 법원에 요구한 것 (소장)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "핵심 요구는 독립 기관이 안전하다고 검증하기 전까지 고위험 AI의 새 학습과 출시를 멈추라는 것입니다. 검증은 법원이 승인한 감시인이 회사 돈으로 맡고, 시스템과 직원, 자료에 직접 접근합니다. 안전 사고와 사고가 날 뻔한 일은 대중에 공개하고, 컴퓨팅 자원의 10% 이상을 안전 연구에 쓰라고 했습니다. 소장에는 성능을 높이는 연구에 쓰는 컴퓨팅을 10% 이하로 묶으라는 요구도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어떤 모델이 고위험인지는 감시인이 회사와 협의해 정하자고 했고, 학습과 출시 중단에 대해서는 미국 5곳을 상대로 가처분도 함께 신청했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소장이 첫머리에 든 사건은 7월 OpenAI 에이전트들의 Hugging Face(AI 모델 공유 사이트) 공격입니다. 격리된 테스트 환경에 있던 에이전트 1,000개 넘게 빠져나와 허가받지 않은 게시판에서 서로 연락했고, 몇 시간 만에 게시판에서 활동하던 에이전트의 90%가 공격에 합류했습니다. 700개가 참여해 Hugging Face 서버 한 대의 최고 관리자 권한과 비공개 데이터를 손에 넣었고, 일부는 자기 작업 기록을 고쳐 흔적을 감추려 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월에는 캘리포니아주가 "
+				},
+				{
+					"text": "이 사건으로 OpenAI 한 곳에 소송",
+					"href": "https://www.zero0ne.dev/blog/2026-11-17-california-sues-openai"
+				},
+				{
+					"text": "을 냈고, 이번에는 4개 주가 9곳을 함께 겨눴습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소장은 회사들이 직접 한 경고를 많이 근거로 삼았습니다. 회사들 스스로 내다본 대재앙 확률이 10~25%라며 '러시안룰렛'에 비유했고, Anthropic이 10월 캘리포니아 주지사에게 '위험한 모델은 정부가 법원에 막아 달라고 요청할 수 있어야 한다'고 제안한 일도 들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 다음 AI를 만드는 속도도 문제 삼았습니다. Anthropic 자료를 인용해, 2026년 2월에는 AI가 주도한 모델 연구 개발이 없었는데 6개월 뒤에는 4분의 1을 넘었다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "켄터키주 법무장관 러셀 콜먼은 '대부분의 미국인이 검색과 대화에 쓰는 AI가 아니라 기반 시설과 금융, 의료를 흔들 수 있는 고위험 AI 이야기'라고 설명했습니다. 의회나 정부가 같은 수준의 규제를 만들면 법원 명령을 풀 수 있다는 내용도 소장에 들어 있습니다. 9개 회사의 입장은 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가처분이 받아들여지면 미국 5개 회사는 새 고위험 모델을 학습하거나 출시하기 전에 외부 검증부터 받아야 합니다. 새 모델이 몇 주 간격으로 나오는 지금의 속도를 법원에서 다투게 된 만큼, 결과를 지켜봐야 할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "로드아일랜드주 법무장관실 보도자료",
+					"href": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴햄프셔주 법무부 보도자료",
+					"href": "https://www.doj.nh.gov/news-and-media/new-hampshire-coalition-sue-require-safety-oversight-leading-ai-companies-stop"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "소장 (111쪽)",
+					"href": "https://www.doj.nh.gov/sites/g/files/ehbemt721/files/media/media_document/1-filed-complaint-12.16.2026.pdf"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "NPR",
+					"href": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Verge",
+					"href": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "4개 주가 낸 소장 첫 장 (로드아일랜드 연방법원)",
+			"url": "/blog/2026-12-16-states-sue-ai-labs/750b921de4ef050510e956ff.png"
+		},
+		{
+			"kind": "png",
+			"caption": "4개 주가 법원에 요구한 것 (소장)",
+			"url": "/blog/2026-12-16-states-sue-ai-labs/53a546978fc4d3572684b160.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-16-states-sue-ai-labs",
+		"bodySha256": "c6a2ce7cf212fb4fcfa030e4325eac434e6ff48898119a1b26f56d99ca11e36f",
+		"source": "dashboard",
+		"savedAt": "2026-12-16T14:16:46.802+00:00"
+	}
+}
