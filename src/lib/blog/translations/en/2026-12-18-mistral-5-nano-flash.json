@@ -1,0 +1,320 @@
+{
+	"slug": "2026-12-18-mistral-5-nano-flash",
+	"title": "Mistral releases open-source Mistral 5 Flash and Nano; Flash outscores Claude Opus 5.5 on a PDF work benchmark at 1/33 the output price",
+	"description": "Mistral has released Mistral 5 Flash and Nano, open-source models trained with NVIDIA. Flash scored 27.0% on GDP.pdf, higher than Claude Opus 5.5, and costs $0.60 per million output tokens. Nano runs on a single GPU.",
+	"publishedAt": "2026-12-17T18:49:35.271Z",
+	"updatedAt": "2026-12-17T18:45:25.04+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg",
+		"width": 1660,
+		"height": 1036,
+		"thumb": {
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg",
+			"width": 1660,
+			"height": 1036
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/4685bc3a30324582efe212d9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Mistral 5 launch video (Mistral)",
+			"caption": [
+				{
+					"text": "Mistral 5 launch video (Mistral)"
+				}
+			],
+			"poster": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Mistral has released Mistral 5 Flash and Nano, two open-source AI models. On a benchmark of work tasks based on long PDF documents, Flash scored higher than Claude Opus 5.5. Its output price is 1/33 of Opus 5.5's."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two models were released as a preview on December 17 (local time) and were trained with NVIDIA. The smaller model, Nano, runs on a single GPU, and its overall score is close to Claude Haiku 5.5's."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model files are on Hugging Face. The models can also be used right away through the Mistral API, OpenRouter and the paid plans of Vibe, Mistral's AI app. Flash's API price is $0.21 per million input tokens and $0.60 per million output tokens."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/5e906be8fad060170e50c864.jpg",
+			"width": 1660,
+			"height": 1036,
+			"alt": "Artificial Analysis Intelligence Index v5.0.2 comparison (Mistral)",
+			"caption": [
+				{
+					"text": "Artificial Analysis Intelligence Index v5.0.2 comparison (Mistral)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Intelligence Index (v5.0.2) from Artificial Analysis, a company that evaluates AI models, Flash scores 40.4 overall and Nano 35.7. Flash is nearly level with DeepSeek V4.1 Flash 1214 (40.6), and Nano is close to Claude Haiku 5.5 (36.5). Mistral said Flash is about 33% smaller than the latest DeepSeek, GLM and Qwen models with similar scores."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both still trail the top open-source model, Kimi K3.1 Pro (46.5), and the top model overall, Claude Fable 5.2 (65). Mistral published these scores in its model cards and says Artificial Analysis measured them. As of early December 18, they had not yet appeared on the Artificial Analysis leaderboard."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/8577b1790ace3431792686d9.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "Mistral 5 benchmark video, GDP.pdf and Intelligence Index (Mistral)",
+			"caption": [
+				{
+					"text": "Mistral 5 benchmark video, GDP.pdf and Intelligence Index (Mistral)"
+				}
+			],
+			"poster": "/blog/2026-12-18-mistral-5-nano-flash/ede71ab9a0df6fe670cb0328.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The benchmark where Flash beat Claude is GDP.pdf. It was built by Surge AI, an AI data company, and has 100 tasks across 10 fields, with 4,592 pages of source PDFs in total. Each model attempts every task five times. The score is the share of attempts that pass every item in a detailed grading rubric."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Flash scored 27.0%, higher than Claude Opus 5.5 (26.2%), Sonnet 5.5 (25.8%) and Fable 5.2 (24.2%). The Claude scores match the Artificial Analysis leaderboard. The top score, 33.4%, is shared by Gemini 4 Neon (High) and GPT-6.3 Astra (Low)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/f8be9aba33a46042d3c2a38a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Mistral 5 Flash and Nano scores and prices compared (Mistral, each company's pricing page)",
+			"caption": [
+				{
+					"text": "Mistral 5 Flash and Nano scores and prices compared (Mistral, each company's pricing page)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both cost less than models with similar scores. Per million tokens, Flash costs $0.21 for input and $0.60 for output. Nano costs $0.105 for input and $0.30 for output."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Haiku 5.5, which scores close to Nano, costs $0.50 for output, so Nano is 40% cheaper. Claude Opus 5.5 costs $4 for input and $20 for output."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "DeepSeek released V4.1 Flash 1214 on December 14 at $1.20 for output (half that during off-peak hours). Mistral 5 Flash scores almost the same and costs half as much for output."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/1119058be3e2f70a5b007663.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Mistral 5 Nano model card (Hugging Face)",
+			"caption": [
+				{
+					"text": "Mistral 5 Nano model card (Hugging Face)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To run the models yourself, Nano needs a single NVIDIA H100 or H200 GPU. Flash needs eight H100s or two B200s. Both can read up to 1 million tokens at once and accept images as input. They support 49 languages, including Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The models are released under the Mistral License, a modified MIT license, so commercial use is allowed and there is no usage fee. However, companies with more than $1 billion in annual revenue, and businesses that sell access to the models through an API, need a separate agreement with Mistral."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon released Ergo, its first open-source model, on December 1. Mistral said Flash outperforms every open-source model built in the US, including Ergo (38.0)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-mistral-5-nano-flash/39f40451ec059baecdf9a9eb.jpg",
+			"width": 830,
+			"height": 518,
+			"alt": "CyberSecEval 4 refusal rates for attack requests (Mistral)",
+			"caption": [
+				{
+					"text": "CyberSecEval 4 refusal rates for attack requests (Mistral)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The safety results come from Mistral's own tests. According to the model card, the models refused 97.7–100% of cyberattack requests in StrongREJECT, JailbreakBench and AgentHarm. On CyberSecEval 4, Flash refused 82.3% of requests, more than DeepSeek V4.1 Flash 1214 (54.5%). Results from attack testing by outside experts are expected in early January."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For companies looking for an open-source model to run on their own servers, I think Nano, which fits on a single GPU, is a good first candidate to test."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Mistral 5. Nano and Flash (Mistral)",
+					"href": "https://mistral.ai/news/mistral-5/"
+				},
+				{
+					"text": ", model card: "
+				},
+				{
+					"text": "Flash",
+					"href": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Nano",
+					"href": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Mistral 5 launch video (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/93e73b07a8649638d0a2da7d.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Artificial Analysis Intelligence Index v5.0.2 comparison (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/5e906be8fad060170e50c864.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Mistral 5 benchmark video, GDP.pdf and Intelligence Index (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/ede71ab9a0df6fe670cb0328.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Mistral 5 Flash and Nano scores and prices compared (Mistral, each company's pricing page)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/3115cbab3d55b303d08dda5a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Mistral 5 Nano model card (Hugging Face)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/1119058be3e2f70a5b007663.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "CyberSecEval 4 refusal rates for attack requests (Mistral)",
+			"url": "/blog/2026-12-18-mistral-5-nano-flash/39f40451ec059baecdf9a9eb.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-mistral-5-nano-flash",
+	"sourceSha256": "e689c9a1337e8d8167d7c1aec0967aeda559183cc15bf393962d178c038cd613",
+	"sourceUpdatedAt": "2026-12-17T18:45:25.04+00:00",
+	"translationPublishedAt": "2026-12-17T18:54:00.140Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T18:54:00.140Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-17T18:54:10.490Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-18-mistral-5-nano-flash/5e906be8fad060170e50c864.jpg",
+				"translated": "/blog/2026-12-18-mistral-5-nano-flash/5e906be8fad060170e50c864.jpg",
+				"sourceSha256": "5e906be8fad060170e50c86497818df6267d779ec9e3ddb66d8826dbbc0aa29a",
+				"translatedSha256": "5e906be8fad060170e50c86497818df6267d779ec9e3ddb66d8826dbbc0aa29a"
+			},
+			{
+				"source": "/blog/2026-12-18-mistral-5-nano-flash/3115cbab3d55b303d08dda5a.png",
+				"translated": "/blog/2026-12-18-mistral-5-nano-flash/f8be9aba33a46042d3c2a38a-en.png",
+				"sourceSha256": "3115cbab3d55b303d08dda5a9864ae00b3477794fb4744ddff7e1a1d574068f6",
+				"translatedSha256": "f8be9aba33a46042d3c2a38af82b1ebd68a54057d70b6059ddb9e37709dd2828"
+			},
+			{
+				"source": "/blog/2026-12-18-mistral-5-nano-flash/1119058be3e2f70a5b007663.png",
+				"translated": "/blog/2026-12-18-mistral-5-nano-flash/1119058be3e2f70a5b007663.png",
+				"sourceSha256": "1119058be3e2f70a5b00766331049a08842f9dc93c1946254473012a287b510a",
+				"translatedSha256": "1119058be3e2f70a5b00766331049a08842f9dc93c1946254473012a287b510a"
+			},
+			{
+				"source": "/blog/2026-12-18-mistral-5-nano-flash/39f40451ec059baecdf9a9eb.jpg",
+				"translated": "/blog/2026-12-18-mistral-5-nano-flash/39f40451ec059baecdf9a9eb.jpg",
+				"sourceSha256": "39f40451ec059baecdf9a9ebb5131175e7d4e513b6b070effc328778058ce2b0",
+				"translatedSha256": "39f40451ec059baecdf9a9ebb5131175e7d4e513b6b070effc328778058ce2b0"
+			}
+		]
+	}
+}
