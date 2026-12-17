@@ -1,0 +1,237 @@
+{
+	"slug": "2026-12-17-ai-shredded-docs",
+	"title": "GPT-6.3 Astra puts four security-shredded documents back together in 20 minutes, and the video draws 46 million views",
+	"description": "Stanford student Thijs Simonian posted a video of GPT-6.3 Astra reassembling four documents cut up by a P-4 security shredder in 20 minutes. The 20 minutes is the time the model took to put them together. A person spread out and photographed the pieces. It is not yet known whether anyone else has reproduced the result.",
+	"publishedAt": "2026-12-17T03:02:06.733Z",
+	"updatedAt": "2026-12-17T02:19:12.943+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-ai-shredded-docs/6281a968371d273c86aa06aa.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Video of the shredded-document reconstruction experiment (Thijs Simonian)",
+			"caption": [
+				{
+					"text": "Video of the shredded-document reconstruction experiment (Thijs Simonian)"
+				}
+			],
+			"poster": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A video of GPT-6.3 Astra putting four security-shredded documents back together in 20 minutes has passed 46 million views on X."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the New York Post, the video was posted by Thijs Simonian, a Stanford computer science student and former OpenAI intern. On December 15 (US time), Simonian put a fake Social Security card (the US counterpart to Korea's resident registration card), a W-9 tax form, an invoice and a photo of a dog through a P-4 shredder. Simonian then photographed the jumbled pieces with an iPhone and gave them to Astra. Astra was reportedly not told how many documents there were or what they were."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The result in the video has gaps here and there. But the name and number on the card, and even the address on the form, can be read."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-ai-shredded-docs/f898134aed2d5d61f12c4b38.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Spreading out the pieces and photographing them with an iPhone (Thijs Simonian)",
+			"caption": [
+				{
+					"text": "Spreading out the pieces and photographing them with an iPhone (Thijs Simonian)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A few points are worth checking. First, the 20 minutes is the time the model took to put the pieces together. It does not include the preparation: spreading the pieces out one by one by hand so they did not overlap, and photographing both sides. The US tech outlet TechRadar also pointed this out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Second, this is still one person's experiment. It is not yet known whether anyone else has gotten the same result. Simonian said the model was told only 'this is a pile of shredded pieces,' but the full prompt has not been released. OpenAI has not yet commented."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-17-ai-shredded-docs/bad29892580f989997f1a6cb-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Maximum particle size by shredder security level (HSM, New York Post)",
+			"caption": [
+				{
+					"text": "Maximum particle size by shredder security level (HSM, New York Post)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "P-4 is the fourth of seven paper-shredding levels in the German standard DIN 66399. Each piece is no larger than 160mm². German shredder maker HSM classifies it as the level for especially sensitive personal data, such as pay slips. The pieces in this experiment were about 4mm wide and about 13mm long."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Simonian said P-4 is the level companies and governments most often recommend for disposing of sensitive personal and financial information. With good enough scans and enough time, Simonian said, P-5 (30mm² or less), and perhaps even P-6 (10mm² or less), would also be possible. This part has not yet been shown in an experiment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reconstructing shredded documents is not new in itself. In 2011, DARPA, the US Defense Department's research agency, held a shredded-document reconstruction challenge. The winning team built its own computer vision program and had people check the results. It spent about 600 hours over 33 days to reassemble five documents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What has changed is that this was done without a purpose-built program, using an AI model available with ChatGPT Plus (₩29,000 a month in Korea) or higher. Forensic document examiner Kevin Kulbacki told the New York Post that a higher level of security than before may be needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I used to assume that paper with personal information on it was dealt with once it went into the shredder. I think it is time to rethink that. GPT-6.3 Astra is a model OpenAI released on December 11. It understands video and audio directly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Thijs Simonian on X (December 15)",
+					"href": "https://x.com/thijs/status/2132926162313920640"
+				},
+				{
+					"text": ", report: "
+				},
+				{
+					"text": "New York Post",
+					"href": "https://nypost.com/2026/12/16/business/new-chatgpt-model-reconstructs-shredded-documents-including-a-social-security-card-and-an-irs-form-raising-security-alarms/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechRadar",
+					"href": "https://tech.yahoo.com/ai/chatgpt/articles/gpt-6-3-astra-just-120005452.html"
+				},
+				{
+					"text": ", shredding levels: "
+				},
+				{
+					"text": "HSM",
+					"href": "https://uk.hsm.eu/en/shredding/other/information-about-data-protection/legal/security-levels"
+				},
+				{
+					"text": ", DARPA challenge: "
+				},
+				{
+					"text": "DARPA report",
+					"href": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/DARPA/15-F-0059_SHREDDER_CHALLENGE_FISCAL_YEAR_2012_RPT.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/?p=462673"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video of the shredded-document reconstruction experiment (Thijs Simonian)",
+			"url": "/blog/2026-12-17-ai-shredded-docs/edf13332cd9581b65d3ffa40.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Spreading out the pieces and photographing them with an iPhone (Thijs Simonian)",
+			"url": "/blog/2026-12-17-ai-shredded-docs/f898134aed2d5d61f12c4b38.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Maximum particle size by shredder security level (HSM, New York Post)",
+			"url": "/blog/2026-12-17-ai-shredded-docs/d89a22f07960f56b0623ddb2.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-ai-shredded-docs",
+	"sourceSha256": "a40553a2beb3fbd771c53946bf09d237311bdb86d65e8579a4110d687a33792b",
+	"sourceUpdatedAt": "2026-12-17T02:19:12.943+00:00",
+	"translationPublishedAt": "2026-12-17T03:05:49.172Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T03:05:49.172Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-17T03:05:59.678Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-17-ai-shredded-docs/f898134aed2d5d61f12c4b38.jpg",
+				"translated": "/blog/2026-12-17-ai-shredded-docs/f898134aed2d5d61f12c4b38.jpg",
+				"sourceSha256": "f898134aed2d5d61f12c4b38cd40d5753a1bdf12033470d8e1316967311f5743",
+				"translatedSha256": "f898134aed2d5d61f12c4b38cd40d5753a1bdf12033470d8e1316967311f5743"
+			},
+			{
+				"source": "/blog/2026-12-17-ai-shredded-docs/d89a22f07960f56b0623ddb2.png",
+				"translated": "/blog/2026-12-17-ai-shredded-docs/bad29892580f989997f1a6cb-en.png",
+				"sourceSha256": "d89a22f07960f56b0623ddb23903ee622432f9f8087b7f1e4d018a6ff7822b10",
+				"translatedSha256": "bad29892580f989997f1a6cbffb05603faed9417b1e5b80f2f02e91641eaae9c"
+			}
+		]
+	}
+}
