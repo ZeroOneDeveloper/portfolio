@@ -1,0 +1,241 @@
+{
+	"slug": "2026-12-17-talk-jassy",
+	"title": "Amazon CEO Andy Jassy says 5 to 6 engineers using AI did in 65 days what took 40 people a year",
+	"description": "Amazon CEO Andy Jassy said on the All-In podcast that development teams will get smaller and take on several roles at once. His example was a Bedrock engine rebuild that would normally take 40 people a year. Five to six engineers who used AI heavily did it in 65 days. He named cybersecurity as the risk that worries him most right now.",
+	"publishedAt": "2026-12-17T01:42:08.076Z",
+	"updatedAt": "2026-12-16T20:49:28.565+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-17-talk-jassy/03ce1ca9610dbd00546a7cc7.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-17-talk-jassy/03ce1ca9610dbd00546a7cc7.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-talk-jassy/0a7b91027e2ae6e52ac6c737.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Andy Jassy on development teams getting smaller (All-In)",
+			"caption": [
+				{
+					"text": "Andy Jassy on development teams getting smaller (All-In)"
+				}
+			],
+			"poster": "/blog/2026-12-17-talk-jassy/03ce1ca9610dbd00546a7cc7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon CEO Andy Jassy expects development teams to become smaller than they are today. He thinks teams that cover several roles at once will build most products. Development organizations will not disappear, but they will change a lot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a 1-hour, 6-minute conversation between Amazon CEO Andy Jassy and co-host David Friedberg on the US podcast All-In, posted on December 16 (US time). Jassy joined Amazon in 1997, led its cloud business AWS from the start in 2003, and has been CEO since 2021."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Friedberg raised a view he has heard: as AI models get better, company IT departments and software development will come to an end. Jassy answered that they will change a lot but will not disappear."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "His example was Bedrock, the AWS service for choosing and using AI models. AWS built it very quickly while AI was growing explosively, and after about two years the underlying engine had to be rebuilt. Jassy said that in cases like this, about 40 people would normally form a separate team and spend a year on it. He compared the work to rebuilding the engine of a plane flying at 30,000 feet, which is nerve-racking. This time, AWS pulled 5 to 6 engineers who use AI heavily out of the team, and they built the new engine in about 65 days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He gave another example. Adding document writing, spreadsheet and presentation features to Amazon Quick, the AI assistant for work, took 3 to 4 people two weeks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said that as a company grows, work gets split so finely that one product manager may handle only the pricing of a single product. He expects AI models to change that. Still, he said people are needed to fit the pieces together, judge what customers care about, and create remarkable customer experiences. Development teams will remain, but they will look different from today."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think people who can combine several kinds of work with AI will be in more demand than people who go deep on a single role."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-talk-jassy/235108142734558f081705a7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Andy Jassy on competitor analysis that took a week now taking seconds (All-In)",
+			"caption": [
+				{
+					"text": "Andy Jassy on competitor analysis that took a week now taking seconds (All-In)"
+				}
+			],
+			"poster": "/blog/2026-12-17-talk-jassy/bb10245f986f589c748d19ea.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jassy said the pace of technological progress is breathtaking. He pointed to how much new code AI agents (AI that handles assigned tasks on its own) now write, and how they solve problems that used to take weeks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "His example was competitor analysis. In the past, he would ask his team which company had the best product in a given category, how the products differed and which was better, and where Amazon's product would stand if it had one. That work used to take a few smart employees a week. Now it takes seconds, sometimes a minute or two, and the results are fairly good."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He called it remarkable that AI is now solving even math problems people had worked on for years. But he added that this is not a time when people are no longer needed. Even the best products today are built by people fitting the pieces together. What has changed is that the starting point is very different from before."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-17-talk-jassy/1a84b5a167e12e50959d8611.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Andy Jassy on cyber risk as his biggest worry right now (All-In)",
+			"caption": [
+				{
+					"text": "Andy Jassy on cyber risk as his biggest worry right now (All-In)"
+				}
+			],
+			"poster": "/blog/2026-12-17-talk-jassy/7de06d5f68ab2b4afcc5ed0e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He named cybersecurity as the risk that worries him most right now. He said a malicious AI taking over the internet is possible, but models are not there yet. Cyber risk, by contrast, is not theoretical."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Companies that use the latest models to find security holes (vulnerabilities) in their own software say they now find exponentially more of them than before. The problem is that making a fix (patch) for a hole is not the end. The fix also has to be deployed. According to Jassy, at most companies the software is so intertwined that deployment takes weeks, and at large companies it often takes months. He said this is a problem everyone should be worried about now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also said companies using older encryption should move quickly to methods that are hard to break even with quantum computers. He said most of what Amazon and AWS have built already works that way. But he added that there is no need to panic right now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AWS part of the conversation brought big numbers. Three years into the generative AI boom, AWS's AI revenue alone has passed $25 billion on an annualized basis (recent revenue scaled up to a full year). He said that is about 440 times faster than AWS's first three years, when annualized revenue was $57 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Based on this, he expects AWS to pass $1 trillion in annual revenue within the next 10 to 20 years. He also said every app and customer experience we know today will be rebuilt in new ways within 3 to 5 years. Amazon has set this year's capital spending at about $220 billion and plans to spend considerably more next year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said efforts to ban open-source models by law would be a very big mistake. If AI this powerful were concentrated in a few companies, he said, it would be risky for security, control, cost, decision-making and the pace of innovation. He asked listeners to imagine a world with only Windows and no Linux. He also expects that in a few years people will choose among 6 to 8 Western models of similar capability, depending on the use."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "cvQpGNXe4kw",
+			"title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+			"thumbnail": {
+				"src": "/blog/2026-12-17-talk-jassy/3a293aa323da0dca1b208427.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "All-In Podcast YouTube",
+					"href": "https://www.youtube.com/watch?v=cvQpGNXe4kw"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Andy Jassy on development teams getting smaller (All-In)",
+			"url": "/blog/2026-12-17-talk-jassy/03ce1ca9610dbd00546a7cc7.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Andy Jassy on competitor analysis that took a week now taking seconds (All-In)",
+			"url": "/blog/2026-12-17-talk-jassy/bb10245f986f589c748d19ea.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Andy Jassy on cyber risk as his biggest worry right now (All-In)",
+			"url": "/blog/2026-12-17-talk-jassy/7de06d5f68ab2b4afcc5ed0e.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-17-talk-jassy",
+	"sourceSha256": "2b4356bbd8f4065386276cb9350cb56f0adf7ed9b435efbc4cf69fd0d3745c02",
+	"sourceUpdatedAt": "2026-12-16T20:49:28.565+00:00",
+	"translationPublishedAt": "2026-12-17T01:47:21.145Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-17T01:47:21.145Z"
+	}
+}
