@@ -1,0 +1,580 @@
+{
+	"slug": "2026-12-19-gemini-helium",
+	"title": "Google Gemini Helium 출시, Claude Opus 5.5와 같은 독립 평가 점수에 과제당 비용은 3분의 1 이하",
+	"description": "Google이 12월 18일(미국 시간) Gemini Helium을 출시했습니다. Artificial Analysis 지능 지수 55점으로 Claude Opus 5.5와 같고, 과제당 비용은 3.80달러로 Opus 5.5의 3분의 1 이하입니다. API 값은 Gemini 4 Hydrogen과 같은 100만 토큰당 입력 1.50달러, 출력 7.50달러입니다.",
+	"publishedAt": "2026-12-18T17:38:24.301Z",
+	"updatedAt": "2026-12-18T17:35:05.23+00:00",
+	"readingMinutes": 8,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/9c42ca7283edc1d384d96101.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "같은 미로를 푸는 Gemini Helium과 Gemini 4 Hydrogen (Google)",
+			"caption": [
+				{
+					"text": "같은 미로를 푸는 Gemini Helium과 Gemini 4 Hydrogen (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google의 새 모델 Gemini Helium이 독립 평가에서 Claude Opus 5.5와 같은 점수를 받았습니다. 과제 하나를 푸는 비용은 3분의 1 이하입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 12월 18일(미국 시간) 출시했고, Artificial Analysis 지능 지수 55점으로 Opus 5.5, Gemini 4 Carbon과 같습니다. 과제당 비용은 3.80달러(약 5,100원)로 Opus 5.5의 12.22달러보다 훨씬 낮습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 같은 미로를 두 모델에 풀게 한 비교로, Helium은 생각을 가장 적게 하는 설정으로 6.1초, 기존 Gemini 4 Hydrogen은 가장 높은 설정(xhigh)으로 73.2초가 걸렸습니다. Gemini 앱과 API에서 바로 쓸 수 있고, API 값은 Hydrogen과 같은 100만 토큰당 입력 1.50달러(약 2,000원), 출력 7.50달러(약 1만 원)입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gemini-helium/d87e0ba25b51464beefc88ae.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis 지능 지수와 과제당 비용, 시간 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Artificial Analysis 지능 지수와 과제당 비용, 시간 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis의 지능 지수에서 Gemini Helium(xhigh)은 55점으로, Claude Opus 5.5와 같고 Gemini 4 Hydrogen(50점)보다 5점 높습니다. 과제당 비용은 3.80달러, 시간은 11.0분으로 Opus 5.5(12.22달러, 29.1분)보다 싸고 빠릅니다. 다만 54점인 GPT-6.2 Sol은 과제당 1.14달러로 더 쌉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "약점도 있습니다. 모르는 문제에 답을 지어내는 비율(환각률)이 Hydrogen의 8%에서 18%로 두 배 넘게 늘었다고 Artificial Analysis는 평가했습니다. 그래도 Claude Opus 5.5(50%), GPT-6.2 Sol(55%)보다는 낮습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/b6657137fd49dc62a7ccf436.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "3D 주차 퍼즐을 푸는 Helium과 Hydrogen (Google)",
+			"caption": [
+				{
+					"text": "3D 주차 퍼즐을 푸는 Helium과 Hydrogen (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/769b427ca2440f73efb32bf2.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 순위 사이트 Arena의 에이전트 평가(Agent Arena Index)에서도 1,284점으로, 같은 xhigh 단계의 Gemini 4 Hydrogen(1,265점)보다 19점 높았습니다. Arena는 Hydrogen보다 비용이 17% 적고 43% 빠르며, 이 순위에서 두 번째로 빠른 모델이라고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Google이 3D 주차 퍼즐 5개를 두 모델에 풀게 한 비교입니다. 위에서 찍은 보드 화면만 보고 풀었고, Helium이 15.9% 빨리 끝내면서 토큰은 30.2% 덜 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/f666194153ea2f399cf69b68.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Google Playground에서 만든 하늘 섬 3D 경기장 (Google)",
+			"caption": [
+				{
+					"text": "Google Playground에서 만든 하늘 섬 3D 경기장 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/11dfb4432b98128ba2407600.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "웹사이트와 앱을 만드는 실력을 겨루는 Arena의 Code Arena: WebDev 순위에서는 1,755점으로 Hydrogen(1,699점)보다 56점 올랐고, 상위 10개 모델 중 가장 빠르다고 Google은 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Google의 실험용 게임 제작 서비스 Google Playground에서 프롬프트 하나로 하늘 섬 3D 경기장 3개를 만든 장면입니다. 그중 Brasswork Bastion은 Hydrogen보다 전체 시간이 36.1% 짧았고, 입력 토큰은 56.7% 덜 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gemini-helium/0c07e53430317cf8a91167e6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API 값 비교 (Google, Anthropic)",
+			"caption": [
+				{
+					"text": "API 값 비교 (Google, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API 값은 100만 토큰당 입력 1.50달러(약 2,000원), 출력 7.50달러(약 1만 원)로 Gemini 4 Hydrogen과 같습니다. Claude Opus 5.5(입력 4달러, 출력 20달러)보다 약 2.7배 싸고, Gemini 4 Neon(3달러, 15달러)의 절반이며, Claude Sonnet 5.5(2달러, 10달러)보다도 쌉니다. Gemini API 무료 등급에서도 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis 측정으로도 기본 설정(high)에서 50점으로 Hydrogen의 최고 점수와 같았고, 과제당 비용은 2.28달러로 Hydrogen(3.61달러)보다 약 37% 낮았습니다. Opus 5.5와 같은 점수가 나오는 만큼, 많은 양을 돌리는 업무라면 Helium부터 검토하게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/720d9b535b5067339a64e7b0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Helium 테스터 25개가 동시에 찾은 게임 버그 (Google)",
+			"caption": [
+				{
+					"text": "Helium 테스터 25개가 동시에 찾은 게임 버그 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/c30ec849976dab23fa8f5d66.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google이 Helium에 맡기려는 일 중 하나는 하위 에이전트입니다. 큰 모델이 계획을 세우면, 여러 Helium이 자료 조사, 파일 찾기, 구현을 동시에 나눠 맡는 방식입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 Gemini 4 Neon이 Helium 테스터 25개를 동시에 띄워 3D 웹 게임의 버그를 찾게 했습니다. Neon이 보고를 정리해 실제 버그 4개를 고쳤고, 브라우저에서 다시 확인해 모두 고쳐진 것을 검증했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/29642ddc01bb4c5217674ff3.mp4",
+			"width": 1728,
+			"height": 1080,
+			"alt": "커피숍 로고 시안을 동시에 만드는 Helium (Google)",
+			"caption": [
+				{
+					"text": "커피숍 로고 시안을 동시에 만드는 Helium (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/b6c7870cdf6fd2d0e021c338.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "하위 에이전트 여러 개가 커피숍 로고 시안을 동시에 그리고, 마음에 드는 시안을 골라 다시 맡기는 과정도 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/703da07525d4587a9c7bbd83.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Helium으로 주말 동안 만든 걷는 공룡 로봇 (Google)",
+			"caption": [
+				{
+					"text": "Helium으로 주말 동안 만든 걷는 공룡 로봇 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/b39e7fab7fc179094cc2156a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코딩에서는 시키지 않은 일을 덜 합니다. Google 내부 평가에서 Hydrogen보다 요청하지 않은 행동은 절반 넘게, 사실이 아닌 주장을 지어내는 경우는 절반 가까이 줄었고, 개발자가 수정을 취소하거나 되돌린 경우는 40% 줄었습니다. 터미널 명령으로 일을 처리하는 Terminal-Bench 4.1에서는 62%로 Hydrogen(55%)보다 높고 Claude Opus 5.5(59%)보다 조금 앞선다고 Artificial Analysis는 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Google Antigravity에서 Helium으로 부품 설계, Raspberry Pi 배선, 걷기 학습까지 진행해 주말 동안 걷는 Chrome 공룡 로봇을 만든 과정입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/5f58a4d4406c4c8520a31fc9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "국립공원 사진 1만 장으로 본 모자 쓰는 사람의 변화 (Google)",
+			"caption": [
+				{
+					"text": "국립공원 사진 1만 장으로 본 모자 쓰는 사람의 변화 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/98780263aa341e5aced31258.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "업무 문서와 분석도 좋아졌습니다. Artificial Analysis의 업무 결과물 평가 AA-Briefcase에서 Elo 1,753점으로 Hydrogen보다 190점 높고 GPT-6.3 Astra(1,751점)와 비슷하며, 보고서와 발표 자료의 시각적 완성도 점수는 1위입니다. Google 발표 기준으로 어려운 추론 문제를 모은 HLE-Diamond는 64.7%로 Hydrogen(58.8%)보다 약 6%p 높았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 100년에 걸친 미국 국립공원 사진 1만 장 이상을 Helium으로 분석해, 사람들이 언제부터 모자를 덜 쓰게 됐는지 그래프로 만든 사례입니다. 1940년대에서 1960년대 사이에 뚜렷하게 줄었습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/4517908a95853ca3d4eab683.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "공개 이미지 1만 장을 분류한 자료 모음 (Google)",
+			"caption": [
+				{
+					"text": "공개 이미지 1만 장을 분류한 자료 모음 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/9e356fdd4598704ca1130c4b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "박물관의 공개 이미지 1만 장을 모아 색, 주제, 출처, 라이선스별로 분류하고 Google 시트로 정리한 사례도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/b6f49f0af063c1253f79ebeb.mp4",
+			"width": 1152,
+			"height": 720,
+			"alt": "농구 경기 영상으로 만든 3D 슛 차트 (Google)",
+			"caption": [
+				{
+					"text": "농구 경기 영상으로 만든 3D 슛 차트 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/e698ee53b27f98498f832f29.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "긴 자료를 다루는 능력도 올랐습니다. Google 발표 기준으로 25만 6,000에서 100만 토큰 길이의 자료에서 연결 관계를 따라가는 GraphWalks에서 86.8%로 Hydrogen(58.5%)보다 30%p 가까이 높았고, 도구를 여러 번 쓰는 긴 작업 평가 Agents' Last Exam은 74.3%(Hydrogen 67.3%)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 5분짜리 농구 경기 영상에서 모든 플레이와 시각을 기록해, 누르면 그 장면이 재생되는 3D 슛 차트를 만든 데모입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/934a34cbfde723e76b7a46bc.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Google Slides 도형으로 만든 34장 애니메이션 (Google)",
+			"caption": [
+				{
+					"text": "Google Slides 도형으로 만든 34장 애니메이션 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/52679745999fd65a9019529d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google Slides에서는 프롬프트 하나로 34장짜리 애니메이션 단편을 만들었습니다. 동영상을 넣지 않고 슬라이드 도형만 겹쳐 움직인 것입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Helium은 Google Workspace 일부 기능에도 Google AI Pro, Ultra 구독자와 기업 고객부터 순차 도입됩니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/1a89121e44ee18823b8d897f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "반려동물 보험을 비교하고 가입 정보를 채우는 Gemini (Google)",
+			"caption": [
+				{
+					"text": "반려동물 보험을 비교하고 가입 정보를 채우는 Gemini (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/c697e5cd22db00c0e0a2a05a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱에서는 더 빠르게 답하고, 여러 단계의 일을 더 안정적으로 끝낸다고 합니다. 영상에서는 Gmail에서 고양이 진료 기록을 찾고 반려동물 보험 상품을 비교한 뒤, 사용자의 허락을 받아 브라우저에서 가입 정보를 채우고 마지막 단계를 사용자에게 넘깁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 12월 15일(한국 시간) "
+				},
+				{
+					"text": "Gemini 에이전트",
+					"href": "https://zero0ne.dev/blog/2026-12-15-gemini-agent"
+				},
+				{
+					"text": "를 출시했는데, Helium은 이 에이전트의 기본 모델이 됩니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/ecb43f08501e7c41af7ef648.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "PDF 포트폴리오를 Google Slides로 바꾸는 Gemini (Google)",
+			"caption": [
+				{
+					"text": "PDF 포트폴리오를 Google Slides로 바꾸는 Gemini (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/747a9ba189b1b4f24771a18b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱에서 PDF 포트폴리오를 편집할 수 있는 Google Slides 발표 자료로 바꾸고, 참고 디자인에 맞춰 레이아웃을 고치면서 원래 작품 이미지는 그대로 두는 데모도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/cc1a749721556d2195bbbca5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Balloon Arcade에서 게임 감독을 맡은 Helium (Google)",
+			"caption": [
+				{
+					"text": "Balloon Arcade에서 게임 감독을 맡은 Helium (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/e9396e9f31d54d5182b0b099.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "게임 안에서 실시간으로 일하는 모습도 공개했습니다. Balloon Arcade라는 게임에서 Helium이 게임 감독을 맡아, 프롬프트를 넣을 때마다 속도, 소리, 움직임이 다른 함정과 추격자를 만들어 진행 중인 게임에 바로 넣습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "응답 속도가 중요한 작업을 기존 Flash 모델에서 옮겨 올 수 있도록, 추론을 가장 적게 하는 minimal 단계도 API에 다시 도입했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/bebc578cc16313f1d40dbf66.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Canvas로 만든 3D 크리스마스트리 꾸미기 (Google)",
+			"caption": [
+				{
+					"text": "Gemini Canvas로 만든 3D 크리스마스트리 꾸미기 (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/692582784325ad998f745a98.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google은 안전 수치도 함께 공개했습니다. 웹페이지나 문서에 숨긴 명령으로 AI를 조종하려는 공격(프롬프트 주입)을 15번까지 시도하는 평가에서 성공률은 1.3%로, Hydrogen(3.7%)과 같은 급 경쟁 모델(3.1~9.0%)보다 낮았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 앱은 모든 사용자에게 순차 제공되고, 무료 사용자는 질문에 맞을 때 자동으로 Helium이 선택됩니다. 영상은 Gemini Canvas로 만든 3D 크리스마스트리 꾸미기 화면입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing Gemini Helium (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+				},
+				{
+					"text": ", 평가: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://x.com/ArtificialAnlys/status/2133972228161327373"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Arena",
+					"href": "https://x.com/arena/status/2133970152219971841"
+				},
+				{
+					"text": ", 요금: "
+				},
+				{
+					"text": "Gemini API 요금표",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "같은 미로를 푸는 Gemini Helium과 Gemini 4 Hydrogen (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis 지능 지수와 과제당 비용, 시간 (Artificial Analysis)",
+			"url": "/blog/2026-12-19-gemini-helium/d87e0ba25b51464beefc88ae.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "3D 주차 퍼즐을 푸는 Helium과 Hydrogen (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/769b427ca2440f73efb32bf2.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Google Playground에서 만든 하늘 섬 3D 경기장 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/11dfb4432b98128ba2407600.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API 값 비교 (Google, Anthropic)",
+			"url": "/blog/2026-12-19-gemini-helium/0c07e53430317cf8a91167e6.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Helium 테스터 25개가 동시에 찾은 게임 버그 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/c30ec849976dab23fa8f5d66.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Helium으로 주말 동안 만든 걷는 공룡 로봇 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/b39e7fab7fc179094cc2156a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "국립공원 사진 1만 장으로 본 모자 쓰는 사람의 변화 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/98780263aa341e5aced31258.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "농구 경기 영상으로 만든 3D 슛 차트 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/e698ee53b27f98498f832f29.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Google Slides 도형으로 만든 34장 애니메이션 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/52679745999fd65a9019529d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "반려동물 보험을 비교하고 가입 정보를 채우는 Gemini (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/c697e5cd22db00c0e0a2a05a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Balloon Arcade에서 게임 감독을 맡은 Helium (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/e9396e9f31d54d5182b0b099.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini Canvas로 만든 3D 크리스마스트리 꾸미기 (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/692582784325ad998f745a98.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-19-gemini-helium",
+		"bodySha256": "e9ccc5fb4f742a5ef2c82517fb3a1e3afc641e3fdcde4fed5c81b7811ed03f5a",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T17:35:05.23+00:00"
+	}
+}
