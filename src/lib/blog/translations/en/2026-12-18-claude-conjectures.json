@@ -1,0 +1,224 @@
+{
+	"slug": "2026-12-18-claude-conjectures",
+	"title": "Anthropic releases 270 biology discovery candidates found by Claude, offers up to $100 million to scientists who test them",
+	"description": "Anthropic has released Claude Conjectures, 270 discovery candidates that thousands of Claude agents found in public biology data. Four have been supported by experiments, and Anthropic will provide up to $100 million to labs that test the rest.",
+	"publishedAt": "2026-12-18T02:32:09.835Z",
+	"updatedAt": "2026-12-18T02:23:46.528+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-claude-conjectures/1d715581f29125d7d91f671d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Discovery candidate scores assigned by Claude, from an Anthropic podcast (Anthropic)",
+			"caption": [
+				{
+					"text": "Discovery candidate scores assigned by Claude, from an Anthropic podcast (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 17, Anthropic published all 270 discovery candidates. Thousands of Claude agents found them by searching public biology data for 11 weeks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Four of them produced supporting results in experiments at Anthropic's lab. For more than 50 years, no one knew what the E. coli enzyme Ebg breaks down. An agent pointed to a substance released when animal collagen breaks down, and in experiments the enzyme did break down that substance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Labs that test the rest experimentally will receive up to $100 million in total."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-conjectures/54abc2db30d8119f6a3332c0-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "From about 2.3 million leads to 270 conjectures (Anthropic technical paper)",
+			"caption": [
+				{
+					"text": "From about 2.3 million leads to 270 conjectures (Anthropic technical paper)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 270 are the result of several rounds of filtering. The agents directly read about 600 billion DNA bases from about 530,000 genomes and left about 2.3 million leads. Other agents challenged and strengthened them, and about 60,000 were posted to a board for human review. Anthropic scientists examined about 2,000 of those and kept 270."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic calls these 270 conjectures. The term means discovery candidates with solid evidence that have not yet been confirmed by experiment. The models used were Model 4 and Model 7, internal models that have not been released. About 75% of the 270 came in the four weeks after the switch to Model 7."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-conjectures/db7b8185fd08195f64b18c17.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "A conjecture about a candidate 23rd amino acid (Claude Conjectures)",
+			"caption": [
+				{
+					"text": "A conjecture about a candidate 23rd amino acid (Claude Conjectures)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some of the conjectures not yet tested could change textbooks. So far, 22 amino acids are known to be made by living things from genetic information. A leading example is the conjecture that some soil bacteria use a 23rd amino acid. If it is correct, it would be the first amino acid discovered since 2002."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another conjecture holds that sharks, known for having relatively few olfactory receptors, have a separate family of receptors that has been missed. Another suggests that hummingbirds may have no killer T cells. Anthropic added that some of these may turn out to be wrong, and some may already be known."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The funding goes to one research team per conjecture. It consists of $120,000 in cash and $100,000 in Claude credits, and teams that publish their progress within six months can receive additional support. Failed results must also be published."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Researchers at universities, hospitals and nonprofit research institutions can apply. International institutions are also eligible, except those in some countries such as China and Russia, so university labs in Korea can apply too. Applicants must be on a Claude Team or Enterprise plan, and principal investigators can apply for a Team plan for scientists that includes free seats. Review starts in the first week of January, and once a team is chosen for a conjecture, that conjecture no longer accepts applications."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The paper argues that when good hypotheses are plentiful, the bottleneck in science becomes the capacity to confirm them through experiments. Researchers on the life sciences team also said on the Anthropic podcast that they were losing sleep trying to keep up with the flood of ideas."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With AI taking on the work of generating hypotheses, I think the pace of science will now be set by how quickly those hypotheses can be tested and filtered through experiments."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Claude Conjectures (Anthropic)",
+					"href": "https://www.anthropic.com/conjectures"
+				},
+				{
+					"text": ", technical paper: "
+				},
+				{
+					"text": "Scaling agentic discovery reveals anomalous biological phenomena",
+					"href": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena"
+				},
+				{
+					"text": ", catalog: "
+				},
+				{
+					"text": "conjectures.claude.com",
+					"href": "https://conjectures.claude.com/genome-gazing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Discovery candidate scores assigned by Claude, from an Anthropic podcast (Anthropic)",
+			"url": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "From about 2.3 million leads to 270 conjectures (Anthropic technical paper)",
+			"url": "/blog/2026-12-18-claude-conjectures/04113c994f00b5aee6b238f4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "A conjecture about a candidate 23rd amino acid (Claude Conjectures)",
+			"url": "/blog/2026-12-18-claude-conjectures/db7b8185fd08195f64b18c17.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-claude-conjectures",
+	"sourceSha256": "8e93e265d71ec525ed0a222f3ae5ee3de376100174bd2ff1f568f596343edcb3",
+	"sourceUpdatedAt": "2026-12-18T02:23:46.528+00:00",
+	"translationPublishedAt": "2026-12-18T02:35:11.859Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-18T02:35:11.859Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-18T02:35:22.630Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-18-claude-conjectures/04113c994f00b5aee6b238f4.png",
+				"translated": "/blog/2026-12-18-claude-conjectures/54abc2db30d8119f6a3332c0-en.png",
+				"sourceSha256": "04113c994f00b5aee6b238f4b529d5436e18b26db71b9e2acacf99cc2d54bf77",
+				"translatedSha256": "54abc2db30d8119f6a3332c0c63696097fc5a581fbd49da56bb80568584f81f3"
+			},
+			{
+				"source": "/blog/2026-12-18-claude-conjectures/db7b8185fd08195f64b18c17.png",
+				"translated": "/blog/2026-12-18-claude-conjectures/db7b8185fd08195f64b18c17.png",
+				"sourceSha256": "db7b8185fd08195f64b18c17542cfbd545ee0446cbe19a02f6b45041f8213dc4",
+				"translatedSha256": "db7b8185fd08195f64b18c17542cfbd545ee0446cbe19a02f6b45041f8213dc4"
+			}
+		]
+	}
+}
