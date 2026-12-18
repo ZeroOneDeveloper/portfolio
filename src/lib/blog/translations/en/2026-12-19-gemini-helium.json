@@ -1,0 +1,609 @@
+{
+	"slug": "2026-12-19-gemini-helium",
+	"title": "Google launches Gemini Helium, matching Claude Opus 5.5 on an independent benchmark at under a third of the cost per task",
+	"description": "Google released Gemini Helium on December 18 (US time). It scores 55 on the Artificial Analysis Intelligence Index, the same as Claude Opus 5.5, and costs $3.80 per task, less than a third of what Opus 5.5 costs. API pricing is the same as Gemini 4 Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens.",
+	"publishedAt": "2026-12-18T17:38:24.301Z",
+	"updatedAt": "2026-12-18T17:35:05.23+00:00",
+	"readingMinutes": 8,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/9c42ca7283edc1d384d96101.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini Helium and Gemini 4 Hydrogen solving the same maze (Google)",
+			"caption": [
+				{
+					"text": "Gemini Helium and Gemini 4 Hydrogen solving the same maze (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's new model, Gemini Helium, scored the same as Claude Opus 5.5 in an independent evaluation. It costs less than a third as much per task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google released it on December 18 (US time). It scores 55 on the Artificial Analysis Intelligence Index, level with Opus 5.5 and Gemini 4 Carbon. Its cost per task is $3.80, far below Opus 5.5's $12.22."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video gives both models the same maze. Helium took 6.1 seconds at its lowest thinking setting, while the earlier Gemini 4 Hydrogen took 73.2 seconds at its highest setting (xhigh). Helium is available now in the Gemini app and the API. API pricing is the same as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gemini-helium/eb4d23516cb792be99d8b837-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis Intelligence Index, with cost and time per task (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Artificial Analysis Intelligence Index, with cost and time per task (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Intelligence Index from Artificial Analysis, an independent evaluator, Gemini Helium (xhigh) scored 55. That is the same as Claude Opus 5.5 and 5 points above Gemini 4 Hydrogen (50). It costs $3.80 and takes 11.0 minutes per task, so it is cheaper and faster than Opus 5.5 ($12.22, 29.1 minutes). However, GPT-6.2 Sol scores 54 and is cheaper still at $1.14 per task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It has weaknesses too. Artificial Analysis found that its rate of making up answers to questions it doesn't know (the hallucination rate) more than doubled, from Hydrogen's 8% to 18%. That is still lower than Claude Opus 5.5 (50%) and GPT-6.2 Sol (55%)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/b6657137fd49dc62a7ccf436.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Helium and Hydrogen solving a 3D parking puzzle (Google)",
+			"caption": [
+				{
+					"text": "Helium and Hydrogen solving a 3D parking puzzle (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/769b427ca2440f73efb32bf2.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the agent evaluation (Agent Arena Index) from the AI ranking site Arena, it scored 1,284. That is 19 points above Gemini 4 Hydrogen (1,265) at the same xhigh level. Arena rated it 17% cheaper and 43% faster than Hydrogen, and the second-fastest model in this ranking."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, Google had both models solve five 3D parking puzzles. They worked only from a top-down view of the board. Helium finished 15.9% faster and used 30.2% fewer tokens."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/f666194153ea2f399cf69b68.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A sky-island 3D arena built in Google Playground (Google)",
+			"caption": [
+				{
+					"text": "A sky-island 3D arena built in Google Playground (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/11dfb4432b98128ba2407600.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Arena's Code Arena: WebDev leaderboard, which compares skill at building websites and apps, it scored 1,755, up 56 points from Hydrogen (1,699). Google says it is the fastest of the top 10 models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows three sky-island 3D arenas built from a single prompt in Google Playground, Google's experimental game-making service. For one of them, Brasswork Bastion, total time was 36.1% shorter than with Hydrogen, and it used 56.7% fewer input tokens."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gemini-helium/9b87be9a25ec113b1ff4cc6c-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API price comparison (Google, Anthropic)",
+			"caption": [
+				{
+					"text": "API price comparison (Google, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API pricing is $1.50 per million input tokens and $7.50 per million output tokens, the same as Gemini 4 Hydrogen. That is about 2.7 times cheaper than Claude Opus 5.5 ($4 input, $20 output) and half the price of Gemini 4 Neon ($3, $15). It is also cheaper than Claude Sonnet 5.5 ($2, $10). It is available on the Gemini API free tier as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Artificial Analysis's measurements, it also scored 50 at the default setting (high), matching Hydrogen's top score. Its cost per task was $2.28, about 37% lower than Hydrogen ($3.61). Since it reaches the same score as Opus 5.5, I expect Helium will be the first model to evaluate for high-volume work."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/720d9b535b5067339a64e7b0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Game bugs found by 25 Helium testers working at once (Google)",
+			"caption": [
+				{
+					"text": "Game bugs found by 25 Helium testers working at once (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/c30ec849976dab23fa8f5d66.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One job Google wants Helium to take on is acting as a subagent. A larger model makes the plan, and several Helium instances split up research, file searches and implementation in parallel."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, Gemini 4 Neon launched 25 Helium testers at once to find bugs in a 3D web game. Neon organized their reports and fixed four real bugs. It then rechecked in the browser and verified that all of them were fixed."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/29642ddc01bb4c5217674ff3.mp4",
+			"width": 1728,
+			"height": 1080,
+			"alt": "Helium creating coffee shop logo drafts in parallel (Google)",
+			"caption": [
+				{
+					"text": "Helium creating coffee shop logo drafts in parallel (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/b6c7870cdf6fd2d0e021c338.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also showed several subagents drawing coffee shop logo drafts at the same time, then picking a favorite draft and handing it back for another round."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/703da07525d4587a9c7bbd83.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A walking dinosaur robot built over a weekend with Helium (Google)",
+			"caption": [
+				{
+					"text": "A walking dinosaur robot built over a weekend with Helium (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/b39e7fab7fc179094cc2156a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In coding, it does less of what it wasn't asked to do. In Google's internal evaluation, compared with Hydrogen, unrequested actions fell by more than half, and made-up false claims fell by nearly half. Cases where developers canceled or reverted its edits fell by 40%. On Terminal-Bench 4.1, which tests completing work through terminal commands, Artificial Analysis rated it at 62%. That is above Hydrogen (55%) and slightly ahead of Claude Opus 5.5 (59%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a walking Chrome dinosaur robot built over a weekend with Helium in Google Antigravity, from part design and Raspberry Pi wiring to training it to walk."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/5f58a4d4406c4c8520a31fc9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "How hat-wearing changed, seen through 10,000 national park photos (Google)",
+			"caption": [
+				{
+					"text": "How hat-wearing changed, seen through 10,000 national park photos (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/98780263aa341e5aced31258.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Work documents and analysis also improved. On AA-Briefcase, Artificial Analysis's evaluation of work deliverables, it scored an Elo of 1,753. That is 190 points above Hydrogen and close to GPT-6.3 Astra (1,751). It ranks first on visual polish for reports and presentations. According to Google, it scored 64.7% on HLE-Diamond, a set of hard reasoning problems, about 6 percentage points above Hydrogen (58.8%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows Helium analyzing more than 10,000 photos of US national parks spanning 100 years, and graphing when people started wearing hats less. The drop was clear between the 1940s and the 1960s."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/4517908a95853ca3d4eab683.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A dataset of 10,000 classified public images (Google)",
+			"caption": [
+				{
+					"text": "A dataset of 10,000 classified public images (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/9e356fdd4598704ca1130c4b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In another example, it gathered 10,000 public museum images, sorted them by color, subject, source and license, and organized them in Google Sheets."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/b6f49f0af063c1253f79ebeb.mp4",
+			"width": 1152,
+			"height": 720,
+			"alt": "A 3D shot chart built from basketball game footage (Google)",
+			"caption": [
+				{
+					"text": "A 3D shot chart built from basketball game footage (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/e698ee53b27f98498f832f29.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its handling of long material also improved. According to Google, it scored 86.8% on GraphWalks, which follows connections through material 256,000 to 1 million tokens long. That is nearly 30 percentage points above Hydrogen (58.5%). On Agents' Last Exam, an evaluation of long tasks that use tools many times, it scored 74.3% (Hydrogen: 67.3%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is a demo that logs every play and its time in a five-minute basketball game video, then builds a 3D shot chart where clicking a shot plays that moment."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/934a34cbfde723e76b7a46bc.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A 34-slide animation made from Google Slides shapes (Google)",
+			"caption": [
+				{
+					"text": "A 34-slide animation made from Google Slides shapes (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/52679745999fd65a9019529d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Google Slides, a single prompt produced a 34-slide animated short. It uses no embedded video, only slide shapes layered and moved."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Helium is also coming to some Google Workspace features, rolling out first to Google AI Pro and Ultra subscribers and business customers."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/1a89121e44ee18823b8d897f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini comparing pet insurance and filling in sign-up details (Google)",
+			"caption": [
+				{
+					"text": "Gemini comparing pet insurance and filling in sign-up details (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/c697e5cd22db00c0e0a2a05a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google says that in the Gemini app it answers faster and completes multi-step tasks more reliably. In the video, it finds a cat's vet records in Gmail and compares pet insurance plans. Then, with the user's permission, it fills in the sign-up details in the browser and hands the final step back to the user."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 15 (Korea time), Google launched "
+				},
+				{
+					"text": "Gemini Agent",
+					"href": "https://zero0ne.dev/blog/2026-12-15-gemini-agent"
+				},
+				{
+					"text": ", and Helium becomes its default model."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/ecb43f08501e7c41af7ef648.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Gemini turning a PDF portfolio into Google Slides (Google)",
+			"caption": [
+				{
+					"text": "Gemini turning a PDF portfolio into Google Slides (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/747a9ba189b1b4f24771a18b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another demo in the Gemini app turns a PDF portfolio into an editable Google Slides presentation. It reworks the layout to match a reference design while leaving the original artwork images unchanged."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/cc1a749721556d2195bbbca5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Helium as game director in Balloon Arcade (Google)",
+			"caption": [
+				{
+					"text": "Helium as game director in Balloon Arcade (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/e9396e9f31d54d5182b0b099.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also showed it working in real time inside a game. In a game called Balloon Arcade, Helium acts as game director. Each time a prompt is entered, it creates traps and chasers with different speeds, sounds and movements, and drops them straight into the game in progress."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also brought back a minimal level, with the least reasoning, to the API, so that work where response speed matters can move over from the earlier Flash models."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gemini-helium/bebc578cc16313f1d40dbf66.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A 3D Christmas tree decorator built with Gemini Canvas (Google)",
+			"caption": [
+				{
+					"text": "A 3D Christmas tree decorator built with Gemini Canvas (Google)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gemini-helium/692582784325ad998f745a98.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google also published safety figures. In an evaluation that tries up to 15 times to hijack the AI with commands hidden in web pages or documents (prompt injection), the success rate was 1.3%. That is lower than Hydrogen (3.7%) and competing models in the same class (3.1–9.0%)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the Gemini app, Helium is rolling out gradually to all users, and free users get Helium automatically when it suits the question. The video shows a 3D Christmas tree decorator built with Gemini Canvas."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Introducing Gemini Helium (Google)",
+					"href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+				},
+				{
+					"text": ", Evaluation: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://x.com/ArtificialAnlys/status/2133972228161327373"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Arena",
+					"href": "https://x.com/arena/status/2133970152219971841"
+				},
+				{
+					"text": ", Pricing: "
+				},
+				{
+					"text": "Gemini API pricing page",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Gemini Helium and Gemini 4 Hydrogen solving the same maze (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/992986c41f8a2310103b2e3e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis Intelligence Index, with cost and time per task (Artificial Analysis)",
+			"url": "/blog/2026-12-19-gemini-helium/d87e0ba25b51464beefc88ae.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Helium and Hydrogen solving a 3D parking puzzle (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/769b427ca2440f73efb32bf2.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A sky-island 3D arena built in Google Playground (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/11dfb4432b98128ba2407600.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API price comparison (Google, Anthropic)",
+			"url": "/blog/2026-12-19-gemini-helium/0c07e53430317cf8a91167e6.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Game bugs found by 25 Helium testers working at once (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/c30ec849976dab23fa8f5d66.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A walking dinosaur robot built over a weekend with Helium (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/b39e7fab7fc179094cc2156a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "How hat-wearing changed, seen through 10,000 national park photos (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/98780263aa341e5aced31258.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 3D shot chart built from basketball game footage (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/e698ee53b27f98498f832f29.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 34-slide animation made from Google Slides shapes (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/52679745999fd65a9019529d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Gemini comparing pet insurance and filling in sign-up details (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/c697e5cd22db00c0e0a2a05a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Helium as game director in Balloon Arcade (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/e9396e9f31d54d5182b0b099.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A 3D Christmas tree decorator built with Gemini Canvas (Google)",
+			"url": "/blog/2026-12-19-gemini-helium/692582784325ad998f745a98.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-19-gemini-helium",
+	"sourceSha256": "836c9116433604b955f6fcc0038cc42e65b25f01ee3ad79cee415eb72238e3de",
+	"sourceUpdatedAt": "2026-12-18T17:35:05.23+00:00",
+	"translationPublishedAt": "2026-12-18T17:44:21.355Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-18T17:44:21.355Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-18T17:44:34.863Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-19-gemini-helium/d87e0ba25b51464beefc88ae.png",
+				"translated": "/blog/2026-12-19-gemini-helium/eb4d23516cb792be99d8b837-en.png",
+				"sourceSha256": "d87e0ba25b51464beefc88aea100540ccc66f5734a997701a1c416f7007f3bbd",
+				"translatedSha256": "eb4d23516cb792be99d8b837b9c411a51169d01dcbfa9ace9fa342424058df58"
+			},
+			{
+				"source": "/blog/2026-12-19-gemini-helium/0c07e53430317cf8a91167e6.png",
+				"translated": "/blog/2026-12-19-gemini-helium/9b87be9a25ec113b1ff4cc6c-en.png",
+				"sourceSha256": "0c07e53430317cf8a91167e6cfdf25627347765a70173155cb87fe10b554fe80",
+				"translatedSha256": "9b87be9a25ec113b1ff4cc6cee830a171dcf0fc961e90da388f9ac756ace680b"
+			}
+		]
+	}
+}
