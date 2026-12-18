@@ -1,0 +1,204 @@
+{
+	"slug": "2026-12-18-chatgpt-dot-watch",
+	"title": "ChatGPT 비서 dot, Apple Watch 앱 출시에 아이폰 미리 알림과 홈 앱 연결",
+	"description": "OpenAI가 ChatGPT의 dot을 Apple Watch로 넓혔습니다. 손목에서 말로 일을 맡기고 통화할 수 있고, 아이폰의 미리 알림, 홈, 연락처, 알람도 직접 다룹니다.",
+	"publishedAt": "2026-12-18T05:22:10.175Z",
+	"updatedAt": "2026-12-18T04:23:14.417+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/b3d7ee2acf0939d9a920ae2c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Apple Watch에서 dot에게 말로 일 맡기기 (OpenAI)",
+			"caption": [
+				{
+					"text": "Apple Watch에서 dot에게 말로 일 맡기기 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "휴대폰을 두고 나와도, 손목에 대고 말하면 ChatGPT 비서 dot이 일을 처리합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 18일 ChatGPT Apple Watch 앱을 출시했습니다. 워치에서 dot이 보낸 메시지를 읽고, 말이나 글로 답하고, 음성 통화도 할 수 있습니다. 한 번 로그인하면 워치가 Wi-Fi나 셀룰러로 직접 연결됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시연 영상에서 OpenAI의 로맹 위에는 걸어가며 \"Drew에게 몇 분 늦는다고 전해 주고, Slack에서 출입 코드 좀 찾아 줘\"라고 말했고, 건물에 도착할 즈음 dot이 코드를 찾아 왔습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/844e9bde08f3074b4672c39e.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "dot과 아이폰 홈, 미리 알림, 연락처 연결 (OpenAI)",
+			"caption": [
+				{
+					"text": "dot과 아이폰 홈, 미리 알림, 연락처 연결 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-18-chatgpt-dot-watch/ab08a992353b410def641333.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아이폰 앱도 직접 다룹니다. 첫 대상은 미리 알림, 홈, 연락처, 알람이고, dot과 일반 ChatGPT 모두 연결됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 장보기 목록에 물건을 넣고, 집에 가는 길에 현관 불을 켜고, 연락처를 고치고, 이른 비행기에 맞춰 알람을 여러 개 맞춥니다. 영상 속 dot은 부모님이 공항에서 오실 시간에 맞춰 불을 켜고 손님방을 데울지 먼저 물어봅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그동안 Siri에게 말하던 일입니다. 이 연결이 어느 요금제와 지역에서 되는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/5c6a41ad5bf13a8a034b1783.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "dot이 먼저 보낸 메시지와 워치 페이스 바로가기 (OpenAI)",
+			"caption": [
+				{
+					"text": "dot이 먼저 보낸 메시지와 워치 페이스 바로가기 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-18-chatgpt-dot-watch/c4eade9ab80059a637f1e146.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot이 먼저 챙기는 장면도 나옵니다. 데모를 찍고 있다는 걸 알아채고, 시연에 쓰는 테스트 버전 앱이 App Store에 제출한 것과 같은지 확인해 워치로 알려 왔습니다. 노트북, 휴대폰에서 하던 대화가 워치에서도 그대로 이어집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "워치 페이스에는 dot 대화 열기, 받아쓰기, 통화 바로가기 3개를 넣을 수 있습니다. 다만 알림은 아이폰에서 넘어오는 방식이라, 알림을 받으려면 짝지은 아이폰이 인터넷에 연결돼 있어야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "워치 앱은 dot 전용입니다. 일반 ChatGPT 대화는 워치에서 쓸 수 없습니다. 만 18세 이상 Plus, Pro, Business 사용자가 dot을 지원하는 지역에서 쓸 수 있고, watchOS 26 이상과 최신 아이폰 ChatGPT 앱이 필요합니다. Enterprise, Edu와 SSO 로그인을 쓰는 업무 계정은 아직 안 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Apple 전문 매체 9to5Mac에 따르면 Apple Watch에는 이미 Claude, Meta Muse, Grok이 들어와 있습니다. dot은 12월 2일부터 한국의 월 2만 9,000원 Plus 요금제에도 들어갔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI에게 일을 맡기고 싶은 순간은 책상 앞보다 이동 중일 때가 많습니다. 손목에서 말로 맡기고 결과만 받는 흐름이 dot을 꺼내 쓰게 만드는 이유가 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "@ChatGPT X 게시물",
+					"href": "https://x.com/ChatGPT/status/2133750211990425714"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT 릴리스 노트",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Apple Watch 도움말",
+					"href": "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Apple Watch에서 dot에게 말로 일 맡기기 (OpenAI)",
+			"url": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "dot과 아이폰 홈, 미리 알림, 연락처 연결 (OpenAI)",
+			"url": "/blog/2026-12-18-chatgpt-dot-watch/ab08a992353b410def641333.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "dot이 먼저 보낸 메시지와 워치 페이스 바로가기 (OpenAI)",
+			"url": "/blog/2026-12-18-chatgpt-dot-watch/c4eade9ab80059a637f1e146.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-18-chatgpt-dot-watch",
+		"bodySha256": "d7b32a6da8af0512ae2f9321784d89816ea2a6a9fea909253323f5a1880bbd8a",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T04:23:14.417+00:00"
+	}
+}
