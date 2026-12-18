@@ -1,0 +1,245 @@
+{
+	"slug": "2026-12-18-ai-basic-act-revision",
+	"title": "Korea's science ministry proposes AI Basic Act changes: YouTubers who post deepfakes would label them 'AI-generated', and AI hiring and loan screening would need prior notice",
+	"description": "Korea's Ministry of Science and ICT released proposed revisions to the AI Basic Act on December 18. People who post deepfakes as part of their work would have to label them 'AI-generated' themselves. Hospitals, banks and companies that use AI for medical care, loan screening or hiring would have to tell people in advance. The law changes only if the National Assembly passes the revisions.",
+	"publishedAt": "2026-12-18T06:22:07.670Z",
+	"updatedAt": "2026-12-18T06:14:30.432+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-ai-basic-act-revision/87bb6b66dd1a8ab6af8c7bd8.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-ai-basic-act-revision/87bb6b66dd1a8ab6af8c7bd8.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-ai-basic-act-revision/1b3c292c87c2174a6263122f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Three changes under the proposed AI Basic Act revisions (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Three changes under the proposed AI Basic Act revisions (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "YouTubers who regularly post deepfake videos may soon have to label them 'AI-generated' themselves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korea's Ministry of Science and ICT presented proposed revisions to the AI Basic Act at a public hearing on December 18. Forty-nine experts from academia, industry and civil society met 49 times starting in March and agreed on this single proposal."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The current law puts the duty to label AI output only on AI companies. People who upload those videos have no such duty. Under the proposal, people who post deepfakes as part of their work would also have to label them themselves. The law has not changed yet. The proposal still has to go through the National Assembly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'As part of their work' does not depend on whether they earn money. According to the Korean IT outlet Bloter, Nam Su-kyung, a deputy director at the Ministry of Science and ICT, explained that YouTubers who post such videos again and again could be covered even without ad revenue. Posting one as a hobby would not be covered."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Creators may also be able to meet this duty with YouTube's existing AI labeling feature (JoongAng Economy News)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Labeling standards for AI creative works that are not deepfakes, such as AI music or books, were left out of this proposal because the working group could not agree on them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some experts also pointed out that labels on AI output can currently be removed easily. So AI companies would have to add markers that people cannot see but machines can read. Watermarks such as Google's SynthID were given as an example (Bloter). The group also discussed having platforms like YouTube detect these markers and alert users. The ministry is still working out with the Korea Media and Communications Commission which law should hold the platform obligations."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-ai-basic-act-revision/6e56fe335c848ff727dce8d6.png",
+			"width": 1603,
+			"height": 1143,
+			"alt": "Key points of the AI Basic Act improvement plan (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Key points of the AI Basic Act improvement plan (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hospitals, banks and hiring companies would be added to the law under a new name, 'operators'. These are organizations that make decisions with AI that has a major effect on people's lives or rights, such as in medical care, lending and hiring."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Currently, they have no duty to tell patients or applicants when they use AI to diagnose or to screen loans. Under the proposal, they would have to say in advance that they use AI. A person would also have to review the AI's output before it is used in a decision. The duty falls on the hospital as an institution, not on an individual doctor (Digital Daily)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "How organizations disclose their use of AI may differ by sector. In sectors that affect many people, such as drinking water or nuclear power, a notice on the organization's website may also be acceptable (Digital Daily)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Corporate duties would also be split by role. Currently, a company that builds AI and a company that offers a service with that AI carry the same responsibilities. Under the proposal, the company that builds the AI system would handle risk management and design features that let people intervene. The company that provides the service would handle user protection. Lee Jin-soo, Director General for AI Policy Planning at the Ministry of Science and ICT, said the high-impact AI duties on service providers would drop from six to one (Digital Daily). Small and medium-sized businesses would get standard templates, consulting and financial support. A special provision would also exempt or reduce some obligations during pilot operation before an official launch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Companies that build high-performance AI models would have to report to the government immediately when they learn of an incident that caused serious harm to people's lives or property. There is no such reporting duty today."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The ministry aims to introduce the amendment bill in the first quarter of 2027 (Digital Daily). The AI Basic Act took effect on January 22, 2026. Its grace period, during which no fines are imposed, ends in late January 2027. Whether to extend it has not been decided (Electronic Times)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In December alone, Meta Muse, 모두의 AI (Everyone's AI) and Naver Bird launched in Korea, and AI assistants began making bookings and shopping for people. But the working group could not agree on how to handle AI assistants, so they were left out of this proposal. AI assistants are just entering daily life, so I think this gap is unfortunate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Ministry of Science and ICT press release (December 18)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188116"
+				},
+				{
+					"text": ", reports: "
+				},
+				{
+					"text": "Digital Daily Q&A",
+					"href": "https://www.ddaily.co.kr/page/view/2026121716452657699"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bloter",
+					"href": "https://www.bloter.net/news/articleView.html?idxno=681759"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Electronic Times",
+					"href": "https://www.etnews.com/20261218000264"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "JoongAng Economy News",
+					"href": "https://www.joongangenews.com/news/articleView.html?idxno=572130"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Three changes under the proposed AI Basic Act revisions (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-18-ai-basic-act-revision/87bb6b66dd1a8ab6af8c7bd8.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Key points of the AI Basic Act improvement plan (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-18-ai-basic-act-revision/6e56fe335c848ff727dce8d6.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-ai-basic-act-revision",
+	"sourceSha256": "e47fa18ee2b0eb726fde3aba61cb93af7c6638f8c0ebc9828509f974c2869fe2",
+	"sourceUpdatedAt": "2026-12-18T06:14:30.432+00:00",
+	"translationPublishedAt": "2026-12-18T06:25:32.988Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-18T06:25:32.988Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-18T06:25:39.360Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-18-ai-basic-act-revision/87bb6b66dd1a8ab6af8c7bd8.png",
+				"translated": "/blog/2026-12-18-ai-basic-act-revision/1b3c292c87c2174a6263122f-en.png",
+				"sourceSha256": "87bb6b66dd1a8ab6af8c7bd86dfa838f614dd43d748f859ad06eb6636f3e83c6",
+				"translatedSha256": "1b3c292c87c2174a6263122fc6f8b91b661c76090ce8c1a657c0cc6404bb8d22"
+			},
+			{
+				"source": "/blog/2026-12-18-ai-basic-act-revision/6e56fe335c848ff727dce8d6.png",
+				"translated": "/blog/2026-12-18-ai-basic-act-revision/6e56fe335c848ff727dce8d6.png",
+				"sourceSha256": "6e56fe335c848ff727dce8d6e4ea1f093693e6cb9e8155b6630fe2f4e32e86e6",
+				"translatedSha256": "6e56fe335c848ff727dce8d6e4ea1f093693e6cb9e8155b6630fe2f4e32e86e6"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
