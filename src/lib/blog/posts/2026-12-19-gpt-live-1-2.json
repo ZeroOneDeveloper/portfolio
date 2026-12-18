@@ -1,0 +1,472 @@
+{
+	"slug": "2026-12-19-gpt-live-1-2",
+	"title": "OpenAI GPT-Live-1.2 출시, ChatGPT 음성 대화에 실시간 영상과 화면 공유, 영상 API 값은 Gemini Live Duplex 1의 3분의 2",
+	"description": "OpenAI가 12월 18일(미국 시간) 듣고 보고 말하기를 동시에 하는 음성 모델 GPT-Live-1.2를 출시했습니다. ChatGPT 유료 요금제의 기본 음성 모델이 되면서 iOS와 Android에서 실시간 영상과 화면 공유를 쓸 수 있고, API 값은 영상까지 1분 0.07달러로 Gemini Live Duplex 1의 3분의 2입니다.",
+	"publishedAt": "2026-12-18T16:52:35.123Z",
+	"updatedAt": "2026-12-18T16:45:37.745+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-19-gpt-live-1-2/7f4b59632eeddd48473b600a.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-19-gpt-live-1-2/7f4b59632eeddd48473b600a.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gpt-live-1-2/e06c60439d8e7a2a18687601.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "ChatGPT 음성 대화의 실시간 영상 소개 영상 (OpenAI)",
+			"caption": [
+				{
+					"text": "ChatGPT 음성 대화의 실시간 영상 소개 영상 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gpt-live-1-2/7f4b59632eeddd48473b600a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT와 음성으로 대화하면서 휴대폰 카메라로 보여 주면, ChatGPT가 보고 들으면서 바로 대답합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 18일(미국 시간) 새 음성 모델 GPT-Live-1.2를 출시했습니다. 듣기와 말하기를 동시에 하던 GPT-Live 구조를 실시간 영상까지 넓힌 모델로, OpenAI가 공개한 음성 평가 5개 중 4개에서 비교한 모델 가운데 가장 높은 점수를 받았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT Plus, Pro, Business, Enterprise에서는 기본 음성 모델이 됐고, iOS와 Android 앱에서 실시간 영상과 화면 공유를 쓸 수 있습니다. Free와 Go 요금제에는 GPT-Live-1.2 Quip이 적용됩니다. API 값은 1분에 0.05달러(약 67원), 영상까지 켜면 0.07달러(약 94원)입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gpt-live-1-2/b8a6da49087e03c34b32c33e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "GPT-Live-1.2 벤치마크 점수 (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-Live-1.2 벤치마크 점수 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI 발표 기준으로, 여러 언어 음성 상담 과제 τ-Voice 2.0에서 88.3%를 받아 이전 모델 GPT-Live-1.1(83.6%)과 Google Gemini Live 1(88.0%)보다 높았습니다. 이름과 이메일을 정확히 받아 적어야 하는 τ-Entity는 34.0%에서 60.8%로 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 평가에서는 누가 말하는지 맞히는 AV-SpeakerBench 80.0%로 Gemini Live Duplex 1(54.4%)보다 높았습니다. 다만 말 끊기와 맞장구 항목은 Grok Voice 3.0이 96.2%로 GPT-Live-1.2(95.5%)보다 조금 높았습니다. Artificial Analysis 같은 독립 평가는 아직 나오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gpt-live-1-2/d73922c260977cde98c4c9a7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "메뉴판을 비추며 번역을 부탁하는 ChatGPT 음성 대화 (OpenAI)",
+			"caption": [
+				{
+					"text": "메뉴판을 비추며 번역을 부탁하는 ChatGPT 음성 대화 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gpt-live-1-2/d7e73a079d2ac38b906f3c98.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "실시간 영상은 음성 대화 중 오른쪽 위 영상 아이콘을 누르면 켜집니다. 영상에서는 번체 중국어 메뉴판을 비추며 번역을 부탁하자, 메뉴 구성부터 전채 요리 세 가지까지 차례로 읽어 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 가구를 조립하면서 단계마다 안내받기, 여행지 거리 표지 번역, 식물이나 주차 안내 표지 물어보기를 예로 들었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gpt-live-1-2/e42df4d84496e8c5f4e6bac0.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "ChatGPT 음성 대화 화면 공유 순서 (OpenAI)",
+			"caption": [
+				{
+					"text": "ChatGPT 음성 대화 화면 공유 순서 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "휴대폰 화면도 보여 줄 수 있습니다. 음성 대화 중 + 메뉴에서 \"화면 공유\"를 고르면, 지금 화면에 보이는 앱이나 문서를 두고 이야기합니다. 식당 메뉴를 스크롤하면서 채식 메뉴가 나올 때마다 알려 달라고 하는 식입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "카메라는 사용자가 영상을 켤 때만 작동하고, 영상을 켜도 음성 대화 사용 한도가 더 빨리 줄지는 않는다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gpt-live-1-2/fec3fd9a08b958195bdbf6b8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "동료와 말하는 동안 기다리는 상담 에이전트 (OpenAI)",
+			"caption": [
+				{
+					"text": "동료와 말하는 동안 기다리는 상담 에이전트 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gpt-live-1-2/97503cc9fe421fe71e9f7dc3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이전 모델보다 점수가 가장 크게 오른 건 옆 사람과 나누는 말을 걸러 듣는 부분입니다. 고객 지원 예시에서 사용자가 동료에게 \"1분만요\"라고 답하는 동안, 화면을 함께 보던 상담 에이전트는 끼어들지 않고 기다렸다가 다음 단계를 안내합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "옆 대화와 배경 말소리를 다루는 Full-Duplex-Bench 1.5 항목에서 GPT-Live-1.1은 60.0%였는데, GPT-Live-1.2는 94.0%입니다(OpenAI 발표 기준)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gpt-live-1-2/8fc81cc86d10fdf09ee304e0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "카메라로 시계 앱 버그를 찾아 고치는 GPT-Live-1.2 (OpenAI)",
+			"caption": [
+				{
+					"text": "카메라로 시계 앱 버그를 찾아 고치는 GPT-Live-1.2 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gpt-live-1-2/561926d11e808639519831fd.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개발자는 API로 같은 기능을 자기 앱에 넣을 수 있습니다. OpenAI 개발자 계정이 공개한 영상에서는 전자잉크 시계 앱에 GPT-Live-1.2를 연결하고, 새해 카운트다운의 분 숫자가 거꾸로 올라가는 버그를 카메라로 보여 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-Live-1.2는 초가 59로 돌아갈 때 분이 38에서 39로 올라간 것을 찾아내고, 앱의 조작 기능으로 설정을 바꾼 뒤 다음 분이 넘어가는 것까지 함께 지켜보며 확인합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gpt-live-1-2/721586de3467fd94632f1ca8.jpg",
+			"width": 1648,
+			"height": 824,
+			"alt": "영상, 사용자 목소리, GPT-Live-1.2, GPT-6.3이 함께 흐르는 구조 (OpenAI)",
+			"caption": [
+				{
+					"text": "영상, 사용자 목소리, GPT-Live-1.2, GPT-6.3이 함께 흐르는 구조 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말하는 동안에도 영상과 사용자 목소리를 계속 처리하고, 언제 말할지 스스로 정합니다. 복잡한 검색이나 추론은 OpenAI의 상위 모델 GPT-6.3에 넘기고 대화는 그대로 이어 갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이름이나 제품 코드처럼 받아쓰기가 중요한 일에는 개발자가 GPT-6.3 Astra에 받아쓴 글과 원본 음성을 함께 넘겨, 잘못 알아들은 부분을 바로잡게 할 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gpt-live-1-2/a5a3c8ca3c9b27abf576994f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "speech_eagerness 설정에 따라 달라지는 대답 타이밍 (OpenAI)",
+			"caption": [
+				{
+					"text": "speech_eagerness 설정에 따라 달라지는 대답 타이밍 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gpt-live-1-2/acae80085e543694ce0b1eaf.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API에는 말을 받는 타이밍을 정하는 speech_eagerness 설정이 새로 생겼습니다. 값을 높이면 빠르게 주고받는 대화에 맞고, 낮추면 외국어를 배우는 사람이 하려던 말을 마칠 때까지 기다립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에서는 값을 낮춘 스페인어 선생님 에이전트가 2.3초 동안 말을 멈춘 사용자를 끊지 않고 기다립니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-gpt-live-1-2/0f04fefbf7730c849e075e96.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "여러 언어 목소리로 그림 맞히기 (OpenAI)",
+			"caption": [
+				{
+					"text": "여러 언어 목소리로 그림 맞히기 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-19-gpt-live-1-2/2f73d17af98e277a274ca780.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "목소리도 늘었습니다. ChatGPT에는 영국, 인도, 호주, 아일랜드 영어와 이집트 아랍어, 중국어, 스페인 스페인어, 튀르키예어 목소리 15개가 더해져 11개 언어 41개가 됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API에는 한국어를 포함해 10개가 더해져 모두 40개입니다. 영상에서는 스페인어, 중국어, 튀르키예어, 한국어 목소리가 차례로 그림을 맞힙니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gpt-live-1-2/188fbcdd307f572cfd80fa11.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API 1분 가격 비교 (OpenAI, Google)",
+			"caption": [
+				{
+					"text": "API 1분 가격 비교 (OpenAI, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API 값은 GPT-Live-1.1과 같은 1분 0.05달러(약 67원)이고, 영상을 켜면 0.07달러(약 94원)입니다. 대기 중에는 0.02달러(약 27원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 16일 Google이 출시한 "
+				},
+				{
+					"text": "Gemini Live Duplex 1",
+					"href": "https://zero0ne.dev/blog/2026-12-17-gemini-live-duplex-1"
+				},
+				{
+					"text": "은 1분 0.09달러(약 120원), 영상까지 켜면 0.105달러(약 141원)라, 영상 기준으로 GPT-Live-1.2가 3분의 2 값입니다. GPT-Live-1.2는 답을 만드는 모델과 도구 사용료가, Duplex 1은 생각하는 데 쓰는 토큰 값이 따로 붙습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gpt-live-1-2/0ef9804556ad5b709a1f747a.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Fin의 GPT-Live-1.2 고객 상담 사례 (OpenAI)",
+			"caption": [
+				{
+					"text": "Fin의 GPT-Live-1.2 고객 상담 사례 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "고객 상담 AI 회사 Fin은 자체 테스트에서 GPT-Live-1.1보다 음성 답변의 환각이 10분의 1로 줄고, 답변 신뢰성은 약 20% 올랐다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시각장애인을 돕는 앱 Be My Eyes도 이 모델을 시험하고 있습니다. 앞을 보지 못하는 사용자 Danielle은 실시간 영상의 안내로 아이섀도 메이크업을 하고, 이렇게 빨리 반응하는 모델은 없었다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-19-gpt-live-1-2/5e2988febde917a98def7e20.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "바닥에 둔 휴대폰으로 타이어 교체를 안내받는 장면 (OpenAI)",
+			"caption": [
+				{
+					"text": "바닥에 둔 휴대폰으로 타이어 교체를 안내받는 장면 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 실시간 영상에 맞춘 안전 학습을 더했고, 대부분의 음성 안전 평가에서 GPT-Live-1.1보다 나았다고 설명했습니다. 다만 빠른 움직임을 놓치거나, 작은 글씨를 잘못 읽거나, 건너뛴 단계를 했다고 말할 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말로 설명하기 어려웠던 고장 난 물건이나 낯선 앱 설정을 그냥 비춰 주고 물어볼 수 있다는 점이, 음성 AI를 쓰는 방식을 가장 크게 바꿀 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing GPT-Live-1.2 with full-duplex video (OpenAI)",
+					"href": "https://openai.com/index/introducing-gpt-live-1-2/"
+				},
+				{
+					"text": ", 요금: "
+				},
+				{
+					"text": "GPT-Live-1.2 API 문서",
+					"href": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gemini API 요금표",
+					"href": "https://aistudio.google.com/docs/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "ChatGPT 음성 대화의 실시간 영상 소개 영상 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/7f4b59632eeddd48473b600a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "GPT-Live-1.2 벤치마크 점수 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/b8a6da49087e03c34b32c33e.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "메뉴판을 비추며 번역을 부탁하는 ChatGPT 음성 대화 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/d7e73a079d2ac38b906f3c98.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "ChatGPT 음성 대화 화면 공유 순서 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/e42df4d84496e8c5f4e6bac0.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "동료와 말하는 동안 기다리는 상담 에이전트 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/97503cc9fe421fe71e9f7dc3.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "카메라로 시계 앱 버그를 찾아 고치는 GPT-Live-1.2 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/561926d11e808639519831fd.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "영상, 사용자 목소리, GPT-Live-1.2, GPT-6.3이 함께 흐르는 구조 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/721586de3467fd94632f1ca8.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "speech_eagerness 설정에 따라 달라지는 대답 타이밍 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/acae80085e543694ce0b1eaf.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "여러 언어 목소리로 그림 맞히기 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/2f73d17af98e277a274ca780.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API 1분 가격 비교 (OpenAI, Google)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/188fbcdd307f572cfd80fa11.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Fin의 GPT-Live-1.2 고객 상담 사례 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/0ef9804556ad5b709a1f747a.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "바닥에 둔 휴대폰으로 타이어 교체를 안내받는 장면 (OpenAI)",
+			"url": "/blog/2026-12-19-gpt-live-1-2/5e2988febde917a98def7e20.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-19-gpt-live-1-2",
+		"bodySha256": "7b1de2e666ad859ab7842a110276ffc11eaba072b7dddf732593b7c9e30aada9",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T16:45:37.745+00:00"
+	}
+}
