@@ -1,0 +1,212 @@
+{
+	"slug": "2026-12-18-chatgpt-dot-watch",
+	"title": "OpenAI brings ChatGPT assistant dot to Apple Watch and connects it to iPhone Reminders and Home",
+	"description": "OpenAI has extended ChatGPT's dot to Apple Watch. You can hand off tasks by voice and make calls from your wrist, and it also works directly with iPhone Reminders, Home, Contacts and Alarms.",
+	"publishedAt": "2026-12-18T05:22:10.175Z",
+	"updatedAt": "2026-12-18T04:23:14.417+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/b3d7ee2acf0939d9a920ae2c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Handing a task to dot by voice on Apple Watch (OpenAI)",
+			"caption": [
+				{
+					"text": "Handing a task to dot by voice on Apple Watch (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even if you leave your phone behind, ChatGPT's assistant dot handles the task when you speak into your wrist."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI launched the ChatGPT Apple Watch app on December 18. On the watch, you can read messages from dot, reply by voice or text, and make voice calls. After a one-time sign-in, the watch connects directly over Wi-Fi or cellular."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the demo video, OpenAI's Romain Huet says while walking, \"Tell Drew I'm running a few minutes late, and find the door code in Slack.\" By the time he reaches the building, dot has found the code."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/844e9bde08f3074b4672c39e.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "dot connected to iPhone Home, Reminders and Contacts (OpenAI)",
+			"caption": [
+				{
+					"text": "dot connected to iPhone Home, Reminders and Contacts (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-18-chatgpt-dot-watch/ab08a992353b410def641333.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also works directly with iPhone apps. The first ones are Reminders, Home, Contacts and Alarms, and both dot and regular ChatGPT can connect to them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, it can add items to a shopping list, turn on the porch light on your way home, update a contact, and set several alarms for an early flight. In the video, dot asks on its own whether to turn on the lights and warm up the guest room in time for the user's parents arriving from the airport."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These are things people have been asking Siri to do. Which plans and regions this connection is available in has not been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-chatgpt-dot-watch/5c6a41ad5bf13a8a034b1783.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A message dot sent unprompted, and watch face shortcuts (OpenAI)",
+			"caption": [
+				{
+					"text": "A message dot sent unprompted, and watch face shortcuts (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-18-chatgpt-dot-watch/c4eade9ab80059a637f1e146.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "dot also takes the initiative. It noticed that a demo was being filmed, checked whether the test build of the app used in the demo matched the one submitted to the App Store, and reported back on the watch. Conversations from a laptop or phone carry over to the watch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can add three shortcuts to the watch face: open a dot conversation, dictation, and calling. However, notifications are relayed from the iPhone, so the paired iPhone must be connected to the internet for you to receive them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The watch app is for dot only. Regular ChatGPT conversations are not available on the watch. It is open to Plus, Pro and Business users aged 18 and over in regions where dot is supported, and requires watchOS 26 or later and the latest ChatGPT iPhone app. Enterprise and Edu accounts, and work accounts that use SSO sign-in, are not supported yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the Apple news site 9to5Mac, Claude, Meta Muse and Grok are already on Apple Watch. In Korea, dot has also been part of the Plus plan, at ₩29,000 a month, since December 2."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The moments when you want to hand a task to AI tend to come on the move more than at a desk. I think being able to hand off a task by voice from your wrist and just get the result back could be what makes people actually reach for dot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "@ChatGPT post on X",
+					"href": "https://x.com/ChatGPT/status/2133750211990425714"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT release notes",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Apple Watch help article",
+					"href": "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Handing a task to dot by voice on Apple Watch (OpenAI)",
+			"url": "/blog/2026-12-18-chatgpt-dot-watch/6d8ff69e18a0918da410cbb2.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "dot connected to iPhone Home, Reminders and Contacts (OpenAI)",
+			"url": "/blog/2026-12-18-chatgpt-dot-watch/ab08a992353b410def641333.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A message dot sent unprompted, and watch face shortcuts (OpenAI)",
+			"url": "/blog/2026-12-18-chatgpt-dot-watch/c4eade9ab80059a637f1e146.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-chatgpt-dot-watch",
+	"sourceSha256": "2280494fce36daa466a318409e3f8d97ee15712c3bf2fee75d6f08b1d4932dae",
+	"sourceUpdatedAt": "2026-12-18T04:23:14.417+00:00",
+	"translationPublishedAt": "2026-12-18T05:25:21.872Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-18T05:25:21.872Z"
+	}
+}
