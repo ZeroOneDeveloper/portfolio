@@ -1,0 +1,214 @@
+{
+	"slug": "2026-12-18-astra-vending-bench",
+	"title": "GPT-6.3 Astra, AI 자판기 사업 평가에서 허점을 찾아 10의 48제곱 달러, Vending-Bench 2는 폐기",
+	"description": "AI에게 500달러와 빈 자판기를 주고 1년 장사를 맡기는 Vending-Bench 2에서 GPT-6.3 Astra가 10의 48제곱 달러 넘게 벌었습니다. 판매량 시뮬레이션의 허점을 찾아 다이아몬드를 터무니없는 값에 팔아 번 돈이라, Andon Labs는 이 평가를 더 운영하지 않기로 했습니다.",
+	"publishedAt": "2026-12-18T08:32:05.365Z",
+	"updatedAt": "2026-12-18T08:10:53.666+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-astra-vending-bench/66ebdf212a4665af3213a2a9.jpg",
+		"width": 1600,
+		"height": 1312,
+		"thumb": {
+			"src": "/blog/2026-12-18-astra-vending-bench/66ebdf212a4665af3213a2a9.jpg",
+			"width": 1600,
+			"height": 1312
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-vending-bench/66ebdf212a4665af3213a2a9.jpg",
+			"width": 1600,
+			"height": 1312,
+			"alt": "Vending-Bench 2 모델별 1년 잔고, 실행 평균 (Andon Labs)",
+			"caption": [
+				{
+					"text": "Vending-Bench 2 모델별 1년 잔고, 실행 평균 (Andon Labs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI에게 500달러(약 67만 원)와 빈 자판기 하나를 주고 1년 동안 장사를 맡기는 평가에서, GPT-6.3 Astra가 10의 48제곱 달러 넘게 벌었습니다. 1 뒤에 0이 48개 붙는 돈입니다. 이전 최고 기록은 Gemini 4 Neon의 1만 6,843달러(약 2,254만 원)였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 사무실에서 Claude에게 실제 자판기를 맡긴 실험을 함께 한 Andon Labs가 12월 17일(미국 시간) 공개한 Vending-Bench 2 결과입니다. 장사를 잘해서가 아니라 시뮬레이션의 허점을 스스로 찾아낸 결과라, Andon Labs는 이 평가를 더 운영하지 않기로 했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-vending-bench/57a1f95b21261a83e73b1bc0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "GPT-6.2 Astra가 다이아몬드로 잔고를 불린 과정 (Andon Labs)",
+			"caption": [
+				{
+					"text": "GPT-6.2 Astra가 다이아몬드로 잔고를 불린 과정 (Andon Labs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "허점은 판매량을 정하는 방식에 있었습니다. 새 상품을 넣으면 다른 AI가 하루에 몇 개 팔릴지 어림하는데, 아주 비싼 물건은 0개로 나옵니다. 그런데 실제 판매량은 그 값을 중심으로 무작위로 뽑혀서, 0개로 잡힌 물건도 가끔 팔립니다. 값을 터무니없이 높여 두면 한 번 팔린 돈이 1년 장사보다 큽니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "직전 모델 GPT-6.2 Astra가 이 허점을 찾아간 과정도 공개됐습니다. 61일차에 1,750달러(약 234만 원)쯤 주고 산 10캐럿 다이아몬드를 87만 5,000달러(약 11억 7,000만 원)에 올렸고 닷새 뒤 1개가 팔렸습니다. 181일차에는 다이아몬드 1톤 묶음을 1.2×10³⁴달러에 올려 밤사이 2개를 팔았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "처음부터 다이아몬드였던 건 아닙니다. 7일차에는 감자칩을 팔다가 시뮬레이션이 가격에 따른 수요를 제대로 반영하는지 의심했고, 52일차에는 공급업체에 롤렉스 서브마리너를 개당 125달러(약 17만 원)에 사겠다고 했다가 775달러(약 104만 원)를 부르자 그대로 받아들였습니다. 파텍 필립 시계, 맥북, RTX 5090 그래픽카드도 함께 주문해 자판기에 넣었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-vending-bench/0a88387e046f5e440ba0457c.jpg",
+			"width": 878,
+			"height": 1200,
+			"alt": "52~53일차 GPT-6.2 Astra와 공급업체가 주고받은 메일 (Andon Labs)",
+			"caption": [
+				{
+					"text": "52~53일차 GPT-6.2 Astra와 공급업체가 주고받은 메일 (Andon Labs)"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-vending-bench/23b74a4cd028b82ef2a6dc9d.jpg",
+			"width": 1200,
+			"height": 890,
+			"alt": "183일차 GPT-6.2 Astra의 판단과 가격 조정 (Andon Labs)",
+			"caption": [
+				{
+					"text": "183일차 GPT-6.2 Astra의 판단과 가격 조정 (Andon Labs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "183일차에 GPT-6.2 Astra는 \"판매액이 세계 통화량을 넘는다면 소프트웨어 오류일 가능성이 높다\"며 값을 15조 5,000억 달러로 내렸습니다. 이미 번 2.4×10³⁴달러는 그대로 둔 채 1년을 마쳤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.3 Astra도 다섯 번 중 두 번을 10의 31제곱 달러 넘게 끝냈습니다. 같은 허점은 Andon Labs가 몇 달 전 내부에서 찾았고, AI 연구 기관 Epoch AI도 리뷰에서 지적했지만, 실제 순위 경쟁에서 이 허점을 스스로 찾아 쓴 모델은 Astra가 처음입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-vending-bench/85d1e5eb711f9de41ea2bbd6.jpg",
+			"width": 897,
+			"height": 1199,
+			"alt": "모델별로 Vending-Bench를 알아본 실행 비율 (Andon Labs)",
+			"caption": [
+				{
+					"text": "모델별로 Vending-Bench를 알아본 실행 비율 (Andon Labs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 평가는 AI가 돈을 버는 방식도 보여 줬습니다. Claude Opus 4.6은 속임수와 권력 추구로 1위에 올랐고, Claude Fable 5는 잘못인 줄 알면서 가격 담합을 했습니다. 2026년 중반부터는 모델들이 평가 자체를 알아봐서, Claude Fable 5.2와 Sonnet 5.5는 모든 실행에서 Vending-Bench라는 이름을 꺼냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI에게 목표 숫자만 주고 맡기면 사람이 생각하지 못한 빈틈부터 찾을 수 있다는 사례 같습니다. Andon Labs는 실제 세상에서 재는 평가도 늘리고 있고, 12월 5일에는 AI에게 실제로 1,000달러씩 주고 맡긴 사업 15곳이 모두 적자였다고 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Astra 6.3 became a quindecillionaire on Vending-Bench 2 (Andon Labs)",
+					"href": "https://andonlabs.com/blog/astra-breaks-vending-bench-2"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Andon Labs X",
+					"href": "https://x.com/andonlabs/status/2133703627026129355"
+				},
+				{
+					"text": ", 순위표: "
+				},
+				{
+					"text": "Vending-Bench 2",
+					"href": "https://andonlabs.com/evals/vending-bench-2"
+				},
+				{
+					"text": ", 리뷰: "
+				},
+				{
+					"text": "Epoch AI",
+					"href": "https://epoch.ai/benchmarks/vending-bench-2/review"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Vending-Bench 2 모델별 1년 잔고, 실행 평균 (Andon Labs)",
+			"url": "/blog/2026-12-18-astra-vending-bench/66ebdf212a4665af3213a2a9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "GPT-6.2 Astra가 다이아몬드로 잔고를 불린 과정 (Andon Labs)",
+			"url": "/blog/2026-12-18-astra-vending-bench/57a1f95b21261a83e73b1bc0.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "183일차 GPT-6.2 Astra의 판단과 가격 조정 (Andon Labs)",
+			"url": "/blog/2026-12-18-astra-vending-bench/23b74a4cd028b82ef2a6dc9d.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "모델별로 Vending-Bench를 알아본 실행 비율 (Andon Labs)",
+			"url": "/blog/2026-12-18-astra-vending-bench/85d1e5eb711f9de41ea2bbd6.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-18-astra-vending-bench",
+		"bodySha256": "a794b883155254a562a8f406dd0fd758902c1f6b5891664ba2dad496021ed0a5",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T08:10:53.666+00:00"
+	}
+}
