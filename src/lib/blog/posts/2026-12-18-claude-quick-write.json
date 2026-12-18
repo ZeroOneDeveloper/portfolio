@@ -1,0 +1,188 @@
+{
+	"slug": "2026-12-18-claude-quick-write",
+	"title": "Claude quick write 베타 출시, 무료 요금제에서도 메일과 메신저 등 거의 모든 앱에 말로 입력",
+	"description": "Anthropic이 Claude 데스크톱 앱에 quick write를 베타로 출시했습니다. 무료 요금제에서도 거의 모든 앱에 말로 입력하고 답장을 부탁할 수 있고, 휴대폰 앱에는 실시간 통역이 들어왔습니다.",
+	"publishedAt": "2026-12-18T02:42:06.300Z",
+	"updatedAt": "2026-12-18T02:24:06.172+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-claude-quick-write/4c2ad43900444949b0eb3b4f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "quick write 데모 (Anthropic)",
+			"caption": [
+				{
+					"text": "quick write 데모 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude를 무료로 쓰는 사람도 이제 메일이든 메신저든 컴퓨터의 거의 모든 앱에서 타이핑 대신 말로 입력할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 17일 Claude 데스크톱 앱에 quick write를 베타로 출시했습니다. 입력할 자리를 누르고 단축키를 누른 채 말하면 커서 자리에 글이 바로 들어갑니다. 말하다 고친 것도 정리해서, \"3시에 보자, 아니 4시로 하자\"라고 말하면 \"4시에 보자\"로 입력됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다른 단축키로 \"목요일 괜찮다고 하고 2시로 되는지 물어봐 줘\"라고 부탁하면 답장을 써서 보여 줍니다. 무료, Pro, Max, Ultra 요금제에서 쓸 수 있고 Team과 Enterprise는 아직입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "단축키는 Mac은 오른쪽 Command, Windows와 Linux는 오른쪽 Ctrl입니다. 답장을 부탁할 때는 Mac은 오른쪽 Command와 Option, Windows와 Linux는 오른쪽 Ctrl과 Shift를 함께 누릅니다. 글을 골라 놓고 부탁하면 더 짧게, 더 부드럽게 고쳐 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "데스크톱 앱 설정에서 켜야 하고, Mac은 macOS 14 이상이 필요합니다. Claude의 받아쓰기 언어는 이번에 23개에서 60개로 늘었고 한국어도 들어 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-quick-write/698d6c7df4d8b8eb684421ea.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "실시간 통역, 위는 프랑스어, 아래는 영어 (Anthropic)",
+			"caption": [
+				{
+					"text": "실시간 통역, 위는 프랑스어, 아래는 영어 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "휴대폰 앱에는 실시간 통역이 베타로 들어왔습니다. 말이 다른 두 사람이 휴대폰 하나를 같이 쓰면, Claude가 양쪽 말을 소리 내어 통역합니다. 채팅에서 \"프랑스어를 하는 사람과 대화하게 도와줘\"처럼 요청하면 시작됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "iPhone과 Android의 Pro, Max, Ultra 요금제에서 쓸 수 있고, 음성 모드 언어 50개를 모두 지원합니다. 음성 모드 언어도 15개에서 50개로 늘었고 한국어가 들어 있습니다. Anthropic은 상대에게 Claude가 통역 중이라고 알리고, 중요한 내용은 다시 확인하라고 안내했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-quick-write/b77e3902999582f802cb8117.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "음성 모드로 슬라이드 맡기기 (Anthropic)",
+			"caption": [
+				{
+					"text": "음성 모드로 슬라이드 맡기기 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "음성 모드로 일도 맡길 수 있게 됐습니다. \"내일 고객 미팅이 있어. 지난 통화 메모를 찾아서 슬라이드 만들어 줘\"라고 말하면, Claude가 슬라이드를 만드는 동안에도 계속 대화할 수 있습니다. Pro, Max, Ultra, Team 요금제에서 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 14일 말로 Mac을 조작하는 ChatGPT Skydive를 출시한 지 사흘 만에 나온 발표입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "quick write는 단축키를 누르고 있는 동안만 듣고 화면을 캡처하지 않습니다. 녹음은 저장하지 않지만 요청과 정리된 글은 텍스트로 남고, 설정에서 지울 수 있습니다. 안전 검토 대상이 아니면 모델 학습에도 쓰지 않습니다. 비밀번호 칸과 터미널에서는 작동하지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI를 쓰는 방식이 채팅창에 타이핑하는 데서, 일하던 화면에서 바로 말로 시키는 쪽으로 옮겨 가는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Talk instead of type with Claude in more apps and languages (Anthropic)",
+					"href": "https://claude.com/resources/articles/talk-instead-of-type"
+				},
+				{
+					"text": ", 도움말: "
+				},
+				{
+					"text": "Use quick write in Claude Desktop",
+					"href": "https://support.claude.com/en/articles/18981055"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "quick write 데모 (Anthropic)",
+			"url": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "실시간 통역, 위는 프랑스어, 아래는 영어 (Anthropic)",
+			"url": "/blog/2026-12-18-claude-quick-write/698d6c7df4d8b8eb684421ea.png"
+		},
+		{
+			"kind": "png",
+			"caption": "음성 모드로 슬라이드 맡기기 (Anthropic)",
+			"url": "/blog/2026-12-18-claude-quick-write/b77e3902999582f802cb8117.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-18-claude-quick-write",
+		"bodySha256": "1e5363f442db39dfa00c2ab1b72371e503d836bbede9a88ec4652be77e10a15d",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T02:24:06.172+00:00"
+	}
+}
