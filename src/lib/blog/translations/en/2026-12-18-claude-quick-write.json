@@ -1,0 +1,196 @@
+{
+	"slug": "2026-12-18-claude-quick-write",
+	"title": "Anthropic releases Claude quick write in beta, letting even free users dictate into email, messaging and almost any other app",
+	"description": "Anthropic has released quick write in beta in the Claude desktop app. Even on the free plan, you can dictate into almost any app and ask Claude to write replies. The mobile app now has live interpretation.",
+	"publishedAt": "2026-12-18T02:42:06.300Z",
+	"updatedAt": "2026-12-18T02:24:06.172+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-claude-quick-write/4c2ad43900444949b0eb3b4f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "quick write demo (Anthropic)",
+			"caption": [
+				{
+					"text": "quick write demo (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "People who use Claude for free can now speak instead of typing in almost any app on their computer, whether it is email or a messaging app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 17, Anthropic released quick write in beta in the Claude desktop app. Click where you want to type, hold down a shortcut and speak, and the text goes straight in at the cursor. It also cleans up corrections you make as you speak. If you say \"See you at 3, no, let's make it 4,\" it types \"See you at 4.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With a different shortcut, you can ask something like \"Say Thursday works and ask if 2 o'clock is possible,\" and it writes a reply and shows it to you. It is available on the Free, Pro, Max and Ultra plans. Team and Enterprise are not supported yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The shortcut is the right Command key on Mac and the right Ctrl key on Windows and Linux. To ask for a reply, press right Command and Option together on Mac, or right Ctrl and Shift on Windows and Linux. If you select text first and then ask, it can make the text shorter or softer in tone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You need to turn it on in the desktop app's settings, and Mac requires macOS 14 or later. Claude's dictation languages also grew from 23 to 60 in this update, and Korean is included."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-quick-write/698d6c7df4d8b8eb684421ea.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Live interpretation, French on top and English below (Anthropic)",
+			"caption": [
+				{
+					"text": "Live interpretation, French on top and English below (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The mobile app now has live interpretation in beta. When two people who speak different languages share one phone, Claude interprets for both sides out loud. It starts when you ask in a chat, for example \"Help me talk with someone who speaks French.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available on the Pro, Max and Ultra plans on iPhone and Android, and it supports all 50 voice mode languages. Voice mode languages also grew from 15 to 50, and Korean is included. Anthropic advises letting the other person know that Claude is interpreting, and double-checking anything important."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-quick-write/b77e3902999582f802cb8117.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Handing off slides in voice mode (Anthropic)",
+			"caption": [
+				{
+					"text": "Handing off slides in voice mode (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can now also hand off work in voice mode. If you say \"I have a client meeting tomorrow. Find my notes from the last call and make slides,\" you can keep talking with Claude while it builds the slides. This works on the Pro, Max, Ultra and Team plans."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The announcement came three days after OpenAI released ChatGPT Skydive, which lets you control a Mac by voice, on December 14."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With quick write, Claude listens only while you hold down the shortcut, and it does not capture your screen. Recordings are not stored, but your requests and the cleaned-up text are kept as text, and you can delete them in settings. Unless they are flagged for safety review, they are not used to train models. It does not work in password fields or terminals."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the way we use AI is shifting from typing into a chat window to speaking instructions directly from the screen we are already working in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Announcement: "
+				},
+				{
+					"text": "Talk instead of type with Claude in more apps and languages (Anthropic)",
+					"href": "https://claude.com/resources/articles/talk-instead-of-type"
+				},
+				{
+					"text": ", help article: "
+				},
+				{
+					"text": "Use quick write in Claude Desktop",
+					"href": "https://support.claude.com/en/articles/18981055"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "quick write demo (Anthropic)",
+			"url": "/blog/2026-12-18-claude-quick-write/4ff3937f147e1e15b9362a4b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Live interpretation, French on top and English below (Anthropic)",
+			"url": "/blog/2026-12-18-claude-quick-write/698d6c7df4d8b8eb684421ea.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Handing off slides in voice mode (Anthropic)",
+			"url": "/blog/2026-12-18-claude-quick-write/b77e3902999582f802cb8117.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-claude-quick-write",
+	"sourceSha256": "3f3d8ed4e3c1b54caeb4f1501e0a349f4648e9131dfbd5ab37aa1bbb07fa4be5",
+	"sourceUpdatedAt": "2026-12-18T02:24:06.172+00:00",
+	"translationPublishedAt": "2026-12-18T02:45:10.171Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-18T02:45:10.171Z"
+	}
+}
