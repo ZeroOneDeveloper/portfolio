@@ -1,0 +1,198 @@
+{
+	"slug": "2026-12-18-astra-epstein-shreds",
+	"title": "Stanford student uses GPT-6.3 Astra to put 89.7% of shredded Epstein island documents back in place; the FBI managed 24.7%",
+	"description": "Stanford student Thijs Simonian used GPT-6.3 Astra to piece together 109 pages of scans of shredded documents that the FBI seized from Epstein's island. He put 8,768 of about 9,772 pieces (89.7%) back in place. The FBI lab's 2021 reconstruction reportedly reached 24.7%. Both figures are Simonian's own calculations.",
+	"publishedAt": "2026-12-18T08:42:05.606Z",
+	"updatedAt": "2026-12-18T08:25:03.91+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-astra-epstein-shreds/e62d7bc4128ef23ec95c5706.jpg",
+		"width": 1000,
+		"height": 1328,
+		"thumb": {
+			"src": "/blog/2026-12-18-astra-epstein-shreds/e62d7bc4128ef23ec95c5706.jpg",
+			"width": 1000,
+			"height": 1328
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-astra-epstein-shreds/da7698d3601aa2d7aba24a1d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Video of the shredded Epstein files being reassembled (Thijs Simonian)",
+			"caption": [
+				{
+					"text": "Video of the shredded Epstein files being reassembled (Thijs Simonian)"
+				}
+			],
+			"poster": "/blog/2026-12-18-astra-epstein-shreds/e62d7bc4128ef23ec95c5706.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 2021 the FBI only partly reassembled shredded documents from Jeffrey Epstein's island. Stanford student Thijs Simonian used GPT-6.3 Astra to reassemble them again in a few hours. He put 8,768 of about 9,772 pieces (89.7%) back in place. The FBI's reconstruction reportedly reached 24.7%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He is the same student who drew attention for reassembling four pages cut by a security shredder in 20 minutes. On the morning of December 16 (US time), a CBS News reporter called to ask whether the shredded documents in the Epstein files could be done too. By late that afternoon he had put most of them together."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-epstein-shreds/29a30d88f0ee4e6d256be635.jpg",
+			"width": 1000,
+			"height": 1328,
+			"alt": "Shredded paper evidence item 1B104 seized by the FBI (US Department of Justice)",
+			"caption": [
+				{
+					"text": "Shredded paper evidence item 1B104 seized by the FBI (US Department of Justice)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The FBI seized these pieces from Epstein's private island on August 12, 2019, two days after Epstein died. Who shredded them, when, and why is still not known."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 2021, ahead of the trial of Epstein's associate Ghislaine Maxwell, the FBI lab mounted the pieces that had writing on them onto 60 plastic boards, scanned them, and tried to match them with software. The US Department of Justice released these 109 pages of scans on January 30, 2026."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-epstein-shreds/3e412b6c9e024fc8fa1dab60.jpg",
+			"width": 852,
+			"height": 1100,
+			"alt": "One of the 109 pages of scanned shred pieces released by the US Department of Justice (US Department of Justice)",
+			"caption": [
+				{
+					"text": "One of the 109 pages of scanned shred pieces released by the US Department of Justice (US Department of Justice)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Simonian gave the 109-page PDF to Astra and had it cut out each piece one by one and pair up fronts and backs. This produced 17,637 cut-out piece images. Several agents split up the work and matched the pieces while checking them against the FBI's reconstruction. The pieces were larger strips than in his earlier experiment, but there were far more of them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to CBS, the reassembled documents include grocery and travel receipts, Amazon orders, handwritten notes on letterhead printed with Epstein's name, and staff lists. Nothing particularly new turned up. Information that could identify victims was reportedly redacted."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-astra-epstein-shreds/f76c9b25c15f53ae914e07d3.jpg",
+			"width": 1200,
+			"height": 1369,
+			"alt": "Reassembled note on Epstein's letterhead (Thijs Simonian)",
+			"caption": [
+				{
+					"text": "Reassembled note on Epstein's letterhead (Thijs Simonian)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CBS reporter Graham Kates says he spent several weeks in February and March trying the same task with the versions of Claude, ChatGPT and Gemini available then, and gave up. David Carroll, a professor at The New School in the US, told CBS that privacy protections people had taken for granted have completely collapsed on several fronts."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 89.7% and 24.7% figures were calculated by Simonian. The FBI and the US Department of Justice have not yet commented. The days when simply putting paper through a shredder was enough to feel safe seem to be passing."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Unshredding the Epstein Files (Thijs Simonian)",
+					"href": "https://thijs.net/posts/epstein-files-unshredded"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "X post",
+					"href": "https://x.com/thijs/status/2133393147673882981"
+				},
+				{
+					"text": ", Report: "
+				},
+				{
+					"text": "CBS News",
+					"href": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
+				},
+				{
+					"text": ", Released scans: "
+				},
+				{
+					"text": "EFTA00259587",
+					"href": "https://epstein-data.com/pdf/EFTA00259587.pdf"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Video of the shredded Epstein files being reassembled (Thijs Simonian)",
+			"url": "/blog/2026-12-18-astra-epstein-shreds/e62d7bc4128ef23ec95c5706.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "One of the 109 pages of scanned shred pieces released by the US Department of Justice (US Department of Justice)",
+			"url": "/blog/2026-12-18-astra-epstein-shreds/3e412b6c9e024fc8fa1dab60.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Reassembled note on Epstein's letterhead (Thijs Simonian)",
+			"url": "/blog/2026-12-18-astra-epstein-shreds/f76c9b25c15f53ae914e07d3.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-astra-epstein-shreds",
+	"sourceSha256": "083e1eadde26bb68931cf00d221c6aa4a8dc375861d147d17f3c0714740f482d",
+	"sourceUpdatedAt": "2026-12-18T08:25:03.91+00:00",
+	"translationPublishedAt": "2026-12-18T08:45:15.882Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-18T08:45:15.882Z"
+	}
+}
