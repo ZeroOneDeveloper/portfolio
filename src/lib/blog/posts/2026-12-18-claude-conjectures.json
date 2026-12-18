@@ -1,0 +1,195 @@
+{
+	"slug": "2026-12-18-claude-conjectures",
+	"title": "Anthropic, Claude가 찾은 생물학 발견 후보 270개 공개, 실험으로 검증할 과학자에게 최대 1억 달러",
+	"description": "Anthropic이 Claude 에이전트 수천 개가 공개 생물학 데이터에서 찾은 발견 후보 270개를 Claude Conjectures로 공개했습니다. 4개는 실험에서 뒷받침됐고, 나머지를 검증할 연구실에 최대 1억 달러를 지원합니다.",
+	"publishedAt": "2026-12-18T02:32:09.835Z",
+	"updatedAt": "2026-12-18T02:23:46.528+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-claude-conjectures/1d715581f29125d7d91f671d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Claude가 매긴 발견 후보 점수, Anthropic 팟캐스트 중 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude가 매긴 발견 후보 점수, Anthropic 팟캐스트 중 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 에이전트 수천 개가 11주 동안 공개 생물학 데이터를 뒤져 찾은 발견 후보 270개를 Anthropic이 12월 17일 모두 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그중 4개는 Anthropic 연구실 실험에서 뒷받침하는 결과가 나왔습니다. 대장균 효소 Ebg는 무엇을 분해하는지 50년 넘게 알려지지 않았는데, 에이전트가 동물 콜라겐이 분해될 때 나오는 물질을 답으로 짚었고 실험에서 실제로 그 물질을 분해했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "나머지를 실험으로 검증할 연구실에는 모두 합쳐 최대 1억 달러(약 1,345억 원)를 지원합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-conjectures/04113c994f00b5aee6b238f4.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "단서 약 230만 개에서 추측 270개까지 (Anthropic 기술 논문)",
+			"caption": [
+				{
+					"text": "단서 약 230만 개에서 추측 270개까지 (Anthropic 기술 논문)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "270개는 여러 번 거른 결과입니다. 에이전트들은 유전체 약 53만 개의 DNA 염기 약 6,000억 개를 직접 읽으며 단서 약 230만 개를 남겼고, 다른 에이전트들이 반박하고 보강해 약 6만 개를 사람 검토 게시판에 올렸습니다. Anthropic 과학자들은 그중 약 2,000개를 살펴보고 270개를 남겼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 이 270개를 추측(conjecture)이라고 부릅니다. 근거는 탄탄하지만 아직 실험으로 확인하지 않은 발견 후보라는 뜻입니다. 쓰인 모델은 공개되지 않은 내부 모델 Model 4와 Model 7이고, 270개 중 약 75%는 Model 7로 바꾼 뒤 4주 동안 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-conjectures/db7b8185fd08195f64b18c17.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "23번째 아미노산 후보 추측 (Claude Conjectures)",
+			"caption": [
+				{
+					"text": "23번째 아미노산 후보 추측 (Claude Conjectures)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아직 실험하지 않은 추측 중에는 교과서를 고칠 만한 것도 있습니다. 생물이 유전 정보로 만드는 아미노산은 지금까지 22가지가 알려져 있는데, 일부 토양 세균이 23번째 아미노산을 쓴다는 추측이 대표적입니다. 맞다면 2002년 이후 처음 발견되는 아미노산입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "상어는 후각 수용체가 적은 편으로 알려졌는데 그동안 놓친 수용체 계열이 따로 있다는 추측, 벌새에게는 킬러 T세포가 없을 수 있다는 추측도 있습니다. Anthropic은 이 가운데 일부는 틀린 것으로 드러나고, 일부는 이미 알려진 내용일 수 있다고 덧붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지원금은 추측 하나당 한 연구팀에 줍니다. 현금 12만 달러(약 1억 6,100만 원)와 Claude 크레딧 10만 달러(약 1억 3,400만 원)이고, 6개월 안에 진행 상황을 공개하면 추가 지원도 받을 수 있습니다. 실패한 결과도 공개해야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대학과 병원, 비영리 연구기관 소속 연구자가 신청할 수 있습니다. 중국과 러시아 등 일부 국가를 뺀 해외 기관도 대상이라 한국 대학 연구실도 신청할 수 있습니다. Claude Team이나 Enterprise 요금제에 속해 있어야 하는데, 연구 책임자는 무료 좌석이 있는 과학자용 Team 요금제를 신청할 수 있습니다. 심사는 1월 첫째 주에 시작하고, 한 추측에 팀이 정해지면 그 추측은 더 신청을 받지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "논문은 좋은 가설이 넘쳐나면 과학의 병목은 실험으로 확인할 역량이 된다고 설명합니다. 생명과학팀 연구원들도 Anthropic 팟캐스트에서 쏟아지는 아이디어를 따라가느라 잠을 못 잘 정도라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가설을 쏟아 내는 일은 AI가 맡고, 이제는 그 가설을 얼마나 빨리 실험으로 걸러 내느냐가 과학의 속도를 정하게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Claude Conjectures (Anthropic)",
+					"href": "https://www.anthropic.com/conjectures"
+				},
+				{
+					"text": ", 기술 논문: "
+				},
+				{
+					"text": "Scaling agentic discovery reveals anomalous biological phenomena",
+					"href": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena"
+				},
+				{
+					"text": ", 카탈로그: "
+				},
+				{
+					"text": "conjectures.claude.com",
+					"href": "https://conjectures.claude.com/genome-gazing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Claude가 매긴 발견 후보 점수, Anthropic 팟캐스트 중 (Anthropic)",
+			"url": "/blog/2026-12-18-claude-conjectures/48fcc7211b47ce0eab87f70b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "단서 약 230만 개에서 추측 270개까지 (Anthropic 기술 논문)",
+			"url": "/blog/2026-12-18-claude-conjectures/04113c994f00b5aee6b238f4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "23번째 아미노산 후보 추측 (Claude Conjectures)",
+			"url": "/blog/2026-12-18-claude-conjectures/db7b8185fd08195f64b18c17.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-18-claude-conjectures",
+		"bodySha256": "162ddcac636e5db4888937743c78bfd9847e12859ef1aa8f18e754406e5f76dd",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T02:23:46.528+00:00"
+	}
+}
