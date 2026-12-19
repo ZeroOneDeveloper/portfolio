@@ -18,7 +18,10 @@ const config = {
 	preprocess: vitePreprocess(),
 
 	kit: {
-		adapter: await adapter()
+		adapter: await adapter(),
+		// Root-relative /_app/... addresses, not ../_app/...: the 404 page is one file served at any depth
+		// (/blog/x/y gets the same 404.html as /x), where a relative address would point nowhere.
+		paths: { relative: false }
 	}
 };
 
