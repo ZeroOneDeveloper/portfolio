@@ -1,0 +1,21 @@
+{
+	// www.zero0ne.dev on Cloudflare Workers (moving from Vercel, 2026-12-19).
+	// `pnpm build` prerenders every page into build/ (@sveltejs/adapter-static). Cloudflare matches a
+	// request against those files first and serves them without running the Worker, so page views
+	// cost nothing. The Worker (cloudflare/worker.ts) only sees requests that match no file: old post
+	// media paths (308 to the CDN) and everything else, which gets build/404.html with status 404.
+	// Deploy from this folder with `pnpm build && wrangler-ei deploy` (never `wrangler login`).
+	"name": "zerone-portfolio",
+	"main": "cloudflare/worker.ts",
+	"compatibility_date": "2026-10-01",
+	"assets": {
+		"directory": "build",
+		"binding": "ASSETS",
+		"not_found_handling": "404-page"
+	},
+	// Only the preview address zerone-portfolio.me-d28.workers.dev for now. The domain is attached at
+	// the switch-over, not here.
+	"workers_dev": true,
+	"preview_urls": false,
+	"observability": { "enabled": true }
+}

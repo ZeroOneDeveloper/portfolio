@@ -1,0 +1,8 @@
+# Response headers for the site on Cloudflare (wrangler.jsonc reads this from build/; it is not served).
+# The same as Vercel gave: files under /_app/immutable/ carry a hash in their name and never change,
+# everything else is revalidated on every visit (Cloudflare's default).
+/*
+  Access-Control-Allow-Origin: *
+  Strict-Transport-Security: max-age=63072000
+/_app/immutable/*
+  Cache-Control: public, immutable, max-age=31536000

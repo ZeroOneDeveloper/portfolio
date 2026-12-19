@@ -9,6 +9,7 @@
 	import { browser, dev } from '$app/environment';
 	import { injectAnalytics } from '@vercel/analytics/sveltekit';
 	import { filterBlogEvent } from '$lib/blog/analytics';
+	import { vercelAnalytics } from '$lib/vercel';
 
 	import { afterNavigate, beforeNavigate } from '$app/navigation';
 	import SiteHeader from '$lib/components/SiteHeader.svelte';
@@ -20,7 +21,13 @@
 	let { children, data } = $props();
 
 	// Official SvelteKit SDK owns SPA pageviews; beforeSend gates every later route too.
-	if (browser && !dev && ['www.zero0ne.dev', 'zero0ne.dev'].includes(location.hostname)) {
+	// Only in a build made by Vercel ($lib/vercel): the analytics endpoint exists only there.
+	if (
+		vercelAnalytics &&
+		browser &&
+		!dev &&
+		['www.zero0ne.dev', 'zero0ne.dev'].includes(location.hostname)
+	) {
 		injectAnalytics({
 			mode: 'production',
 			beforeSend: (event) => filterBlogEvent(event, data.analyticsPaths)

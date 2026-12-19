@@ -43,11 +43,18 @@ Node 22가 필요합니다(`package.json`의 `engines`).
 
 ## 배포
 
-Vercel에 `@sveltejs/adapter-vercel`로 배포합니다. 페이지는 배포할 때 미리 만들어(prerender) 정적 파일로 제공합니다. `master`에 푸시하면 프로덕션, 다른 브랜치에 푸시하면 프리뷰 배포가 만들어집니다.
+Vercel에서 Cloudflare Workers(`zerone-portfolio`)로 옮기는 중입니다(2026-12-19). 페이지는 모두 배포할 때 미리 만들어(prerender) `build/`에 정적 파일로 둡니다(`@sveltejs/adapter-static`). Cloudflare는 이 파일을 Worker를 거치지 않고 바로 내주고, 정적 파일 요청에는 요금도 한도도 없습니다. 파일에 없는 주소만 `cloudflare/worker.ts`가 받습니다. 옛 글 그림·영상 주소(`/blog/<slug>/<파일>`)는 CDN으로 308, 나머지는 `404.html`을 404로 돌려줍니다. 설정은 `wrangler.jsonc`, 응답 헤더는 `static/_headers`에 있습니다.
+
+```bash
+pnpm build && wrangler-ei deploy   # EI 서버에서만 됩니다(IP를 묶은 배포 토큰)
+```
+
+도메인을 Cloudflare로 옮기기 전까지는 Vercel도 `master`를 빌드합니다. Vercel이 빌드할 때(`VERCEL=1`)는 `@sveltejs/adapter-vercel`과 Vercel Web Analytics를 쓰고, 그 밖의 빌드는 Cloudflare용입니다(`svelte.config.js`, `vite.config.ts`).
 
 ## Blog traffic analytics
 
-Production uses the maintained `@vercel/analytics/sveltekit` SDK (2.0.1). Root layout
+Production uses the maintained `@vercel/analytics/sveltekit` SDK (2.0.1), in builds made by
+Vercel only (`$lib/vercel`); a Cloudflare build has no analytics. Root layout
 initializes its supported SPA subscription only on zero0ne.dev/www.zero0ne.dev;
 `filterBlogEvent` accepts pageviews only for `/blog` and the exact published paths
 generated from the same server post list as RSS. Every event drops query and hash;
