@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-18-ai-basic-act-revision",
-	"title": "Korea's science ministry proposes AI Basic Act changes: YouTubers who post deepfakes would label them 'AI-generated', and AI hiring and loan screening would need prior notice",
-	"description": "Korea's Ministry of Science and ICT released proposed revisions to the AI Basic Act on December 18. People who post deepfakes as part of their work would have to label them 'AI-generated' themselves. Hospitals, banks and companies that use AI for medical care, loan screening or hiring would have to tell people in advance. The law changes only if the National Assembly passes the revisions.",
+	"title": "Korea proposes AI Basic Act changes: YouTubers posting deepfakes would label them 'AI-generated', and AI hiring and loan screening would require advance notice",
+	"description": "On December 18, Korea's Ministry of Science and ICT (MSIT) released a proposal to revise the AI Basic Act. People who post deepfakes as part of their work would have to label them 'AI-generated' themselves. Hospitals, banks and companies that use AI for medical care, loan screening or hiring would have to tell people in advance. The law changes only once the proposal passes the National Assembly.",
 	"publishedAt": "2026-12-18T06:22:07.670Z",
 	"updatedAt": "2026-12-18T06:14:30.432+00:00",
 	"readingMinutes": 3,
@@ -22,10 +22,10 @@
 			"src": "/blog/2026-12-18-ai-basic-act-revision/1b3c292c87c2174a6263122f-en.png",
 			"width": 1600,
 			"height": 900,
-			"alt": "Three changes under the proposed AI Basic Act revisions (Ministry of Science and ICT)",
+			"alt": "Three things the AI Basic Act proposal would change (MSIT)",
 			"caption": [
 				{
-					"text": "Three changes under the proposed AI Basic Act revisions (Ministry of Science and ICT)"
+					"text": "Three things the AI Basic Act proposal would change (MSIT)"
 				}
 			]
 		},
@@ -41,7 +41,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Korea's Ministry of Science and ICT presented proposed revisions to the AI Basic Act at a public hearing on December 18. Forty-nine experts from academia, industry and civil society met 49 times starting in March and agreed on this single proposal."
+					"text": "At a public hearing on December 18, the Ministry of Science and ICT presented its proposal to revise the AI Basic Act. Forty-nine experts from academia, industry and civil society drew it up together over 49 meetings starting in March."
 				}
 			]
 		},
@@ -49,7 +49,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The current law puts the duty to label AI output only on AI companies. People who upload those videos have no such duty. Under the proposal, people who post deepfakes as part of their work would also have to label them themselves. The law has not changed yet. The proposal still has to go through the National Assembly."
+					"text": "The current law requires only AI companies to label their AI's output. People who post those videos have no such duty. Under the proposal, people who post deepfakes as part of their work would also have to label them directly. The law has not changed yet. The proposal still has to go through the National Assembly."
 				}
 			]
 		},
@@ -57,7 +57,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "'As part of their work' does not depend on whether they earn money. According to the Korean IT outlet Bloter, Nam Su-kyung, a deputy director at the Ministry of Science and ICT, explained that YouTubers who post such videos again and again could be covered even without ad revenue. Posting one as a hobby would not be covered."
+					"text": "'As part of their work' is not defined by whether someone makes money. According to the IT outlet Bloter, Nam Su-kyung, a deputy director at the ministry, explained that a YouTuber who keeps posting such content repeatedly could be covered even without ad revenue, while a one-off post made as a hobby would be excluded."
 				}
 			]
 		},
@@ -65,7 +65,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Creators may also be able to meet this duty with YouTube's existing AI labeling feature (JoongAng Economy News)."
+					"text": "Reportedly, YouTube's built-in AI labeling feature could also be used to meet this duty (Joongang Economy News)."
 				}
 			]
 		},
@@ -73,7 +73,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Labeling standards for AI creative works that are not deepfakes, such as AI music or books, were left out of this proposal because the working group could not agree on them."
+					"text": "Labeling standards for AI creations that are not deepfakes, such as AI music or books, were left out of this proposal because the working group could not reach agreement."
 				}
 			]
 		},
@@ -81,7 +81,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Some experts also pointed out that labels on AI output can currently be removed easily. So AI companies would have to add markers that people cannot see but machines can read. Watermarks such as Google's SynthID were given as an example (Bloter). The group also discussed having platforms like YouTube detect these markers and alert users. The ministry is still working out with the Korea Media and Communications Commission which law should hold the platform obligations."
+					"text": "Some also pointed out that labels on AI output can currently be removed easily. So AI companies would have to add markings that people cannot see but machines can read. Google's SynthID watermark was given as an example (Bloter). The group also discussed having platforms like YouTube detect these markings and notify users. But which law should carry the platform obligations is still being worked out with the Korea Media and Communications Commission."
 				}
 			]
 		},
@@ -90,10 +90,10 @@
 			"src": "/blog/2026-12-18-ai-basic-act-revision/6e56fe335c848ff727dce8d6.png",
 			"width": 1603,
 			"height": 1143,
-			"alt": "Key points of the AI Basic Act improvement plan (Ministry of Science and ICT)",
+			"alt": "Key points of the AI Basic Act improvement plan (MSIT)",
 			"caption": [
 				{
-					"text": "Key points of the AI Basic Act improvement plan (Ministry of Science and ICT)"
+					"text": "Key points of the AI Basic Act improvement plan (MSIT)"
 				}
 			]
 		},
@@ -101,7 +101,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Hospitals, banks and hiring companies would be added to the law under a new name, 'operators'. These are organizations that make decisions with AI that has a major effect on people's lives or rights, such as in medical care, lending and hiring."
+					"text": "Hospitals, banks and employers would enter the law as a new category called 'operators'. These are organizations that make decisions with AI that strongly affects people's lives or rights, such as in medical care, lending and hiring."
 				}
 			]
 		},
@@ -109,7 +109,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Currently, they have no duty to tell patients or applicants when they use AI to diagnose or to screen loans. Under the proposal, they would have to say in advance that they use AI. A person would also have to review the AI's output before it is used in a decision. The duty falls on the hospital as an institution, not on an individual doctor (Digital Daily)."
+					"text": "Today, they have no duty to tell patients or applicants when they use AI to make a diagnosis or screen a loan application. Under the proposal, they would have to disclose their use of AI in advance, and a person would have to review the AI's results before they are used in a decision. The duty falls on the hospital as an institution, not on an individual doctor (Digital Daily)."
 				}
 			]
 		},
@@ -117,7 +117,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "How organizations disclose their use of AI may differ by sector. In sectors that affect many people, such as drinking water or nuclear power, a notice on the organization's website may also be acceptable (Digital Daily)."
+					"text": "How AI use is disclosed may differ by sector. In sectors that affect many people, such as drinking water or nuclear power, a notice on the organization's website may also be acceptable (Digital Daily)."
 				}
 			]
 		},
@@ -125,7 +125,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Corporate duties would also be split by role. Currently, a company that builds AI and a company that offers a service with that AI carry the same responsibilities. Under the proposal, the company that builds the AI system would handle risk management and design features that let people intervene. The company that provides the service would handle user protection. Lee Jin-soo, Director General for AI Policy Planning at the Ministry of Science and ICT, said the high-impact AI duties on service providers would drop from six to one (Digital Daily). Small and medium-sized businesses would get standard templates, consulting and financial support. A special provision would also exempt or reduce some obligations during pilot operation before an official launch."
+					"text": "Obligations for companies would also be split by role. Today, companies that build AI and companies that offer services using that AI carry the same responsibilities. Under the proposal, companies that build AI systems would handle risk management and the design of features that let people intervene, while companies that provide the services would handle user protection. Lee Jin-soo, director general for AI policy planning at the ministry, said the high-impact AI obligations borne by service providers would drop from six to one (Digital Daily). Small and medium-sized businesses would receive standard templates, consultations and cost support. A special provision would also exempt or reduce some obligations during pilot operation before an official launch."
 				}
 			]
 		},
@@ -133,7 +133,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Companies that build high-performance AI models would have to report to the government immediately when they learn of an incident that caused serious harm to people's lives or property. There is no such reporting duty today."
+					"text": "Companies that build high-performance AI models would have to report to the government right away when they learn of an incident that caused serious harm to people's lives or property. There is no such reporting duty today."
 				}
 			]
 		},
@@ -141,7 +141,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The ministry aims to introduce the amendment bill in the first quarter of 2027 (Digital Daily). The AI Basic Act took effect on January 22, 2026. Its grace period, during which no fines are imposed, ends in late January 2027. Whether to extend it has not been decided (Electronic Times)."
+					"text": "The ministry aims to introduce the amendment in the first quarter of 2027 (Digital Daily). The AI Basic Act took effect on January 22, 2026. Its grace period, during which no fines are imposed, ends in late January 2027. Whether to extend it has not yet been decided (Electronic Times)."
 				}
 			]
 		},
@@ -149,7 +149,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "In December alone, Meta Muse, 모두의 AI (Everyone's AI) and Naver Bird launched in Korea, and AI assistants began making bookings and shopping for people. But the working group could not agree on how to handle AI assistants, so they were left out of this proposal. AI assistants are just entering daily life, so I think this gap is unfortunate."
+					"text": "In December alone, Meta Muse, 모두의 AI and Naver's 버드 launched in Korea, and AI assistants began making bookings and shopping on people's behalf. But the working group could not agree on how to handle AI assistants, so they were left out of this proposal. With AI assistants just entering everyday life, I think this omission is unfortunate."
 				}
 			]
 		},
@@ -188,7 +188,7 @@
 					"text": ", "
 				},
 				{
-					"text": "JoongAng Economy News",
+					"text": "Joongang Economy News",
 					"href": "https://www.joongangenews.com/news/articleView.html?idxno=572130"
 				}
 			]
@@ -197,12 +197,12 @@
 	"media": [
 		{
 			"kind": "png",
-			"caption": "Three changes under the proposed AI Basic Act revisions (Ministry of Science and ICT)",
+			"caption": "Three things the AI Basic Act proposal would change (MSIT)",
 			"url": "/blog/2026-12-18-ai-basic-act-revision/87bb6b66dd1a8ab6af8c7bd8.png"
 		},
 		{
 			"kind": "png",
-			"caption": "Key points of the AI Basic Act improvement plan (Ministry of Science and ICT)",
+			"caption": "Key points of the AI Basic Act improvement plan (MSIT)",
 			"url": "/blog/2026-12-18-ai-basic-act-revision/6e56fe335c848ff727dce8d6.png"
 		}
 	],
@@ -214,17 +214,17 @@
 	"translationOf": "2026-12-18-ai-basic-act-revision",
 	"sourceSha256": "e47fa18ee2b0eb726fde3aba61cb93af7c6638f8c0ebc9828509f974c2869fe2",
 	"sourceUpdatedAt": "2026-12-18T06:14:30.432+00:00",
-	"translationPublishedAt": "2026-12-18T06:25:32.988Z",
+	"translationPublishedAt": "2026-12-20T06:33:27.006Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-18T06:25:32.988Z"
+		"approvedAt": "2026-12-20T06:33:27.006Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-18T06:25:39.360Z"
+			"approvedAt": "2026-12-20T06:33:27.330Z"
 		},
 		"images": [
 			{
