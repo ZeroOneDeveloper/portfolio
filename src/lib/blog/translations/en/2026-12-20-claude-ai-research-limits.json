@@ -1,0 +1,253 @@
+{
+	"slug": "2026-12-20-claude-ai-research-limits",
+	"title": "Anthropic will block AI model development research from the next Claude Opus, with its own research models exempt",
+	"description": "On December 18, Anthropic announced that starting with the next Claude Opus, it will block research on pretraining, the first training stage in building a language model. The restriction applies by default to all users, no matter who makes the request. Anthropic's internal research models are not subject to it, and the backlash is growing.",
+	"publishedAt": "2026-12-20T04:32:03.195Z",
+	"updatedAt": "2026-12-20T04:17:44.25+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-claude-ai-research-limits/7bb62ffaab52c2fc24477701-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI research blocked from the next Claude Opus (Anthropic)",
+			"caption": [
+				{
+					"text": "AI research blocked from the next Claude Opus (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Starting with the next Claude Opus, you will not be able to give Claude research on the foundational training of AI language models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic co-founder Sam McCandlish announced this on December 18. The target is pretraining research, the first stage in building a language model. Research on training data, model architecture, training algorithms and methods for scaling up models is blocked regardless of model size. The rule applies by default to all users, whether a startup or a university lab."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a request is blocked, a notice appears on screen, and in the Claude apps an earlier Claude model continues the work. General coding is not covered, and neither is machine learning work outside language models, such as financial models and recommendation systems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic says it applies the rule to all users by default because it often cannot tell who is making a request, and because a method a startup or independent researcher publishes in the morning can be used by labs around the world by the afternoon. McCandlish acknowledged that some legitimate research and unrelated work may also be blocked, and said the company will make the blocking more precise. Developers who use Claude through the API must turn on the handoff to an earlier model themselves. Most reinforcement learning and GPU kernel work is not blocked this time, but he said reinforcement learning could be blocked starting with the next model."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-claude-ai-research-limits/ffd0389ab591ff2b031d7425.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Expanding our safeguards on AI research (Anthropic)",
+			"caption": [
+				{
+					"text": "Expanding our safeguards on AI research (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic uses the term 'compute multipliers' for algorithms that train a model of the same capability on fewer chips. Stack three methods that each halve the chips needed, and you need one-eighth as many chips."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McCandlish explained that methods like these, which took people more than a year to find, can now be found by the latest AI in a few hours. Chip exports can be blocked, but ideas spread through papers, code and researchers changing jobs. The aim is to stop powerful models without safeguards from spreading, and to keep Claude from being used to help China catch up with the US."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The backlash has focused on the fact that Anthropic's internal research models are exempt. McCandlish explained that methods found in-house can be kept unpublished and protected, and the company can slow development if needed. That is not possible with methods others find using a public model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a tally cited by the US tech outlet TechCrunch, of 374 reactions on X, Hacker News and Reddit, 291 were against and 8 were in favor. Epic Games CEO Tim Sweeney said it is \"not a safety feature at all.\" Elon Musk also criticized it, saying safeguards like this have caused problems even for work that does not compete directly with Anthropic (AI Times)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hugging Face CEO Clem Delangue criticized the decision, saying it speeds up the concentration of power and capability in a few hands and makes the world more dangerous (AI Times). Open-model researcher Nathan Lambert wrote on his blog Interconnects that a safety approach that relies on controlling knowledge is bound to fail."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McCandlish also admitted that a safeguard introduced in June, which weakened answers without telling users, was the wrong choice. That safeguard was soon changed to hand the work to an earlier model and show that this had happened. He said Claude is not trained to deliberately sabotage work or hide its capabilities."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png",
+			"width": 1920,
+			"height": 1559,
+			"alt": "Coding and machine learning scores for Fable 5.2 and a model without the training adjustment (Anthropic)",
+			"caption": [
+				{
+					"text": "Coding and machine learning scores for Fable 5.2 and a model without the training adjustment (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Starting with Claude Fable 5.2, the current model, Anthropic has already adjusted training so that skills in this area do not improve quickly. The goal is to keep public models from going far beyond the level of Claude Opus 5.5. In internal tests Anthropic published, general coding and machine learning scores were within the margin of error of the unadjusted model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic has delayed its next large pretraining run by at least six weeks. It is also testing a policy of waiting 14 days before using a new frontier model for research that improves performance. It said it supports legislation that would impose a 60- to 90-day waiting period on all frontier AI developers and give the government the power to block training or release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After the ban on cryptography research on December 8, this time it is AI research. I think the time has come for companies choosing an AI model to look not only at performance and price, but also at which tasks it blocks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Expanding our safeguards on AI research (Anthropic, December 18)",
+					"href": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+				},
+				{
+					"text": ", reactions: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Interconnects",
+					"href": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI Times",
+					"href": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "AI research blocked from the next Claude Opus (Anthropic)",
+			"url": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Expanding our safeguards on AI research (Anthropic)",
+			"url": "/blog/2026-12-20-claude-ai-research-limits/ffd0389ab591ff2b031d7425.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Coding and machine learning scores for Fable 5.2 and a model without the training adjustment (Anthropic)",
+			"url": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-20-claude-ai-research-limits",
+	"sourceSha256": "e7cb94ae0ff1d4d9073fec113a33618f45440f1f3e2422795a9a65020dd27875",
+	"sourceUpdatedAt": "2026-12-20T04:17:44.25+00:00",
+	"translationPublishedAt": "2026-12-20T04:34:45.709Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-20T04:34:45.709Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-20T04:35:07.181Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png",
+				"translated": "/blog/2026-12-20-claude-ai-research-limits/7bb62ffaab52c2fc24477701-en.png",
+				"sourceSha256": "c6ca10fa7db2834391e59fdc0b70a1286c34d52f5f5d1ce857cf6d38ca188aff",
+				"translatedSha256": "7bb62ffaab52c2fc2447770127d62c9575f3da8476cbf0d13b10761a31eeb951"
+			},
+			{
+				"source": "/blog/2026-12-20-claude-ai-research-limits/ffd0389ab591ff2b031d7425.jpg",
+				"translated": "/blog/2026-12-20-claude-ai-research-limits/ffd0389ab591ff2b031d7425.jpg",
+				"sourceSha256": "ffd0389ab591ff2b031d74252f0df4b1dad2af44711612c706a48b897aaf28ae",
+				"translatedSha256": "ffd0389ab591ff2b031d74252f0df4b1dad2af44711612c706a48b897aaf28ae"
+			},
+			{
+				"source": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png",
+				"translated": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png",
+				"sourceSha256": "c34fa03fe7328d6751b0d24c94e72cfdb8e4254ecfecedc1a0aef4ee58473518",
+				"translatedSha256": "c34fa03fe7328d6751b0d24c94e72cfdb8e4254ecfecedc1a0aef4ee58473518"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
