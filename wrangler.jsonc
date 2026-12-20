@@ -1,7 +1,6 @@
 {
 	// zero0ne.dev on Cloudflare Workers (moved from Vercel 2026-12-20, after Vercel disabled the Hobby site).
-	// www.zero0ne.dev stays attached only so it has a proxied record; a zone Redirect Rule 308s it to the root
-	// before the Worker runs.
+	// www.zero0ne.dev is a plain proxied DNS record; a zone Redirect Rule sends it to the root with the same path.
 	// `pnpm build` prerenders every page into build/ (@sveltejs/adapter-static). Cloudflare matches a
 	// request against those files first and serves them without running the Worker, so page views
 	// cost nothing. The Worker (cloudflare/worker.ts) only sees requests that match no file: old post
@@ -15,12 +14,10 @@
 		"binding": "ASSETS",
 		"not_found_handling": "404-page"
 	},
-	// Both hostnames are listed so a deploy keeps them attached (a deploy replaces the Worker's custom
-	// domains with this list). The workers.dev address stays on as a preview.
-	"routes": [
-		{ "pattern": "zero0ne.dev", "custom_domain": true },
-		{ "pattern": "www.zero0ne.dev", "custom_domain": true }
-	],
+	// A deploy replaces the Worker's custom domains with this list, so the root must stay listed. Do not add www:
+	// it has its own DNS record (for the redirect) and attaching it fails with code 100117.
+	// The workers.dev address stays on as a preview.
+	"routes": [{ "pattern": "zero0ne.dev", "custom_domain": true }],
 	"workers_dev": true,
 	"preview_urls": false,
 	"observability": { "enabled": true }

@@ -1,4 +1,4 @@
-// The Worker behind zero0ne.dev (www.zero0ne.dev 308s here by a Cloudflare Redirect Rule) on Cloudflare (wrangler.jsonc). Every page is prerendered into
+// The Worker behind zero0ne.dev (a zone Redirect Rule sends www.zero0ne.dev here) on Cloudflare (wrangler.jsonc). Every page is prerendered into
 // build/ and Cloudflare serves those files itself, without running this code (asset requests are
 // free and unlimited). This only answers requests that match no file, so it stays this small.
 import { isPostFile, MEDIA_ORIGIN } from '../src/lib/blog/media';
