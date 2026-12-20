@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-18-claude-conjectures",
-	"title": "Anthropic releases 270 biology discovery candidates found by Claude, offers up to $100 million to scientists who test them",
-	"description": "Anthropic has released Claude Conjectures, 270 discovery candidates that thousands of Claude agents found in public biology data. Four have been supported by experiments, and Anthropic will provide up to $100 million to labs that test the rest.",
+	"title": "Anthropic publishes 270 biology discovery candidates found by Claude and offers up to $100 million to scientists who test them",
+	"description": "Anthropic has published Claude Conjectures, a set of 270 discovery candidates that thousands of Claude agents found in public biology data. Four were supported by experiments, and Anthropic will give up to $100 million to labs that test the rest.",
 	"publishedAt": "2026-12-18T02:32:09.835Z",
 	"updatedAt": "2026-12-18T02:23:46.528+00:00",
 	"readingMinutes": 3,
@@ -34,7 +34,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "On December 17, Anthropic published all 270 discovery candidates. Thousands of Claude agents found them by searching public biology data for 11 weeks."
+					"text": "Over 11 weeks, thousands of Claude agents searched public biology data and found 270 discovery candidates. On December 17, Anthropic published all of them."
 				}
 			]
 		},
@@ -42,7 +42,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Four of them produced supporting results in experiments at Anthropic's lab. For more than 50 years, no one knew what the E. coli enzyme Ebg breaks down. An agent pointed to a substance released when animal collagen breaks down, and in experiments the enzyme did break down that substance."
+					"text": "Four of them produced supporting results in experiments in Anthropic's lab. For more than 50 years, no one knew what the E. coli enzyme Ebg breaks down. An agent pointed to a substance released when animal collagen breaks down, and in the experiment the enzyme did break down that substance."
 				}
 			]
 		},
@@ -70,7 +70,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The 270 are the result of several rounds of filtering. The agents directly read about 600 billion DNA bases from about 530,000 genomes and left about 2.3 million leads. Other agents challenged and strengthened them, and about 60,000 were posted to a board for human review. Anthropic scientists examined about 2,000 of those and kept 270."
+					"text": "The 270 are what remained after several rounds of filtering. The agents directly read about 600 billion DNA bases from about 530,000 genomes and left about 2.3 million leads. Other agents challenged and strengthened them, and about 60,000 were posted to a board for human review. Anthropic scientists examined about 2,000 of those and kept 270."
 				}
 			]
 		},
@@ -78,7 +78,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Anthropic calls these 270 conjectures. The term means discovery candidates with solid evidence that have not yet been confirmed by experiment. The models used were Model 4 and Model 7, internal models that have not been released. About 75% of the 270 came in the four weeks after the switch to Model 7."
+					"text": "Anthropic calls these 270 conjectures. The term means discovery candidates backed by solid evidence but not yet confirmed by experiment. The models used were Model 4 and Model 7, internal models that have not been released. About 75% of the 270 came in the four weeks after the switch to Model 7."
 				}
 			]
 		},
@@ -98,7 +98,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Some of the conjectures not yet tested could change textbooks. So far, 22 amino acids are known to be made by living things from genetic information. A leading example is the conjecture that some soil bacteria use a 23rd amino acid. If it is correct, it would be the first amino acid discovered since 2002."
+					"text": "Some of the conjectures not yet tested could change textbooks. So far, 22 amino acids are known that living things build from genetic information. A leading example is the conjecture that some soil bacteria use a 23rd. If it is right, it would be the first amino acid discovered since 2002."
 				}
 			]
 		},
@@ -106,7 +106,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Another conjecture holds that sharks, known for having relatively few olfactory receptors, have a separate family of receptors that has been missed. Another suggests that hummingbirds may have no killer T cells. Anthropic added that some of these may turn out to be wrong, and some may already be known."
+					"text": "Other conjectures say that sharks, which are thought to have relatively few smell receptors, have a separate family of receptors that has been missed, and that hummingbirds may have no killer T cells. Anthropic added that some of these will turn out to be wrong, and some may already be known."
 				}
 			]
 		},
@@ -114,7 +114,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The funding goes to one research team per conjecture. It consists of $120,000 in cash and $100,000 in Claude credits, and teams that publish their progress within six months can receive additional support. Failed results must also be published."
+					"text": "Funding goes to one research team per conjecture. Each team receives $120,000 in cash and $100,000 in Claude credits, and teams that share their progress publicly within six months can receive additional support. Failed results must also be made public."
 				}
 			]
 		},
@@ -122,7 +122,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Researchers at universities, hospitals and nonprofit research institutions can apply. International institutions are also eligible, except those in some countries such as China and Russia, so university labs in Korea can apply too. Applicants must be on a Claude Team or Enterprise plan, and principal investigators can apply for a Team plan for scientists that includes free seats. Review starts in the first week of January, and once a team is chosen for a conjecture, that conjecture no longer accepts applications."
+					"text": "Researchers at universities, hospitals and nonprofit research institutions can apply. International institutions are also eligible, except those in some countries such as China and Russia, so university labs in Korea can apply too. Applicants must be on a Claude Team or Enterprise plan, and principal investigators can apply for a Team plan for scientists that includes free seats. Review begins in the first week of January. Once a team is chosen for a conjecture, that conjecture no longer accepts applications."
 				}
 			]
 		},
@@ -130,7 +130,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The paper argues that when good hypotheses are plentiful, the bottleneck in science becomes the capacity to confirm them through experiments. Researchers on the life sciences team also said on the Anthropic podcast that they were losing sleep trying to keep up with the flood of ideas."
+					"text": "The paper argues that when good hypotheses are plentiful, the bottleneck in science becomes the capacity to confirm them through experiments. Researchers on the life sciences team also said on an Anthropic podcast that keeping up with the flood of ideas is costing them sleep."
 				}
 			]
 		},
@@ -138,7 +138,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "With AI taking on the work of generating hypotheses, I think the pace of science will now be set by how quickly those hypotheses can be tested and filtered through experiments."
+					"text": "AI is taking on the work of generating hypotheses. I think how quickly those hypotheses can be screened through experiments will now set the pace of science."
 				}
 			]
 		},
@@ -194,17 +194,17 @@
 	"translationOf": "2026-12-18-claude-conjectures",
 	"sourceSha256": "8e93e265d71ec525ed0a222f3ae5ee3de376100174bd2ff1f568f596343edcb3",
 	"sourceUpdatedAt": "2026-12-18T02:23:46.528+00:00",
-	"translationPublishedAt": "2026-12-18T02:35:11.859Z",
+	"translationPublishedAt": "2026-12-20T06:42:43.846Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-18T02:35:11.859Z"
+		"approvedAt": "2026-12-20T06:42:43.846Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-18T02:35:22.630Z"
+			"approvedAt": "2026-12-20T06:42:44.087Z"
 		},
 		"images": [
 			{

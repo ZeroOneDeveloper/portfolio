@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-18-chatgpt-dot-watch",
-	"title": "OpenAI brings ChatGPT assistant dot to Apple Watch and connects it to iPhone Reminders and Home",
-	"description": "OpenAI has extended ChatGPT's dot to Apple Watch. You can hand off tasks by voice and make calls from your wrist, and it also works directly with iPhone Reminders, Home, Contacts and Alarms.",
+	"title": "ChatGPT's assistant dot gets an Apple Watch app and connects to iPhone Reminders and Home",
+	"description": "OpenAI has extended ChatGPT's dot to Apple Watch. You can hand off tasks by voice and make calls from your wrist, and it also works directly with Reminders, Home, Contacts and Alarms on iPhone.",
 	"publishedAt": "2026-12-18T05:22:10.175Z",
 	"updatedAt": "2026-12-18T04:23:14.417+00:00",
 	"readingMinutes": 3,
@@ -34,7 +34,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Even if you leave your phone behind, ChatGPT's assistant dot handles the task when you speak into your wrist."
+					"text": "Even if you leave your phone behind, you can speak into your wrist and ChatGPT's assistant dot will handle the task."
 				}
 			]
 		},
@@ -42,7 +42,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "OpenAI launched the ChatGPT Apple Watch app on December 18. On the watch, you can read messages from dot, reply by voice or text, and make voice calls. After a one-time sign-in, the watch connects directly over Wi-Fi or cellular."
+					"text": "On December 18, OpenAI released a ChatGPT app for Apple Watch. On the watch you can read messages from dot, reply by voice or text, and make voice calls. After a one-time sign-in, the watch connects directly over Wi-Fi or cellular."
 				}
 			]
 		},
@@ -50,7 +50,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "In the demo video, OpenAI's Romain Huet says while walking, \"Tell Drew I'm running a few minutes late, and find the door code in Slack.\" By the time he reaches the building, dot has found the code."
+					"text": "In the demo video, OpenAI's Romain Huet said while walking, \"Tell Drew I'm running a few minutes late, and find the door code in Slack.\" By the time he reached the building, dot had found the code."
 				}
 			]
 		},
@@ -79,7 +79,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "For example, it can add items to a shopping list, turn on the porch light on your way home, update a contact, and set several alarms for an early flight. In the video, dot asks on its own whether to turn on the lights and warm up the guest room in time for the user's parents arriving from the airport."
+					"text": "For example, it can add items to a shopping list, turn on the porch light on your way home, update a contact, and set several alarms for an early flight. In the video, dot asks on its own whether to turn on the lights and warm up the guest room in time for the parents' arrival from the airport."
 				}
 			]
 		},
@@ -87,7 +87,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "These are things people have been asking Siri to do. Which plans and regions this connection is available in has not been disclosed yet."
+					"text": "These are tasks people have been asking Siri to do. It has not yet been announced which plans and regions this connection is available in."
 				}
 			]
 		},
@@ -96,10 +96,10 @@
 			"src": "/blog/2026-12-18-chatgpt-dot-watch/5c6a41ad5bf13a8a034b1783.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "A message dot sent unprompted, and watch face shortcuts (OpenAI)",
+			"alt": "A message dot sent on its own, and watch face shortcuts (OpenAI)",
 			"caption": [
 				{
-					"text": "A message dot sent unprompted, and watch face shortcuts (OpenAI)"
+					"text": "A message dot sent on its own, and watch face shortcuts (OpenAI)"
 				}
 			],
 			"poster": "/blog/2026-12-18-chatgpt-dot-watch/c4eade9ab80059a637f1e146.jpg"
@@ -108,7 +108,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "dot also takes the initiative. It noticed that a demo was being filmed, checked whether the test build of the app used in the demo matched the one submitted to the App Store, and reported back on the watch. Conversations from a laptop or phone carry over to the watch."
+					"text": "The video also shows dot acting on its own. It noticed that a demo was being filmed, checked that the test build of the app used in the demo matched the one submitted to the App Store, and reported back on the watch. Conversations from a laptop or phone carry over to the watch as they are."
 				}
 			]
 		},
@@ -116,7 +116,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "You can add three shortcuts to the watch face: open a dot conversation, dictation, and calling. However, notifications are relayed from the iPhone, so the paired iPhone must be connected to the internet for you to receive them."
+					"text": "You can add three shortcuts to the watch face: open a dot conversation, dictate, and call. Notifications, however, are relayed from the iPhone, so the paired iPhone must be connected to the internet for you to receive them."
 				}
 			]
 		},
@@ -124,7 +124,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The watch app is for dot only. Regular ChatGPT conversations are not available on the watch. It is open to Plus, Pro and Business users aged 18 and over in regions where dot is supported, and requires watchOS 26 or later and the latest ChatGPT iPhone app. Enterprise and Edu accounts, and work accounts that use SSO sign-in, are not supported yet."
+					"text": "The watch app is for dot only. Regular ChatGPT conversations are not available on the watch. It is available to Plus, Pro and Business users aged 18 and over in regions where dot is supported, and it requires watchOS 26 or later and the latest ChatGPT app on iPhone. Enterprise, Edu and work accounts that sign in with SSO are not supported yet."
 				}
 			]
 		},
@@ -132,7 +132,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "According to the Apple news site 9to5Mac, Claude, Meta Muse and Grok are already on Apple Watch. In Korea, dot has also been part of the Plus plan, at ₩29,000 a month, since December 2."
+					"text": "According to the Apple-focused outlet 9to5Mac, Claude, Meta Muse and Grok are already on Apple Watch. Since December 2, dot has also been included in the Plus plan in Korea, which costs ₩29,000 a month."
 				}
 			]
 		},
@@ -140,7 +140,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The moments when you want to hand a task to AI tend to come on the move more than at a desk. I think being able to hand off a task by voice from your wrist and just get the result back could be what makes people actually reach for dot."
+					"text": "The moments when you want to hand work to AI tend to come more often on the move than at a desk. I think handing off a task by voice from your wrist and simply getting the result back could be what makes people reach for dot."
 				}
 			]
 		},
@@ -191,7 +191,7 @@
 		},
 		{
 			"kind": "mp4",
-			"caption": "A message dot sent unprompted, and watch face shortcuts (OpenAI)",
+			"caption": "A message dot sent on its own, and watch face shortcuts (OpenAI)",
 			"url": "/blog/2026-12-18-chatgpt-dot-watch/c4eade9ab80059a637f1e146.jpg"
 		}
 	],
@@ -203,10 +203,10 @@
 	"translationOf": "2026-12-18-chatgpt-dot-watch",
 	"sourceSha256": "2280494fce36daa466a318409e3f8d97ee15712c3bf2fee75d6f08b1d4932dae",
 	"sourceUpdatedAt": "2026-12-18T04:23:14.417+00:00",
-	"translationPublishedAt": "2026-12-18T05:25:21.872Z",
+	"translationPublishedAt": "2026-12-20T06:42:44.088Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-18T05:25:21.872Z"
+		"approvedAt": "2026-12-20T06:42:44.088Z"
 	}
 }

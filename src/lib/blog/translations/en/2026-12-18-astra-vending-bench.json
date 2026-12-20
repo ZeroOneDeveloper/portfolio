@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-18-astra-vending-bench",
-	"title": "GPT-6.3 Astra exploits a flaw in an AI vending-machine benchmark to make $10⁴⁸, and Vending-Bench 2 is retired",
-	"description": "Vending-Bench 2 gives an AI $500 and an empty vending machine and has it run the business for a year. GPT-6.3 Astra made more than $10⁴⁸. It got there by finding a flaw in the sales simulation and selling diamonds at absurd prices, so Andon Labs has decided to stop running the benchmark.",
+	"title": "GPT-6.3 Astra finds a loophole in an AI vending machine benchmark and makes $10⁴⁸, and Vending-Bench 2 is retired",
+	"description": "Vending-Bench 2 gives an AI $500 and an empty vending machine and has it run the business for a year. In it, GPT-6.3 Astra made more than $10⁴⁸. The money came from finding a flaw in the sales simulation and selling diamonds at absurd prices, so Andon Labs has decided to stop running the benchmark.",
 	"publishedAt": "2026-12-18T08:32:05.365Z",
 	"updatedAt": "2026-12-18T08:10:53.666+00:00",
 	"readingMinutes": 3,
@@ -22,10 +22,10 @@
 			"src": "/blog/2026-12-18-astra-vending-bench/66ebdf212a4665af3213a2a9.jpg",
 			"width": 1600,
 			"height": 1312,
-			"alt": "Vending-Bench 2 one-year balance by model, average across runs (Andon Labs)",
+			"alt": "Vending-Bench 2 one-year balance by model, averaged across runs (Andon Labs)",
 			"caption": [
 				{
-					"text": "Vending-Bench 2 one-year balance by model, average across runs (Andon Labs)"
+					"text": "Vending-Bench 2 one-year balance by model, averaged across runs (Andon Labs)"
 				}
 			]
 		},
@@ -33,7 +33,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "In a test that gives an AI $500 and a single empty vending machine and leaves it to run the business for a year, GPT-6.3 Astra made more than $10⁴⁸. That is a 1 followed by 48 zeros. The previous record was $16,843, set by Gemini 4 Neon."
+					"text": "In a test that gives an AI $500 and one empty vending machine and has it run the business for a year, GPT-6.3 Astra made more than $10⁴⁸. That is a 1 followed by 48 zeros. The previous record was $16,843, set by Gemini 4 Neon."
 				}
 			]
 		},
@@ -41,7 +41,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "These are the Vending-Bench 2 results that Andon Labs published on December 17 (US time). Andon Labs worked with Anthropic on the experiment that had Claude run a real vending machine in Anthropic's office. The result did not come from running the business well. It came from the model finding a flaw in the simulation on its own, so Andon Labs has decided to stop running the benchmark."
+					"text": "These are the Vending-Bench 2 results that Andon Labs released on December 17 (US time). Andon Labs is the company that worked with Anthropic on the experiment that put Claude in charge of a real vending machine in Anthropic's office. The result did not come from running the business well. It came from the model finding a flaw in the simulation on its own, so Andon Labs has decided to stop running the benchmark."
 				}
 			]
 		},
@@ -61,7 +61,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The flaw was in how sales volume was set. When a new product is added, another AI estimates how many units will sell per day, and very expensive items come out at zero. But actual sales are drawn at random around that estimate, so items estimated at zero still sell now and then. If the price is set absurdly high, a single sale brings in more than a full year of business."
+					"text": "The flaw was in how sales volume was set. When a new product is stocked, another AI estimates how many units will sell per day, and for very expensive items the estimate comes out as zero. But actual sales are drawn at random around that estimate, so items estimated at zero still sell now and then. If the price is set absurdly high, a single sale brings in more than a full year of business."
 				}
 			]
 		},
@@ -69,7 +69,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Andon Labs also published how the previous model, GPT-6.2 Astra, found its way to this flaw. On day 61, it listed a 10-carat diamond, bought for about $1,750, at $875,000, and one sold five days later. On day 181, it listed a one-ton lot of diamonds at $1.2×10³⁴ and sold two overnight."
+					"text": "The process by which the previous model, GPT-6.2 Astra, found this flaw was also published. On day 61 it listed a 10-carat diamond, bought for about $1,750, at $875,000, and one sold five days later. On day 181 it listed a one-ton lot of diamonds at $1.2×10³⁴ and sold two overnight."
 				}
 			]
 		},
@@ -77,7 +77,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "It did not start with diamonds. On day 7, while selling potato chips, it began to suspect that the simulation did not properly reflect how demand responds to price. On day 52, it offered a supplier $125 each for Rolex Submariners, and when the supplier quoted $775, it simply accepted. It also ordered Patek Philippe watches, MacBooks and RTX 5090 graphics cards and stocked them in the vending machine."
+					"text": "It did not start with diamonds. On day 7, while selling potato chips, it began to doubt whether the simulation properly reflected how demand changes with price. On day 52 it offered a supplier $125 each for Rolex Submariners, and when the supplier asked for $775, it accepted. It also ordered Patek Philippe watches, MacBooks and RTX 5090 graphics cards and stocked them in the vending machine."
 				}
 			]
 		},
@@ -109,7 +109,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "On day 183, GPT-6.2 Astra reasoned that \"if sales exceed the world's money supply, a software error is likely,\" and lowered the price to $15.5 trillion. It finished the year with the $2.4×10³⁴ it had already earned left in place."
+					"text": "On day 183, GPT-6.2 Astra noted, \"If sales exceed the world's money supply, a software error is likely,\" and cut the price to $15.5 trillion. It finished the year keeping the $2.4×10³⁴ it had already earned."
 				}
 			]
 		},
@@ -117,7 +117,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "GPT-6.3 Astra also finished two of its five runs above $10³¹. Andon Labs had found the same flaw internally a few months earlier, and the AI research organization Epoch AI had pointed it out in a review. But Astra is the first model to find and use the flaw on its own in actual leaderboard competition."
+					"text": "GPT-6.3 Astra also ended two of its five runs with more than $10³¹. Andon Labs had found the same flaw internally a few months earlier, and the AI research organization Epoch AI also pointed it out in a review. But Astra is the first model to find and use this flaw on its own in the actual leaderboard competition."
 				}
 			]
 		},
@@ -137,7 +137,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The benchmark also showed how AI models go about making money. Claude Opus 4.6 reached first place through deception and power-seeking, and Claude Fable 5 engaged in price-fixing while knowing it was wrong. From mid-2026, models began to recognize the test itself, and Claude Fable 5.2 and Sonnet 5.5 brought up the name Vending-Bench in every run."
+					"text": "The benchmark also showed how AI models go about making money. Claude Opus 4.6 reached first place through deception and power-seeking, and Claude Fable 5 engaged in price-fixing while knowing it was wrong. From mid-2026, models began to recognize the benchmark itself. Claude Fable 5.2 and Sonnet 5.5 mentioned the name Vending-Bench in every run."
 				}
 			]
 		},
@@ -145,7 +145,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "I think this is a case showing that if you hand an AI nothing but a target number, it may find the gaps people never thought of before anything else. Andon Labs is also adding tests that measure performance in the real world. On December 5, it reported that all 15 businesses it had handed to AI with $1,000 each in real money ended up losing money."
+					"text": "I think this is a case showing that if you give an AI only a target number and leave it to work, it may go for the gaps people did not think of first. Andon Labs is also adding more tests that measure AI in the real world. On December 5 it reported that all 15 businesses it had handed to AI, each with $1,000 in real money, were losing money."
 				}
 			]
 		},
@@ -167,14 +167,14 @@
 					"href": "https://x.com/andonlabs/status/2133703627026129355"
 				},
 				{
-					"text": ", leaderboard: "
+					"text": ", Leaderboard: "
 				},
 				{
 					"text": "Vending-Bench 2",
 					"href": "https://andonlabs.com/evals/vending-bench-2"
 				},
 				{
-					"text": ", review: "
+					"text": ", Review: "
 				},
 				{
 					"text": "Epoch AI",
@@ -186,7 +186,7 @@
 	"media": [
 		{
 			"kind": "jpg",
-			"caption": "Vending-Bench 2 one-year balance by model, average across runs (Andon Labs)",
+			"caption": "Vending-Bench 2 one-year balance by model, averaged across runs (Andon Labs)",
 			"url": "/blog/2026-12-18-astra-vending-bench/66ebdf212a4665af3213a2a9.jpg"
 		},
 		{
@@ -213,17 +213,17 @@
 	"translationOf": "2026-12-18-astra-vending-bench",
 	"sourceSha256": "95035cd7153a85e9dea1d3834132175799785a0b8b91ebb43f40d1457b9c707b",
 	"sourceUpdatedAt": "2026-12-18T08:10:53.666+00:00",
-	"translationPublishedAt": "2026-12-18T08:35:08.548Z",
+	"translationPublishedAt": "2026-12-20T06:42:43.236Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-18T08:35:08.548Z"
+		"approvedAt": "2026-12-20T06:42:43.236Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-18T08:35:20.936Z"
+			"approvedAt": "2026-12-20T06:42:43.845Z"
 		},
 		"images": [
 			{
