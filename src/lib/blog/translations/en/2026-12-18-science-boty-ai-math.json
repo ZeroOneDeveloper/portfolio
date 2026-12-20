@@ -1,0 +1,181 @@
+{
+	"slug": "2026-12-18-science-boty-ai-math",
+	"title": "Science names AI's revolution in mathematics its 2026 Breakthrough of the Year, including a proof of the Riemann hypothesis, unsolved for 167 years",
+	"description": "On December 17, the journal Science named \"AI's revolution in mathematics\" its 2026 Breakthrough of the Year. Over 48 days starting in September, major proofs poured out, including one for a Millennium Prize problem. On November 20, the Riemann hypothesis, unsolved for 167 years, was proved with AI.",
+	"publishedAt": "2026-12-20T03:12:04.634Z",
+	"updatedAt": "2026-12-18T10:16:49.951+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-science-boty-ai-math/8ae6fc6b33e27387ebd26dd9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Tristan Buckmaster, NYU mathematician (Science)",
+			"caption": [
+				{
+					"text": "Tristan Buckmaster, NYU mathematician (Science)"
+				}
+			],
+			"poster": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The journal Science has named mathematics, as reshaped by AI, its 2026 Breakthrough of the Year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Each year Science picks the single most important research result of the year. In its December 17 announcement, it chose several AI results in mathematics together. The decisive one was the proof of the Riemann hypothesis on November 20. The hypothesis is about how prime numbers are distributed, and no one had solved it in 167 years."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The nine runners-up named alongside it include a cancer drug that nearly doubled survival time for pancreatic cancer patients. Science said the drug might have been the Breakthrough of the Year if AI had not upended mathematics."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-science-boty-ai-math/01bba8b419c4103e1898a9c8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "2026 Breakthrough of the Year announcement (Science)",
+			"caption": [
+				{
+					"text": "2026 Breakthrough of the Year announcement (Science)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By Science's account, major proofs began pouring out in September. OpenAI announced that it had solved the Navier-Stokes problem (equations that describe how water and air flow), one of the seven Millennium Prize problems, each carrying a $1 million prize. It then released 722 AI-written math manuscripts in a single evening. Soon after, OpenAI and Anthropic each disproved a 27-year-old conjecture in theoretical computer science, the exponential time hypothesis. All of this took 48 days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Navier-Stokes proof took 10,000 AI agents working nonstop for 88 hours. Science estimated that the computing cost alone ran to several million dollars. Three of the 722 manuscripts were withdrawn within a day."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-science-boty-ai-math/d47d1eec48aaf6582c5876ce.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "James Maynard, Oxford mathematician (Science)",
+			"caption": [
+				{
+					"text": "James Maynard, Oxford mathematician (Science)"
+				}
+			],
+			"poster": "/blog/2026-12-18-science-boty-ai-math/b8adfd3e12f96cd8ea8979ea.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "James Maynard, an Oxford mathematician who won the Fields Medal in 2022, said the AI-generated proofs have created a very strange situation in which no one on Earth understands all the details. In other words, there is no one to email and ask what something means."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Riemann hypothesis proof also came out not as a paper for people to read, but as 17 million lines of code in Lean, a language in which a computer checks a proof line by line. Levent Alpöge, a mathematician at Anthropic, announced the proof, made together with Claude. Experts cut it down to 300,000 lines by the end of November, but turning it into something people can understand looks likely to take much longer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reactions are mixed. Tristan Buckmaster, a mathematician at NYU, said OpenAI's release of the manuscripts is \"destroying the field\" and criticized AI companies for wrecking people's careers. Terence Tao, a Fields Medal-winning mathematician at UCLA, calls this moment \"Mathematics 2.0.\" In Tao's view, the era when proofs were scarce is over and proofs are now abundant, so the hard part is sorting out which proofs matter."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think this applies just as well to anyone who uses AI at work: answers are now plentiful, and the harder part has become telling which of them are correct and which ones matter."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Science's 2026 Breakthrough of the Year: AI transforms math (Science)",
+					"href": "https://www.science.org/content/article/breakthrough-2026"
+				},
+				{
+					"text": ", video: "
+				},
+				{
+					"text": "How the new era of math arrived faster than anyone expected (Science)",
+					"href": "https://www.youtube.com/watch?v=-cc1C_UGvjU"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Tristan Buckmaster, NYU mathematician (Science)",
+			"url": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "2026 Breakthrough of the Year announcement (Science)",
+			"url": "/blog/2026-12-18-science-boty-ai-math/01bba8b419c4103e1898a9c8.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "James Maynard, Oxford mathematician (Science)",
+			"url": "/blog/2026-12-18-science-boty-ai-math/b8adfd3e12f96cd8ea8979ea.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-science-boty-ai-math",
+	"sourceSha256": "5364028db331aa651e4ce04c353d5b86c27e377a8aff957e28f4e168b4c69ead",
+	"sourceUpdatedAt": "2026-12-18T10:16:49.951+00:00",
+	"translationPublishedAt": "2026-12-20T03:16:35.721Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-20T03:16:35.721Z"
+	}
+}
