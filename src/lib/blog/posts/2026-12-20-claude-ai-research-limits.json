@@ -1,0 +1,217 @@
+{
+	"slug": "2026-12-20-claude-ai-research-limits",
+	"title": "Anthropic, 다음 Claude Opus부터 AI 모델 개발 연구 차단, 자사 연구용 모델은 예외",
+	"description": "Anthropic이 12월 18일, 다음 Claude Opus부터 언어 모델을 만드는 첫 학습 단계(사전학습) 연구를 막는다고 발표했습니다. 누가 요청했든 기본적으로 모든 사용자에게 적용되고, Anthropic 사내 연구용 모델에는 이 제한이 없어 반발이 커지고 있습니다.",
+	"publishedAt": "2026-12-20T04:32:03.195Z",
+	"updatedAt": "2026-12-20T04:17:44.25+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "다음 Claude Opus부터 막히는 AI 연구 (Anthropic)",
+			"caption": [
+				{
+					"text": "다음 Claude Opus부터 막히는 AI 연구 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다음 Claude Opus부터는 Claude에게 AI 언어 모델의 기초 학습 연구를 맡길 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 공동창업자 샘 매캔들리시가 12월 18일 발표했습니다. 대상은 언어 모델을 만드는 첫 단계인 사전학습 연구입니다. 학습 데이터, 모델 구조, 학습 알고리즘, 모델을 키우는 방법을 찾는 연구를 모델 크기와 관계없이 막고, 스타트업이든 대학 연구실이든 기본적으로 모든 사용자에게 적용됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "막히면 화면에 표시되고, Claude 앱에서는 이전 Claude 모델이 이어서 작업합니다. 일반 코딩과 금융 모델, 추천 시스템처럼 언어 모델이 아닌 머신러닝 작업은 대상이 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모든 사용자에게 기본으로 적용하는 건 누가 요청했는지 알 수 없는 경우가 많고, 스타트업이나 독립 연구자가 아침에 공개한 방법을 오후면 전 세계 연구소가 쓸 수 있기 때문이라고 합니다. 매캔들리시는 일부 정당한 연구나 관계없는 작업까지 막힐 수 있다고 인정했고, 차단을 더 정확하게 다듬겠다고 했습니다. API로 Claude를 쓰는 개발자는 이전 모델로 넘기는 방식을 직접 켜야 합니다. 강화학습과 GPU 커널 작업 대부분은 이번에는 막지 않지만, 다음 모델부터 강화학습까지 막을 수 있다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-claude-ai-research-limits/ffd0389ab591ff2b031d7425.jpg",
+			"width": 1600,
+			"height": 900,
+			"alt": "Expanding our safeguards on AI research (Anthropic)",
+			"caption": [
+				{
+					"text": "Expanding our safeguards on AI research (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 같은 성능의 모델을 더 적은 칩으로 학습시키는 알고리즘을 '컴퓨트 멀티플라이어'라고 부릅니다. 칩을 절반으로 줄이는 방법 세 개를 겹치면 필요한 칩은 8분의 1이 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "매캔들리시는 사람이 1년 넘게 걸려 찾던 이런 방법을 이제 최신 AI가 몇 시간 만에 찾을 수 있다고 설명했습니다. 칩은 수출을 막을 수 있지만 아이디어는 논문과 코드, 연구자의 이직으로 퍼집니다. 안전장치 없는 강력한 모델이 퍼지거나 중국이 미국을 따라잡는 데 Claude가 쓰이는 걸 막겠다는 겁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반발은 Anthropic 사내 연구용 모델에 이 제한이 없다는 데 쏠렸습니다. 매캔들리시는 사내에서 찾은 방법은 공개하지 않고 지키면서 필요하면 개발 속도를 늦출 수 있지만, 공개 모델로 다른 사람이 찾은 방법은 그럴 수 없다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 IT 매체 TechCrunch가 인용한 집계로는 X와 해커뉴스, 레딧 반응 374건 중 291건이 반대, 8건이 찬성이었습니다. 에픽게임즈 CEO 팀 스위니는 \"전혀 안전 기능이 아니다\"라고 했고, 일론 머스크도 이런 안전장치 때문에 Anthropic과 직접 경쟁하지 않는 작업까지 문제가 생겨 왔다고 비판했습니다(AI타임스)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hugging Face CEO 클렘 들랑그는 권력과 능력이 소수에게 몰리는 걸 앞당겨 세상을 더 위험하게 만드는 결정이라고 비판했습니다(AI타임스). 오픈 모델 연구자 네이선 램버트는 자신의 블로그 Interconnects에서 지식을 통제하는 데 기대는 안전 방식은 실패할 수밖에 없다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "매캔들리시는 6월에 사용자에게 알리지 않고 답변을 약하게 만드는 안전장치를 적용했던 것도 잘못된 선택이었다고 인정했습니다. 이 안전장치는 곧 이전 모델로 넘기고 그 사실을 보여 주는 방식으로 바뀌었습니다. 그는 Claude가 일부러 작업을 망치거나 능력을 숨기도록 학습시키지는 않는다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png",
+			"width": 1920,
+			"height": 1559,
+			"alt": "Fable 5.2와 학습 조정 전 모델의 코딩, 머신러닝 점수 (Anthropic)",
+			"caption": [
+				{
+					"text": "Fable 5.2와 학습 조정 전 모델의 코딩, 머신러닝 점수 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금 쓰는 Claude Fable 5.2부터 이미 학습 단계에서 이 분야 실력이 빨리 늘지 않게 조정했고, 공개 모델이 Claude Opus 5.5 수준을 크게 넘지 않게 하는 것이 목표라고 합니다. Anthropic이 공개한 자체 테스트에서 일반 코딩과 머신러닝 점수는 조정하지 않은 모델과 오차 범위 안이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 다음 대형 사전학습을 최소 6주 늦췄고, 새 최첨단 모델을 성능 향상 연구에 쓰기 전에 14일을 기다리는 제도도 시험하고 있습니다. 모든 최첨단 AI 개발사에 60~90일 대기 기간을 두고 정부에 학습이나 출시를 막을 권한을 주는 법도 지지한다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 8일 암호 연구 금지에 이어 이번에는 AI 연구입니다. 회사에서 AI 모델을 고를 때 성능과 가격뿐 아니라 어떤 작업을 막는지도 검토해야 하는 때가 온 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Expanding our safeguards on AI research (Anthropic, 12월 18일)",
+					"href": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+				},
+				{
+					"text": ", 반응: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Interconnects",
+					"href": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI타임스",
+					"href": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "다음 Claude Opus부터 막히는 AI 연구 (Anthropic)",
+			"url": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Expanding our safeguards on AI research (Anthropic)",
+			"url": "/blog/2026-12-20-claude-ai-research-limits/ffd0389ab591ff2b031d7425.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Fable 5.2와 학습 조정 전 모델의 코딩, 머신러닝 점수 (Anthropic)",
+			"url": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-20-claude-ai-research-limits",
+		"bodySha256": "96b706fbe654f9e84e86a5960aaba6cc0f044f44a8ac71bf56c14c5335305a05",
+		"source": "dashboard",
+		"savedAt": "2026-12-20T04:17:44.25+00:00"
+	}
+}
