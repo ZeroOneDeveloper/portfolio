@@ -1,0 +1,312 @@
+{
+	"slug": "2026-12-18-claude-shakespeare",
+	"title": "A historian uses Claude Fable 5.2 to find a 433-year-old Shakespeare lawsuit, narrowing 54,132 lines of court records to 39 candidates in an hour",
+	"description": "Benjamin Breen, a history professor at UC Santa Cruz, used Claude Fable 5.2 to find a 1593 record of Shakespeare being sued, along with fellow actors, over a debt of 40 pounds. The search narrowed 54,132 lines of court records to 39 candidates in an hour. The earliest known record of Shakespeare and the actor Richard Burbage together moved back by a year and a half.",
+	"publishedAt": "2026-12-20T03:02:06.267Z",
+	"updatedAt": "2026-12-18T12:13:37.459+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-claude-shakespeare/8ae24643db158cc088406e28.jpg",
+		"width": 2000,
+		"height": 817,
+		"thumb": {
+			"src": "/blog/2026-12-18-claude-shakespeare/8ae24643db158cc088406e28.jpg",
+			"width": 2000,
+			"height": 817
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-shakespeare/8ae24643db158cc088406e28.jpg",
+			"width": 2000,
+			"height": 817,
+			"alt": "Shakespeare's name in the 1593 lawsuit record (Benjamin Breen)",
+			"caption": [
+				{
+					"text": "Shakespeare's name in the 1593 lawsuit record (Benjamin Breen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A historian has used Claude to find a record of Shakespeare being sued over a debt 433 years ago. The record had not appeared in any biography or paper until now. In 1593 in London, he and fellow actors were sued for failing to repay 40 pounds. At the time, that was about what an ordinary craftsman earned in two years of work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Benjamin Breen, a history professor at UC Santa Cruz, published the find on his blog on December 16. The British daily The Times reported it the same day. Breen learned Latin and how to read 16th-century manuscripts in graduate school. Even so, he said, \"The latest AI models are now better than I am at reading this handwriting and at translating the Latin. Honestly, much better.\""
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-shakespeare/703f67ce41d967958a5c19c2.jpg",
+			"width": 2000,
+			"height": 472,
+			"alt": "The name as read by Glyph Machina: Thakespere and Scakespere (Benjamin Breen)",
+			"caption": [
+				{
+					"text": "The name as read by Glyph Machina: Thakespere and Scakespere (Benjamin Breen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The record is handwritten in Latin on a Court of Common Pleas roll held by the UK's National Archives. A site called Glyph Machina makes English court records from the 13th to the 18th century searchable as text. But the machine reading of the handwriting is so garbled that a search for Shakespeare turns up only lawsuits involving his father, John. In this record, too, the name had been read as Thakespere and Scakespere."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-shakespeare/41c8d6897f71ff6a36cbc864-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How Claude Fable 5.2 found the record (Benjamin Breen)",
+			"caption": [
+				{
+					"text": "How Claude Fable 5.2 found the record (Benjamin Breen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Breen searched the site with Claude Fable 5.2 in Claude Code, a tool originally built for coding. Claude's work log shows that its first search, at 7:42 a.m. on December 11, missed this record."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At 9:29 it loosened the spelling and gathered 54,132 lines, then kept only those resembling spellings actually in use, cutting the set to 1,134 lines. At 10:37 it picked 39 entries with Will… before the name. For two London lawsuits among them, it cropped the original photographs line by line, enlarged them and read them itself."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-shakespeare/27e8302d98d324d7387e7e2a.jpg",
+			"width": 2000,
+			"height": 720,
+			"alt": "The original 1593 lawsuit record (The National Archives)",
+			"caption": [
+				{
+					"text": "The original 1593 lawsuit record (The National Archives)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here is the record as transcribed by Breen and other researchers. In the autumn term of 1593, Anthony Warman and Hector Grimes sued seven people, including Shakespeare, Burbage and Crosse, to repay 40 pounds each. The defendants did not appear. The sheriff reported that they had no goods to seize, and the court ordered that they be arrested and brought in for the next hearing. In the record, Shakespeare is described only as a yeoman (a commoner) of London, the same as the other defendants."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-shakespeare/88e43a25c5e9af0ada2cef43.jpg",
+			"width": 1840,
+			"height": 1572,
+			"alt": "The three men's names in the 1593 lawsuit record and in the 1623 First Folio (Benjamin Breen)",
+			"caption": [
+				{
+					"text": "The three men's names in the 1593 lawsuit record and in the 1623 First Folio (Benjamin Breen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seven people were sued, Shakespeare among them, and they included Richard Burbage and Samuel Crosse. Burbage is known as the actor who first played Hamlet, Macbeth and Othello. Both men are listed among the actors in the 1623 First Folio of Shakespeare's plays."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until now, the earliest record of Shakespeare and Burbage together dated from 1595. This moves it back by a year and a half. Researchers at the Folger Shakespeare Library, UC Berkeley and elsewhere confirmed the find. They believe the money was borrowed to stage performances and could not be repaid after plague closed London's theaters in 1593."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every biography, paper, Wikipedia entry and AI model answer so far reportedly named 1595 as the earliest record. Google Search's AI Overview also pointed to a record of payment for a court performance in March 1595."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-claude-shakespeare/86ab5bb87be97af205ff4cd7.jpg",
+			"width": 1238,
+			"height": 676,
+			"alt": "Google's AI Overview answering a question about the earliest record of Shakespeare and Burbage (Benjamin Breen)",
+			"caption": [
+				{
+					"text": "Google's AI Overview answering a question about the earliest record of Shakespeare and Burbage (Benjamin Breen)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same search also turned up a 1594 record of Shakespeare being sued on his own. Professor Lucy Munro of King's College London and a former student had already found that one after months and years of searching the archives, and were studying it. The 1593 record was previously unknown."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Breen stressed that AI widens the range of questions and speeds up the gathering of material. But decades of experience in the archives and collaboration among scholars cannot easily be replaced, he said, and should not be."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Breen said that even non-specialists can find buried records with Glyph Machina and the latest AI, and he encouraged readers to look for new discoveries and share them. He said it matters to give the AI a document of research guidelines, a record of past successes and failures, and a list of useful archives and tools in advance. He expects similar work could be done with Codex instead of Claude Code, and with Gemini 4 or GPT-6.3 Astra instead of Claude."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 270 candidate biology discoveries that Anthropic released on December 17 came from thousands of Claude agents working for two months. This time, a single historian made the find in a few hours on a Friday morning."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI is now faster than people at searching and reading. But I think it still takes someone who can tell whether the results are right, and experts to consult, to turn that into a discovery."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Finding Shakespeare in a haystack (Benjamin Breen, Res Obscura)",
+					"href": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+				},
+				{
+					"text": ", records site: "
+				},
+				{
+					"text": "Glyph Machina",
+					"href": "https://glyphmachina.com/"
+				},
+				{
+					"text": ", further reading: "
+				},
+				{
+					"text": "Claude Conjectures (Anthropic)",
+					"href": "https://www.anthropic.com/conjectures"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Shakespeare's name in the 1593 lawsuit record (Benjamin Breen)",
+			"url": "/blog/2026-12-18-claude-shakespeare/8ae24643db158cc088406e28.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The name as read by Glyph Machina: Thakespere and Scakespere (Benjamin Breen)",
+			"url": "/blog/2026-12-18-claude-shakespeare/703f67ce41d967958a5c19c2.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How Claude Fable 5.2 found the record (Benjamin Breen)",
+			"url": "/blog/2026-12-18-claude-shakespeare/a218e2d77f81230ab68246f2.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "The three men's names in the 1593 lawsuit record and in the 1623 First Folio (Benjamin Breen)",
+			"url": "/blog/2026-12-18-claude-shakespeare/88e43a25c5e9af0ada2cef43.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-18-claude-shakespeare",
+	"sourceSha256": "59361f36744919ddc926e9505f5dc93fbcdf5449fb1f0f5d67f9b1805a104a79",
+	"sourceUpdatedAt": "2026-12-18T12:13:37.459+00:00",
+	"translationPublishedAt": "2026-12-20T03:05:55.474Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-20T03:05:55.474Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-20T03:06:11.795Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-18-claude-shakespeare/8ae24643db158cc088406e28.jpg",
+				"translated": "/blog/2026-12-18-claude-shakespeare/8ae24643db158cc088406e28.jpg",
+				"sourceSha256": "8ae24643db158cc088406e2867930562c9185fcf73a8017d57007dbb27e8589f",
+				"translatedSha256": "8ae24643db158cc088406e2867930562c9185fcf73a8017d57007dbb27e8589f"
+			},
+			{
+				"source": "/blog/2026-12-18-claude-shakespeare/703f67ce41d967958a5c19c2.jpg",
+				"translated": "/blog/2026-12-18-claude-shakespeare/703f67ce41d967958a5c19c2.jpg",
+				"sourceSha256": "703f67ce41d967958a5c19c2e81fad3ba9775e344a708bf3aed5d3467c5892b6",
+				"translatedSha256": "703f67ce41d967958a5c19c2e81fad3ba9775e344a708bf3aed5d3467c5892b6"
+			},
+			{
+				"source": "/blog/2026-12-18-claude-shakespeare/a218e2d77f81230ab68246f2.png",
+				"translated": "/blog/2026-12-18-claude-shakespeare/41c8d6897f71ff6a36cbc864-en.png",
+				"sourceSha256": "a218e2d77f81230ab68246f2d171d32c76d2293017900e3c956fc7db56ea2786",
+				"translatedSha256": "41c8d6897f71ff6a36cbc864f3d0e340f5efe84cdaaa56962f0aa269557af64b"
+			},
+			{
+				"source": "/blog/2026-12-18-claude-shakespeare/27e8302d98d324d7387e7e2a.jpg",
+				"translated": "/blog/2026-12-18-claude-shakespeare/27e8302d98d324d7387e7e2a.jpg",
+				"sourceSha256": "27e8302d98d324d7387e7e2ab7af2ed228e956b1921a24df7894e2635cc4df17",
+				"translatedSha256": "27e8302d98d324d7387e7e2ab7af2ed228e956b1921a24df7894e2635cc4df17"
+			},
+			{
+				"source": "/blog/2026-12-18-claude-shakespeare/88e43a25c5e9af0ada2cef43.jpg",
+				"translated": "/blog/2026-12-18-claude-shakespeare/88e43a25c5e9af0ada2cef43.jpg",
+				"sourceSha256": "88e43a25c5e9af0ada2cef439a4d6a475de6d7c3e608d0a446e8f40c82e1c2ee",
+				"translatedSha256": "88e43a25c5e9af0ada2cef439a4d6a475de6d7c3e608d0a446e8f40c82e1c2ee"
+			},
+			{
+				"source": "/blog/2026-12-18-claude-shakespeare/86ab5bb87be97af205ff4cd7.jpg",
+				"translated": "/blog/2026-12-18-claude-shakespeare/86ab5bb87be97af205ff4cd7.jpg",
+				"sourceSha256": "86ab5bb87be97af205ff4cd7323c75314f84b64f8f32e6b80d29504cf1b6adef",
+				"translatedSha256": "86ab5bb87be97af205ff4cd7323c75314f84b64f8f32e6b80d29504cf1b6adef"
+			}
+		]
+	}
+}
