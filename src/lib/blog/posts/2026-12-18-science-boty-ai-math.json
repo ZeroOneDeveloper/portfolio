@@ -1,0 +1,173 @@
+{
+	"slug": "2026-12-18-science-boty-ai-math",
+	"title": "과학 학술지 Science가 꼽은 2026년 올해의 혁신은 'AI의 수학 혁명', 167년 풀리지 않던 리만 가설까지",
+	"description": "과학 학술지 Science가 12월 17일 2026년 올해의 혁신으로 'AI의 수학 혁명'을 뽑았습니다. 9월부터 48일 동안 밀레니엄 난제를 비롯한 굵직한 증명이 쏟아졌고, 11월 20일에는 167년 동안 풀리지 않던 리만 가설이 AI로 증명됐습니다.",
+	"publishedAt": "2026-12-20T03:12:04.634Z",
+	"updatedAt": "2026-12-18T10:16:49.951+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-science-boty-ai-math/8ae6fc6b33e27387ebd26dd9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "트리스탄 버크마스터, 뉴욕대 수학자 (Science)",
+			"caption": [
+				{
+					"text": "트리스탄 버크마스터, 뉴욕대 수학자 (Science)"
+				}
+			],
+			"poster": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "과학 학술지 Science가 2026년 '올해의 혁신'으로 AI가 바꿔 놓은 수학을 뽑았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Science는 해마다 그해 가장 중요한 연구 성과 하나를 고르는데, 12월 17일 발표에서는 AI가 수학에서 낸 결과 여러 개를 함께 골랐습니다. 결정타는 11월 20일 리만 가설 증명이었습니다. 소수가 어떻게 퍼져 있는지에 관한 문제로, 167년 동안 아무도 풀지 못했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "함께 꼽힌 준우승 9개 중에는 췌장암 환자의 생존 기간을 두 배 가까이 늘린 항암제도 있습니다. Science는 AI가 수학을 뒤집지 않았다면 이 약이 올해의 혁신이 됐을 수도 있다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-18-science-boty-ai-math/01bba8b419c4103e1898a9c8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "2026 올해의 혁신 발표 (Science)",
+			"caption": [
+				{
+					"text": "2026 올해의 혁신 발표 (Science)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Science는 9월부터 굵직한 증명이 쏟아졌다고 봤습니다. OpenAI가 상금 100만 달러(약 13억 원)가 걸린 밀레니엄 난제 7개 중 하나인 나비에-스토크스 방정식(물과 공기의 흐름을 다루는 방정식) 문제를 풀었다고 발표했고, 이어 AI가 쓴 수학 원고 722편을 하룻저녁에 공개했습니다. 곧이어 OpenAI와 Anthropic이 각각 이론 컴퓨터 과학의 27년 된 가설 하나(지수 시간 가설)를 반박했습니다. 여기까지 48일이 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "나비에-스토크스 증명에는 AI 에이전트 1만 개가 88시간 동안 쉬지 않고 매달렸고, Science는 컴퓨팅 비용만 수백만 달러(수십억 원)가 들었을 것으로 추정했습니다. 원고 722편 중 3편은 하루 만에 철회됐습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-18-science-boty-ai-math/d47d1eec48aaf6582c5876ce.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "제임스 메이너드, 옥스퍼드대 수학자 (Science)",
+			"caption": [
+				{
+					"text": "제임스 메이너드, 옥스퍼드대 수학자 (Science)"
+				}
+			],
+			"poster": "/blog/2026-12-18-science-boty-ai-math/b8adfd3e12f96cd8ea8979ea.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2022년 필즈상을 받은 옥스퍼드대 수학자 제임스 메이너드는 AI가 낸 증명을 두고, 세부를 전부 이해하는 사람이 지구상에 한 명도 없는 아주 이상한 상황이라고 말했습니다. 무슨 뜻인지 메일로 물어볼 상대도 없다는 겁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "리만 가설 증명도 사람이 읽는 논문이 아니라, 컴퓨터가 증명을 한 줄씩 확인하는 언어 Lean의 코드 1,700만 줄로 나왔습니다. Anthropic 소속 수학자 레벤트 알푀게가 Claude와 함께 증명했다고 발표했고, 전문가들이 11월 말까지 30만 줄로 줄였지만 사람이 이해할 수 있게 풀어내는 데는 훨씬 오래 걸릴 것으로 보입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반응은 엇갈립니다. 뉴욕대 수학자 트리스탄 버크마스터는 OpenAI의 원고 공개를 두고 '분야를 망가뜨리고 있다'며, AI 회사들이 사람들의 경력을 무너뜨린다고 비판했습니다. UCLA의 필즈상 수학자 테렌스 타오는 지금을 '수학 2.0'이라고 부릅니다. 증명이 귀하던 시대가 끝나고 증명이 넘쳐나는 시대가 됐으니, 이제 어려운 일은 어떤 증명이 중요한지 가려내는 것이라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "답은 넘쳐나는데 그중 무엇이 맞고 중요한지 가려내는 일이 더 어려워졌다는 이야기는, 일에 AI를 쓰는 사람에게도 그대로 해당하는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Science's 2026 Breakthrough of the Year: AI transforms math (Science)",
+					"href": "https://www.science.org/content/article/breakthrough-2026"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "How the new era of math arrived faster than anyone expected (Science)",
+					"href": "https://www.youtube.com/watch?v=-cc1C_UGvjU"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "트리스탄 버크마스터, 뉴욕대 수학자 (Science)",
+			"url": "/blog/2026-12-18-science-boty-ai-math/6479fd40b79fc03b369f0038.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "2026 올해의 혁신 발표 (Science)",
+			"url": "/blog/2026-12-18-science-boty-ai-math/01bba8b419c4103e1898a9c8.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "제임스 메이너드, 옥스퍼드대 수학자 (Science)",
+			"url": "/blog/2026-12-18-science-boty-ai-math/b8adfd3e12f96cd8ea8979ea.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-18-science-boty-ai-math",
+		"bodySha256": "cc8c30f1325c3538f73a6dee3cb11fecbee0e1e247c5a6ecf85d1fe96ccab249",
+		"source": "dashboard",
+		"savedAt": "2026-12-18T10:16:49.951+00:00"
+	}
+}
