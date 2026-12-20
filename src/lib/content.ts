@@ -34,7 +34,7 @@ export const profile = {
 	namesEn: ['Chanwoo Song', 'Leo Song'],
 	handle: 'ZerOne',
 	role: '개발팀장',
-	url: 'https://www.zero0ne.dev/',
+	url: 'https://zero0ne.dev/',
 	github: 'https://github.com/ZeroOneDeveloper',
 	/** His ORCID iD: it tells him apart from other researchers of the same name. */
 	orcid: '0009-0008-2680-6367',

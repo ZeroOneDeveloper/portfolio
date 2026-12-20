@@ -21,7 +21,7 @@ test(
 		const list = await get('/en/blog');
 		assert.equal(list.response.status, 200);
 		assert.match(list.text, /<html lang="en"/);
-		assert.match(list.text, /rel="canonical" href="https:\/\/www.zero0ne.dev\/en\/blog"/);
+		assert.match(list.text, /rel="canonical" href="https:\/\/zero0ne.dev\/en\/blog"/);
 		const english = await get('/en/blog/' + slug);
 		if (mode === 'production') {
 			assert.equal(english.response.status, 404);
@@ -35,7 +35,7 @@ test(
 			assert.match(english.text, /"inLanguage":"en"/);
 			assert.match(
 				english.text,
-				new RegExp('rel="canonical" href="https://www.zero0ne.dev/en/blog/' + slug + '"')
+				new RegExp('rel="canonical" href="https://zero0ne.dev/en/blog/' + slug + '"')
 			);
 			assert.equal((english.text.match(/<figure><img/g) ?? []).length, 6);
 			assert.doesNotMatch(english.text, /aria-label="다른 글"/);
@@ -61,7 +61,7 @@ test(
 		const sitemap = await get('/sitemap.xml');
 		const llms = await get('/llms.txt');
 		if (mode === 'approved-fixture') {
-			assert.match(feed.text, /<guid isPermaLink="true">https:\/\/www.zero0ne.dev\/en\/blog\//);
+			assert.match(feed.text, /<guid isPermaLink="true">https:\/\/zero0ne.dev\/en\/blog\//);
 			assert.match(feed.text, /<content:encoded><!\[CDATA\[/);
 			assert.match(feed.text, /I wrapped up the AX for Good session/);
 			assert.match(sitemap.text, /xhtml:link rel="alternate" hreflang="en"/);

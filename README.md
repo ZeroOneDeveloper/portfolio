@@ -1,6 +1,6 @@
 # ZerOne 포트폴리오
 
-송찬우(Chanwoo Song)의 포트폴리오, https://www.zero0ne.dev
+송찬우(Chanwoo Song)의 포트폴리오, https://zero0ne.dev
 
 ## 내용 고치기
 
