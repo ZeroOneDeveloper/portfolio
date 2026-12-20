@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-20-claude-ai-research-limits",
-	"title": "Anthropic will block AI model development research from the next Claude Opus, with its own research models exempt",
-	"description": "On December 18, Anthropic announced that starting with the next Claude Opus, it will block research on pretraining, the first training stage in building a language model. The restriction applies by default to all users, no matter who makes the request. Anthropic's internal research models are not subject to it, and the backlash is growing.",
+	"title": "Anthropic to block AI model development research starting with the next Claude Opus, with its in-house research models exempt",
+	"description": "On December 18, Anthropic announced that starting with the next Claude Opus, it will block research on pretraining, the first training stage in building a language model. The restriction applies by default to all users, regardless of who makes the request. Anthropic's in-house research models are not subject to it, and the backlash is growing.",
 	"publishedAt": "2026-12-20T04:32:03.195Z",
 	"updatedAt": "2026-12-20T04:17:44.25+00:00",
 	"readingMinutes": 3,
@@ -22,10 +22,10 @@
 			"src": "/blog/2026-12-20-claude-ai-research-limits/7bb62ffaab52c2fc24477701-en.png",
 			"width": 1600,
 			"height": 900,
-			"alt": "AI research blocked from the next Claude Opus (Anthropic)",
+			"alt": "AI research that will be blocked starting with the next Claude Opus (Anthropic)",
 			"caption": [
 				{
-					"text": "AI research blocked from the next Claude Opus (Anthropic)"
+					"text": "AI research that will be blocked starting with the next Claude Opus (Anthropic)"
 				}
 			]
 		},
@@ -41,7 +41,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Anthropic co-founder Sam McCandlish announced this on December 18. The target is pretraining research, the first stage in building a language model. Research on training data, model architecture, training algorithms and methods for scaling up models is blocked regardless of model size. The rule applies by default to all users, whether a startup or a university lab."
+					"text": "Anthropic co-founder Sam McCandlish made the announcement on December 18. The target is pretraining research, the first stage in building a language model. Research into training data, model architecture, training algorithms and ways to scale up models is blocked regardless of model size. It applies by default to all users, whether a startup or a university lab."
 				}
 			]
 		},
@@ -49,7 +49,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "When a request is blocked, a notice appears on screen, and in the Claude apps an earlier Claude model continues the work. General coding is not covered, and neither is machine learning work outside language models, such as financial models and recommendation systems."
+					"text": "When a request is blocked, this is shown on screen, and in the Claude app an earlier Claude model continues the task. General coding is not covered, and neither is machine learning work outside language models, such as financial models and recommendation systems."
 				}
 			]
 		},
@@ -57,7 +57,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Anthropic says it applies the rule to all users by default because it often cannot tell who is making a request, and because a method a startup or independent researcher publishes in the morning can be used by labs around the world by the afternoon. McCandlish acknowledged that some legitimate research and unrelated work may also be blocked, and said the company will make the blocking more precise. Developers who use Claude through the API must turn on the handoff to an earlier model themselves. Most reinforcement learning and GPU kernel work is not blocked this time, but he said reinforcement learning could be blocked starting with the next model."
+					"text": "Anthropic says it applies this to all users by default because it often cannot tell who is making a request, and because a method a startup or independent researcher publishes in the morning can be used by labs around the world by the afternoon. McCandlish acknowledged that some legitimate research and unrelated work may also be blocked, and said the company would make the blocking more precise. Developers who use Claude through the API have to turn on the handoff to an earlier model themselves. Most reinforcement learning and GPU kernel work is not blocked this time, but he said reinforcement learning could also be blocked starting with the next model."
 				}
 			]
 		},
@@ -77,7 +77,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Anthropic uses the term 'compute multipliers' for algorithms that train a model of the same capability on fewer chips. Stack three methods that each halve the chips needed, and you need one-eighth as many chips."
+					"text": "Anthropic uses the term 'compute multipliers' for algorithms that train a model of the same performance with fewer chips. Stack three methods that each halve the chips needed, and the chips required fall to one-eighth."
 				}
 			]
 		},
@@ -85,7 +85,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "McCandlish explained that methods like these, which took people more than a year to find, can now be found by the latest AI in a few hours. Chip exports can be blocked, but ideas spread through papers, code and researchers changing jobs. The aim is to stop powerful models without safeguards from spreading, and to keep Claude from being used to help China catch up with the US."
+					"text": "McCandlish explained that methods like these, which used to take people more than a year to find, can now be found by the latest AI in a few hours. Chip exports can be blocked, but ideas spread through papers, code and researchers changing jobs. The aim is to stop powerful models without safeguards from spreading, and to keep Claude from being used to help China catch up with the US."
 				}
 			]
 		},
@@ -93,7 +93,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The backlash has focused on the fact that Anthropic's internal research models are exempt. McCandlish explained that methods found in-house can be kept unpublished and protected, and the company can slow development if needed. That is not possible with methods others find using a public model."
+					"text": "The backlash has focused on the fact that Anthropic's in-house research models are exempt from this restriction. McCandlish explained that Anthropic can keep methods found in-house unpublished and protected, and slow development if needed, but it cannot do the same with methods others find using its publicly released models."
 				}
 			]
 		},
@@ -109,7 +109,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Hugging Face CEO Clem Delangue criticized the decision, saying it speeds up the concentration of power and capability in a few hands and makes the world more dangerous (AI Times). Open-model researcher Nathan Lambert wrote on his blog Interconnects that a safety approach that relies on controlling knowledge is bound to fail."
+					"text": "Hugging Face CEO Clem Delangue criticized it as a decision that makes the world more dangerous by speeding up the concentration of power and capability in the hands of a few (AI Times). Open model researcher Nathan Lambert wrote on his blog, Interconnects, that a safety approach that relies on controlling knowledge is bound to fail."
 				}
 			]
 		},
@@ -117,7 +117,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "McCandlish also admitted that a safeguard introduced in June, which weakened answers without telling users, was the wrong choice. That safeguard was soon changed to hand the work to an earlier model and show that this had happened. He said Claude is not trained to deliberately sabotage work or hide its capabilities."
+					"text": "McCandlish also acknowledged that applying a safeguard in June that weakened answers without telling users was the wrong choice. That safeguard was soon changed to hand off to an earlier model and show that it had done so. He explained that Claude is not trained to deliberately sabotage tasks or hide its capabilities."
 				}
 			]
 		},
@@ -126,10 +126,10 @@
 			"src": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png",
 			"width": 1920,
 			"height": 1559,
-			"alt": "Coding and machine learning scores for Fable 5.2 and a model without the training adjustment (Anthropic)",
+			"alt": "Coding and machine learning scores for Fable 5.2 and the model before the training adjustment (Anthropic)",
 			"caption": [
 				{
-					"text": "Coding and machine learning scores for Fable 5.2 and a model without the training adjustment (Anthropic)"
+					"text": "Coding and machine learning scores for Fable 5.2 and the model before the training adjustment (Anthropic)"
 				}
 			]
 		},
@@ -137,7 +137,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Starting with Claude Fable 5.2, the current model, Anthropic has already adjusted training so that skills in this area do not improve quickly. The goal is to keep public models from going far beyond the level of Claude Opus 5.5. In internal tests Anthropic published, general coding and machine learning scores were within the margin of error of the unadjusted model."
+					"text": "Starting with Claude Fable 5.2, the current model, Anthropic has already adjusted training so that skills in this area do not improve quickly. The goal is to keep its publicly released models from going far beyond the level of Claude Opus 5.5. In Anthropic's own published tests, general coding and machine learning scores were within the margin of error of the unadjusted model."
 				}
 			]
 		},
@@ -145,7 +145,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Anthropic has delayed its next large pretraining run by at least six weeks. It is also testing a policy of waiting 14 days before using a new frontier model for research that improves performance. It said it supports legislation that would impose a 60- to 90-day waiting period on all frontier AI developers and give the government the power to block training or release."
+					"text": "Anthropic has delayed its next large pretraining run by at least six weeks. It is also testing a policy of waiting 14 days before using a new frontier model for research on improving performance. It said it supports legislation that would set a 60 to 90 day waiting period for all frontier AI developers and give the government the power to block training or release."
 				}
 			]
 		},
@@ -153,7 +153,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "After the ban on cryptography research on December 8, this time it is AI research. I think the time has come for companies choosing an AI model to look not only at performance and price, but also at which tasks it blocks."
+					"text": "After the cryptography research ban on December 8, this time it is AI research. I think the time has come for companies choosing an AI model to look not only at performance and price but also at which tasks it blocks."
 				}
 			]
 		},
@@ -194,7 +194,7 @@
 	"media": [
 		{
 			"kind": "png",
-			"caption": "AI research blocked from the next Claude Opus (Anthropic)",
+			"caption": "AI research that will be blocked starting with the next Claude Opus (Anthropic)",
 			"url": "/blog/2026-12-20-claude-ai-research-limits/c6ca10fa7db2834391e59fdc.png"
 		},
 		{
@@ -204,7 +204,7 @@
 		},
 		{
 			"kind": "png",
-			"caption": "Coding and machine learning scores for Fable 5.2 and a model without the training adjustment (Anthropic)",
+			"caption": "Coding and machine learning scores for Fable 5.2 and the model before the training adjustment (Anthropic)",
 			"url": "/blog/2026-12-20-claude-ai-research-limits/c34fa03fe7328d6751b0d24c.png"
 		}
 	],
@@ -216,17 +216,17 @@
 	"translationOf": "2026-12-20-claude-ai-research-limits",
 	"sourceSha256": "e7cb94ae0ff1d4d9073fec113a33618f45440f1f3e2422795a9a65020dd27875",
 	"sourceUpdatedAt": "2026-12-20T04:17:44.25+00:00",
-	"translationPublishedAt": "2026-12-20T04:34:45.709Z",
+	"translationPublishedAt": "2026-12-20T07:32:51.764Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-20T04:34:45.709Z"
+		"approvedAt": "2026-12-20T07:32:51.764Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-20T04:35:07.181Z"
+			"approvedAt": "2026-12-20T07:33:02.331Z"
 		},
 		"images": [
 			{

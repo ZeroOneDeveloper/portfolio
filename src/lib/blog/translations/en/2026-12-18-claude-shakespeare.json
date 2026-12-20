@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-18-claude-shakespeare",
-	"title": "A historian uses Claude Fable 5.2 to find a 433-year-old Shakespeare lawsuit, narrowing 54,132 lines of court records to 39 candidates in an hour",
-	"description": "Benjamin Breen, a history professor at UC Santa Cruz, used Claude Fable 5.2 to find a 1593 record of Shakespeare being sued, along with fellow actors, over a debt of 40 pounds. The search narrowed 54,132 lines of court records to 39 candidates in an hour. The earliest known record of Shakespeare and the actor Richard Burbage together moved back by a year and a half.",
+	"title": "A historian used Claude Fable 5.2 to find a 433-year-old Shakespeare lawsuit, narrowing 54,132 lines of court records to 39 candidates in an hour",
+	"description": "Benjamin Breen, a history professor at UC Santa Cruz, used Claude Fable 5.2 to find a 1593 record of Shakespeare and fellow actors being sued over a £40 debt. It narrowed 54,132 lines of court records to 39 candidates in an hour. The find moves the earliest record of Shakespeare together with the actor Richard Burbage back by a year and a half.",
 	"publishedAt": "2026-12-20T03:02:06.267Z",
 	"updatedAt": "2026-12-18T12:13:37.459+00:00",
 	"readingMinutes": 3,
@@ -33,7 +33,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "A historian has used Claude to find a record of Shakespeare being sued over a debt 433 years ago. The record had not appeared in any biography or paper until now. In 1593 in London, he and fellow actors were sued for failing to repay 40 pounds. At the time, that was about what an ordinary craftsman earned in two years of work."
+					"text": "A historian has used Claude to find a record of Shakespeare being sued over a debt 433 years ago. Until now, the record had not appeared in any biography or paper. In London in 1593, Shakespeare and fellow actors were sued for failing to repay £40, roughly what an ordinary craftsman earned in two years at the time."
 				}
 			]
 		},
@@ -41,7 +41,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Benjamin Breen, a history professor at UC Santa Cruz, published the find on his blog on December 16. The British daily The Times reported it the same day. Breen learned Latin and how to read 16th-century manuscripts in graduate school. Even so, he said, \"The latest AI models are now better than I am at reading this handwriting and at translating the Latin. Honestly, much better.\""
+					"text": "Benjamin Breen, a history professor at UC Santa Cruz, published the find in a blog post on December 16, and the British daily The Times reported it the same day. Breen studied Latin and 16th-century paleography in graduate school, yet wrote that \"the frontier models are now better than me both at reading this hand and at translating Latin. (If I'm being honest, much better.)\""
 				}
 			]
 		},
@@ -50,10 +50,10 @@
 			"src": "/blog/2026-12-18-claude-shakespeare/703f67ce41d967958a5c19c2.jpg",
 			"width": 2000,
 			"height": 472,
-			"alt": "The name as read by Glyph Machina: Thakespere and Scakespere (Benjamin Breen)",
+			"alt": "The name as Glyph Machina read it: Thakespere and Scakespere (Benjamin Breen)",
 			"caption": [
 				{
-					"text": "The name as read by Glyph Machina: Thakespere and Scakespere (Benjamin Breen)"
+					"text": "The name as Glyph Machina read it: Thakespere and Scakespere (Benjamin Breen)"
 				}
 			]
 		},
@@ -61,7 +61,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The record is handwritten in Latin on a Court of Common Pleas roll held by the UK's National Archives. A site called Glyph Machina makes English court records from the 13th to the 18th century searchable as text. But the machine reading of the handwriting is so garbled that a search for Shakespeare turns up only lawsuits involving his father, John. In this record, too, the name had been read as Thakespere and Scakespere."
+					"text": "The record is handwritten in Latin on a Court of Common Pleas roll held by the UK National Archives. A site called Glyph Machina makes English court records from the 13th to the 18th centuries searchable as text. But its machine reading of the handwriting is poor, so a search for Shakespeare turns up only lawsuits involving his father, John. In this record, too, the name had been read as Thakespere and Scakespere."
 				}
 			]
 		},
@@ -89,7 +89,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "At 9:29 it loosened the spelling and gathered 54,132 lines, then kept only those resembling spellings actually in use, cutting the set to 1,134 lines. At 10:37 it picked 39 entries with Will… before the name. For two London lawsuits among them, it cropped the original photographs line by line, enlarged them and read them itself."
+					"text": "At 9:29, it loosened the spelling and gathered 54,132 lines. It then kept only words resembling spellings actually used in the records, cutting the set to 1,134 lines. At 10:37, it picked out 39 entries with Will… before the name. For two of them, both London lawsuits, it cropped and enlarged the original photographs line by line and read them itself."
 				}
 			]
 		},
@@ -109,7 +109,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Here is the record as transcribed by Breen and other researchers. In the autumn term of 1593, Anthony Warman and Hector Grimes sued seven people, including Shakespeare, Burbage and Crosse, to repay 40 pounds each. The defendants did not appear. The sheriff reported that they had no goods to seize, and the court ordered that they be arrested and brought in for the next hearing. In the record, Shakespeare is described only as a yeoman (a commoner) of London, the same as the other defendants."
+					"text": "Here is the record as Breen and other researchers translated it. In the Michaelmas (autumn) term of 1593, Anthony Warman and Hector Grymes sued seven people, including Shakespeare, Burbage and Crosse, for £40 each. The defendants did not appear. The sheriff reported that they had no goods to seize, and the court ordered that they be arrested and brought in at the next hearing. In the record, Shakespeare is described only as a yeoman of London (a commoner), the same as the other defendants."
 				}
 			]
 		},
@@ -118,10 +118,10 @@
 			"src": "/blog/2026-12-18-claude-shakespeare/88e43a25c5e9af0ada2cef43.jpg",
 			"width": 1840,
 			"height": 1572,
-			"alt": "The three men's names in the 1593 lawsuit record and in the 1623 First Folio (Benjamin Breen)",
+			"alt": "The three men's names in the 1593 lawsuit record and the 1623 First Folio (Benjamin Breen)",
 			"caption": [
 				{
-					"text": "The three men's names in the 1593 lawsuit record and in the 1623 First Folio (Benjamin Breen)"
+					"text": "The three men's names in the 1593 lawsuit record and the 1623 First Folio (Benjamin Breen)"
 				}
 			]
 		},
@@ -129,7 +129,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Seven people were sued, Shakespeare among them, and they included Richard Burbage and Samuel Crosse. Burbage is known as the actor who first played Hamlet, Macbeth and Othello. Both men are listed among the actors in the 1623 First Folio of Shakespeare's plays."
+					"text": "Seven people were sued, Shakespeare among them, and they included Richard Burbage and Samuel Crosse. Burbage is thought to have been the first actor to play Hamlet, Macbeth and Othello. Both men appear in the list of actors in the 1623 First Folio of Shakespeare's plays."
 				}
 			]
 		},
@@ -137,7 +137,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Until now, the earliest record of Shakespeare and Burbage together dated from 1595. This moves it back by a year and a half. Researchers at the Folger Shakespeare Library, UC Berkeley and elsewhere confirmed the find. They believe the money was borrowed to stage performances and could not be repaid after plague closed London's theaters in 1593."
+					"text": "Until now, the earliest record of Shakespeare and Burbage together dated from 1595. This find moves it back by a year and a half. Researchers at the Folger Shakespeare Library, UC Berkeley and other institutions have confirmed it. Their view is that the money was borrowed to stage performances and went unpaid after plague closed London's theaters in 1593."
 				}
 			]
 		},
@@ -145,7 +145,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Every biography, paper, Wikipedia entry and AI model answer so far reportedly named 1595 as the earliest record. Google Search's AI Overview also pointed to a record of payment for a court performance in March 1595."
+					"text": "Breen says every biography, paper, Wikipedia entry and AI model answer so far had named 1595 as the earliest record. Google Search's AI Overview also answered with a March 1595 record of payment for a court performance."
 				}
 			]
 		},
@@ -165,7 +165,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The same search also turned up a 1594 record of Shakespeare being sued on his own. Professor Lucy Munro of King's College London and a former student had already found that one after months and years of searching the archives, and were studying it. The 1593 record was previously unknown."
+					"text": "The same search also turned up a 1594 record of Shakespeare being sued on his own. Professor Lucy Munro of King's College London and a former student had already found that one after months and years in the archives, and were studying it. The 1593 record was entirely new."
 				}
 			]
 		},
@@ -173,7 +173,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Breen stressed that AI widens the range of questions and speeds up the gathering of material. But decades of experience in the archives and collaboration among scholars cannot easily be replaced, he said, and should not be."
+					"text": "Breen stressed that AI widens the range of questions you can ask and speeds up gathering material. But it cannot easily replace decades of experience in the archives or collaboration among scholars, and it should not try to."
 				}
 			]
 		},
@@ -181,7 +181,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Breen said that even non-specialists can find buried records with Glyph Machina and the latest AI, and he encouraged readers to look for new discoveries and share them. He said it matters to give the AI a document of research guidelines, a record of past successes and failures, and a list of useful archives and tools in advance. He expects similar work could be done with Codex instead of Claude Code, and with Gemini 4 or GPT-6.3 Astra instead of Claude."
+					"text": "Breen said you do not need to be an expert to find buried records with Glyph Machina and the latest AI, and encouraged people to look for new finds and share them. The important part, in Breen's view, is to give the AI a document of research guidelines, a log of past successes and failures, and a list of useful archives and tools before it starts. Breen also expects similar work to be possible with Codex instead of Claude Code, and with Gemini 4 or GPT-6.3 Astra instead of Claude."
 				}
 			]
 		},
@@ -189,7 +189,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The 270 candidate biology discoveries that Anthropic released on December 17 came from thousands of Claude agents working for two months. This time, a single historian made the find in a few hours on a Friday morning."
+					"text": "The 270 candidate biology discoveries Anthropic released on December 17 were the work of thousands of Claude agents over two months. This time, a single historian made a find in a few hours on a Friday morning."
 				}
 			]
 		},
@@ -197,7 +197,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "AI is now faster than people at searching and reading. But I think it still takes someone who can tell whether the results are right, and experts to consult, to turn that into a discovery."
+					"text": "AI is now faster than people at finding and reading. But I think it only becomes a discovery when there is someone who can check whether the result is right, and experts to ask."
 				}
 			]
 		},
@@ -219,7 +219,7 @@
 					"href": "https://glyphmachina.com/"
 				},
 				{
-					"text": ", further reading: "
+					"text": ", related reading: "
 				},
 				{
 					"text": "Claude Conjectures (Anthropic)",
@@ -236,7 +236,7 @@
 		},
 		{
 			"kind": "jpg",
-			"caption": "The name as read by Glyph Machina: Thakespere and Scakespere (Benjamin Breen)",
+			"caption": "The name as Glyph Machina read it: Thakespere and Scakespere (Benjamin Breen)",
 			"url": "/blog/2026-12-18-claude-shakespeare/703f67ce41d967958a5c19c2.jpg"
 		},
 		{
@@ -246,7 +246,7 @@
 		},
 		{
 			"kind": "jpg",
-			"caption": "The three men's names in the 1593 lawsuit record and in the 1623 First Folio (Benjamin Breen)",
+			"caption": "The three men's names in the 1593 lawsuit record and the 1623 First Folio (Benjamin Breen)",
 			"url": "/blog/2026-12-18-claude-shakespeare/88e43a25c5e9af0ada2cef43.jpg"
 		}
 	],
@@ -258,17 +258,17 @@
 	"translationOf": "2026-12-18-claude-shakespeare",
 	"sourceSha256": "59361f36744919ddc926e9505f5dc93fbcdf5449fb1f0f5d67f9b1805a104a79",
 	"sourceUpdatedAt": "2026-12-18T12:13:37.459+00:00",
-	"translationPublishedAt": "2026-12-20T03:05:55.474Z",
+	"translationPublishedAt": "2026-12-20T07:33:56.952Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-20T03:05:55.474Z"
+		"approvedAt": "2026-12-20T07:33:56.952Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-20T03:06:11.795Z"
+			"approvedAt": "2026-12-20T07:33:57.698Z"
 		},
 		"images": [
 			{
