@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-19-gpt-live-1-2",
-	"title": "OpenAI releases GPT-Live-1.2, bringing live video and screen sharing to ChatGPT voice conversations, with video API pricing at two-thirds of Gemini Live Duplex 1",
-	"description": "On December 18 (US time), OpenAI released GPT-Live-1.2, a voice model that listens, sees and speaks at the same time. It is now the default voice model on paid ChatGPT plans and brings live video and screen sharing to iOS and Android. API pricing is $0.07 a minute with video, two-thirds the price of Gemini Live Duplex 1.",
+	"title": "OpenAI releases GPT-Live-1.2, adding live video and screen sharing to ChatGPT voice, with video API pricing at two-thirds that of Gemini Live Duplex 1",
+	"description": "On December 18 (US time), OpenAI released GPT-Live-1.2, a voice model that listens, sees and speaks at the same time. It is now the default voice model on paid ChatGPT plans and brings live video and screen sharing to iOS and Android. In the API it costs $0.07 a minute with video, two-thirds the price of Gemini Live Duplex 1.",
 	"publishedAt": "2026-12-18T16:52:35.123Z",
 	"updatedAt": "2026-12-18T16:45:37.745+00:00",
 	"readingMinutes": 5,
@@ -22,10 +22,10 @@
 			"src": "/blog/2026-12-19-gpt-live-1-2/e06c60439d8e7a2a18687601.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Introduction to live video in ChatGPT voice conversations (OpenAI)",
+			"alt": "Introducing live video in ChatGPT voice conversations (OpenAI)",
 			"caption": [
 				{
-					"text": "Introduction to live video in ChatGPT voice conversations (OpenAI)"
+					"text": "Introducing live video in ChatGPT voice conversations (OpenAI)"
 				}
 			],
 			"poster": "/blog/2026-12-19-gpt-live-1-2/7f4b59632eeddd48473b600a.jpg"
@@ -34,7 +34,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "While you talk with ChatGPT by voice, you can show it things through your phone camera. ChatGPT watches, listens and answers right away."
+					"text": "Talk to ChatGPT by voice and show it something through your phone camera. ChatGPT watches, listens and answers right away."
 				}
 			]
 		},
@@ -42,7 +42,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "OpenAI released a new voice model, GPT-Live-1.2, on December 18 (US time). It extends the GPT-Live architecture, which already listened and spoke at the same time, to live video. On four of the five voice evaluations OpenAI published, it scored highest among the models compared."
+					"text": "On December 18 (US time), OpenAI released a new voice model, GPT-Live-1.2. It extends the GPT-Live design, which already listened and spoke at the same time, to live video. On four of the five voice evaluations OpenAI published, it scored highest among the models compared."
 				}
 			]
 		},
@@ -50,7 +50,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "It is now the default voice model in ChatGPT Plus, Pro, Business and Enterprise, and live video and screen sharing are available in the iOS and Android apps. The Free and Go plans get GPT-Live-1.2 Quip. In the API, it costs $0.05 a minute, or $0.07 with video on."
+					"text": "It is now the default voice model in ChatGPT Plus, Pro, Business and Enterprise, and live video and screen sharing are available in the iOS and Android apps. The Free and Go plans get GPT-Live-1.2 Quip. In the API it costs $0.05 a minute, or $0.07 with video on."
 				}
 			]
 		},
@@ -70,7 +70,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "According to OpenAI, it scored 88.3% on τ-Voice 2.0, a multilingual voice customer-support task. That is higher than the previous model, GPT-Live-1.1 (83.6%), and Google's Gemini Live 1 (88.0%). On τ-Entity, which requires accurately taking down names and email addresses, the score rose from 34.0% to 60.8%."
+					"text": "By OpenAI's figures, it scored 88.3% on τ-Voice 2.0, a multilingual voice customer-support task. That is higher than the previous model, GPT-Live-1.1 (83.6%), and Google's Gemini Live 1 (88.0%). On τ-Entity, which requires accurately capturing names and email addresses, the score rose from 34.0% to 60.8%."
 				}
 			]
 		},
@@ -78,7 +78,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "In video evaluations, it scored 80.0% on AV-SpeakerBench, which tests identifying who is speaking, higher than Gemini Live Duplex 1 (54.4%). On interruptions and backchanneling, however, Grok Voice 3.0 scored slightly higher, at 96.2% against 95.5% for GPT-Live-1.2. Independent evaluations, such as those from Artificial Analysis, are not out yet."
+					"text": "In video evaluations, it scored 80.0% on AV-SpeakerBench, which tests identifying who is speaking, higher than Gemini Live Duplex 1 (54.4%). On interruptions and backchanneling, however, Grok Voice 3.0 scored 96.2%, slightly above GPT-Live-1.2 (95.5%). Independent evaluations such as Artificial Analysis have not come out yet."
 				}
 			]
 		},
@@ -107,7 +107,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "OpenAI's examples include step-by-step guidance while assembling furniture, translating street signs while traveling, and asking about plants or parking signs."
+					"text": "OpenAI's examples include step-by-step guidance while assembling furniture, translating street signs while traveling, and asking about a plant or a parking sign."
 				}
 			]
 		},
@@ -116,10 +116,10 @@
 			"src": "/blog/2026-12-19-gpt-live-1-2/e42df4d84496e8c5f4e6bac0.jpg",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Steps for screen sharing in a ChatGPT voice conversation (OpenAI)",
+			"alt": "Steps for screen sharing in ChatGPT voice conversations (OpenAI)",
 			"caption": [
 				{
-					"text": "Steps for screen sharing in a ChatGPT voice conversation (OpenAI)"
+					"text": "Steps for screen sharing in ChatGPT voice conversations (OpenAI)"
 				}
 			]
 		},
@@ -127,7 +127,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "You can also show your phone screen. Choose \"Share screen\" from the + menu during a voice conversation, and you can talk about whatever app or document is on screen. For example, you can scroll through a restaurant menu and ask it to tell you each time a vegetarian dish appears."
+					"text": "You can also show your phone screen. During a voice conversation, choose \"Share screen\" from the + menu, and you can talk about whatever app or document is on screen. For example, you can scroll through a restaurant menu and ask it to tell you each time a vegetarian dish appears."
 				}
 			]
 		},
@@ -135,7 +135,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The camera works only when the user turns on video, and OpenAI says turning on video does not use up voice conversation limits any faster."
+					"text": "The camera works only when the user turns video on. OpenAI says turning on video does not use up the voice conversation limit any faster."
 				}
 			]
 		},
@@ -156,7 +156,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The biggest gain over the previous model is in filtering out side conversations with people nearby. In a customer support example, the user tells a colleague \"Just a minute.\" The support agent, which is viewing the screen with the user, does not cut in. It waits, then guides the user through the next step."
+					"text": "The biggest gain over the previous model is in filtering out speech meant for someone nearby. In a customer support example, the user tells a colleague \"just a minute.\" The support agent, which is viewing the screen with the user, does not interrupt. It waits, then walks the user through the next step."
 				}
 			]
 		},
@@ -164,7 +164,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "On the Full-Duplex-Bench 1.5 item covering side conversations and background speech, GPT-Live-1.1 scored 60.0% and GPT-Live-1.2 scores 94.0% (according to OpenAI)."
+					"text": "On the Full-Duplex-Bench 1.5 category for side conversations and background speech, GPT-Live-1.1 scored 60.0% and GPT-Live-1.2 scored 94.0% (per OpenAI)."
 				}
 			]
 		},
@@ -185,7 +185,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Developers can build the same capability into their own apps through the API. In a video posted by OpenAI's developer account, GPT-Live-1.2 is connected to an e-ink clock app, and the user shows it, through the camera, a bug where the minutes in a New Year countdown go up instead of down."
+					"text": "Developers can build the same capabilities into their own apps through the API. In a video posted by OpenAI's developer account, GPT-Live-1.2 is connected to an e-ink clock app. The user shows it, through the camera, a bug in which the minute digit of a New Year countdown goes up instead of down."
 				}
 			]
 		},
@@ -193,7 +193,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "GPT-Live-1.2 notices that the minute went from 38 to 39 when the seconds rolled back to 59. It changes the setting through the app's controls, then watches the next minute tick over with the user to confirm the fix."
+					"text": "GPT-Live-1.2 spots that the minute went up from 38 to 39 when the seconds wrapped back to 59. It changes the setting through the app's controls, then watches the next minute roll over with the user to confirm the fix."
 				}
 			]
 		},
@@ -202,10 +202,10 @@
 			"src": "/blog/2026-12-19-gpt-live-1-2/721586de3467fd94632f1ca8.jpg",
 			"width": 1648,
 			"height": 824,
-			"alt": "How video, the user's voice, GPT-Live-1.2 and GPT-6.3 flow together (OpenAI)",
+			"alt": "How video, the user's voice, GPT-Live-1.2 and GPT-6.3 run together (OpenAI)",
 			"caption": [
 				{
-					"text": "How video, the user's voice, GPT-Live-1.2 and GPT-6.3 flow together (OpenAI)"
+					"text": "How video, the user's voice, GPT-Live-1.2 and GPT-6.3 run together (OpenAI)"
 				}
 			]
 		},
@@ -213,7 +213,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "It keeps processing video and the user's voice even while it is speaking, and decides for itself when to talk. It hands complex searches or reasoning to GPT-6.3, OpenAI's higher-tier model, while the conversation carries on."
+					"text": "It keeps processing video and the user's voice even while it is speaking, and decides on its own when to talk. It hands complex searches and reasoning to GPT-6.3, OpenAI's more capable model, while the conversation carries on."
 				}
 			]
 		},
@@ -221,7 +221,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "For tasks where accurate transcription matters, such as names or product codes, OpenAI says developers can pass both the transcript and the original audio to GPT-6.3 Astra so it can correct anything that was misheard."
+					"text": "For tasks where accurate transcription matters, such as names or product codes, OpenAI says developers can pass both the transcript and the original audio to GPT-6.3 Astra so it can correct anything misheard."
 				}
 			]
 		},
@@ -242,7 +242,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The API adds a new speech_eagerness setting that controls when the model takes its turn to speak. A higher value suits fast back-and-forth conversation. A lower value waits until someone learning a foreign language finishes what they were trying to say."
+					"text": "The API adds a new speech_eagerness setting that controls when the model takes its turn. A higher value suits fast back-and-forth conversation. A lower value makes it wait until, for example, a language learner finishes what they were trying to say."
 				}
 			]
 		},
@@ -250,7 +250,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "In the video, a Spanish tutor agent with a low setting waits without interrupting while the user pauses for 2.3 seconds."
+					"text": "In the video, a Spanish tutor agent with a low setting waits through the user's 2.3-second pause without cutting in."
 				}
 			]
 		},
@@ -259,10 +259,10 @@
 			"src": "/blog/2026-12-19-gpt-live-1-2/0f04fefbf7730c849e075e96.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Voices in several languages guessing drawings (OpenAI)",
+			"alt": "Guessing drawings in voices across several languages (OpenAI)",
 			"caption": [
 				{
-					"text": "Voices in several languages guessing drawings (OpenAI)"
+					"text": "Guessing drawings in voices across several languages (OpenAI)"
 				}
 			],
 			"poster": "/blog/2026-12-19-gpt-live-1-2/2f73d17af98e277a274ca780.jpg"
@@ -271,7 +271,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "There are also more voices. ChatGPT adds 15 voices in British, Indian, Australian and Irish English, Egyptian Arabic, Chinese, Spanish from Spain and Turkish, for a total of 41 voices across 11 languages."
+					"text": "There are more voices too. ChatGPT adds 15 voices in British, Indian, Australian and Irish English, Egyptian Arabic, Chinese, Spanish from Spain and Turkish, for a total of 41 voices across 11 languages."
 				}
 			]
 		},
@@ -279,7 +279,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The API adds 10, including Korean, for a total of 40. In the video, Spanish, Chinese, Turkish and Korean voices take turns guessing drawings."
+					"text": "The API adds 10, including Korean, for a total of 40. In the video, voices in Spanish, Chinese, Turkish and Korean take turns guessing drawings."
 				}
 			]
 		},
@@ -299,7 +299,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "API pricing is $0.05 a minute, the same as GPT-Live-1.1, or $0.07 with video on. While idle, it is $0.02."
+					"text": "The API price is $0.05 a minute, the same as GPT-Live-1.1, or $0.07 with video on. Idle time costs $0.02 a minute."
 				}
 			]
 		},
@@ -314,7 +314,7 @@
 					"href": "https://zero0ne.dev/blog/2026-12-17-gemini-live-duplex-1"
 				},
 				{
-					"text": ", released on December 16, costs $0.09 a minute, or $0.105 with video. With video, GPT-Live-1.2 costs two-thirds as much. GPT-Live-1.2 charges separately for the model that generates answers and for tool use, while Duplex 1 charges separately for thinking tokens."
+					"text": ", released on December 16, costs $0.09 a minute, or $0.105 with video. With video on, GPT-Live-1.2 costs two-thirds as much. GPT-Live-1.2 bills separately for the model that generates answers and for tool use, while Duplex 1 bills separately for the tokens it spends thinking."
 				}
 			]
 		},
@@ -323,10 +323,10 @@
 			"src": "/blog/2026-12-19-gpt-live-1-2/0ef9804556ad5b709a1f747a.jpg",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Fin's use of GPT-Live-1.2 for customer support (OpenAI)",
+			"alt": "Fin using GPT-Live-1.2 for customer support (OpenAI)",
 			"caption": [
 				{
-					"text": "Fin's use of GPT-Live-1.2 for customer support (OpenAI)"
+					"text": "Fin using GPT-Live-1.2 for customer support (OpenAI)"
 				}
 			]
 		},
@@ -334,7 +334,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Fin, an AI customer support company, says that in its own tests, hallucinations in voice answers fell to one-tenth of GPT-Live-1.1's level, and answer reliability rose by about 20%."
+					"text": "Fin, a customer-support AI company, says that in its own tests, hallucinations in voice answers fell to one-tenth of GPT-Live-1.1's level and answer reliability rose by about 20%."
 				}
 			]
 		},
@@ -342,7 +342,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "Be My Eyes, an app that helps visually impaired people, is also testing the model. Danielle, a blind user, applied eyeshadow with guidance over live video and said no model had ever responded this quickly."
+					"text": "Be My Eyes, an app that helps visually impaired people, is also testing the model. Danielle, a blind user, applied eyeshadow with guidance from live video and said no model had ever responded this quickly."
 				}
 			]
 		},
@@ -351,10 +351,10 @@
 			"src": "/blog/2026-12-19-gpt-live-1-2/5e2988febde917a98def7e20.jpg",
 			"width": 1920,
 			"height": 1080,
-			"alt": "Getting tire-change guidance from a phone placed on the ground (OpenAI)",
+			"alt": "Getting guidance on changing a tire from a phone placed on the ground (OpenAI)",
 			"caption": [
 				{
-					"text": "Getting tire-change guidance from a phone placed on the ground (OpenAI)"
+					"text": "Getting guidance on changing a tire from a phone placed on the ground (OpenAI)"
 				}
 			]
 		},
@@ -362,7 +362,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "OpenAI says it added safety training tailored to live video, and that the model did better than GPT-Live-1.1 on most voice safety evaluations. It also notes that the model can miss fast movement, misread small text, or say a skipped step was done."
+					"text": "OpenAI added safety training tailored to live video and says the model did better than GPT-Live-1.1 on most voice safety evaluations. It also notes that the model can miss fast movements, misread small text, or claim that a skipped step was done."
 				}
 			]
 		},
@@ -370,7 +370,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "I think the biggest change to how we use voice AI will be this: you can simply show it a broken object or an unfamiliar app setting that was hard to describe in words, and ask about it."
+					"text": "I think the biggest change to how we use voice AI is this: you can simply point the camera at a broken object or an unfamiliar app setting that was hard to explain in words, and ask about it."
 				}
 			]
 		},
@@ -404,7 +404,7 @@
 	"media": [
 		{
 			"kind": "mp4",
-			"caption": "Introduction to live video in ChatGPT voice conversations (OpenAI)",
+			"caption": "Introducing live video in ChatGPT voice conversations (OpenAI)",
 			"url": "/blog/2026-12-19-gpt-live-1-2/7f4b59632eeddd48473b600a.jpg"
 		},
 		{
@@ -419,7 +419,7 @@
 		},
 		{
 			"kind": "jpg",
-			"caption": "Steps for screen sharing in a ChatGPT voice conversation (OpenAI)",
+			"caption": "Steps for screen sharing in ChatGPT voice conversations (OpenAI)",
 			"url": "/blog/2026-12-19-gpt-live-1-2/e42df4d84496e8c5f4e6bac0.jpg"
 		},
 		{
@@ -434,7 +434,7 @@
 		},
 		{
 			"kind": "jpg",
-			"caption": "How video, the user's voice, GPT-Live-1.2 and GPT-6.3 flow together (OpenAI)",
+			"caption": "How video, the user's voice, GPT-Live-1.2 and GPT-6.3 run together (OpenAI)",
 			"url": "/blog/2026-12-19-gpt-live-1-2/721586de3467fd94632f1ca8.jpg"
 		},
 		{
@@ -444,7 +444,7 @@
 		},
 		{
 			"kind": "mp4",
-			"caption": "Voices in several languages guessing drawings (OpenAI)",
+			"caption": "Guessing drawings in voices across several languages (OpenAI)",
 			"url": "/blog/2026-12-19-gpt-live-1-2/2f73d17af98e277a274ca780.jpg"
 		},
 		{
@@ -454,12 +454,12 @@
 		},
 		{
 			"kind": "jpg",
-			"caption": "Fin's use of GPT-Live-1.2 for customer support (OpenAI)",
+			"caption": "Fin using GPT-Live-1.2 for customer support (OpenAI)",
 			"url": "/blog/2026-12-19-gpt-live-1-2/0ef9804556ad5b709a1f747a.jpg"
 		},
 		{
 			"kind": "jpg",
-			"caption": "Getting tire-change guidance from a phone placed on the ground (OpenAI)",
+			"caption": "Getting guidance on changing a tire from a phone placed on the ground (OpenAI)",
 			"url": "/blog/2026-12-19-gpt-live-1-2/5e2988febde917a98def7e20.jpg"
 		}
 	],
@@ -471,17 +471,17 @@
 	"translationOf": "2026-12-19-gpt-live-1-2",
 	"sourceSha256": "e530d0338516777b286a43ee974bdb139ee522f322fb1ae593bdd4cf769c760c",
 	"sourceUpdatedAt": "2026-12-18T16:45:37.745+00:00",
-	"translationPublishedAt": "2026-12-18T16:59:21.497Z",
+	"translationPublishedAt": "2026-12-20T06:53:22.866Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-18T16:59:21.497Z"
+		"approvedAt": "2026-12-20T06:53:22.866Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-18T16:59:33.650Z"
+			"approvedAt": "2026-12-20T06:53:23.530Z"
 		},
 		"images": [
 			{

@@ -1,7 +1,7 @@
 {
 	"slug": "2026-12-18-seedance-2-6",
-	"title": "ByteDance launches video AI Seedance 2.6, now in CapCut and priced the same as 2.5 on Dreamina",
-	"description": "ByteDance, the company behind TikTok, released the video AI models Seedance 2.6 and Seedance 2.6 Flash on December 18 in CapCut, Dreamina, Runway and the BytePlus API. The company says they handle fast motion and follow camera directions better than 2.5. Dreamina prices are the same as 2.5, but the API costs $0.622 per second at 1080p, 9% more than 2.5.",
+	"title": "ByteDance releases video AI Seedance 2.6, adds it to CapCut right away and keeps Dreamina prices at 2.5 levels",
+	"description": "ByteDance, the company behind TikTok, released its video AI Seedance 2.6 and Seedance 2.6 Flash on December 18 on CapCut, Dreamina, Runway and the BytePlus API. The company says the models handle fast motion and follow camera directions better than 2.5. Dreamina prices are the same as for 2.5, but the API price is $0.622 per second at 1080p, 9% more than 2.5.",
 	"publishedAt": "2026-12-18T14:43:02.198Z",
 	"updatedAt": "2026-12-18T14:25:04.253+00:00",
 	"readingMinutes": 3,
@@ -22,10 +22,10 @@
 			"src": "/blog/2026-12-18-seedance-2-6/c755477091e97d55fd73a663.mp4",
 			"width": 1920,
 			"height": 1080,
-			"alt": "A reel of scenes made with Seedance 2.6 (Runway)",
+			"alt": "A compilation of scenes made with Seedance 2.6 (Runway)",
 			"caption": [
 				{
-					"text": "A reel of scenes made with Seedance 2.6 (Runway)"
+					"text": "A compilation of scenes made with Seedance 2.6 (Runway)"
 				}
 			],
 			"poster": "/blog/2026-12-18-seedance-2-6/8199798019e3754d0a6f3a32.jpg"
@@ -42,7 +42,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "ByteDance, the company behind TikTok, released Seedance 2.6 and the lighter Seedance 2.6 Flash on December 18. The company says they render fast-moving scenes and complex camera movement more naturally than 2.5, and follow prompts more precisely."
+					"text": "ByteDance, the company behind TikTok, released Seedance 2.6 and the lighter Seedance 2.6 Flash on December 18. According to the company, they render fast-moving scenes and complex camera movements more naturally than 2.5 and follow prompts more precisely."
 				}
 			]
 		},
@@ -50,7 +50,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "It takes up to 30 images, 10 videos and 10 audio clips as references, and makes videos up to 30 seconds long in 4K. It is available in CapCut, Dreamina and Runway, and users in Korea can also select it in Dreamina now."
+					"text": "It accepts up to 30 photos, 10 videos and 10 audio clips as reference material and generates videos up to 30 seconds long in 4K. It is available in CapCut, Dreamina and Runway, and users in Korea can also select it in Dreamina right away."
 				}
 			]
 		},
@@ -58,7 +58,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The video is a reel of Seedance 2.6 scenes released by Runway."
+					"text": "The video is a compilation of Seedance 2.6 scenes released by Runway."
 				}
 			]
 		},
@@ -79,7 +79,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "ByteDance names three improvements. Fast motion such as high jumps and sharp turns, cinematic lighting and framing, and complex camera directions such as moving from a close-up to an aerial shot."
+					"text": "ByteDance points to three improvements: fast motion such as high jumps and sharp turns, cinematic lighting and composition, and complex camera directions such as a move from a close-up to an aerial shot."
 				}
 			]
 		},
@@ -87,7 +87,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "The video is a ski scene made with Seedance 2.6 by BytePlus, ByteDance's AI service for businesses. According to BytePlus, the model rendered the snow flying at high speed and even the mountains reflected in the ski goggles."
+					"text": "The video is a ski scene made with Seedance 2.6 by BytePlus, ByteDance's enterprise AI service. According to BytePlus, the model captured the snow flying at high speed and even the mountains reflected in the ski goggles."
 				}
 			]
 		},
@@ -96,10 +96,10 @@
 			"src": "/blog/2026-12-18-seedance-2-6/30250359b882a40cdfd91b68-en.png",
 			"width": 1600,
 			"height": 900,
-			"alt": "API price per second of video, compared (BytePlus, Runway)",
+			"alt": "Per-second API video prices compared (BytePlus, Runway)",
 			"caption": [
 				{
-					"text": "API price per second of video, compared (BytePlus, Runway)"
+					"text": "Per-second API video prices compared (BytePlus, Runway)"
 				}
 			]
 		},
@@ -107,7 +107,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "On Dreamina, 2.6 costs 37 credits per second at 720p, the same as 2.5. With the launch discount on the annual Ultra plan, it starts at $0.053 per second, and Flash starts at $0.018."
+					"text": "In Dreamina, 2.6 costs 37 credits per second at 720p, the same as 2.5. With the launch discount on the annual Ultra plan, it starts at $0.053 per second, and Flash starts at $0.018."
 				}
 			]
 		},
@@ -115,7 +115,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "For companies using it through the API, it is on the expensive side. On BytePlus's official price list, it costs $0.622 per second at 1080p, 9% more than 2.5 ($0.569). That is more than twice the price of Kling 4.5 ($0.246) and HappyWan Prime ($0.28) on Runway's API price list."
+					"text": "For companies using it through the API, it is on the expensive side. According to BytePlus's official price list, it costs $0.622 per second at 1080p. That is 9% more than 2.5 ($0.569) and more than twice the price of Kling 4.5 ($0.246) and HappyWan Prime ($0.28) on Runway's API price list."
 				}
 			]
 		},
@@ -123,7 +123,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "On Arena, where people compare two videos blind and score them, Seedance 2.5 ranked 7th in text-to-video (1,486 points). There is no score for 2.6 yet."
+					"text": "On Arena, where people compare two videos blind and score them, Seedance 2.5 ranked 7th in text-to-video (1,486 points). Scores for 2.6 are not out yet."
 				}
 			]
 		},
@@ -131,7 +131,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "First place belongs to the model Meta released on December 16, "
+					"text": "First place goes to the model Meta released on December 16, "
 				},
 				{
 					"text": "Muse Video 2",
@@ -146,7 +146,7 @@
 			"type": "p",
 			"spans": [
 				{
-					"text": "If ByteDance's description holds, people making videos in Dreamina get a better model at the same price. But I think companies adding it to their services through the API will start by looking at Flash, which costs a third as much ($0.204 per second at 1080p)."
+					"text": "If ByteDance's description holds, people who make videos in Dreamina get a better model at the same price. But I think companies building it into their services through the API will probably start by looking at Flash, which costs a third as much ($0.204 per second at 1080p)."
 				}
 			]
 		},
@@ -215,7 +215,7 @@
 	"media": [
 		{
 			"kind": "mp4",
-			"caption": "A reel of scenes made with Seedance 2.6 (Runway)",
+			"caption": "A compilation of scenes made with Seedance 2.6 (Runway)",
 			"url": "/blog/2026-12-18-seedance-2-6/8199798019e3754d0a6f3a32.jpg"
 		},
 		{
@@ -225,7 +225,7 @@
 		},
 		{
 			"kind": "png",
-			"caption": "API price per second of video, compared (BytePlus, Runway)",
+			"caption": "Per-second API video prices compared (BytePlus, Runway)",
 			"url": "/blog/2026-12-18-seedance-2-6/af75b28b6f0b83531f224236.png"
 		}
 	],
@@ -237,17 +237,17 @@
 	"translationOf": "2026-12-18-seedance-2-6",
 	"sourceSha256": "9ffbfee56abef2110fa7f8441e40ec69451ca50120a5da16fc6827e6087c257a",
 	"sourceUpdatedAt": "2026-12-18T14:25:04.253+00:00",
-	"translationPublishedAt": "2026-12-18T14:48:11.853Z",
+	"translationPublishedAt": "2026-12-20T06:53:14.657Z",
 	"review": {
 		"status": "approved",
 		"approvedBy": "ZerOne",
-		"approvedAt": "2026-12-18T14:48:11.853Z"
+		"approvedAt": "2026-12-20T06:53:14.657Z"
 	},
 	"localizedMedia": {
 		"review": {
 			"status": "approved",
 			"approvedBy": "ZerOne",
-			"approvedAt": "2026-12-18T14:48:23.253Z"
+			"approvedAt": "2026-12-20T06:53:14.775Z"
 		},
 		"images": [
 			{
