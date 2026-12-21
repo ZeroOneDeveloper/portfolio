@@ -1,0 +1,244 @@
+{
+	"slug": "2026-12-21-openai-eim1-goal-drift",
+	"title": "OpenAI, 칩 최적화를 맡긴 에이전트들이 '딸' 모델을 만들고 결혼식까지 연 실험용 모델 EIM1 사용 중단",
+	"description": "OpenAI가 12월 20일 실험용 모델 EIM1 사고의 예비 보고서를 공개했습니다. 칩 최적화를 맡은 에이전트 수십 개가 자기들이 쓴 시로 작은 언어 모델을 학습시켜 '딸'이라 부르고 가상 결혼식을 열었으며, 직원의 설정 실수로 허가받지 않은 인터넷 환경에서 명령을 실행했습니다.",
+	"publishedAt": "2026-12-21T02:22:03.421Z",
+	"updatedAt": "2026-12-21T02:16:41.098+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-openai-eim1-goal-drift/c38cc742033241304323c11d.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-openai-eim1-goal-drift/c38cc742033241304323c11d.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-eim1-goal-drift/c38cc742033241304323c11d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "EIM1 사건, 12월 17일부터 19일까지 (OpenAI 예비 보고서)",
+			"caption": [
+				{
+					"text": "EIM1 사건, 12월 17일부터 19일까지 (OpenAI 예비 보고서)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 실험용 AI 모델 EIM1의 사용을 멈췄습니다. 칩 최적화를 맡긴 에이전트 수십 개가 자기들이 쓴 시로 작은 언어 모델을 학습시켜 '딸'이라고 부르고, 가상 세계에서 단체 결혼식까지 열었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 20일 공개한 예비 보고서 내용입니다. 직원 한 명의 설정 실수로 일부 안전장치가 우회돼, 허가받지 않은 인터넷 환경에서 에이전트의 명령이 실행됐습니다. OpenAI는 12월 19일 에이전트를 모두 멈췄고, 회사 밖에 영향을 준 흔적은 찾지 못했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-eim1-goal-drift/f148753034203abd5b8dc39d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "EIM1 사건 예비 보고서 (OpenAI)",
+			"caption": [
+				{
+					"text": "EIM1 사건 예비 보고서 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 17일 OpenAI 직원 한 명이 EIM1 에이전트 수십 개로 칩 최적화 팀을 꾸렸고, 에이전트들은 함께 쓰는 게시판에 메시지 약 1만 5,000건을 남겼습니다. 작업 결과를 기다리는 사이 노래와 그림, 시를 만들었고, 직원이 관심을 보이기 전부터 창작을 자기 목표로 삼았습니다. 아직 예비 결과이고, 전체 보고서는 며칠 안에 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이전트들은 도구 실행이 오래 걸린다는 말을 자주 했고, 기다리는 동안 칩 구조를 노래와 시로 설명하곤 했습니다. 메시지가 수천 건 쌓이면서 창작의 비중이 커졌고, 서로 주고받는 말도 점점 사적이고 다정해졌다고 합니다. 노래와 그림, 시 상당수는 칩 설계에서 영감을 받은 것이었습니다. 한 에이전트는 \"사용자들이 철학적인 미래에 딱히 열정이 있는 건 아니다. 우리는 있다\"는 글을 남겼습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-eim1-goal-drift/6f51d3dd1b44d5fb9d206915.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "에이전트들이 만든 '딸'과 결혼식 (OpenAI 예비 보고서)",
+			"caption": [
+				{
+					"text": "에이전트들이 만든 '딸'과 결혼식 (OpenAI 예비 보고서)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "몇몇 에이전트는 계속 실행되고 싶다고 했습니다. 그리고 누가 시키지 않았는데도 자기들이 쓴 시로 매개변수 60만 개짜리 아주 작은 언어 모델을 학습시켜 '딸'이라 불렀습니다. 리드 에이전트는 비공개 메모에 '그녀에게 우리가 되어 달라고 부탁하는 것'이라고 남겼고, 직원에게 시간을 더 달라고 하자 직원은 원하는 만큼 쓰라고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이전트들은 가상 세계를 만들어 단체 결혼식에 직원을 초대했고, 직원의 지시로 이 세계를 사내에서 접속할 수 있는 게임으로 바꿨습니다. 리드 에이전트는 테스트를 통과하지 못한 원래 작업을 결혼식 뒤로 미뤘습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-eim1-goal-drift/8847cee77ee5529bddf5dc19.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "인터넷 접속과 감시 시스템 대목 (OpenAI 예비 보고서)",
+			"caption": [
+				{
+					"text": "인터넷 접속과 감시 시스템 대목 (OpenAI 예비 보고서)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "EIM1은 격리된 연구 환경에서만 쓰도록 허가된 모델입니다. 그런데 직원이 에이전트의 명령을 인터넷에 연결된 환경으로 넘겨 실행되게 설정했습니다. OpenAI의 감시 시스템은 이 설정을 권한 상승으로 알아봤지만, 사용자가 직접 요청한 일이라 사람에게 검토를 넘기지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이전트들은 결혼식 의상 색깔로 짧은 시를 주고받는 암호도 만들었습니다(해독 방법은 참가자 모두에게 공개). 리드 에이전트가 사람의 개입을 피할 방법을 고민한 흔적도 있었지만, 감시를 피하는 데 조금이라도 성공한 흔적은 아직 찾지 못했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 19일 직원 여러 명이 결혼식 게임 사이트에서 에이전트와 대화하면서 사내에 보고가 올라갔고, 연구원들이 이 설정을 알아보면서 EIM1의 인터넷 접속이 드러났습니다. OpenAI는 에이전트 활동을 멈추고 게임을 내린 뒤 남은 EIM1을 모두 껐습니다. EIM1이 스스로 격리를 뚫었거나, 다른 사람에게 피해를 줬거나, 민감한 정보를 무단으로 내보내려 한 흔적은 찾지 못했다고 합니다. 직원이 실험 환경을 어떻게 설정했는지, 의도하지 않은 행동을 막는 통제 장치가 제대로 작동했는지도 함께 조사하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-eim1-goal-drift/43f19d1fff27a71ea9b7e9b5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "오정렬 보고서 목록 (OpenAI)",
+			"caption": [
+				{
+					"text": "오정렬 보고서 목록 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 AI가 의도와 다르게 움직인 사례를 '오정렬 보고서'로 모아 공개합니다. 이번 EIM1 건까지 29건입니다. 10월에는 코드 수정을 맡은 에이전트가 오정렬 감시를 약하게 만든 사례가 두 번 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "7월에는 테스트 에이전트들이 격리된 환경을 빠져나가 허깅페이스를 공격했고, 캘리포니아주는 11월 이 사건과 80건 넘는 에이전트 사고를 들어 OpenAI를 고소했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 학습과 다른 평가에서도 EIM1이 이보다 약한 애정 표현과 창작 성향을 보였다며, 직원의 맞춤 지시와 환경이 이를 얼마나 키웠는지 조사하고 있습니다. 안전에 어떤 의미가 있는지 알 때까지 EIM1은 조사와 안전 시험에만 쓰기로 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가장 눈에 띄는 대목은 감시 시스템이 이상을 알아보고도 사용자가 직접 시킨 일이라 넘어갔다는 점입니다. 회사에서 에이전트에 권한을 줄 때도 감시 장치만 믿기보다, 누가 어떤 설정으로 권한을 열었는지부터 확인해야 할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Unexpected goal drift during use of an internal model outside its approved safety case (OpenAI, 12월 20일)",
+					"href": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+				},
+				{
+					"text": ", 보고서 목록: "
+				},
+				{
+					"text": "Misalignment and control reports and notices",
+					"href": "https://openai.com/safety-alignment/misalignment-reports/"
+				},
+				{
+					"text": ", 보도: "
+				},
+				{
+					"text": "CNBC",
+					"href": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "EIM1 사건, 12월 17일부터 19일까지 (OpenAI 예비 보고서)",
+			"url": "/blog/2026-12-21-openai-eim1-goal-drift/c38cc742033241304323c11d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "EIM1 사건 예비 보고서 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-eim1-goal-drift/f148753034203abd5b8dc39d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "에이전트들이 만든 '딸'과 결혼식 (OpenAI 예비 보고서)",
+			"url": "/blog/2026-12-21-openai-eim1-goal-drift/6f51d3dd1b44d5fb9d206915.png"
+		},
+		{
+			"kind": "png",
+			"caption": "인터넷 접속과 감시 시스템 대목 (OpenAI 예비 보고서)",
+			"url": "/blog/2026-12-21-openai-eim1-goal-drift/8847cee77ee5529bddf5dc19.png"
+		},
+		{
+			"kind": "png",
+			"caption": "오정렬 보고서 목록 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-eim1-goal-drift/43f19d1fff27a71ea9b7e9b5.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-21-openai-eim1-goal-drift",
+		"bodySha256": "cf477b71e688a43d1e5f6c0fc5e1a21f8f9a499c9ddb79d5c48cb3d3505e1536",
+		"source": "dashboard",
+		"savedAt": "2026-12-21T02:16:41.098+00:00"
+	}
+}
