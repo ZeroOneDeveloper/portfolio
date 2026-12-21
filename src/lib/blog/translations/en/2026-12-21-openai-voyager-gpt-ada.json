@@ -1,0 +1,392 @@
+{
+	"slug": "2026-12-21-openai-voyager-gpt-ada",
+	"title": "OpenAI unveils GPT-Ada, a new model sold only to companies it selects, with chip design scores more than double Claude Fable 5.2's",
+	"description": "OpenAI opened its Voyager program on December 21 and unveiled a new model, GPT-Ada. It is not available in ChatGPT or the general API. Only invited companies and research institutions that pass a review can use it. In a chip design evaluation published by OpenAI, it scored more than twice as high as Claude Fable 5.2.",
+	"publishedAt": "2026-12-21T14:32:04.669Z",
+	"updatedAt": "2026-12-21T14:21:15.081+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/e44825b1b9de5c5e6e8855e6.mp4",
+			"width": 1732,
+			"height": 1080,
+			"alt": "A CRITTERZ game built with GPT-Ada (OpenAI)",
+			"caption": [
+				{
+					"text": "A CRITTERZ game built with GPT-Ada (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI is not releasing a new model that goes beyond GPT-6.3 Astra to the general public. Instead, it is selling it only to companies it chooses."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 21, OpenAI announced a program called Voyager and its first model, GPT-Ada. It is not available in ChatGPT or the general API. Only invited companies and research institutions that pass a review can use it, through Codex and the API."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The attached video shows a game the OpenAI team made with GPT-Ada. It brings the island from the animated film CRITTERZ into an Unreal Engine game. Apart from the music, the model made everything: the characters, animation, backgrounds and game rules. The game can be downloaded for Mac and Windows."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/488664a35f1a6a179d11d25f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The Voyager introduction page (OpenAI)",
+			"caption": [
+				{
+					"text": "The Voyager introduction page (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To take part, an organization has to pass an eligibility review, meet country requirements and agree to terms stricter than the general usage policies. It has not yet been disclosed whether Korean companies can be accepted. Early users include AMD, Shopify, Mazda, Epic Games and Datadog."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "No price list has been published either. Greg Brockman, OpenAI's president, told the US business outlet Bloomberg that it is \"not the cheapest model to serve.\" He said the price depends on how it is used, and that OpenAI is also considering sharing revenue based on results."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI says GPT-Ada went through all of its safety tests, including evaluations by outside organizations, and that it showed the model to the US government in advance. In some cases, customers do not use the model directly. Instead, OpenAI researchers run experiments for them with a model still in development and hand over the results."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/8adc4b5c81abe0ee814f9304-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Evaluation scores for GPT-Ada and other models (OpenAI's announcement)",
+			"caption": [
+				{
+					"text": "Evaluation scores for GPT-Ada and other models (OpenAI's announcement)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the evaluations OpenAI published comparing it with other companies' models, GPT-Ada scored highest on all of them. On GDPx, a chip design evaluation from the semiconductor research firm SemiAnalysis, it scored 37.1, more than double Claude Fable 5.2 (15.6). On a circuit board design evaluation, it scored 62.6, well ahead of Claude Fable 5.2 (24.5)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SemiAnalysis verified the GPU code optimization results. According to them, the hardware cost of handling the same workload could drop from $100 million to as little as $28 million. However, all of these evaluations were chosen by OpenAI. Because the model is not public, independent evaluators such as Artificial Analysis have not been able to measure it yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For chip design, the model was given only a specification and asked to design a 64-bit RISC-V CPU core from scratch. With maximum reasoning, 90% of its designs met all the requirements, and the designs that passed were estimated to compute 5.0 times faster than the reference core on average. On the same task, GPT-6.3 Astra reached 2.1 times. OpenAI also said a team of GPT-Ada agents made Codex serve GPT-6.3 Astra more than 30% faster."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/45fab473495fb8baaf7f385a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A rally scene made in Blender by a model for Voyager (OpenAI)",
+			"caption": [
+				{
+					"text": "A rally scene made in Blender by a model for Voyager (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-21-openai-voyager-gpt-ada/d0c1fd936ee5f466903e96d4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This rally scene is a 3D scene built in Blender by a model OpenAI tested for Voyager, starting from a written description. To match the camera shake, the model wrote a physics simulation that checks the road surface under the wheels 480 times a second. It also made all 12 audio tracks, including the rain, in code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The sound of rain hitting the windshield comes from the very raindrops the wipers sweep away. Epic Games told Bloomberg that over the past few weeks it has used GPT-Ada to make tens of thousands of graphic assets that can go straight into games."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/d87eb6c960246033fba2c79d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A robot practicing piano with chat feedback (OpenAI)",
+			"caption": [
+				{
+					"text": "A robot practicing piano with chat feedback (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-21-openai-voyager-gpt-ada/22564682b7298900dabbb280.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also controls robots. A researcher gave feedback over chat like a piano teacher, and between attempts GPT-Ada first tested hand movements in simulation, then played again. On one passage of Tchaikovsky's \"Dance of the Sugar Plum Fairy,\" the robot went from missing 12 of 59 notes to playing all 59 correctly in under 20 minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On RoboColiseum II (simulation), a robot control evaluation, it scored 58.4, more than three times Claude Fable 5.2 (18.3)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/dd4d360a32ba6f24244df70f.png",
+			"width": 1140,
+			"height": 570,
+			"alt": "JavaScript engine test pass rate (OpenAI)",
+			"caption": [
+				{
+					"text": "JavaScript engine test pass rate (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In software development, one OpenAI engineer ran about 70 GPT-Ada agents at once and built a JavaScript engine in two days. It is the engine that runs the code AI writes to use tools in products like ChatGPT."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The engineer's instructions came to 88 messages and 2,130 words, and the agents wrote more than 375,000 lines of code and tests. After two days, the engine passed more than 98% of 99,162 tests. OpenAI now uses it internally and is preparing to put it into its live services."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same day, OpenAI also highlighted two papers that physicists wrote with GPT-Ada. One builds the simplest model of a universe with accelerating expansion within M-theory. Its three authors include Eva Silverstein of Stanford. The paper has not yet been peer reviewed."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/9f32a8489683c40eea91d043.png",
+			"width": 1900,
+			"height": 1330,
+			"alt": "Overview of the GPT-Ada system card (OpenAI)",
+			"caption": [
+				{
+					"text": "Overview of the GPT-Ada system card (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As reasons for not releasing the model to everyone, OpenAI cited the risks of jailbreaks and unauthorized distillation (other companies collecting its answers to train similar models). Its cybersecurity capability is rated Critical, the highest level on OpenAI's scale, the same as GPT-6.3 Astra."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The US outlet Axios reported that OpenAI and Anthropic have discussed deals worth more than $100 million with some companies. It also reported that some companies felt pressured and found it hard to say no, worried that only their competitors would get access. On December 18, Anthropic announced that starting with the next Claude Opus, it will block outside research on developing AI models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Anthropic opened Mythos to some companies first this year, the aim was to give them time to defend against hacking. Axios said OpenAI's offer looks more commercial, since it is paid access meant to help companies pull ahead in their core business. OpenAI said \"the promise of AI that anyone can use is unchanged,\" and described this as opening up, earlier, a model that would otherwise have stayed in-house."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From a company's point of view, I think a time is coming when the gap with competitors depends not only on how well you use AI but also on which AI you can access."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Introducing OpenAI Voyager (OpenAI)",
+					"href": "https://openai.com/index/voyager/"
+				},
+				{
+					"text": ", game production: "
+				},
+				{
+					"text": "The next generation of game development (OpenAI)",
+					"href": "https://openai.com/index/next-generation-game-development/"
+				},
+				{
+					"text": ", system card: "
+				},
+				{
+					"text": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+					"href": "https://deploymentsafety.openai.com/gpt-ada"
+				},
+				{
+					"text": ", coverage: "
+				},
+				{
+					"text": "Bloomberg",
+					"href": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Axios",
+					"href": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A CRITTERZ game built with GPT-Ada (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "The Voyager introduction page (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/488664a35f1a6a179d11d25f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Evaluation scores for GPT-Ada and other models (OpenAI's announcement)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/ea5bc51ff31511c777e084e5.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A rally scene made in Blender by a model for Voyager (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/d0c1fd936ee5f466903e96d4.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A robot practicing piano with chat feedback (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/22564682b7298900dabbb280.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "JavaScript engine test pass rate (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/dd4d360a32ba6f24244df70f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Overview of the GPT-Ada system card (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/9f32a8489683c40eea91d043.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-21-openai-voyager-gpt-ada",
+	"sourceSha256": "f53ef176d91df5180342a2d60cc36dbacedddbebd8cf5772dbf07ae07f01e661",
+	"sourceUpdatedAt": "2026-12-21T14:21:15.081+00:00",
+	"translationPublishedAt": "2026-12-21T14:36:04.094Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-21T14:36:04.094Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-21T14:36:20.923Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-21-openai-voyager-gpt-ada/488664a35f1a6a179d11d25f.png",
+				"translated": "/blog/2026-12-21-openai-voyager-gpt-ada/488664a35f1a6a179d11d25f.png",
+				"sourceSha256": "488664a35f1a6a179d11d25fa39c08a553d5c9f4b847f16ef94d146b2c107e5a",
+				"translatedSha256": "488664a35f1a6a179d11d25fa39c08a553d5c9f4b847f16ef94d146b2c107e5a"
+			},
+			{
+				"source": "/blog/2026-12-21-openai-voyager-gpt-ada/ea5bc51ff31511c777e084e5.png",
+				"translated": "/blog/2026-12-21-openai-voyager-gpt-ada/8adc4b5c81abe0ee814f9304-en.png",
+				"sourceSha256": "ea5bc51ff31511c777e084e53a367e1c2e84ce74cee89d0b80e3032f1d4c76b4",
+				"translatedSha256": "8adc4b5c81abe0ee814f930453a5366d0ce017529510fe88a227c80599db2210"
+			},
+			{
+				"source": "/blog/2026-12-21-openai-voyager-gpt-ada/dd4d360a32ba6f24244df70f.png",
+				"translated": "/blog/2026-12-21-openai-voyager-gpt-ada/dd4d360a32ba6f24244df70f.png",
+				"sourceSha256": "dd4d360a32ba6f24244df70fccdf84b0f4b7ca7164985581ba9de2d2c356d7de",
+				"translatedSha256": "dd4d360a32ba6f24244df70fccdf84b0f4b7ca7164985581ba9de2d2c356d7de"
+			},
+			{
+				"source": "/blog/2026-12-21-openai-voyager-gpt-ada/9f32a8489683c40eea91d043.png",
+				"translated": "/blog/2026-12-21-openai-voyager-gpt-ada/9f32a8489683c40eea91d043.png",
+				"sourceSha256": "9f32a8489683c40eea91d0438910994eaed77e7be7a715a01e7b61473d0a10d9",
+				"translatedSha256": "9f32a8489683c40eea91d0438910994eaed77e7be7a715a01e7b61473d0a10d9"
+			}
+		]
+	}
+}
