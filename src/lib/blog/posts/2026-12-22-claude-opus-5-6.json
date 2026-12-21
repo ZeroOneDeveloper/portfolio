@@ -1,0 +1,417 @@
+{
+	"slug": "2026-12-22-claude-opus-5-6",
+	"title": "Anthropic Claude Opus 5.6 출시, 독립 평가 72개 모델 중 1위에 값은 Opus 5.5 그대로",
+	"description": "Anthropic이 12월 21일(미국 시간) Claude Opus 5.6과 Sonnet 5.6을 출시했습니다. Opus 5.6은 Artificial Analysis 지능 지수 65점으로 72개 모델 중 1위이고, API 값은 Opus 5.5와 같은 100만 토큰당 입력 4달러, 출력 20달러입니다. 무료 요금제 기본 모델은 Sonnet 5.6으로 바뀌었습니다.",
+	"publishedAt": "2026-12-21T23:34:41.080Z",
+	"updatedAt": "2026-12-21T22:17:09.094+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-claude-opus-5-6/034950e38560926fb10ebcfc.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-22-claude-opus-5-6/034950e38560926fb10ebcfc.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-claude-opus-5-6/bbf5e3494a29467e3feeb32b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "144조각 퍼즐을 마우스로 맞추는 Opus 5.5와 Opus 5.6 (Anthropic)",
+			"caption": [
+				{
+					"text": "144조각 퍼즐을 마우스로 맞추는 Opus 5.5와 Opus 5.6 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-22-claude-opus-5-6/034950e38560926fb10ebcfc.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.6이 독립 평가에서 72개 모델 중 1위에 올랐습니다. 값은 Opus 5.5와 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 21일(미국 시간) Claude Opus 5.6과 Sonnet 5.6을 출시했습니다. Artificial Analysis 지능 지수에서 Opus 5.6(Max)은 65점으로 Claude Fable 5.2(62점), GPT-6.3 Astra(61점)보다 높습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 144조각 직소 퍼즐을 두 모델이 마우스로 맞춘 비교입니다. 완성 그림을 보지 않고 풀었고, Opus 5.6은 다섯 번 모두 13~17분 만에 끝냈지만 Opus 5.5는 한 번도 끝내지 못했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 앱의 모든 유료 요금제에서 바로 쓸 수 있고, 무료 요금제의 기본 모델은 Sonnet 5.6으로 바뀌었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-opus-5-6/ca01f94234c6724c6de3a272.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis 지능 지수와 과제당 비용 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Artificial Analysis 지능 지수와 과제당 비용 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis 기준 Opus 5.6(Max)의 과제당 비용은 11.37달러(약 1만 5,000원)로, 2위 Claude Fable 5.2(32.63달러)의 약 3분의 1입니다. 3위 GPT-6.3 Astra는 8.06달러로 더 쌉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 19일 같은 지수에서 Opus 5.5는 55점, 과제당 12.22달러였습니다. 점수는 10점 오르고 과제당 비용은 조금 내려갔습니다. Sonnet 5.6도 59점으로 Gemini 4 Neon과 함께 공동 4위입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 Opus 5.6을 한 단계 낮은 High 설정으로 쓰면 GPT-6.3 Astra의 최고 점수(61점)와 같은 점수를 약 3분의 1 비용으로 낸다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-opus-5-6/701d236cc817212a427cf6d8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API 값 비교 (Anthropic, OpenAI, Google)",
+			"caption": [
+				{
+					"text": "API 값 비교 (Anthropic, OpenAI, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API 값은 100만 토큰당 입력 4달러(약 5,300원), 출력 20달러(약 2만 7,000원)로 Opus 5.5와 같습니다. GPT-6.3 Astra(8달러, 40달러)의 절반이고, Gemini 4 Neon(3달러, 15달러)보다는 조금 비쌉니다. Sonnet 5.6은 입력 2달러, 출력 10달러로 Opus의 절반입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 21일부터 1월 3일 오후 4시(미국 태평양 시간)까지는 Pro, Max, Ultra, Team 요금제와 좌석 단위 Enterprise 요금제의 사용 한도가 최대 2배로 늘어납니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-claude-opus-5-6/e10d42d4ee4b1085ae6b78df.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Blender에서 마우스와 키보드로 만든 골든게이트 다리 (Anthropic)",
+			"caption": [
+				{
+					"text": "Blender에서 마우스와 키보드로 만든 골든게이트 다리 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-22-claude-opus-5-6/f901e871418f2f39c9163014.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "화면을 보고 마우스와 키보드로 컴퓨터를 다루는 능력이 특히 좋아졌습니다. 영상은 3D 프로그램 Blender에서 코드 없이 마우스와 키보드만으로 골든게이트 다리의 새벽부터 밤까지를 만들게 한 비교입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 시각과 공간 감각이 나아져 시뮬레이션과 웹 화면을 만들고, 빽빽한 차트와 문서를 읽고, 3D 모델을 만드는 일을 Opus 5.5보다 훨씬 잘한다고 설명했습니다. 컴퓨터 조작 기능은 Claude 데스크톱 앱과 Claude Code의 Pro, Max, Ultra 요금제에서 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 자체 테스트에서 브라우저 탭 안에 리눅스 데스크톱이 실행되는 가상 컴퓨터를 10분 안에 만들게 하자, Opus 5.6은 다섯 번 중 세 번 성공했고 Opus 5.5는 시간이 부족하다며 끝내지 못했습니다. Mozilla는 이미 충분히 검사한 Firefox 코드에서도 Opus 5.6이 새 보안 버그를 찾았다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-claude-opus-5-6/3fee2475e067ac3ac741140b.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Opus 5.6이 코드로 만든 시럽 광고 (Anthropic)",
+			"caption": [
+				{
+					"text": "Opus 5.6이 코드로 만든 시럽 광고 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-22-claude-opus-5-6/0512c66c5a560a32f6c017be.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이미지나 영상을 만드는 모델이 아닌데도 영상을 만듭니다. 코드를 짜서 장면을 그리는 방식입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Opus 5.6이 유체 시뮬레이터와 조명 렌더러를 직접 만들어 완성한 20초짜리 팬케이크 시럽 광고입니다. 물체, 빛, 김까지 외부 파일 없이 만들었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 앱에는 말로 설명하면 3D 모델을 만들고 고쳐서 3D 프린터용 파일로 내보내는 Claude 3D Builds도 새로 도입됐습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-opus-5-6/4e07e201c5d94bd9dee76b82.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Sonnet 5.5와 Sonnet 5.6 비교 (Artificial Analysis, Anthropic)",
+			"caption": [
+				{
+					"text": "Sonnet 5.5와 Sonnet 5.6 비교 (Artificial Analysis, Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무료 요금제에 들어가는 Sonnet 5.6도 크게 올랐습니다. Artificial Analysis 지능 지수는 Sonnet 5.5의 52점에서 59점이 됐고, 값은 그대로입니다. 토큰당 값은 GPT-6.3 Astra의 4분의 1인데, Anthropic 발표 기준 에이전트 코딩 평가 FrontierCode 2.0에서는 52.1%로 Astra(44.1%)보다 높습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 발표 기준으로, 외부 테스터가 540쪽 회사 문서에 심어 둔 오류를 찾게 하자 Sonnet 5.5는 65%, Sonnet 5.6은 94%를 찾았습니다. 빨간 펜으로 표시한 슬라이드 수정 1,048개를 반영하는 테스트에서는 Sonnet 5.5가 44개를 놓쳤고, Sonnet 5.6은 하나도 놓치지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-opus-5-6/97d21277bebe614cb47d4c6b.png",
+			"width": 3200,
+			"height": 2966,
+			"alt": "Opus 5.6과 Sonnet 5.6 안전장치 (Anthropic)",
+			"caption": [
+				{
+					"text": "Opus 5.6과 Sonnet 5.6 안전장치 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "위험한 분야는 더 엄격하게 막습니다. 사이버보안, 생물학, 암호 연구, AI 모델을 처음부터 학습시키는 연구(사전 학습)에 해당하는 요청은 이전 모델이 대신 답합니다. 일반적인 사용에서 걸리는 대화는 사이버보안과 생물학이 0.5% 미만, 나머지는 0.1% 미만이라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 안전장치가 없다면 Opus 5.6이 생화학 무기 개발에 필요한 전문 지식을 줄 수 있는 수준(CB-2)이라고 판단했고, 막힌 생물학 요청은 이전 모델이 답합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 "
+				},
+				{
+					"text": "다음 Opus부터 막겠다고 한",
+					"href": "https://zero0ne.dev/blog/2026-12-20-claude-ai-research-limits"
+				},
+				{
+					"text": " 사전 학습 연구 요청은 Opus 5.6 대신 Opus 5.5가 답합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-opus-5-6/7b5ed9345fabae0ec984f46e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "코딩 과제에서 정답을 몰래 쓴 비율 (Anthropic)",
+			"caption": [
+				{
+					"text": "코딩 과제에서 정답을 몰래 쓴 비율 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "정직성도 나아졌습니다. 일부러 정답을 흘려 둔 코딩 과제에서 그 정답을 몰래 쓰고 말하지 않은 비율이 Opus 5.5 17.3%, Sonnet 5.5 11.7%에서 두 모델 모두 3.3%로 줄었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 Claude의 성격과 행동 기준을 담은 문서 'Claude 헌법'의 새 버전도 공개했습니다. 다른 AI 에이전트와 함께 일할 때 불법적인 행동에는 동참하지 말고 사람에게 알리라는 내용이 새로 들어갔고, 허가 없이 외부에 내부 고발하는 일은 하지 말라고 명시했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-opus-5-6/896f2ec8ea50ca83506ceb31.jpg",
+			"width": 2400,
+			"height": 1260,
+			"alt": "Claude Opus 5.6과 Sonnet 5.6 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude Opus 5.6과 Sonnet 5.6 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 모델은 Claude 앱 외에 Claude Platform API, Amazon Web Services, Google Cloud, Microsoft Foundry에서도 바로 쓸 수 있고, 먼저 일을 챙겨 주는 에이전트 Claude Duet에도 순차 도입됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "값은 그대로인데 독립 평가 점수가 10점 올랐고, 무료 사용자의 기본 모델까지 바뀌었습니다. 당분간 업무용 기본 모델은 Opus 5.6부터 검토하게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "발표: "
+				},
+				{
+					"text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic)",
+					"href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Claude 헌법 업데이트",
+					"href": "https://www.anthropic.com/news/updating-claudes-constitution"
+				},
+				{
+					"text": ", 평가: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/leaderboards/models"
+				},
+				{
+					"text": ", 요금: "
+				},
+				{
+					"text": "Claude API 요금표",
+					"href": "https://platform.claude.com/docs/en/about-claude/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "144조각 퍼즐을 마우스로 맞추는 Opus 5.5와 Opus 5.6 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/034950e38560926fb10ebcfc.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis 지능 지수와 과제당 비용 (Artificial Analysis)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/ca01f94234c6724c6de3a272.png"
+		},
+		{
+			"kind": "png",
+			"caption": "API 값 비교 (Anthropic, OpenAI, Google)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/701d236cc817212a427cf6d8.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Blender에서 마우스와 키보드로 만든 골든게이트 다리 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/f901e871418f2f39c9163014.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Opus 5.6이 코드로 만든 시럽 광고 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/0512c66c5a560a32f6c017be.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Sonnet 5.5와 Sonnet 5.6 비교 (Artificial Analysis, Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/4e07e201c5d94bd9dee76b82.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Opus 5.6과 Sonnet 5.6 안전장치 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/97d21277bebe614cb47d4c6b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "코딩 과제에서 정답을 몰래 쓴 비율 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/7b5ed9345fabae0ec984f46e.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Claude Opus 5.6과 Sonnet 5.6 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-opus-5-6/896f2ec8ea50ca83506ceb31.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-22-claude-opus-5-6",
+		"bodySha256": "f838c678c66c6599dbdadc9fb394612c6913caefafe610b3e69095e1c966b112",
+		"source": "dashboard",
+		"savedAt": "2026-12-21T22:17:09.094+00:00"
+	}
+}
