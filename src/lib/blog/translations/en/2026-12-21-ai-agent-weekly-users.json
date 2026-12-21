@@ -1,0 +1,206 @@
+{
+	"slug": "2026-12-21-ai-agent-weekly-users",
+	"title": "Pickle tops Korea's AI assistant apps with 2.68 million weekly users, 1.9 times Meta Muse, while Naver Bud has 340,000",
+	"description": "In WiseApp/Retail's estimates of weekly AI assistant app users for December 14–20, released on December 21, Pickle ranked first with 2.68 million. Meta Muse followed with 1.41 million and SKT's A.All with 1.14 million. Claude Duet, Naver Bud and KT Ieum Cube, counted for the first time, were each in the 300,000s.",
+	"publishedAt": "2026-12-21T08:22:04.019Z",
+	"updatedAt": "2026-12-21T08:14:33.84+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-ai-agent-weekly-users/c8c6f2b7d63772488a989faf.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-ai-agent-weekly-users/c8c6f2b7d63772488a989faf.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-ai-agent-weekly-users/7d7abe54ac726786b2b02dc3-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Weekly users of AI assistant apps, December 14–20 (WiseApp/Retail)",
+			"caption": [
+				{
+					"text": "Weekly users of AI assistant apps, December 14–20 (WiseApp/Retail)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pickle was the most used AI assistant app in Korea in the week of December 14–20. It had 2.68 million weekly users, 1.9 times Meta Muse (1.41 million)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The figures are estimates based on a sample of smartphone users, released on December 21 by the app analytics service WiseApp/Retail. SKT's A.All, part of the government's 'AI for Everyone' program, came next with 1.14 million. Of the apps counted for the first time, Claude Duet had 349,000 users, Naver Bud 342,000 and KT Ieum Cube 305,000."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-ai-agent-weekly-users/77729590de1358bef91284b4-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Weekly users of Pickle, Meta Muse and A.All over three weeks (WiseApp/Retail)",
+			"caption": [
+				{
+					"text": "Weekly users of Pickle, Meta Muse and A.All over three weeks (WiseApp/Retail)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pickle grew from 1.17 million to 2.68 million users in three weeks, adding 1.03 million in the week of December 14–20 alone. The company was founded in the US by a Korean founding team and has six employees (IT Chosun). It began a pilot service in Korea on October 14."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta Muse went from 26,592 users in the week before its December 10 launch in Korea to 1.41 million two weeks later. Both apps grew more than 60% from the previous week."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A.All is not a new app. It is a reworked version of SKT's existing 'A.' app, so A. users only need to update it (Yonhap News). In the week that included December 15, when 'AI for Everyone' launched, it grew from 396,000 to 1.14 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Duet is available only on paid plans starting at $20 a month. Bud launched on an invitation-only basis on December 16, so it was counted for only five days. Kakao's 'Toktok Baksa' was not counted because it runs inside KakaoTalk. By the Ministry of Science and ICT's count, it gathered 1.235 million sign-ups in the three days after launch. Web and PC use was not counted either."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "WiseApp/Retail estimated these figures from a sample survey of a population of 51.39 million: 36.7 million Android users and 14.69 million iOS users in Korea. It said the figures may differ from actual user numbers. One person can use several apps, so the six apps' figures added together do not give the total number of users. Unlike the other five apps, A.All was classified in the 'Utilities' category (AI Matters)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pickle's users kept growing even after it was blocked from Naver login on December 2 and banned from accessing Coupang on December 4. According to IT Chosun, Naver and Kakao have also decided to adopt Pickle's approach, in which AI operates a web browser directly. Kakao is preparing an AI assistant called 'Hearts'."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a radio interview on December 15, Bae Kyung-hoon, Deputy Prime Minister and Minister of Science and ICT, said of Pickle, \"We have decided to think about how to link it with AI for Everyone as well,\" and said they are requesting a meeting (IT Chosun). On December 21, Naver started a Bud friend-invitation event that gives out Naver Pay points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both companies have many official partnerships. If they add this approach as well, I think the rankings could change again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Yonhap News (WiseApp/Retail data, December 21)",
+					"href": "https://www.yna.co.kr/view/AKR20261221080700017"
+				},
+				{
+					"text": ", user table by app: "
+				},
+				{
+					"text": "The Financial News",
+					"href": "https://www.fnnews.com/news/202612211210169029"
+				},
+				{
+					"text": ", three-week data: "
+				},
+				{
+					"text": "AI Matters",
+					"href": "https://aimatters.co.kr/news-report/67574/"
+				},
+				{
+					"text": ", Pickle, Naver and Kakao: "
+				},
+				{
+					"text": "IT Chosun",
+					"href": "https://it.chosun.com/news/articleView.html?idxno=3000000003868"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Weekly users of AI assistant apps, December 14–20 (WiseApp/Retail)",
+			"url": "/blog/2026-12-21-ai-agent-weekly-users/c8c6f2b7d63772488a989faf.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Weekly users of Pickle, Meta Muse and A.All over three weeks (WiseApp/Retail)",
+			"url": "/blog/2026-12-21-ai-agent-weekly-users/6b4cc50c975a375ba776d907.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-21-ai-agent-weekly-users",
+	"sourceSha256": "25dfc324e48e6a84b4826754a66d3f5a27083c7d8d5461a4a71fc2b26b179cfa",
+	"sourceUpdatedAt": "2026-12-21T08:14:33.84+00:00",
+	"translationPublishedAt": "2026-12-21T08:25:08.305Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-21T08:25:08.305Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-21T08:25:22.698Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-21-ai-agent-weekly-users/c8c6f2b7d63772488a989faf.png",
+				"translated": "/blog/2026-12-21-ai-agent-weekly-users/7d7abe54ac726786b2b02dc3-en.png",
+				"sourceSha256": "c8c6f2b7d63772488a989faf9a291ac4c491d69968b5557848ba6ee120b93767",
+				"translatedSha256": "7d7abe54ac726786b2b02dc305a60794e428b41bf55a02d33fdfc049a6191adb"
+			},
+			{
+				"source": "/blog/2026-12-21-ai-agent-weekly-users/6b4cc50c975a375ba776d907.png",
+				"translated": "/blog/2026-12-21-ai-agent-weekly-users/77729590de1358bef91284b4-en.png",
+				"sourceSha256": "6b4cc50c975a375ba776d9071fd01214dd490daf7bd18db182913b60a528554b",
+				"translatedSha256": "77729590de1358bef91284b4e0e77502ac8b7fdf16d64716ff8d30f0b3ca3661"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
