@@ -1,0 +1,225 @@
+{
+	"slug": "2026-12-19-talk-cannon-brookes",
+	"title": "Atlassian CEO Mike Cannon-Brookes says overnight AI agent jobs have cost him thousands of dollars, and employees should be allowed such mistakes too",
+	"description": "In an interview on the US podcast Latent Space, Atlassian CEO Mike Cannon-Brookes said that a few times he has woken up to find that AI agent jobs he started in the evening had spent thousands of dollars. He said lessons like this should be shared with the team, and employees should be allowed to make such mistakes too. He also said he asks himself whether he ran enough small tests before handing over a big job.",
+	"publishedAt": "2026-12-21T04:02:04.731Z",
+	"updatedAt": "2026-12-18T20:55:18.917+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-19-talk-cannon-brookes/69df394bfb2cce77c4ba670d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-19-talk-cannon-brookes/69df394bfb2cce77c4ba670d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-talk-cannon-brookes/62c85de19f4e8a5f36f43c3e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Mike Cannon-Brookes on spending thousands of dollars on agent jobs left running overnight (Latent Space)",
+			"caption": [
+				{
+					"text": "Mike Cannon-Brookes on spending thousands of dollars on agent jobs left running overnight (Latent Space)"
+				}
+			],
+			"poster": "/blog/2026-12-19-talk-cannon-brookes/69df394bfb2cce77c4ba670d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Atlassian CEO Mike Cannon-Brookes said that a few times he has set AI agent jobs running in the evening and woken up to find they had spent thousands of dollars. On those days, he said, his CTO gets in touch in the morning to ask what he was doing all night."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This came up in a 55-minute interview released on December 18 (US time) by Latent Space, a US podcast for AI engineers. The host is swyx (Shawn Wang). Cannon-Brookes is co-founder and CEO of Atlassian, which makes Jira, Trello, Confluence and Loom."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said that when he makes a mistake like this, he thinks about two things. The first is what mistake he made. The second is how to share it so that other employees don't make the same one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also shared the questions he asks himself. Before handing over a big job like 'do this 1,000 times', did he run enough small tests? Did he have an agent repeat a task 1,000 times when it is only 90% or 99% accurate? Run that way, the results get sloppier and sloppier until all that is left is garbage to throw away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, he stressed that lessons like this should be shared within the team and across the company, and that employees should be allowed to make mistakes. The reason, he said, is that this is still very new, cutting-edge technology. He added, though, that he hopes a single mistake stays in the hundreds to thousands of dollars rather than reaching tens of thousands. Somewhere, he said, there is probably someone who has spent $100,000 on tokens, that is, on AI usage fees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think that with mistakes made using AI at work, too, sharing what went wrong with the team rather than hiding it is the cheapest way to learn."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-talk-cannon-brookes/1711b8a8761b49b2d6d0dd2c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Mike Cannon-Brookes explaining four ways of working with AI agents (Latent Space)",
+			"caption": [
+				{
+					"text": "Mike Cannon-Brookes explaining four ways of working with AI agents (Latent Space)"
+				}
+			],
+			"poster": "/blog/2026-12-19-talk-cannon-brookes/f78b4dc423d06c33a8aae78d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The question in the video title, whether you would send an AI agent to a meeting in your place, comes up early in the interview. Cannon-Brookes said the problem is that the word 'agent' means completely different things to different people at different times. He divided the ways people and agents work together into at least four."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pairing is sitting side by side on the same side of the meeting table and getting one task done together. Delegation is sending the agent to the meeting in your place, then getting a summary of what happened and deciding what to do next. He said these two are completely different. The third is back-and-forth: asking, getting an answer and asking again. The fourth is autonomous execution, where the agent works on its own following rules someone has set."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All of these, he explained, are used in settings where several people work together. You are not alone in the meeting room; several people have gathered around a goal or a document. Atlassian has released related features built on this idea under the name AMP (agentic multiplayer protocol). He said he does not think everyone will end up working in front of a terminal (the screen where developers type commands)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-19-talk-cannon-brookes/f1101cbc37a229b673d45c27.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Mike Cannon-Brookes on three reactions from employees given AI tools (Latent Space)",
+			"caption": [
+				{
+					"text": "Mike Cannon-Brookes on three reactions from employees given AI tools (Latent Space)"
+				}
+			],
+			"poster": "/blog/2026-12-19-talk-cannon-brookes/1f8eda163f9f71115801a085.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Atlassian has built an internal tool called 'Story Factory'. It takes code changes submitted by developers and turns them into videos, images and text that introduce new features. The same 4K video can be produced for LinkedIn, for Instagram, or for a large screen on stage, and it can also be translated into other languages or switched to dark mode. Cannon-Brookes gave the example of asking it to translate a video about the Sydney Opera House into French. Rather than just changing the words, it changed the story to be about the Eiffel Tower."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When the tool is given to product marketers, he said, the reaction comes in three stages. The first is fear, which is only human: the thought that this will take my job. The second is play: this is pretty cool, and I can get work done faster. The third, understanding and mastery, is the stage Atlassian wants to lead people to. It is the moment they realize they can make separate videos for each country, for each presentation, for designers and for finance professionals. He described it as a mind-blowing moment."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Atlassian's goal is to take all 13,000 of its employees from AI beginners to AI natives. Cannon-Brookes said it is hard to put someone who rides a horse straight into a spaceship. He compared it to moving up one step at a time: from horse to bicycle, to car, to plane, and then to spaceship. He added that using only prompts is not a mistake either, but a starting point."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked whether people need to review all the code AI writes, he answered that you don't need to review everything, but that doesn't mean you can review nothing. On the idea of a 'dark factory' that produces software on its own without human hands, he said he expects everyone will eventually find out it didn't work well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the people who use AI best, he used the image of a 'wizard's tower'. Wizards in a tower usually don't want to come out, but the best wizards bring their magic down to the village square and share it so everyone can use it. So while the gap between people who use AI well and those who don't may widen for now, he expects it to narrow in the long run."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "5AC_gIAjrtg",
+			"title": "Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes",
+			"thumbnail": {
+				"src": "/blog/2026-12-19-talk-cannon-brookes/3b3197bb986917f933765301.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "Latent Space YouTube",
+					"href": "https://www.youtube.com/watch?v=5AC_gIAjrtg"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Mike Cannon-Brookes on spending thousands of dollars on agent jobs left running overnight (Latent Space)",
+			"url": "/blog/2026-12-19-talk-cannon-brookes/69df394bfb2cce77c4ba670d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Mike Cannon-Brookes explaining four ways of working with AI agents (Latent Space)",
+			"url": "/blog/2026-12-19-talk-cannon-brookes/f78b4dc423d06c33a8aae78d.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Mike Cannon-Brookes on three reactions from employees given AI tools (Latent Space)",
+			"url": "/blog/2026-12-19-talk-cannon-brookes/1f8eda163f9f71115801a085.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-19-talk-cannon-brookes",
+	"sourceSha256": "ad844a30aad5fab72a17c73e1c733dfdf1905e9382c43eff4c9c356bdf89c024",
+	"sourceUpdatedAt": "2026-12-18T20:55:18.917+00:00",
+	"translationPublishedAt": "2026-12-21T04:05:13.296Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-21T04:05:13.296Z"
+	}
+}
