@@ -1,0 +1,351 @@
+{
+	"slug": "2026-12-21-openai-voyager-gpt-ada",
+	"title": "OpenAI, 직접 고른 기업에만 파는 새 모델 GPT-Ada 공개, 칩 설계 점수는 Claude Fable 5.2의 2배 이상",
+	"description": "OpenAI가 12월 21일 Voyager 프로그램을 열고 새 모델 GPT-Ada를 공개했습니다. ChatGPT나 일반 API로는 쓸 수 없고, 초대받아 심사를 통과한 기업과 연구 기관만 씁니다. OpenAI가 공개한 칩 설계 평가에서 Claude Fable 5.2의 2배가 넘는 점수를 받았습니다.",
+	"publishedAt": "2026-12-21T14:32:04.669Z",
+	"updatedAt": "2026-12-21T14:21:15.081+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/e44825b1b9de5c5e6e8855e6.mp4",
+			"width": 1732,
+			"height": 1080,
+			"alt": "GPT-Ada로 만든 CRITTERZ 게임 (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-Ada로 만든 CRITTERZ 게임 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 GPT-6.3 Astra보다 앞선 새 모델을 일반에 공개하지 않고, 직접 고른 기업에만 팝니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 12월 21일 Voyager라는 프로그램과 첫 모델 GPT-Ada를 공개했습니다. ChatGPT나 일반 API로는 쓸 수 없고, 초대받아 심사를 통과한 기업과 연구 기관만 Codex와 API로 씁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부 영상은 OpenAI 팀이 GPT-Ada로 만든 게임입니다. 애니메이션 영화 CRITTERZ의 섬을 Unreal Engine 게임으로 옮겼고, 음악을 뺀 캐릭터, 애니메이션, 배경, 게임 규칙을 모두 모델이 만들었습니다. 이 게임은 Mac과 Windows용으로 내려받을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/488664a35f1a6a179d11d25f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Voyager 소개 페이지 (OpenAI)",
+			"caption": [
+				{
+					"text": "Voyager 소개 페이지 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참여하려면 자격 심사를 통과하고, 국가 조건을 맞추고, 일반 이용 정책보다 엄격한 약관에 동의해야 합니다. 한국 기업도 받을 수 있는지는 아직 공개되지 않았습니다. 먼저 쓰는 곳은 AMD, Shopify, Mazda, Epic Games, Datadog 등입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가격표도 따로 공개되지 않았습니다. 그렉 브록먼 OpenAI 사장은 미국 경제 매체 Bloomberg 인터뷰에서 \"가장 싸게 서비스할 수 있는 모델은 아니다\"라며, 쓰는 방식에 따라 값이 다르고 성과에 따라 수익을 나누는 방식도 검토한다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 GPT-Ada가 외부 기관 평가를 포함한 안전 시험을 모두 거쳤고, 미국 정부에도 미리 보여 줬다고 합니다. 경우에 따라서는 고객이 모델을 직접 쓰지 않고, OpenAI 연구원이 아직 개발 중인 모델로 고객 대신 실험을 해서 결과를 주기도 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/ea5bc51ff31511c777e084e5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "GPT-Ada와 다른 모델의 평가 점수 (OpenAI 발표 기준)",
+			"caption": [
+				{
+					"text": "GPT-Ada와 다른 모델의 평가 점수 (OpenAI 발표 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 다른 회사 모델과 비교해 공개한 평가에서 GPT-Ada가 모두 가장 높았습니다. 반도체 분석 회사 SemiAnalysis의 칩 설계 평가 GDPx에서 37.1점으로 Claude Fable 5.2(15.6점)의 2배가 넘고, 회로 기판 설계 평가에서도 62.6점으로 Claude Fable 5.2(24.5점)를 크게 앞섰습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPU 코드 최적화 결과는 SemiAnalysis가 검증했는데, 같은 사용량을 처리하는 하드웨어 비용 1억 달러(약 1,335억 원)를 최대 2,800만 달러(약 374억 원)로 줄일 수 있다고 합니다. 다만 모두 OpenAI가 고른 평가이고, 모델이 공개되지 않아 Artificial Analysis 같은 독립 평가 기관은 아직 측정하지 못했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "칩 설계에서는 설명서만 주고 64비트 RISC-V CPU 코어를 처음부터 설계하게 했습니다. 최대 추론으로 만든 설계의 90%가 조건을 모두 맞췄고, 통과한 설계는 기준 코어보다 평균 5.0배 빠르게 계산할 것으로 추정됐습니다. 같은 과제에서 GPT-6.3 Astra는 2.1배였습니다. OpenAI는 GPT-Ada 에이전트 팀이 Codex에서 GPT-6.3 Astra를 처리하는 속도를 30% 넘게 높였다고도 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/45fab473495fb8baaf7f385a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Voyager용 모델이 Blender로 만든 랠리 장면 (OpenAI)",
+			"caption": [
+				{
+					"text": "Voyager용 모델이 Blender로 만든 랠리 장면 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-21-openai-voyager-gpt-ada/d0c1fd936ee5f466903e96d4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 랠리 장면은 OpenAI가 Voyager용으로 시험한 모델이 글로 된 설명에서 시작해 Blender로 만든 3D 장면입니다. 카메라 흔들림을 맞추려고 바퀴 아래 노면을 1초에 480번 확인하는 물리 시뮬레이션을 짰고, 빗소리를 비롯한 오디오 12개 트랙도 모두 코드로 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "앞유리에 부딪히는 빗소리는 와이퍼가 쓸어내는 바로 그 빗방울에서 나옵니다. Epic Games는 최근 몇 주 동안 GPT-Ada로 바로 게임에 넣을 수 있는 그래픽 소재(에셋)를 수만 개 만들었다고 Bloomberg에 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/d87eb6c960246033fba2c79d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "채팅 피드백으로 피아노를 연습하는 로봇 (OpenAI)",
+			"caption": [
+				{
+					"text": "채팅 피드백으로 피아노를 연습하는 로봇 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-21-openai-voyager-gpt-ada/22564682b7298900dabbb280.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로봇도 조종합니다. 연구원이 피아노 선생님처럼 채팅으로 피드백을 주면, GPT-Ada는 연주 사이마다 시뮬레이션에서 손동작을 먼저 시험해 보고 다시 쳤습니다. 차이콥스키 '사탕 요정의 춤'의 한 구간에서 59개 음 중 12개를 놓치던 로봇이 20분이 안 돼 59개를 모두 정확히 쳤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로봇 조종 평가 RoboColiseum II(시뮬레이션)에서는 58.4점으로 Claude Fable 5.2(18.3점)의 3배가 넘었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/dd4d360a32ba6f24244df70f.png",
+			"width": 1140,
+			"height": 570,
+			"alt": "JavaScript 엔진 테스트 통과율 (OpenAI)",
+			"caption": [
+				{
+					"text": "JavaScript 엔진 테스트 통과율 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개발에서는 OpenAI 엔지니어 한 명이 GPT-Ada 에이전트 약 70개를 동시에 써서 이틀 만에 JavaScript 엔진을 만들었습니다. ChatGPT 같은 제품에서 AI가 도구를 쓰려고 짠 코드를 실행하는 엔진입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "엔지니어가 보낸 지시는 메시지 88개, 2,130단어였고, 에이전트들이 쓴 코드와 테스트는 37만 5,000줄이 넘습니다. 이틀 뒤 테스트 9만 9,162개 중 98% 넘게 통과했고, 지금은 OpenAI 안에서 쓰면서 실제 서비스에 넣을 준비를 하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 OpenAI는 물리학자들이 GPT-Ada와 함께 쓴 논문 2편도 소개했습니다. 하나는 M이론 안에서 가속 팽창하는 우주의 가장 단순한 모델을 만든 논문으로, 스탠퍼드의 에바 실버스타인 등 3명이 썼습니다. 아직 동료 심사 전인 논문입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-voyager-gpt-ada/9f32a8489683c40eea91d043.png",
+			"width": 1900,
+			"height": 1330,
+			"alt": "GPT-Ada 시스템 카드 개요 (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-Ada 시스템 카드 개요 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 모델을 모두에게 풀지 않는 이유로 탈옥과 무단 증류(다른 회사가 답변을 모아 비슷한 모델을 학습하는 것) 위험을 들었습니다. 사이버 보안 능력은 GPT-6.3 Astra와 같은, OpenAI 기준 가장 높은 Critical 등급입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 매체 Axios는 OpenAI와 Anthropic이 일부 기업과 1억 달러(약 1,335억 원)가 넘는 계약까지 논의했고, 경쟁사만 쓰게 될까 봐 거절하기 어려운 압박으로 느낀 기업도 있다고 보도했습니다. Anthropic은 12월 18일 다음 Claude Opus부터 외부의 AI 모델 개발 연구를 막겠다고 발표했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 올해 Mythos를 일부 기업에 먼저 열었을 때는 해킹을 막을 시간을 벌어 주려는 목적이었습니다. Axios는 이번 OpenAI의 제안은 본업에서 앞서 나가는 데 쓰라는 유료 접근이라 더 상업적으로 보인다고 전했습니다. OpenAI는 \"누구나 쓸 수 있는 AI라는 약속은 그대로\"라며, 원래라면 사내에만 있었을 모델을 더 일찍 여는 것이라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사 입장에서는 AI를 얼마나 잘 쓰느냐에 더해, 어떤 AI를 쓸 수 있느냐가 경쟁사와의 차이를 만드는 시기가 오는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Introducing OpenAI Voyager (OpenAI)",
+					"href": "https://openai.com/index/voyager/"
+				},
+				{
+					"text": ", 게임 제작: "
+				},
+				{
+					"text": "The next generation of game development (OpenAI)",
+					"href": "https://openai.com/index/next-generation-game-development/"
+				},
+				{
+					"text": ", 시스템 카드: "
+				},
+				{
+					"text": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+					"href": "https://deploymentsafety.openai.com/gpt-ada"
+				},
+				{
+					"text": ", 보도: "
+				},
+				{
+					"text": "Bloomberg",
+					"href": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Axios",
+					"href": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-Ada로 만든 CRITTERZ 게임 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/22fc91ddf6b3b6ff7df10120.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Voyager 소개 페이지 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/488664a35f1a6a179d11d25f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "GPT-Ada와 다른 모델의 평가 점수 (OpenAI 발표 기준)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/ea5bc51ff31511c777e084e5.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Voyager용 모델이 Blender로 만든 랠리 장면 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/d0c1fd936ee5f466903e96d4.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "채팅 피드백으로 피아노를 연습하는 로봇 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/22564682b7298900dabbb280.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "JavaScript 엔진 테스트 통과율 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/dd4d360a32ba6f24244df70f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "GPT-Ada 시스템 카드 개요 (OpenAI)",
+			"url": "/blog/2026-12-21-openai-voyager-gpt-ada/9f32a8489683c40eea91d043.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-21-openai-voyager-gpt-ada",
+		"bodySha256": "6da79911268edf19d8004da7c330a5443734d94eb8cc5f2434203c9b9b15e57c",
+		"source": "dashboard",
+		"savedAt": "2026-12-21T14:21:15.081+00:00"
+	}
+}
