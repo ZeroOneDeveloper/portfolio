@@ -1,0 +1,235 @@
+{
+	"slug": "2026-12-20-meta-muse-glimmer-1-5",
+	"title": "Meta releases Muse Glimmer 1.5, an open-source AI that runs offline on a Mac and ties Claude Haiku 5.5 at 31 in an independent evaluation",
+	"description": "Meta released the open-source model Muse Glimmer 1.5 on December 18. Quantized to 4 bits, it runs without an internet connection on a Mac with 32GB of memory or on a single 24GB graphics card. Its Artificial Analysis Intelligence Index score is 31, the same as Claude Haiku 5.5 at the same setting.",
+	"publishedAt": "2026-12-21T01:02:08.022Z",
+	"updatedAt": "2026-12-20T06:28:09.668+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/d534ec86e1beff80d9e25b13.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Glimmer 1.5 launch video (Meta)",
+			"caption": [
+				{
+					"text": "Muse Glimmer 1.5 launch video (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI that scored the same as Claude Haiku 5.5 in an independent evaluation now runs on a single Mac without an internet connection."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta released the open-source model Muse Glimmer 1.5 on December 18 (US time). It has 30 billion parameters. Quantized to 4 bits, it runs on a Mac with 32GB of memory (M4, M5) or on a single 24GB graphics card (such as the RTX 4090). It is released under the Apache 2.0 license, so commercial use is allowed and there are no usage fees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is an ad released by Meta. A character stranded on a desert island uses a single laptop to build a chess game, a brick-breaker game and a Morse code SOS screen, and gets rescued. Meta says the coding scenes are shortened versions of real tasks run through the Meta API."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All three tasks in the video asked for a single HTML file. For chess, the model built a chess engine with checkmate, castling, en passant and three difficulty levels. For the SOS screen, it showed a flashing-light warning first and started only after a click."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/8e60c7ccc39766991c33bf18-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis Intelligence Index, as of December 20",
+			"caption": [
+				{
+					"text": "Artificial Analysis Intelligence Index, as of December 20"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the Intelligence Index from independent evaluator Artificial Analysis (as of December 20), Muse Glimmer 1.5 scores 31. Claude Haiku 5.5 at the same reasoning setting (xhigh) also scores 31. GPT-6 Luna scores 21, and Qwen4-35B-A3B, an open-source model released on December 4, scores 24. Claude Haiku 5.5 at its highest setting (max) scores 34."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Its predecessor, Muse Glimmer 1.0, released in August, scored 6. The model size is unchanged, but its score on DeepSWE v1.1, a real-world coding task evaluation Meta reported, rose from 4.4 to 74.1."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/0c80d9ed642d2a85a0e39684.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Muse Glimmer 1.5 running on a MacBook Pro with Wi-Fi turned off (Meta)",
+			"caption": [
+				{
+					"text": "Muse Glimmer 1.5 running on a MacBook Pro with Wi-Fi turned off (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-20-meta-muse-glimmer-1-5/de8847ddd49278aae6157cd4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is actual footage of Meta running the model on a MacBook Pro (M5 Max, 64GB of memory) with Wi-Fi turned off. Asked to build a single-file web app with no external libraries that shows a neural network learning, the model produced an app that ran in Safari after about six minutes by the on-screen clock. The video joins the scene of Wi-Fi being turned off with the part showing the finished app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By Meta's measurements, it writes about 50 tokens per second on this Mac (tokens are the units AI uses to read and write text) and around 250 tokens per second on an RTX 5090."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model can be downloaded from Hugging Face and Meta's developer site (dev.meta.ai). It runs with muse-inference, a runtime Meta released alongside it, or with llama.cpp. It reads text, images and video, and Meta says that with 32GB of memory it can take in up to 1 million tokens at once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a table Meta published, the 4-bit version fits entirely on graphics cards with 24GB of memory (RTX 4090, Radeon RX 7900 XTX, Intel Arc Pro B60) and on 32GB devices (M4 and M5 Macs, RTX 5090 and others). In the same table, DeepSeek V4.1 Flash needs eight H200s and Kimi K3.1 Pro needs eight B300s. Meta says that even at 4 bits, the average score across 16 evaluations drops by only 1.3 to 2.0%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean-language performance has not been published yet. On Omnilingual GAIA, a multilingual evaluation Meta reported, the model scored 73.0 in languages other than English, lower than its English score of 84.0."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Qwen 4 was connected to Claude Code, it also solved coding problems fairly well, but 25 of 30 Korean work documents it wrote had foreign characters, such as Chinese characters, mixed in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For organizations that want to hand work to AI without sending company documents outside, I think this model is worth reviewing first. For work in Korean, though, it looks like the results need checking first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models (Meta, December 18)",
+					"href": "https://research.meta.ai/blog/muse-glimmer-1-5"
+				},
+				{
+					"text": ", model card: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+				},
+				{
+					"text": ", scores: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Glimmer 1.5 launch video (Meta)",
+			"url": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis Intelligence Index, as of December 20",
+			"url": "/blog/2026-12-20-meta-muse-glimmer-1-5/d1af221ec603d5848b7d8ae9.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Muse Glimmer 1.5 running on a MacBook Pro with Wi-Fi turned off (Meta)",
+			"url": "/blog/2026-12-20-meta-muse-glimmer-1-5/de8847ddd49278aae6157cd4.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-20-meta-muse-glimmer-1-5",
+	"sourceSha256": "0da9bb71199fcadbcef908459643eccbc24e9d5345557335fb2d9500b8dfcf8a",
+	"sourceUpdatedAt": "2026-12-20T06:28:09.668+00:00",
+	"translationPublishedAt": "2026-12-21T01:05:00.249Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-21T01:05:00.249Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-21T01:05:14.081Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-20-meta-muse-glimmer-1-5/d1af221ec603d5848b7d8ae9.png",
+				"translated": "/blog/2026-12-20-meta-muse-glimmer-1-5/8e60c7ccc39766991c33bf18-en.png",
+				"sourceSha256": "d1af221ec603d5848b7d8ae9b4d15f328c9db3b55ced97b46f7200523b7ce3f0",
+				"translatedSha256": "8e60c7ccc39766991c33bf18bbc80306fb90f10d67fc5927d5f7f8fa8791fa52"
+			}
+		]
+	}
+}
