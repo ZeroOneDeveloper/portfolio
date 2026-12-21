@@ -1,0 +1,276 @@
+{
+	"slug": "2026-12-21-openai-bsd-conjecture",
+	"title": "OpenAI publishes a proof of the BSD conjecture, a $1 million Millennium Prize problem, and it passes all 48 of an MIT mathematician's checks",
+	"description": "On December 19 (US time), OpenAI published four papers (2,569 pages) proving the Birch and Swinnerton-Dyer (BSD) conjecture, written by an unreleased internal model, along with a Lean proof. All 48 independent checks run by MIT's Andrew Sutherland passed within about five hours, but peer review has not yet taken place.",
+	"publishedAt": "2026-12-21T10:22:05.941Z",
+	"updatedAt": "2026-12-21T10:14:51.526+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-openai-bsd-conjecture/a59c7880ab12840f44b25b29.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-openai-bsd-conjecture/a59c7880ab12840f44b25b29.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-bsd-conjecture/97a372ab380bae69f9ba08fa-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Two example curves covered by the BSD conjecture (LMFDB)",
+			"caption": [
+				{
+					"text": "Two example curves covered by the BSD conjecture (LMFDB)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A paper says an AI has proved one of the seven great math problems that carry a $1 million prize, and the computer checks that an MIT mathematician ran separately have all passed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the proof of the Birch and Swinnerton-Dyer (BSD) conjecture that OpenAI released on December 19 (US time). The conjecture says that on a curve like y² = x³ − 2, an expression called the L-function tells you how plentiful the points are whose two coordinates are both rational numbers (fractions). British mathematicians Birch and Swinnerton-Dyer proposed it in the 1960s after studying results they computed on early computers. In 2000, the Clay Mathematics Institute in the US offered a prize for it."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "What the 896-page paper says it proved"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-bsd-conjecture/eb121b67bcf87fee75ec53b2.png",
+			"width": 1530,
+			"height": 1937,
+			"alt": "First page of the BSD conjecture proof paper (OpenAI)",
+			"caption": [
+				{
+					"text": "First page of the BSD conjecture proof paper (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The papers were written by an unreleased internal OpenAI model. There are four in total, 2,569 pages, and the core paper alone is 896 pages. OpenAI also posted the proof translated into Lean, a proof language in which a computer checks each step to confirm the proof is correct."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The core paper says it proves that for every elliptic curve over the rational numbers, the number that measures how plentiful its rational points are (the rank) equals the order to which the L-function vanishes at 1. That is exactly the form of the problem the Clay Institute put the prize on. However, it explains that the remaining part of the conjecture, the formula for the first coefficient of the L-function, was not obtained in the general case."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The other three papers contain results that the BSD proof uses or that build on it. They are a paper on the finiteness of Tate-Shafarevich groups of abelian varieties (606 pages), a paper on the Riemann hypothesis for L-functions of elliptic curves (988 pages), and a paper on the Tate conjecture for divisors in positive characteristic (79 pages). OpenAI says that over function fields it proved the full BSD formula, including the formula for the first coefficient."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI asked readers to treat these manuscripts as raw research material rather than polished papers, and said it leaves questions of credit and priority to the mathematical community. According to the repository description, most of the results took an average of three hours of ChatGPT Pro compute per result."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "The MIT mathematician's checks"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-openai-bsd-conjecture/5e7456b8b1ad50e2d02b5eb1.png",
+			"width": 1650,
+			"height": 1702,
+			"alt": "Lean check results for the BSD proof (MIT)",
+			"caption": [
+				{
+					"text": "Lean check results for the BSD proof (MIT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Within about five hours of OpenAI posting the proof, Andrew Sutherland, a principal research scientist in MIT's mathematics department, re-checked the Lean proof on separate servers cut off from the internet. Eight different checks were run on each of six statements, and all 48 passed. The proved BSD statement matched, character for character, a statement Google DeepMind had prepared in advance. Sutherland did this work with Anthropic's Claude Code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Lean proof has 19,775 modules and about 2.94 million lines. Sutherland started a fresh AWS server for each check and cut it off from the internet. The statement of the prize problem was obtained separately from the proof and built directly by Sutherland. Besides Lean's default checker, several independently built checkers all reached the same conclusion, and the only axioms the proof relied on were Lean's three standard axioms. The Riemann hypothesis for symmetric powers in the paper was not translated into Lean, so it was not covered by these checks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 12, OpenAI published "
+				},
+				{
+					"text": "proofs of the abc conjecture and the extended Riemann hypothesis",
+					"href": "https://www.zero0ne.dev/blog/2026-12-13-openai-abc-riemann"
+				},
+				{
+					"text": ", and Sutherland checked those in the same way."
+				}
+			]
+		},
+		{
+			"type": "h2",
+			"spans": [
+				{
+					"text": "What remains"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, computer checks only confirm that the statements translated into Lean have been proved. Peer review, in which mathematicians read and examine the 896-page paper, has not yet taken place. The prize can be awarded only after the work appears in a journal, two years pass, and the mathematical community broadly accepts it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sutherland told the US science magazine Scientific American that \"the BSD conjecture has been the guiding light of my research career.\" The magazine judged that this year AI has solved three Millennium Prize problems and made major progress on a fourth. So far, the only Millennium Prize problem whose prize has been awarded is the Poincaré conjecture, in 2010, and Perelman, who proved it, did not accept the prize."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Prize review takes at least two years, but the computer checks were done about five hours after the release. I think long AI-written proofs will likely earn trust through computer checks first, with human review following after."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "openai/math repository (OpenAI)",
+					"href": "https://github.com/openai/math"
+				},
+				{
+					"text": ", Paper: "
+				},
+				{
+					"text": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q",
+					"href": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf"
+				},
+				{
+					"text": ", Verification: "
+				},
+				{
+					"text": "Andrew Sutherland (MIT)",
+					"href": "https://math.mit.edu/~drew/openai-bsd/"
+				},
+				{
+					"text": ", Interview: "
+				},
+				{
+					"text": "Scientific American",
+					"href": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Two example curves covered by the BSD conjecture (LMFDB)",
+			"url": "/blog/2026-12-21-openai-bsd-conjecture/a59c7880ab12840f44b25b29.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First page of the BSD conjecture proof paper (OpenAI)",
+			"url": "/blog/2026-12-21-openai-bsd-conjecture/eb121b67bcf87fee75ec53b2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Lean check results for the BSD proof (MIT)",
+			"url": "/blog/2026-12-21-openai-bsd-conjecture/5e7456b8b1ad50e2d02b5eb1.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-21-openai-bsd-conjecture",
+	"sourceSha256": "96b849b02a47df42da26e34a17b669b9c6c1874ffc2ffea9e7ee06327662d475",
+	"sourceUpdatedAt": "2026-12-21T10:14:51.526+00:00",
+	"translationPublishedAt": "2026-12-21T11:14:45.850Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-21T11:14:45.850Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-21T11:14:55.186Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-21-openai-bsd-conjecture/a59c7880ab12840f44b25b29.png",
+				"translated": "/blog/2026-12-21-openai-bsd-conjecture/97a372ab380bae69f9ba08fa-en.png",
+				"sourceSha256": "a59c7880ab12840f44b25b298d0d74498790b98501ce67069ff7152c81a78364",
+				"translatedSha256": "97a372ab380bae69f9ba08fa5f86e7f11b023771522b9c7fefd55f8597326e75"
+			},
+			{
+				"source": "/blog/2026-12-21-openai-bsd-conjecture/eb121b67bcf87fee75ec53b2.png",
+				"translated": "/blog/2026-12-21-openai-bsd-conjecture/eb121b67bcf87fee75ec53b2.png",
+				"sourceSha256": "eb121b67bcf87fee75ec53b27e82592dd95a8c9a988f7bf0c3bd2f5726f2c74b",
+				"translatedSha256": "eb121b67bcf87fee75ec53b27e82592dd95a8c9a988f7bf0c3bd2f5726f2c74b"
+			},
+			{
+				"source": "/blog/2026-12-21-openai-bsd-conjecture/5e7456b8b1ad50e2d02b5eb1.png",
+				"translated": "/blog/2026-12-21-openai-bsd-conjecture/5e7456b8b1ad50e2d02b5eb1.png",
+				"sourceSha256": "5e7456b8b1ad50e2d02b5eb1f73e5620bdc41623977c5cfd9ca667922b9feda1",
+				"translatedSha256": "5e7456b8b1ad50e2d02b5eb1f73e5620bdc41623977c5cfd9ca667922b9feda1"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
