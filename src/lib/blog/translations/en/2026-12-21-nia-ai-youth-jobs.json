@@ -1,0 +1,252 @@
+{
+	"slug": "2026-12-21-nia-ai-youth-jobs",
+	"title": "NIA maps Korean jobs to OpenAI's categories: even in 'jobs that grow with AI', workers in their late 20s fell 10.2% while those in their early 30s rose 28.4%",
+	"description": "In a report released on December 21, Korea's National Information Society Agency (NIA) found that workers enrolled in employment insurance in the 13 occupations OpenAI's categories class as 'jobs that grow with AI' rose 15.0% across all ages from January 2022 to June 2026, but fell 10.2% among those aged 25–29. NIA said the decline cannot be firmly attributed to AI, because it cannot be separated from factors such as the shrinking youth population.",
+	"publishedAt": "2026-12-21T12:26:38.771Z",
+	"updatedAt": "2026-12-21T12:12:29.49+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-nia-ai-youth-jobs/b290d1fd1befce7cf4474068.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-nia-ai-youth-jobs/b290d1fd1befce7cf4474068.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-nia-ai-youth-jobs/571f2eff35f37c9e19c0e562-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Change in employment insurance enrollees by age group, 'jobs that grow with AI' (NIA)",
+			"caption": [
+				{
+					"text": "Change in employment insurance enrollees by age group, 'jobs that grow with AI' (NIA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even in occupations classed as 'jobs that grow with AI', such as software developers and designers, employment insurance enrollees in their late 20s fell 10.2%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The figures come from a report the National Information Society Agency (NIA) released on December 21. From January 2022 to June 2026, enrollees in these 13 occupations rose 15.0% across all ages. Among age groups 25 and older, only the 25–29 group shrank. The group just above it, ages 30–34, grew 28.4%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In jobs that grow with AI, enrollees aged 25–29 rose at first, then began to fall in the second half of 2023. Of the 888,056 enrollees in this category in June 2026, software developers made up the largest share, at 29.2%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NIA applied the categories from the 'AI jobs transition framework' that OpenAI released in April to 139 occupations in Korea. There are five types: jobs that grow with AI, jobs being reshaped, jobs at risk of automation, jobs with little short-term change, and a mixed type for occupations that are hard to assign to any one of them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Across all ages, enrollment rose in all five types. Among those aged 25–29, only jobs with little short-term change grew, by 4.1%. The other four types fell by 6.4% to 16.0%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The enrollee counts are the monthly number of people insured under employment insurance, from the Ministry of Employment and Labor's employment administration statistics. NIA set January 2022 at 100 and compared changes over 54 months. For people at the start of their careers, it used ages 25–29 rather than the broader 15–29 range. OpenAI's categories were assigned to US occupations. When one Korean occupation matched several US occupations, NIA used the type held by the majority. Where there was no majority, it classed the occupation as mixed."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-nia-ai-youth-jobs/5d2eb7fcbd06c63b779a7361.png",
+			"width": 2002,
+			"height": 1920,
+			"alt": "Employment index by job type, all ages and ages 25–29 (NIA)",
+			"caption": [
+				{
+					"text": "Employment index by job type, all ages and ages 25–29 (NIA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By occupation, office jobs saw the largest declines. Management support clerks aged 25–29 fell 15.7%, from 227,214 to 191,488, and accounting and bookkeeping clerks fell 31.0%. Management support clerks grew across all ages, and rose by 23,136 among those aged 30–34."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In jobs that grow with AI, too, the 25–29 group shrank in 10 of the 13 occupations. Software developers fell 8.5%, from 57,070 to 52,238, and computer systems specialists fell 26.0%."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-nia-ai-youth-jobs/bdd9b659b47635bb3f03e675-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Employment insurance enrollees aged 25–29, change by occupation (NIA)",
+			"caption": [
+				{
+					"text": "Employment insurance enrollees aged 25–29, change by occupation (NIA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, NIA said these numbers alone cannot show that AI is the cause. Over the same period, total enrollees aged 25–29 across all 139 occupations also fell 5.3%, from 1,700,011 to 1,610,117, and the effects of a shrinking youth population and economic swings could not be separated out. Enrollment counts also cannot tell whether hiring fell or whether more people quit or changed jobs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, the declines in the four types were larger than the 5.3% drop for all workers in their late 20s. In the US, figures from the Stanford Digital Economy Lab show that workers aged 22–25 in the most AI-exposed occupations fell 3.8% a year on average, while in the least exposed occupations they rose 2.0%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NIA added that because it did not include trends before January 2022, the pattern may have begun before generative AI appeared, and that the figures for each type depend heavily on a small number of occupations. In jobs that grow with AI, five information and communications occupations account for 46.4% of enrollees. In jobs at risk of automation, management support clerks alone account for 46.6%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report also analyzed a sample of 70,105 Claude conversations from Korea released by Anthropic. Work purposes made up 47.2% and personal and academic purposes 52.7%, and the top 30 tasks accounted for 50.7% of the total. The two analyses use different data, so they cannot be linked to read employment changes in the occupations that use Claude most."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Ministry of Employment and Labor plans to build a 'Korean canary dashboard' by 2027 to track employment changes by age in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you use AI at work, the first things you hand to it are often the tasks once given to new hires: organizing material, first drafts, simple code. The cause can't be pinned down yet, but I think numbers that rise for the early 30s and fall only for the late 20s overlap with a picture of the first step of a career getting narrower."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "National Information Society Agency (NIA), AI Policy Insights 2026-10, 'Analysis of Generative AI Usage Data and Employment Trends by Job Type'",
+					"href": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=66361&bcIdx=30289&parentSeq=30289"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Report PDF",
+					"href": "https://www.nia.or.kr/common/board/Download.do?bcIdx=30289&cbIdx=66361&fileNo=1"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Change in employment insurance enrollees by age group, 'jobs that grow with AI' (NIA)",
+			"url": "/blog/2026-12-21-nia-ai-youth-jobs/b290d1fd1befce7cf4474068.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Employment index by job type, all ages and ages 25–29 (NIA)",
+			"url": "/blog/2026-12-21-nia-ai-youth-jobs/5d2eb7fcbd06c63b779a7361.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Employment insurance enrollees aged 25–29, change by occupation (NIA)",
+			"url": "/blog/2026-12-21-nia-ai-youth-jobs/5c5dfea081bee61058dd831a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Cover of the AI Policy Insights 2026-10 report (NIA)",
+			"url": "/blog/2026-12-21-nia-ai-youth-jobs/debfead31e5bef496081b0d5.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-21-nia-ai-youth-jobs",
+	"sourceSha256": "d53ae5649a9a2bacf1be4420c443cc7abe5a08f103a73976e8f076609367d701",
+	"sourceUpdatedAt": "2026-12-21T12:12:29.49+00:00",
+	"translationPublishedAt": "2026-12-21T12:32:37.831Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-21T12:32:37.831Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-21T12:32:54.576Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-21-nia-ai-youth-jobs/b290d1fd1befce7cf4474068.png",
+				"translated": "/blog/2026-12-21-nia-ai-youth-jobs/571f2eff35f37c9e19c0e562-en.png",
+				"sourceSha256": "b290d1fd1befce7cf44740688eb127a01468a18f5732d5cc8a2d0d792eb1af2c",
+				"translatedSha256": "571f2eff35f37c9e19c0e56267aed1dcd55d4d02db3363bbd62868ef3680b103"
+			},
+			{
+				"source": "/blog/2026-12-21-nia-ai-youth-jobs/5d2eb7fcbd06c63b779a7361.png",
+				"translated": "/blog/2026-12-21-nia-ai-youth-jobs/5d2eb7fcbd06c63b779a7361.png",
+				"sourceSha256": "5d2eb7fcbd06c63b779a736156e1229f5cfeac8934f9831091ea43e21dc128a6",
+				"translatedSha256": "5d2eb7fcbd06c63b779a736156e1229f5cfeac8934f9831091ea43e21dc128a6"
+			},
+			{
+				"source": "/blog/2026-12-21-nia-ai-youth-jobs/5c5dfea081bee61058dd831a.png",
+				"translated": "/blog/2026-12-21-nia-ai-youth-jobs/bdd9b659b47635bb3f03e675-en.png",
+				"sourceSha256": "5c5dfea081bee61058dd831ab22e9dcdfddfd4b70e3db998422070bf554b2cc8",
+				"translatedSha256": "bdd9b659b47635bb3f03e675e0b68ea933395d1a60e70a0779acc59f788557ca"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
