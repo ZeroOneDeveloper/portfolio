@@ -1,0 +1,212 @@
+{
+	"slug": "2026-12-20-meta-muse-glimmer-1-5",
+	"title": "Meta 오픈소스 AI Muse Glimmer 1.5, 인터넷 없이 Mac에서 실행, 독립 평가는 Claude Haiku 5.5와 같은 31점",
+	"description": "Meta가 12월 18일 오픈소스 모델 Muse Glimmer 1.5를 공개했습니다. 4비트로 양자화하면 메모리 32GB Mac이나 24GB 그래픽카드 한 장에서 인터넷 없이 실행되고, Artificial Analysis 지능 지수는 같은 설정의 Claude Haiku 5.5와 같은 31점입니다.",
+	"publishedAt": "2026-12-21T01:02:08.022Z",
+	"updatedAt": "2026-12-20T06:28:09.668+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/d534ec86e1beff80d9e25b13.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Glimmer 1.5 공개 영상 (Meta)",
+			"caption": [
+				{
+					"text": "Muse Glimmer 1.5 공개 영상 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가에서 Claude Haiku 5.5와 같은 점수를 받은 AI가 인터넷 없이 Mac 한 대에서 실행됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 12월 18일(미국 시간) 오픈소스 모델 Muse Glimmer 1.5를 공개했습니다. 매개변수 300억 개짜리 모델로, 4비트로 양자화하면 메모리 32GB Mac(M4, M5)이나 24GB 그래픽카드 한 장(RTX 4090 등)에서 실행됩니다. Apache 2.0 라이선스라 상업적으로 써도 되고 사용료도 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Meta가 공개한 광고입니다. 무인도에 떨어진 캐릭터가 노트북 하나로 체스 게임, 벽돌 깨기 게임, 모스 부호 SOS 화면을 만들어 구조됩니다. 코딩 화면은 Meta API로 실행한 실제 작업을 짧게 줄인 것이라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 속 세 작업은 모두 HTML 파일 하나로 만들어 달라는 요청이었습니다. 체스는 체크메이트, 캐슬링, 앙파상과 난이도 3단계까지 넣은 체스 엔진을 만들었고, SOS 화면은 깜빡임 경고를 먼저 띄운 뒤 누르면 시작하도록 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/d1af221ec603d5848b7d8ae9.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Artificial Analysis 지능 지수, 12월 20일 기준",
+			"caption": [
+				{
+					"text": "Artificial Analysis 지능 지수, 12월 20일 기준"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis의 지능 지수(12월 20일 기준)에서 Muse Glimmer 1.5는 31점입니다. 같은 추론 설정(xhigh)의 Claude Haiku 5.5도 31점이고, GPT-6 Luna는 21점, 12월 4일 나온 오픈소스 Qwen4-35B-A3B는 24점입니다. Claude Haiku 5.5를 가장 높은 설정(max)으로 돌리면 34점입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "8월에 나온 전작 Muse Glimmer 1.0은 6점이었습니다. 모델 크기는 같은데, Meta가 발표한 실제 코딩 과제 평가(DeepSWE v1.1) 점수는 4.4점에서 74.1점으로 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-20-meta-muse-glimmer-1-5/0c80d9ed642d2a85a0e39684.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Wi-Fi를 끈 MacBook Pro에서 돌린 Muse Glimmer 1.5 (Meta)",
+			"caption": [
+				{
+					"text": "Wi-Fi를 끈 MacBook Pro에서 돌린 Muse Glimmer 1.5 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-20-meta-muse-glimmer-1-5/de8847ddd49278aae6157cd4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 Wi-Fi를 끈 MacBook Pro(M5 Max, 메모리 64GB)에서 이 모델을 돌린 실제 화면입니다. 신경망이 학습하는 모습을 보여 주는 웹 앱을 외부 라이브러리 없이 파일 하나로 만들어 달라고 하자, 화면 속 시계로 약 6분 뒤 Safari에서 실행되는 앱이 나왔습니다. 영상은 Wi-Fi를 끄는 장면과 완성된 앱 부분을 이어 붙였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta 측정으로는 이 Mac에서 1초에 약 50토큰(AI가 글을 읽고 쓰는 단위), RTX 5090에서는 250토큰 안팎을 써 냅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델은 Hugging Face와 Meta 개발자 사이트(dev.meta.ai)에서 내려받고, Meta가 함께 공개한 실행 도구 muse-inference나 llama.cpp로 돌립니다. 글과 이미지, 영상을 읽고, 메모리 32GB면 한 번에 100만 토큰까지 넣을 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 공개한 표를 보면 4비트 버전은 메모리 24GB 그래픽카드(RTX 4090, 라데온 RX 7900 XTX, 인텔 Arc Pro B60)와 32GB 기기(M4, M5 Mac, RTX 5090 등)에 통째로 올라갑니다. 같은 표에서 DeepSeek V4.1 Flash는 H200 8장, Kimi K3.1 Pro는 B300 8장이 있어야 합니다. 4비트로 줄여도 16개 평가 평균 점수는 1.3~2.0%만 떨어진다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국어 성능은 아직 공개되지 않았습니다. Meta가 발표한 다국어 평가(Omnilingual GAIA)에서 영어 외 언어 점수는 73.0점으로, 영어(84.0점)보다 낮았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Qwen 4를 Claude Code에 연결해 돌렸을 때도 코딩 문제는 꽤 풀었지만, 한국어 업무 글 30편 중 25편에 한자 같은 외국 글자가 섞였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사 문서를 밖으로 보내지 않고 AI에 맡기려는 곳이라면 먼저 검토할 만한 모델인 것 같습니다. 다만 한국어 업무라면 결과부터 확인이 필요해 보입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models (Meta, 12월 18일)",
+					"href": "https://research.meta.ai/blog/muse-glimmer-1-5"
+				},
+				{
+					"text": ", 모델 카드: "
+				},
+				{
+					"text": "Hugging Face",
+					"href": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+				},
+				{
+					"text": ", 점수: "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Glimmer 1.5 공개 영상 (Meta)",
+			"url": "/blog/2026-12-20-meta-muse-glimmer-1-5/a017323b2e6f2f85f2594a58.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Artificial Analysis 지능 지수, 12월 20일 기준",
+			"url": "/blog/2026-12-20-meta-muse-glimmer-1-5/d1af221ec603d5848b7d8ae9.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Wi-Fi를 끈 MacBook Pro에서 돌린 Muse Glimmer 1.5 (Meta)",
+			"url": "/blog/2026-12-20-meta-muse-glimmer-1-5/de8847ddd49278aae6157cd4.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-20-meta-muse-glimmer-1-5",
+		"bodySha256": "55d1e7e5c2aad0d8db271fbbd7b04598e995bc955471682495ec9b625425203e",
+		"source": "dashboard",
+		"savedAt": "2026-12-20T06:28:09.668+00:00"
+	}
+}
