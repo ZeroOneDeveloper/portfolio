@@ -1,0 +1,198 @@
+{
+	"slug": "2026-12-21-ai-forged-sick-notes",
+	"title": "Korea's Ministry of Education finds middle and high school students caught forging medical certificates with AI rose from 29 in 2025 to 701 in 2026",
+	"description": "In a survey of all schools released on December 21, Korea's Ministry of Education found that the number of middle and high school students caught forging attendance documents such as medical certificates with AI rose from 29 in 2025 to 701 in 2026. The ministry said it will set up a way to check for forgery in NEIS, the school administration system, by the start of the 2027 school year.",
+	"publishedAt": "2026-12-22T07:22:06.144Z",
+	"updatedAt": "2026-12-21T06:14:47.653+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-21-ai-forged-sick-notes/9d1a0a4fa5d550d36f164d79.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-21-ai-forged-sick-notes/9d1a0a4fa5d550d36f164d79.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-ai-forged-sick-notes/40ea72802913d540f8cefc4b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Students and schools caught with AI-forged attendance documents (Ministry of Education)",
+			"caption": [
+				{
+					"text": "Students and schools caught with AI-forged attendance documents (Ministry of Education)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The number of middle and high school students caught using AI-forged medical certificates to get absences excused rose from 29 in 2025 to 701 in 2026 (YTN)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The figures come from a survey of every elementary, middle and high school in Korea that the Ministry of Education ran from November 27 to December 4 and released on December 21. Over the past two years, 219 schools caught such students, and 208 of those cases came in 2026. In 2025 there were only 11 schools, all of them high schools. In 2026 the number grew to 24 middle schools and 184 high schools."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most cases involved changing the name, date or diagnosis on a medical certificate with generative AI (YTN). A middle school student in Gyeonggi had more than 30 days of absence excused as sick leave with doctored medical papers before being caught. At one high school, 18 students were found to have submitted 183 forged documents. Parents were involved in at least seven cases."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most were caught by observant teachers. The signs were an official seal in the wrong place or an odd issue number, several documents with the same issue number, or a diagnosis that does not exist. All the days in question were changed to unexcused absences, and schools took action under their rules, ranging from in-school community service to suspension (Money Today)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A high school student in Gangwon used the same method, was held back a year and eventually dropped out. At another high school, 16 students were found to have submitted 165 forged documents. In one case, photos for an off-campus learning report were faked with AI twice. By region, Gyeonggi, which has the most students, had the most cases, followed by Daejeon and Seoul (YTN)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Schools can ask for a medical confirmation or a medical certificate when a student is absent due to illness for three or more days, or is often absent due to illness. When forgery was suspected, schools made the final call after meeting the student and parents or checking with the hospital (Money Today). The student numbers are based on the number of cases caught, so one student may have been counted more than once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Ministry of Education said it will work with the Ministry of Health and Welfare to set up a way to check whether documents are forged in NEIS, the school administration system, by the start of the 2027 school year. It sent schools an official notice on how to respond in early December and told them to send a separate letter home to parents."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-21-ai-forged-sick-notes/1244d5cc5cbe8034d8678e21.png",
+			"width": 1978,
+			"height": 1758,
+			"alt": "An AI-forged medical bill next to a real one (Financial Services Commission)",
+			"caption": [
+				{
+					"text": "An AI-forged medical bill next to a real one (Financial Services Commission)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Financial Services Commission raised the same problem in June. Documents cut and pasted by hand or edited in Photoshop could be caught because the fonts and letter spacing did not match. Generative AI, however, draws the image anew, so it leaves no such traces. A person in their 20s in Busan used AI to extend the hospital stay shown on their documents, collected ₩150 million from 11 insurers, and was sentenced to two years in prison."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 17, a university student was indicted and held in custody for using AI to write answers in a university essay exam. This time it was attendance documents submitted to schools. There are limits to spotting forged documents by eye, so I think the process will eventually have to move to checking them directly against hospital records."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Yonhap News (Ministry of Education announcement, December 21)",
+					"href": "https://www.yna.co.kr/view/AKR20261221093100530"
+				},
+				{
+					"text": ", student numbers and cases: "
+				},
+				{
+					"text": "YTN",
+					"href": "https://www.ytn.co.kr/_ln/0101_202612210506556264"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Money Today",
+					"href": "https://www.mt.co.kr/policy/2026/12/21/2026122113254037237"
+				},
+				{
+					"text": ", AI-forged document cases: "
+				},
+				{
+					"text": "Financial Services Commission press release (June 4)",
+					"href": "https://www.fsc.go.kr/no010101/87030"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Students and schools caught with AI-forged attendance documents (Ministry of Education)",
+			"url": "/blog/2026-12-21-ai-forged-sick-notes/9d1a0a4fa5d550d36f164d79.png"
+		},
+		{
+			"kind": "png",
+			"caption": "An AI-forged medical bill next to a real one (Financial Services Commission)",
+			"url": "/blog/2026-12-21-ai-forged-sick-notes/1244d5cc5cbe8034d8678e21.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-21-ai-forged-sick-notes",
+	"sourceSha256": "8fe2895368102953c7a0af433d36f5edfeca56e3d5cd0966a1309931852b3cac",
+	"sourceUpdatedAt": "2026-12-21T06:14:47.653+00:00",
+	"translationPublishedAt": "2026-12-22T07:24:36.318Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T07:24:36.318Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-22T07:24:44.615Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-21-ai-forged-sick-notes/9d1a0a4fa5d550d36f164d79.png",
+				"translated": "/blog/2026-12-21-ai-forged-sick-notes/40ea72802913d540f8cefc4b-en.png",
+				"sourceSha256": "9d1a0a4fa5d550d36f164d79558c66a85d0ccd802b4d71609d6e8e7541441013",
+				"translatedSha256": "40ea72802913d540f8cefc4bbff3a95441429842c54859e13fc7b159b6c5070e"
+			},
+			{
+				"source": "/blog/2026-12-21-ai-forged-sick-notes/1244d5cc5cbe8034d8678e21.png",
+				"translated": "/blog/2026-12-21-ai-forged-sick-notes/1244d5cc5cbe8034d8678e21.png",
+				"sourceSha256": "1244d5cc5cbe8034d8678e21807f5266ede02a877e14c5f86fb8c30609b31fb3",
+				"translatedSha256": "1244d5cc5cbe8034d8678e21807f5266ede02a877e14c5f86fb8c30609b31fb3"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
