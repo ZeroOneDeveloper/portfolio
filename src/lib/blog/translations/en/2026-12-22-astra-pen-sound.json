@@ -1,0 +1,233 @@
+{
+	"slug": "2026-12-22-astra-pen-sound",
+	"title": "GPT-6.3 Astra builds a program that reads handwriting from pen sounds, getting 11 of 20 words from phone audio alone",
+	"description": "Independent researcher Strange Models gave GPT-6.3 Astra phone recordings of a pen writing, and Astra built a program in Codex that reads handwriting by sound. It got 11 of 20 random words on its first guess. It also got all five words of a sentence written by someone it had never heard before.",
+	"publishedAt": "2026-12-22T11:22:05.070Z",
+	"updatedAt": "2026-12-22T10:22:33.73+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-astra-pen-sound/fe6fcd02a7221570a121aed3.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "A sentence in another person's handwriting, read from pen sounds alone (Strange Models)",
+			"caption": [
+				{
+					"text": "A sentence in another person's handwriting, read from pen sounds alone (Strange Models)"
+				}
+			],
+			"poster": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's GPT-6.3 Astra has built a program that listens to a pen writing on paper and reads out what was written."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Independent researcher Strange Models published the experiment on December 21. The researcher recorded the sound of their own handwriting with an ordinary phone microphone and gave it to Astra in Codex, OpenAI's AI coding tool. Astra then wrote its own reading program, which compares the sound each letter makes. No new AI model was trained. The program reads by calculation alone, comparing the shapes of the sounds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researcher says the idea came from a video that was going around, in which an AI guessed letters just by watching a pen move over covered paper. They wondered whether sound alone could do it. The rules were to use a single phone microphone rather than several microphones placed around the room, and to give the AI nothing but the sound."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a sentence written by someone Astra had never heard before. The program's first automatic reading was far off. Astra then looked at the sound graph again and found three pen contacts it had missed. Its first guess after that, 'Everything was null and void', got all five words right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During tests on the researcher's own handwriting, the turning point came when the first guesses got all three words, buttery, extra and uncomfortable, plus the sentence 'no more secrets'. The word buttery scored almost the same as battery. The word uncomfortable first ranked fourth, and moved to first once an extra spike of sound in the middle of the m was counted as part of the same letter. The researcher also judged three words too small a sample and retested with 20 random words. The sentence written in that round, 'the best way to fight fraud is with transparency', was also read correctly in full."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-astra-pen-sound/796b510f99017eb05f51bd2a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Results for 20 random words (Strange Models)",
+			"caption": [
+				{
+					"text": "Results for 20 random words (Strange Models)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On 20 random words in the researcher's own handwriting, the program got 11 right on its first guess. It got long words such as basketball, memorandum and undertake. It heard pit as left, teacher as trader and sausage as storage."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With the reference letter sounds expanded to 310 and the dictionary to 88,381 words, a rerun got 13 right. But the program had been adjusted after seeing the answers, so the researcher says the result stands at 11."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-astra-pen-sound/5739db21b5f756019473f254.png",
+			"width": 1800,
+			"height": 1000,
+			"alt": "The sound that appears to be the dot on the i in 'void' (Strange Models)",
+			"caption": [
+				{
+					"text": "The sound that appears to be the dot on the i in 'void' (Strange Models)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra split the sound into three bands by pitch. It used the low band to find the moments the pen touched the paper, the middle band to catch the pen scratching, and the high band to filter out the hand brushing against the paper. The red dot in the image is the sound that appears to be the dot on the i in void."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Where one letter ends is not always clear. Writing a lowercase t makes the pen touch the paper twice, and sound alone cannot tell whether that was two letters or a t being crossed. Astra kept both possibilities open. For each candidate word, it calculated which way of dividing the sound fit best, and it gave extra points to common English words."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On its first attempt, Astra guessed the three words as Hello, World and ChatGPT, and got all of them wrong. Anthropic's Claude Fable 5.2 got one of the three. Fable 5.2 noticed that the covered paper shifted a few pixels as the pen moved and tried to track the pen's direction from that. It gave up after realizing that horizontal and vertical strokes produce the same shake."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researcher notes, however, that only one sentence came from a new writer, and that luck may have helped because the phrase is a familiar one. Whether it still works when recording from a few steps away has not been tested yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.3 Astra is available in Codex on ChatGPT Plus (₩29,000 a month in Korea) and higher plans. It is also the model that drew attention with a video of it reconstructing a document from shredded strips."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researcher says they work the same way when looking for reused images in cancer papers. The AI designs and implements the algorithm, then helps find the causes of failures and takes part in interpreting the results. I think it will become more and more common for AI to build the very tools it uses to find answers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Can you hear what I wrote? (Strange Models)",
+					"href": "https://strangemodels.com/handwriting/"
+				},
+				{
+					"text": ", model: "
+				},
+				{
+					"text": "Introducing GPT-6.3 Astra (OpenAI)",
+					"href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A sentence in another person's handwriting, read from pen sounds alone (Strange Models)",
+			"url": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Results for 20 random words (Strange Models)",
+			"url": "/blog/2026-12-22-astra-pen-sound/ce9377e909d0de3d38c55e84.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The sound that appears to be the dot on the i in 'void' (Strange Models)",
+			"url": "/blog/2026-12-22-astra-pen-sound/5739db21b5f756019473f254.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-22-astra-pen-sound",
+	"sourceSha256": "f7ab7b8fae5dfe71951c61342afc61ab1ea4b8c98362bc05bc11216d8137fd83",
+	"sourceUpdatedAt": "2026-12-22T10:22:33.73+00:00",
+	"translationPublishedAt": "2026-12-22T11:25:04.704Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T11:25:04.704Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-22T11:25:21.232Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-22-astra-pen-sound/ce9377e909d0de3d38c55e84.png",
+				"translated": "/blog/2026-12-22-astra-pen-sound/796b510f99017eb05f51bd2a-en.png",
+				"sourceSha256": "ce9377e909d0de3d38c55e8460e6256c8c28cb684f6235311fdca741523f980c",
+				"translatedSha256": "796b510f99017eb05f51bd2a414b757b56b3aeb5a272eb4c8158f3adc1f0705c"
+			},
+			{
+				"source": "/blog/2026-12-22-astra-pen-sound/5739db21b5f756019473f254.png",
+				"translated": "/blog/2026-12-22-astra-pen-sound/5739db21b5f756019473f254.png",
+				"sourceSha256": "5739db21b5f756019473f2549f4eb7f3fb206f3741efb5b52088c32e897dc060",
+				"translatedSha256": "5739db21b5f756019473f2549f4eb7f3fb206f3741efb5b52088c32e897dc060"
+			}
+		]
+	}
+}
