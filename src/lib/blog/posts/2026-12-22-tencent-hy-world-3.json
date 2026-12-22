@@ -1,0 +1,229 @@
+{
+	"slug": "2026-12-22-tencent-hy-world-3",
+	"title": "텐센트 Hy World 3 공개, 이미지 한 장으로 걸어 다니는 3D 세계에 슈팅 게임 제작비는 4,000원 미만",
+	"description": "텐센트가 12월 22일 글이나 이미지 한 장으로 걸어 다닐 수 있는 3D 공간을 만드는 Hy World 3를 공개했습니다. 만든 뒤에도 물건을 떼어 내 바꿀 수 있고, 이 공간으로 만든 게임 5편은 브라우저에서 바로 열립니다.",
+	"publishedAt": "2026-12-22T13:22:06.518Z",
+	"updatedAt": "2026-12-22T12:27:09.552+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/c8ad5d0ceb6358f1efd72879.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Hy World 3 소개 영상 (텐센트)",
+			"caption": [
+				{
+					"text": "Hy World 3 소개 영상 (텐센트)"
+				}
+			],
+			"poster": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이미지 한 장을 넣으면 그 안으로 걸어 들어가 돌아다닐 수 있는 3D 공간이 만들어집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "텐센트가 12월 22일 3D 세계를 만드는 AI Hy World 3를 공개했습니다. 글이나 이미지로 방, 거리, 마을 같은 공간을 만들고, 그 안에서 시점을 바꾸거나 캐릭터를 움직여 돌아다닙니다. 다 만든 뒤에도 공간 속 물건을 하나씩 떼어 내 옮기거나 다른 물건으로 바꿀 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 텐센트의 소개 영상으로, 방 안 물건이 하나씩 움직이는 장면과 이전 모델 Hy World 2.1과의 비교, 게임 장면이 이어집니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/10cacf2cb8692aa4fa3c996a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "이미지 한 장으로 만든 3D 마을과 펭귄 캐릭터 (텐센트)",
+			"caption": [
+				{
+					"text": "이미지 한 장으로 만든 3D 마을과 펭귄 캐릭터 (텐센트)"
+				}
+			],
+			"poster": "/blog/2026-12-22-tencent-hy-world-3/47a74542d7a68fd55bd6cb66.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "텐센트의 시연 영상입니다. 크리스마스 마을 그림 한 장을 올리자 그 그림이 둘러볼 수 있는 3D 마을이 됐고, 여기에 펭귄 캐릭터를 넣어 키보드로 걸어 다닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "텐센트는 먼저 8K 해상도의 360도 파노라마 이미지를 만든 뒤 이를 3D 공간으로 바꾼다고 설명했습니다. 물건을 떼어 내고 바꿔 끼우는 일은 AI 에이전트가 맡고, Blender 같은 3D 프로그램으로 가져가 가구 위치를 바꿀 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hy World 3는 만드는 부분, 3D로 바꾸는 부분, 편집하는 부분 세 가지로 나뉩니다. 글이나 이미지를 바탕으로 8K 파노라마와 여러 시점의 화면을 만들고, 이를 한 번의 계산으로 3D 공간으로 바꾼 뒤, AI 에이전트가 요청에 따라 장면을 나누고 물건을 바꿔 끼웁니다. 게임 개발자라면 간단한 도형으로 방 배치를 먼저 잡아 두고, 그 구조에 맞춰 공간을 채우게 할 수도 있습니다. 여러 공간을 이어 하나의 세계로 만들 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/d537f6e707d41e3f7a4a7d57.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "3D 세계 생성 모델 사람 평가 (텐센트 자체 평가)",
+			"caption": [
+				{
+					"text": "3D 세계 생성 모델 사람 평가 (텐센트 자체 평가)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "성능은 텐센트가 직접 평가했습니다. 게임 아트 경력자들이 지시 반영, 형태, 질감, 돌아다닐 수 있는 정도, 완성도를 1~5점으로 매긴 평균에서 Hy World 3는 3.07점으로, 'AI 대모' 페이페이 리 교수의 World Labs가 만든 Marble 1.1-Plus(2.67점)와 NVIDIA Lyra 2.0(1.50점)보다 높았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 텐센트가 실제로 쓸 만한 수준으로 그어 둔 기준선이 3점이라 Hy World 3도 기준선을 겨우 넘었고, 외부 기관의 독립 평가는 아직 나오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비교 대상인 Marble 1.1-Plus는 World Labs가 4월 출시한 넓은 공간용 모델이고, Lyra 2.0은 NVIDIA가 같은 달 공개한 연구용 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/5925f81a867f733a9e9d31e5.png",
+			"width": 1438,
+			"height": 785,
+			"alt": "Hy World 3 공간에 만든 1인칭 슈팅 게임 (텐센트)",
+			"caption": [
+				{
+					"text": "Hy World 3 공간에 만든 1인칭 슈팅 게임 (텐센트)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "텐센트는 Hy World 3로 만든 공간에 자사 AI Hy4가 조작과 전투 규칙을 짜 넣어 게임 5편을 만들었습니다. 그중 1인칭 슈팅 게임은 만드는 데 든 비용이 모두 합쳐 20위안(약 4,000원)이 안 됐다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "게임 5편은 PC 브라우저에서 로그인 없이 바로 열립니다(화면은 중국어). 공간을 직접 만들려면 텐센트 Hy 3D 중국 사이트에 위챗, QQ, 이메일로 로그인해야 하고, 값은 아직 공개되지 않았습니다. 4월의 Hy World 2.0은 오픈소스로 공개됐지만 Hy World 3는 아직 사이트와 텐센트 클라우드 API로만 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "게임 5편은 던전 탐험과 칼싸움, 구름 위 광장 탐험, 1인칭 슈팅, 턴제 전략, 숲속 마법 전투입니다. 텐센트는 공간을 Hy World 3가, 캐릭터와 물건을 3D 생성 모델 Hy 3D가, 조작과 전투 규칙을 Hy4가 만들어 사람이 코드로 배경을 하나하나 짓지 않아도 됐다고 설명했습니다. 키보드와 마우스로 하는 게임이라 PC 브라우저를 권하고, 슈팅 게임은 불러오는 데 30초쯤 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 12월 21일 3D 프린터로 뽑을 물건을 설계하는 Claude 3D Builds를 출시했는데요. 물건에 이어 그 물건이 놓일 공간까지 AI가 만들면서, 게임이나 영상 배경을 만드는 데 드는 시간과 돈이 크게 줄어들 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Hy World 3 (텐센트)",
+					"href": "https://3d-models.hunyuan.tencent.com/world/"
+				},
+				{
+					"text": ", 게임: "
+				},
+				{
+					"text": "Hy World Game",
+					"href": "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/gs_game/"
+				},
+				{
+					"text": ", 만들기: "
+				},
+				{
+					"text": "텐센트 Hy 3D",
+					"href": "https://3d.hunyuan.tencent.com/sceneTo3D"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Hy World 3 소개 영상 (텐센트)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "이미지 한 장으로 만든 3D 마을과 펭귄 캐릭터 (텐센트)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/47a74542d7a68fd55bd6cb66.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "3D 세계 생성 모델 사람 평가 (텐센트 자체 평가)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/d537f6e707d41e3f7a4a7d57.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Hy World 3 공간에 만든 1인칭 슈팅 게임 (텐센트)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/5925f81a867f733a9e9d31e5.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-22-tencent-hy-world-3",
+		"bodySha256": "052bb1625959c5a31bdffe40474e6c20757f9089b0049ae85a9ba74303084e2c",
+		"source": "dashboard",
+		"savedAt": "2026-12-22T12:27:09.552+00:00"
+	}
+}
