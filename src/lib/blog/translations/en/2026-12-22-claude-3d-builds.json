@@ -1,0 +1,171 @@
+{
+	"slug": "2026-12-22-claude-3d-builds",
+	"title": "Anthropic launches Claude 3D Builds in beta, turning a plain description into design files for 3D printing",
+	"description": "On December 21, Anthropic released 3D Builds in Claude as a beta. Describe the object you want to make, and Claude builds a 3D model, tests it in a physics simulation, and exports it as a file for a 3D printer. It is available on the Pro, Max and Ultra plans.",
+	"publishedAt": "2026-12-22T08:52:09.220Z",
+	"updatedAt": "2026-12-22T08:15:59.769+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg",
+		"width": 2072,
+		"height": 1783,
+		"thumb": {
+			"src": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg",
+			"width": 2072,
+			"height": 1783
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-claude-3d-builds/13d937c2df57ad6006516924.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "A unicorn toy designed with Claude 3D Builds (Anthropic)",
+			"caption": [
+				{
+					"text": "A unicorn toy designed with Claude 3D Builds (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You don't need to know design software such as CAD. Describe the object you want to make, and you get a design file ready for a 3D printer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 21 (US time), Anthropic released 3D Builds in Claude as a beta. Describe an object in words, or upload a photo or sketch, and Claude builds a 3D model. You can try it out in a physics simulation first, then export it as a file for a 3D printer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a unicorn toy designed with Claude Fable 5.2. When you push it, its legs walk and its wings flap. Claude produced print files for 38 parts and an 11-step assembly sequence. The final scene shows the toy actually printed and assembled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "To start, ask Claude in a chat to make something with 3D Builds and describe the object, or choose 3D Builds from the artifacts menu in the web or desktop app. It helps to say what the object is for, which dimensions it has to fit, and how you plan to make it. Claude may also ask what printer or tools you have. Code execution and file creation must be turned on in the Capabilities menu in Settings."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-3d-builds/f71904e5b1f535cf3cbea1ad.png",
+			"width": 2072,
+			"height": 1783,
+			"alt": "Designing and strength-testing a wall-mounted case for an LED sign (Anthropic)",
+			"caption": [
+				{
+					"text": "Designing and strength-testing a wall-mounted case for an LED sign (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are several ways to revise a design. You can tell Claude in the chat, or point to a spot on the design and describe the change. Part dimensions can be changed directly as numbers. If you don't like a change, you can go back to an earlier version."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The photo shows a wall-mounted case for an LED sign, designed with Claude Opus 5.6. The screen lays out the parts to show how they fit together, and uses a strength test to estimate where the case would bend. Anthropic noted, however, that the simulation and strength test only give estimates, so anything that bears weight or relates to safety should also be tested in real life."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Finished designs can be exported as 3MF files (including color and print settings) or STL files for 3D printers, or as STEP files that open in other design programs. You can also import your existing STEP, STL, 3MF or OBJ files and edit them. If you don't have a 3D printer, Claude suggests other options, such as a printable template you build with scissors and a paper box. Anthropic says it is designed not to make weapons or weapon parts (including replicas), or copyrighted characters."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available in beta on the Claude Pro ($20 a month), Max and Ultra plans. There is no separate charge, but a single design uses more of your usage limit than a normal conversation, and a first design usually takes a few minutes. The buttons and menus are in English, but Korean users can chat with Claude in Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From December 21 until 4 p.m. on January 3 (US Pacific Time), usage limits on paid plans, including Pro, Max and Ultra, are raised by up to 2x."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic says 3D Builds draws on the improved visual and spatial abilities of Claude Opus 5.6 and Sonnet 5.6, which launched the same day. I think it will lower the barrier a great deal for people who own a 3D printer but found design software too hard, and so only used files that others had shared."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Turn ideas into physical objects with Claude 3D Builds (Anthropic)",
+					"href": "https://claude.com/resources/articles/claude-3d-builds"
+				},
+				{
+					"text": ", help article: "
+				},
+				{
+					"text": "Get started with Claude 3D Builds",
+					"href": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A unicorn toy designed with Claude 3D Builds (Anthropic)",
+			"url": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Designing and strength-testing a wall-mounted case for an LED sign (Anthropic)",
+			"url": "/blog/2026-12-22-claude-3d-builds/f71904e5b1f535cf3cbea1ad.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-22-claude-3d-builds",
+	"sourceSha256": "edf477afd9fbbd0c96b6629521bcca75fa6a9526eac6b5a688bb4769b6e66d41",
+	"sourceUpdatedAt": "2026-12-22T08:15:59.769+00:00",
+	"translationPublishedAt": "2026-12-22T08:54:58.677Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T08:54:58.677Z"
+	}
+}
