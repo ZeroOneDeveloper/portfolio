@@ -1,0 +1,237 @@
+{
+	"slug": "2026-12-22-meta-muse-network",
+	"title": "Meta, 내 AI 비서가 친구의 AI 비서와 직접 약속을 잡는 Muse Network 출시",
+	"description": "Meta가 12월 21일(미국 시간) Muse Network를 출시했습니다. 서로 연결한 사람끼리 각자의 AI 비서 Muse가 일정 맞추기, 근무 대체 같은 대화를 대신 주고받고, 무엇을 공유할지는 사람마다 정합니다. Muse가 만든 앱을 함께 쓰는 공유 스페이스도 같은 날 나왔습니다.",
+	"publishedAt": "2026-12-22T03:01:35.571Z",
+	"updatedAt": "2026-12-22T02:29:14.445+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg",
+		"width": 720,
+		"height": 1280,
+		"thumb": {
+			"src": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg",
+			"width": 720,
+			"height": 1280
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-meta-muse-network/c77e32a58623231e2a36a75c.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Network 학교 픽업 시연 (Meta)",
+			"caption": [
+				{
+					"text": "Muse Network 학교 픽업 시연 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "내 AI 비서가 친구의 AI 비서에게 직접 물어보고 약속을 잡아 옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta가 12월 21일(미국 시간) AI 비서 Muse에 Muse Network를 출시했습니다. 서로 연결한 사람끼리는 각자의 Muse가 일정을 맞추고 집안일을 나누는 대화를 대신 주고받습니다. 미국 IT 매체 9to5Mac에 따르면 Muse를 쓸 수 있는 모든 곳에 순차 적용됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 영상에서는 학교 픽업 시간에 큰 회의가 잡히자, 내 Muse가 배우자 Dan의 Muse에게 픽업을 맡을 수 있는지 묻습니다. Dan의 Muse가 캘린더를 보고 Dan에게 확인해 '된다'고 답하자, 내 Muse는 가족 캘린더를 고쳐 둡니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-meta-muse-network/70b95af3d7a9ef2aa619b24a.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Network 카페 근무 대체 시연 (Meta)",
+			"caption": [
+				{
+					"text": "Muse Network 카페 근무 대체 시연 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-22-meta-muse-network/663986af270f62b5628784e9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가게 근무표도 맞춥니다. Alex가 내일 카페 근무를 못 한다고 메일을 보내면, 내 Muse가 Maya의 Muse에게 오전 7시 근무를 대신할 수 있는지 묻고, Maya가 하겠다고 하면 근무표를 고칩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "초대는 Facebook 친구이거나 Instagram에서 서로 팔로우하는 사이에서만 보낼 수 있고, 두 사람이 모두 승인해야 연결됩니다. 초대 링크는 한 번만 쓸 수 있고 기본 7일이 지나면 만료되며, 연결은 어느 쪽이든 언제든 끊을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "iPhone에서는 Muse 앱 옆 메뉴의 Muse Network를 누르거나, Muse에게 친구에게 초대를 보내 달라고 하면 됩니다(9to5Mac). 초대를 받은 사람은 수락하기 전에 보낸 사람의 프로필과 Meta 앱에서 이미 연결된 사이인지를 확인할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-meta-muse-network/b64627be64beb49a8897826a.jpg",
+			"width": 720,
+			"height": 1280,
+			"alt": "Muse Network 연결 화면 (Meta)",
+			"caption": [
+				{
+					"text": "Muse Network 연결 화면 (Meta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무엇을 보여 줄지는 사람마다 따로 정합니다. 기본값은 함께 정할 약속만 맞추고, 그 밖의 개인 정보는 공유하기 전에 먼저 묻는 방식입니다. 예를 들어 배우자의 Muse에게는 캘린더 전체를 보여 주고, 동료에게는 시간이 비는지만 알려 줄 수 있습니다. Muse끼리 나눈 대화는 언제든 볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta는 상대 Muse가 내 Muse를 속이려 할 수 있고, 때로는 성공할 수도 있다고 전제했습니다. 그래서 상대의 메시지를 읽는 AI는 답장을 직접 보내지 못하고 초안만 쓰며, 별도의 검토 단계가 공유 규칙에 맞는지 확인해야 나갑니다. 메시지는 두 사람의 Muse 사이에서 암호화돼 오가고, Meta 서버는 그 내용을 읽을 수 없다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta 엔지니어링 블로그는 이 기능의 위험을 먼저 짚었습니다. AI 에이전트 두 개가 대화하면, 보안 연구자들이 '치명적 3요소'라고 부르는 조건(개인 정보에 접근하고, 믿을 수 없는 내용을 읽고, 밖으로 메시지를 보낼 수 있는 상태)이 한 대화에 모두 갖춰진다는 것입니다. 그래서 Muse끼리의 대화는 다른 대화와 분리된 공간에서 따로 처리하고, 중간에 메시지를 모아 두는 서버 없이 각자의 Muse 전용 가상 컴퓨터끼리 직접 연결합니다. 암호화에는 나중에 양자 컴퓨터로 풀어 보려는 시도까지 대비한 방식을 썼다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-meta-muse-network/57cb7644740ab1f541efb57c.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse 공유 스페이스 시연 (Meta)",
+			"caption": [
+				{
+					"text": "Muse 공유 스페이스 시연 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-22-meta-muse-network/36180699fab222eb93cb9f42.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 '공유 스페이스(shared spaces)'도 출시했습니다. Muse가 만들어 준 여행 플래너, 장보기 목록, 마라톤 훈련 기록 같은 작은 앱을 친구, 가족, 동료와 함께 씁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사람마다 보기, 사용, 코드 수정 권한을 따로 줄 수 있고, Muse Network로 연결하지 않은 사람에게도 공유할 수 있습니다. 공유 화면에는 개인 정보가 들어 있을 수 있으니 공유 전에 확인하라는 안내가 뜹니다. Muse Network는 WhatsApp에도 도입될 예정이지만 시점은 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "약속 하나 잡는 데 오가던 메시지를 AI끼리 대신 주고받는 구조라, 주변에 쓰는 사람이 많아질수록 쓸모가 커지는 기능 같습니다. 다만 상대 AI가 내 AI를 속일 수 있다는 걸 Meta도 전제로 둔 만큼, 처음에는 일정 정도만 공유하도록 규칙을 좁게 두고 쓰게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Muse는 12월 10일 한국에 출시됐고, 와이즈앱/리테일 집계로 12월 14~20일 국내 주간 이용자는 141만 명이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "How We Built Muse Network (Meta)",
+					"href": "https://muse.ai/blog/how-we-built-muse-network"
+				},
+				{
+					"text": ", 출시 영상: "
+				},
+				{
+					"text": "@muse Threads",
+					"href": "https://www.threads.com/@muse/post/DhOGnqVJEZr"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "MacRumors",
+					"href": "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Network 학교 픽업 시연 (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Muse Network 카페 근무 대체 시연 (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/663986af270f62b5628784e9.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Muse Network 연결 화면 (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/b64627be64beb49a8897826a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Muse 공유 스페이스 시연 (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/36180699fab222eb93cb9f42.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-22-meta-muse-network",
+		"bodySha256": "63547b50640ccb60e0b2670fb92d6877c56cdbe29c476b46b5a4dc5573995174",
+		"source": "dashboard",
+		"savedAt": "2026-12-22T02:29:14.445+00:00"
+	}
+}
