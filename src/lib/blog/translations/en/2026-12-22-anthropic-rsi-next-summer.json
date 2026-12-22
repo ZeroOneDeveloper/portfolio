@@ -1,0 +1,356 @@
+{
+	"slug": "2026-12-22-anthropic-rsi-next-summer",
+	"title": "Anthropic internally expects AI to build the next AI without humans by summer 2027, and AI already does 51% of its in-house AI research tasks end to end",
+	"description": "The UK business paper Financial Times reported on December 22 that Anthropic internally believes AI could substantially improve itself without human involvement as early as summer 2027. In an internal analysis Anthropic published on December 21, AI was already handling 51% of its AI research and development tasks from start to finish, with humans supervising.",
+	"publishedAt": "2026-12-22T07:02:05.251Z",
+	"updatedAt": "2026-12-22T06:14:55.822+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-anthropic-rsi-next-summer/5afd05dbf348ed7fd41545b9.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/5afd05dbf348ed7fd41545b9.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/7b1cd0acc79a56a558d5f7d1-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of Anthropic's AI R&D tasks that AI completes end to end (Anthropic, Financial Times)",
+			"caption": [
+				{
+					"text": "Share of Anthropic's AI R&D tasks that AI completes end to end (Anthropic, Financial Times)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic reportedly expects AI to be able to build the next AI without human hands as early as summer 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The UK business paper Financial Times reported this on December 22, citing sources. By then, the forecast goes, AI could substantially improve itself without human involvement and even build AI models able to do the most economically valuable work. This process, in which AI builds the next model and that model builds the one after it, is called \"recursive self-improvement.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tim Bradshaw, the FT's technology reporter, noted that at the start of the year even Anthropic co-founder Jack Clark had put this about two years away. He called the move to just a few months away a remarkable acceleration. Anthropic did not comment on the report."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to Bradshaw, OpenAI set a goal early this year of building an \"automated AI researcher\" by March 2028. It later stepped back, saying it might not fully automate the work in order to keep control. Google DeepMind reportedly told the FT that recursive self-improvement is how Gemini recently caught up with Claude and ChatGPT. On this timeline Anthropic would be ahead of its rivals, but in his view only by a few months or so."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The FT said CEO Dario Amodei, in a recent essay, drew a line between AI helping with parts of research and \"full recursive self-improvement,\" in which humans neither take part nor understand what is happening. He judged the latter too dangerous, no matter which company does it. He also reportedly proposed that the whole industry hold off on this stage for several months. Inside Anthropic, views are said to be split. Some say that once this point arrives, its effects on jobs and society must be discussed urgently with lawmakers and the public. Others say using AI to monitor AI can fill the gaps where human oversight is hard."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/6125cedc79ec2391843abb9a.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Anthropic's R&D automation index (Anthropic)",
+			"caption": [
+				{
+					"text": "Anthropic's R&D automation index (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In an internal analysis published on December 21, Anthropic broke its AI research and development work into 542 tasks and measured how far each was automated. At the end of November, 51% of them were at the stage where \"humans set the direction and supervise, and AI does the work from start to finish.\" In February the figure was under 1%, and in August it was 26%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of November 30, internal AI agents wrote 96.4% of the changes merged into the company's code. But Anthropic says no task has yet reached the stage where AI works alone, without humans."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/9edce2064884c9d9d254da6b.png",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Share of code changes written by internal AI agents (Anthropic)",
+			"caption": [
+				{
+					"text": "Share of code changes written by internal AI agents (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Code changed fastest. It started at 0% in early February, passed half in May, and has stayed in the 90% range since September. Anthropic said that in May people still wrote code with the AI step by step, back and forth. Now a person is closer to a manager who hands work to several agents at once."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/149b9d2cd1dfc52157872fac-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI agent spending, code and finished work per researcher, compared with January (Anthropic)",
+			"caption": [
+				{
+					"text": "AI agent spending, code and finished work per researcher, compared with January (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Spending on AI agents per researcher (converted at the prices Anthropic charges customers) is now about 100 times what it was in January. Over the same period, lines of code changed per person rose about 30 times, and work finished and actually put to use rose about 9 times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic explained that AI now writes code quickly, but code is only one part of research, so the bottleneck has moved elsewhere. The number of model training runs launched by researchers on the core training team is now about six times the 2025 average."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/ffcabd9ced6c1eec86b85b7d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of work AI completed end to end, by type of task, October (Anthropic)",
+			"caption": [
+				{
+					"text": "Share of work AI completed end to end, by type of task, October (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The work least handed over to AI was deciding what to do. As of October, AI completed 78% of analysis and 74% of implementation end to end, but 32% of design and 14% of decision-making. For coming up with core ideas the figure was 23%, and for setting team direction 5%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Staff time spent on reducing risk, such as security and misuse prevention, has reportedly risen nearly threefold since January. Anthropic has delayed training its next large model. On December 21 it also published results from a pilot in which a newly built model was kept out of research on building the next AI for 14 days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 14-day waiting pilot used Model 8, an internal model that finished training on December 3. During that period, 0.3% of the new model's usage went to the capability research Anthropic had agreed to pause. That was sharply down from about 12% in the first 14 days of the previous frontier model. The model could still be used for safety research."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-anthropic-rsi-next-summer/12ce40ee7e636f60b31cd0d1.jpg",
+			"width": 2100,
+			"height": 850,
+			"alt": "Image from the \"software singularity\" post (Boris Cherny)",
+			"caption": [
+				{
+					"text": "Image from the \"software singularity\" post (Boris Cherny)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Boris Cherny, who created Claude Code, also published a post on his personal blog on December 21 saying \"we are entering the software singularity.\" The term refers to the point at which building software becomes faster than planning what to build."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Claude Code came out in February 2025, Claude wrote only a few percent of Anthropic's code, he said. Now it writes almost 100%. A six-month roadmap first took four to six months to finish, then two to three months, then a single month, so they no longer plan long roadmaps, he explained."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cherny said one product engineer at Anthropic now does the work of 10 to 100 engineers from two years ago. But he drew a line: this does not mean model research has sped up. It is about the pace of product development for Anthropic and its customers. He also said human languages such as English, Japanese and Spanish have become the new programming languages."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "People's work is shifting from doing things directly to deciding what to hand off and checking the results, and that shift is happening faster than I expected. For people who use AI at work too, I think the last thing left to them will be the judgment about what to do."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "How AI is changing AI research (Anthropic, December 21)",
+					"href": "https://www.anthropic.com/research/ai-changing-ai-research"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Piloting a speed limit on AI self-improvement (Anthropic, December 21)",
+					"href": "https://www.anthropic.com/news/piloting-a-speed-limit"
+				},
+				{
+					"text": ", Report: "
+				},
+				{
+					"text": "Financial Times (December 22)",
+					"href": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "FT News Briefing transcript",
+					"href": "https://www.ft.com/content/b9521997-5680-4897-b666-4c1e69acec82"
+				},
+				{
+					"text": ", Blog: "
+				},
+				{
+					"text": "We are entering the software singularity (Boris Cherny)",
+					"href": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Share of Anthropic's AI R&D tasks that AI completes end to end (Anthropic, Financial Times)",
+			"url": "/blog/2026-12-22-anthropic-rsi-next-summer/5afd05dbf348ed7fd41545b9.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Anthropic's R&D automation index (Anthropic)",
+			"url": "/blog/2026-12-22-anthropic-rsi-next-summer/6125cedc79ec2391843abb9a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI agent spending, code and finished work per researcher, compared with January (Anthropic)",
+			"url": "/blog/2026-12-22-anthropic-rsi-next-summer/f7ca96b854da59bf5d00b3ac.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Share of work AI completed end to end, by type of task, October (Anthropic)",
+			"url": "/blog/2026-12-22-anthropic-rsi-next-summer/cb7244360681e57b5763a2d5.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Image from the \"software singularity\" post (Boris Cherny)",
+			"url": "/blog/2026-12-22-anthropic-rsi-next-summer/12ce40ee7e636f60b31cd0d1.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-22-anthropic-rsi-next-summer",
+	"sourceSha256": "be6173e583b076a1f638342b8df93e7a06f666d5128b8f819205449a45a74b48",
+	"sourceUpdatedAt": "2026-12-22T06:14:55.822+00:00",
+	"translationPublishedAt": "2026-12-22T07:05:38.245Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T07:05:38.245Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-22T07:05:55.227Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-22-anthropic-rsi-next-summer/5afd05dbf348ed7fd41545b9.png",
+				"translated": "/blog/2026-12-22-anthropic-rsi-next-summer/7b1cd0acc79a56a558d5f7d1-en.png",
+				"sourceSha256": "5afd05dbf348ed7fd41545b9d4f789e79873f0a625a5ce5a66cd298c2e6b715c",
+				"translatedSha256": "7b1cd0acc79a56a558d5f7d1e07866ffb168e0a174365366b53d4596350b133c"
+			},
+			{
+				"source": "/blog/2026-12-22-anthropic-rsi-next-summer/6125cedc79ec2391843abb9a.png",
+				"translated": "/blog/2026-12-22-anthropic-rsi-next-summer/6125cedc79ec2391843abb9a.png",
+				"sourceSha256": "6125cedc79ec2391843abb9a944acfc9732d017ae979a573cb7b004273861c0d",
+				"translatedSha256": "6125cedc79ec2391843abb9a944acfc9732d017ae979a573cb7b004273861c0d"
+			},
+			{
+				"source": "/blog/2026-12-22-anthropic-rsi-next-summer/9edce2064884c9d9d254da6b.png",
+				"translated": "/blog/2026-12-22-anthropic-rsi-next-summer/9edce2064884c9d9d254da6b.png",
+				"sourceSha256": "9edce2064884c9d9d254da6bf9324271497da37a11e5aded081eea5ffa48ad40",
+				"translatedSha256": "9edce2064884c9d9d254da6bf9324271497da37a11e5aded081eea5ffa48ad40"
+			},
+			{
+				"source": "/blog/2026-12-22-anthropic-rsi-next-summer/f7ca96b854da59bf5d00b3ac.png",
+				"translated": "/blog/2026-12-22-anthropic-rsi-next-summer/149b9d2cd1dfc52157872fac-en.png",
+				"sourceSha256": "f7ca96b854da59bf5d00b3ac0c88367161db50df4f54837fc0a626c8f5a1ae49",
+				"translatedSha256": "149b9d2cd1dfc52157872fac9e8a412e94e662dce027af525276a4cd2903470e"
+			},
+			{
+				"source": "/blog/2026-12-22-anthropic-rsi-next-summer/cb7244360681e57b5763a2d5.png",
+				"translated": "/blog/2026-12-22-anthropic-rsi-next-summer/ffcabd9ced6c1eec86b85b7d-en.png",
+				"sourceSha256": "cb7244360681e57b5763a2d56954988455bfe0e5cf25f075bec5d9bfeacf7b66",
+				"translatedSha256": "ffcabd9ced6c1eec86b85b7d0cac69ae062ecc07a547fe00892717136fcce01f"
+			},
+			{
+				"source": "/blog/2026-12-22-anthropic-rsi-next-summer/12ce40ee7e636f60b31cd0d1.jpg",
+				"translated": "/blog/2026-12-22-anthropic-rsi-next-summer/12ce40ee7e636f60b31cd0d1.jpg",
+				"sourceSha256": "12ce40ee7e636f60b31cd0d1ed9d0bb5f7a25cd3e88ed1103b0e26b1d4a79f46",
+				"translatedSha256": "12ce40ee7e636f60b31cd0d1ed9d0bb5f7a25cd3e88ed1103b0e26b1d4a79f46"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
