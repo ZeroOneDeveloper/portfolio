@@ -1,0 +1,163 @@
+{
+	"slug": "2026-12-22-claude-3d-builds",
+	"title": "Claude 3D Builds 베타 출시, 말로 설명하면 3D 프린터로 출력할 설계 파일까지",
+	"description": "Anthropic이 12월 21일 Claude에 3D Builds를 베타로 출시했습니다. 만들고 싶은 물건을 말로 설명하면 3D 모델을 만들고, 물리 시뮬레이션으로 시험한 뒤 3D 프린터용 파일로 내보냅니다. Pro, Max, Ultra 요금제에서 씁니다.",
+	"publishedAt": "2026-12-22T08:52:09.220Z",
+	"updatedAt": "2026-12-22T08:15:59.769+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg",
+		"width": 2072,
+		"height": 1783,
+		"thumb": {
+			"src": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg",
+			"width": 2072,
+			"height": 1783
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-claude-3d-builds/13d937c2df57ad6006516924.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Claude 3D Builds로 설계한 유니콘 장난감 (Anthropic)",
+			"caption": [
+				{
+					"text": "Claude 3D Builds로 설계한 유니콘 장난감 (Anthropic)"
+				}
+			],
+			"poster": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CAD 같은 설계 프로그램을 몰라도, 만들고 싶은 물건을 말로 설명하면 3D 프린터로 출력할 설계 파일이 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 12월 21일(미국 시간) Claude에 3D Builds를 베타로 출시했습니다. 말로 설명하거나 사진, 스케치를 올리면 Claude가 3D 모델을 만들고, 이용자는 물리 시뮬레이션에서 미리 움직여 본 뒤 3D 프린터용 파일로 내보냅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Claude Fable 5.2로 설계한, 밀면 다리가 걷고 날개가 퍼덕이는 유니콘 장난감입니다. 부품 38개의 출력 파일과 조립 순서 11단계가 나왔고, 마지막 장면은 실제로 출력해 조립한 장난감입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "채팅에서 3D Builds로 만들어 달라고 하면서 물건을 설명하거나, 웹과 데스크톱 앱의 아티팩트 메뉴에서 3D Builds를 고르면 시작됩니다. 어디에 쓸 물건인지, 맞춰야 할 치수, 어떻게 만들 계획인지를 함께 적으면 좋고, Claude가 어떤 프린터나 공구를 갖고 있는지 되묻기도 합니다. 설정의 기능 메뉴에서 코드 실행과 파일 만들기를 켜 둬야 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-claude-3d-builds/f71904e5b1f535cf3cbea1ad.png",
+			"width": 2072,
+			"height": 1783,
+			"alt": "LED 전광판 벽걸이 케이스 설계와 강도 시험 (Anthropic)",
+			"caption": [
+				{
+					"text": "LED 전광판 벽걸이 케이스 설계와 강도 시험 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "설계를 고치는 방법도 여러 가지입니다. 채팅으로 말하거나 디자인 위에서 고칠 곳을 짚어 설명하고, 부품 치수는 숫자로 바로 바꿉니다. 마음에 들지 않으면 이전 버전으로 되돌립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사진은 Claude Opus 5.6으로 설계한 LED 전광판 벽걸이 케이스입니다. 부품을 펼쳐 어떻게 맞물리는지 보고, 강도 시험으로 어디가 휘는지 가늠한 화면입니다. 다만 시뮬레이션과 강도 시험은 추정치라, 무게를 받치거나 안전과 관련된 물건은 실제로도 시험해야 한다고 Anthropic은 안내했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "완성한 설계는 3D 프린터용 3MF(색과 출력 설정 포함)나 STL 파일, 다른 설계 프로그램에서 여는 STEP 파일로 내보냅니다. 갖고 있던 STEP, STL, 3MF, OBJ 파일을 불러와 고칠 수도 있습니다. 3D 프린터가 없으면 가위와 종이 상자로 만드는 인쇄용 도안처럼 다른 방법도 안내합니다. 무기나 무기 부품(모형 포함), 저작권이 있는 캐릭터는 만들지 않도록 설계됐다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Pro(월 20달러, 약 2만 7,000원), Max, Ultra 요금제에서 베타로 쓸 수 있습니다. 따로 값을 받지는 않지만 디자인 하나가 일반 대화보다 사용 한도를 많이 쓰고, 첫 디자인은 보통 몇 분 걸립니다. 버튼과 메뉴는 영어이고, 대화는 한국어로 해도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 21일부터 1월 3일 오후 4시(미국 태평양 시간)까지는 Pro, Max, Ultra 등 유료 요금제의 사용 한도가 최대 2배로 늘어납니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3D Builds에는 같은 날 출시된 Claude Opus 5.6과 Sonnet 5.6의 좋아진 시각, 공간 감각이 반영됐다고 합니다. 3D 프린터가 있어도 설계 프로그램이 어려워 남이 올린 파일만 받아 쓰던 사람에게는 문턱이 크게 낮아질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Turn ideas into physical objects with Claude 3D Builds (Anthropic)",
+					"href": "https://claude.com/resources/articles/claude-3d-builds"
+				},
+				{
+					"text": ", 도움말: "
+				},
+				{
+					"text": "Get started with Claude 3D Builds",
+					"href": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Claude 3D Builds로 설계한 유니콘 장난감 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-3d-builds/41c9d0152708d6881660c6eb.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "LED 전광판 벽걸이 케이스 설계와 강도 시험 (Anthropic)",
+			"url": "/blog/2026-12-22-claude-3d-builds/f71904e5b1f535cf3cbea1ad.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-22-claude-3d-builds",
+		"bodySha256": "6d06fbfd24438c90a41d2dcac5e4653d65b70c851c15440aeae31f792e7a8b2c",
+		"source": "dashboard",
+		"savedAt": "2026-12-22T08:15:59.769+00:00"
+	}
+}
