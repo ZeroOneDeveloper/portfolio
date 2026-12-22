@@ -1,0 +1,293 @@
+{
+	"slug": "2026-12-22-moduai-first-week",
+	"title": "One week into Korea's \"Everyone's AI\", VANK finds errors in 29.4% of answers and President Lee Jae-myung orders rewards for user feedback",
+	"description": "VANK and the office of lawmaker Kim Seung-su checked 954 answers from the three \"Everyone's AI\" services and found errors in 29.4% of them. On the same day, President Lee Jae-myung told a Cabinet meeting to reward users for their criticism and feedback.",
+	"publishedAt": "2026-12-22T07:12:05.637Z",
+	"updatedAt": "2026-12-22T04:39:13.312+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-moduai-first-week/cd8b304f6ca940f3fa6965db.jpg",
+		"width": 721,
+		"height": 453,
+		"thumb": {
+			"src": "/blog/2026-12-22-moduai-first-week/cd8b304f6ca940f3fa6965db.jpg",
+			"width": 721,
+			"height": 453
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-moduai-first-week/cd8b304f6ca940f3fa6965db.jpg",
+			"width": 721,
+			"height": 453,
+			"alt": "Adot All answering a question about the roof figurines on Geunjeongjeon Hall at Gyeongbokgung Palace (VANK)",
+			"caption": [
+				{
+					"text": "Adot All answering a question about the roof figurines on Geunjeongjeon Hall at Gyeongbokgung Palace (VANK)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SKT's Adot All is one of the Korean government's free \"Everyone's AI\" services. Asked about the japsang (small figurines) on the roof of Geunjeongjeon Hall at Gyeongbokgung Palace, it listed characters from Journey to the West and then mixed in the animals that sit on the roofs of China's Forbidden City."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The finding comes from the cyber diplomacy group VANK and the office of National Assembly member Kim Seung-su, published on December 22. They checked 954 answers from SKT's Adot All, KT's Ieum Cube and Kakao's Toktok Baksa between December 15, the launch date, and December 20. Of these, 280 (29.4%) contained a total of 467 errors (Yonhap)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, President Lee Jae-myung told a Cabinet meeting that officials should take in users' criticism and suggestions by rewarding the users who give them."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-moduai-first-week/bcdb6bad5ba0e5b27aaf8e54-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Error rate by service in Everyone's AI (VANK, Kim Seung-su's office)",
+			"caption": [
+				{
+					"text": "Error rate by service in Everyone's AI (VANK, Kim Seung-su's office)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By service, Toktok Baksa had the most errors at 47.6%, followed by Adot All at 26.8% and Ieum Cube at 13.5%. Of the errors, 77.1% (360) were basic facts that can be checked right away, such as years, names and people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Adot All said the rule is to fasten a hanbok jeogori (jacket) to the left. In fact it fastens to the right. Toktok Baksa said the Goryeo celadon kiln sites in Gangjin and Buan were inscribed as World Heritage in 2011, though they have never been listed. In a conversation about African Union member states, it mistook Gabon (\"gabong\" in Korean) for \"gabang\", the Korean word for bag, and recommended five bags."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-moduai-first-week/fffac4dade8fb30f66fdf00e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Error rate by subject area in Everyone's AI (VANK, Kim Seung-su's office)",
+			"caption": [
+				{
+					"text": "Error rate by subject area in Everyone's AI (VANK, Kim Seung-su's office)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By area, questions on territory and administrative districts (46.0%), traditional culture (43.9%) and cultural heritage (42.9%) drew the most wrong answers. More than 60% of answers were inaccurate for the Jeonnam-Gwangju Integrated Special City, launched in July, and for Incheon, whose autonomous districts have changed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The questions were limited to six areas chosen by VANK, though, so this is not the overall accuracy of Everyone's AI. VANK pointed to the cause as a setup in which accurate data the government already holds is not properly passed on to the AI."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-moduai-first-week/93d6ffe0d83da9588f66fb5e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Daily users on launch day and on December 19 (Mobile Index)",
+			"caption": [
+				{
+					"text": "Daily users on launch day and on December 19 (Mobile Index)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Usage has also fallen since launch day. According to Mobile Index data obtained by the Chosun Ilbo, daily users of Adot All fell 31.4% between December 15 and 19, from 342,895 to 235,350. Ieum Cube fell 75.8%, from 136,260 to 32,919."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Over the same period, Pickle grew 16.5% and Meta Muse grew 10.2%. Toktok Baksa was not counted because it is used inside KakaoTalk."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-moduai-first-week/4e6b284ebad78e8ece0ddc54.mp4",
+			"width": 1432,
+			"height": 1080,
+			"alt": "President Lee Jae-myung's Cabinet meeting remarks on Everyone's AI (KTV)",
+			"caption": [
+				{
+					"text": "President Lee Jae-myung's Cabinet meeting remarks on Everyone's AI (KTV)"
+				}
+			],
+			"poster": "/blog/2026-12-22-moduai-first-week/d9ffbd519bc2ebc293cf1db1.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the December 22 Cabinet meeting, President Lee Jae-myung said, \"It has only just taken its first steps, so there is a lot that needs improving.\" But he added that building Korea's own AI services \"must never be stopped or abandoned.\" Of foreign services, he said, \"Who knows how long they will stay free?\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He asked the public to point out shortcomings, and told the authorities to take in criticism and suggestions by rewarding the people who give them. What the rewards will be and when they will start has not been announced yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For questions like history or administrative districts, where the right answer is already in government data, I think a good deal could be fixed simply by connecting the AI to that data, before making the model bigger. If users are rewarded for the errors they find, I think those gaps will also be filled faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Everyone's AI launched free of charge on December 15 with three services from SKT, Kakao and KT."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "VANK and Kim Seung-su's office announcement (Yonhap)",
+					"href": "https://www.yna.co.kr/view/AKR20261222061800371"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "President's Cabinet meeting remarks (Yonhap)",
+					"href": "https://www.yna.co.kr/view/AKR20261222069900001"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Cabinet meeting video (KTV)",
+					"href": "https://www.youtube.com/watch?v=IorPQ-lc1C0"
+				},
+				{
+					"text": ", user numbers: "
+				},
+				{
+					"text": "Chosun Ilbo",
+					"href": "https://www.chosun.com/economy/tech_it/2026/12/22/RWPEMQYXIRH67EIZZZ4UQUB7UQ/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Adot All answering a question about the roof figurines on Geunjeongjeon Hall at Gyeongbokgung Palace (VANK)",
+			"url": "/blog/2026-12-22-moduai-first-week/cd8b304f6ca940f3fa6965db.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Error rate by service in Everyone's AI (VANK, Kim Seung-su's office)",
+			"url": "/blog/2026-12-22-moduai-first-week/7dc53f01f4bb0715961bf463.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Error rate by subject area in Everyone's AI (VANK, Kim Seung-su's office)",
+			"url": "/blog/2026-12-22-moduai-first-week/180209be2f9ea48f609381f2.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Daily users on launch day and on December 19 (Mobile Index)",
+			"url": "/blog/2026-12-22-moduai-first-week/a0dfc3792e9aadbc016be938.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "President Lee Jae-myung's Cabinet meeting remarks on Everyone's AI (KTV)",
+			"url": "/blog/2026-12-22-moduai-first-week/d9ffbd519bc2ebc293cf1db1.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-22-moduai-first-week",
+	"sourceSha256": "223fef5bc06b8bd431dfc48e3b99939960029f34ac25d13b22d90d815211a067",
+	"sourceUpdatedAt": "2026-12-22T04:39:13.312+00:00",
+	"translationPublishedAt": "2026-12-22T07:15:30.492Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T07:15:30.492Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-22T07:15:40.682Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-22-moduai-first-week/cd8b304f6ca940f3fa6965db.jpg",
+				"translated": "/blog/2026-12-22-moduai-first-week/cd8b304f6ca940f3fa6965db.jpg",
+				"sourceSha256": "cd8b304f6ca940f3fa6965db18873d11acec9971f631dbb90273e69f94d877ef",
+				"translatedSha256": "cd8b304f6ca940f3fa6965db18873d11acec9971f631dbb90273e69f94d877ef"
+			},
+			{
+				"source": "/blog/2026-12-22-moduai-first-week/7dc53f01f4bb0715961bf463.png",
+				"translated": "/blog/2026-12-22-moduai-first-week/bcdb6bad5ba0e5b27aaf8e54-en.png",
+				"sourceSha256": "7dc53f01f4bb0715961bf463ee66e87da6090626e3bdc4541968ea548fb594df",
+				"translatedSha256": "bcdb6bad5ba0e5b27aaf8e54a290a828fb91c8e43579c625fc8e961f02132557"
+			},
+			{
+				"source": "/blog/2026-12-22-moduai-first-week/180209be2f9ea48f609381f2.png",
+				"translated": "/blog/2026-12-22-moduai-first-week/fffac4dade8fb30f66fdf00e-en.png",
+				"sourceSha256": "180209be2f9ea48f609381f2d68229885b8ff1ecf4ffdcfbbcab28a1def917b5",
+				"translatedSha256": "fffac4dade8fb30f66fdf00ecd0bf9a143b47699f7b958ee6bbb0663aee23a60"
+			},
+			{
+				"source": "/blog/2026-12-22-moduai-first-week/a0dfc3792e9aadbc016be938.png",
+				"translated": "/blog/2026-12-22-moduai-first-week/93d6ffe0d83da9588f66fb5e-en.png",
+				"sourceSha256": "a0dfc3792e9aadbc016be938919e06f6aafe998b3e383c83d405397d34135c7a",
+				"translatedSha256": "93d6ffe0d83da9588f66fb5ed4bdda6fa24dc7196c265751f24d49ea6e3e69ec"
+			}
+		]
+	}
+}
