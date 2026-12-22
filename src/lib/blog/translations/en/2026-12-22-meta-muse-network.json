@@ -1,0 +1,245 @@
+{
+	"slug": "2026-12-22-meta-muse-network",
+	"title": "Meta launches Muse Network, letting your AI assistant make plans directly with a friend's AI assistant",
+	"description": "Meta launched Muse Network on December 21 (US time). For people who have connected with each other, each person's Muse AI assistant handles conversations such as coordinating schedules or covering shifts on their behalf. Each person decides what to share. Shared spaces, for using apps built by Muse together, also launched the same day.",
+	"publishedAt": "2026-12-22T03:01:35.571Z",
+	"updatedAt": "2026-12-22T02:29:14.445+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg",
+		"width": 720,
+		"height": 1280,
+		"thumb": {
+			"src": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg",
+			"width": 720,
+			"height": 1280
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-meta-muse-network/c77e32a58623231e2a36a75c.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Network school pickup demo (Meta)",
+			"caption": [
+				{
+					"text": "Muse Network school pickup demo (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Your AI assistant asks your friend's AI assistant directly and comes back with a plan."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta launched Muse Network for its AI assistant Muse on December 21 (US time). For people who have connected, each person's Muse exchanges messages on their behalf to coordinate schedules and divide household chores. According to the US tech outlet 9to5Mac, it is rolling out gradually everywhere Muse is available."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, for example, a big meeting lands during school pickup time, so your Muse asks the Muse of your spouse, Dan, whether Dan can do the pickup. Dan's Muse checks the calendar, confirms with Dan, and replies that it works. Your Muse then updates the family calendar."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-meta-muse-network/70b95af3d7a9ef2aa619b24a.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse Network café shift cover demo (Meta)",
+			"caption": [
+				{
+					"text": "Muse Network café shift cover demo (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-22-meta-muse-network/663986af270f62b5628784e9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It can also sort out a shop's shift schedule. When Alex emails to say they can't work tomorrow's café shift, your Muse asks Maya's Muse whether Maya can cover the 7 a.m. shift. If Maya agrees, it updates the schedule."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Invitations can only be sent between Facebook friends or people who follow each other on Instagram, and both people must approve before they are connected. An invite link can be used only once and expires after 7 days by default. Either side can end the connection at any time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On iPhone, you can tap Muse Network in the side menu of the Muse app, or ask Muse to send a friend an invitation (9to5Mac). Before accepting, the person who receives the invitation can check the sender's profile and whether the two are already connected in Meta's apps."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-meta-muse-network/b64627be64beb49a8897826a.jpg",
+			"width": 720,
+			"height": 1280,
+			"alt": "Muse Network connection screen (Meta)",
+			"caption": [
+				{
+					"text": "Muse Network connection screen (Meta)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You decide separately for each person what to show. By default, Muse coordinates only the plans being made together and asks before sharing any other personal information. For example, you could show your spouse's Muse your entire calendar, while only telling a coworker whether you are free. You can view the conversations between the Muses at any time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta works from the assumption that the other person's Muse may try to deceive yours, and may sometimes succeed. So the AI that reads the other side's messages cannot send replies itself. It only writes drafts, and a reply goes out only after a separate review step confirms that it follows the sharing rules. Messages are encrypted between the two people's Muses, and Meta says its servers cannot read their contents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta's engineering blog addressed the risks of this feature up front. When two AI agents talk to each other, all of the conditions that security researchers call the \"lethal trifecta\" (access to personal data, reading untrusted content, and the ability to send messages out) come together in a single conversation. So conversations between Muses are handled separately, in a space isolated from other conversations. Each person's dedicated Muse virtual machine connects directly to the other's, with no server in the middle that collects messages. Meta says the encryption uses a method designed to withstand even future attempts to break it with quantum computers."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-meta-muse-network/57cb7644740ab1f541efb57c.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Muse shared spaces demo (Meta)",
+			"caption": [
+				{
+					"text": "Muse shared spaces demo (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-22-meta-muse-network/36180699fab222eb93cb9f42.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta also launched \"shared spaces\" the same day. Small apps that Muse builds for you, such as a trip planner, a grocery list, or a marathon training log, can be used together with friends, family, and coworkers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can give each person separate permissions to view, use, or edit the code, and you can share with people you have not connected with on Muse Network. Because a shared screen may contain personal information, a notice asks you to check before sharing. Muse Network is also coming to WhatsApp, but the timing has not been announced."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The AIs exchange the messages that used to go back and forth just to set up one plan. So I think this feature becomes more useful as more people around you use it. That said, Meta itself assumes the other side's AI can deceive yours. I think I would start with narrow rules that share only my schedule."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Muse launched in Korea on December 10. According to WiseApp/Retail data, it had 1.41 million weekly users in Korea for December 14 to 20."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "How We Built Muse Network (Meta)",
+					"href": "https://muse.ai/blog/how-we-built-muse-network"
+				},
+				{
+					"text": ", launch video: "
+				},
+				{
+					"text": "@muse Threads",
+					"href": "https://www.threads.com/@muse/post/DhOGnqVJEZr"
+				},
+				{
+					"text": ", reference: "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "MacRumors",
+					"href": "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Muse Network school pickup demo (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/905f7ea1875a62fe55420bab.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Muse Network café shift cover demo (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/663986af270f62b5628784e9.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Muse Network connection screen (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/b64627be64beb49a8897826a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Muse shared spaces demo (Meta)",
+			"url": "/blog/2026-12-22-meta-muse-network/36180699fab222eb93cb9f42.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-22-meta-muse-network",
+	"sourceSha256": "cf87498ba442b778f8a8a18468cbdc8b4def232ae6062e07a85e9ef4dc66bc6d",
+	"sourceUpdatedAt": "2026-12-22T02:29:14.445+00:00",
+	"translationPublishedAt": "2026-12-22T03:06:17.210Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T03:06:17.210Z"
+	}
+}
