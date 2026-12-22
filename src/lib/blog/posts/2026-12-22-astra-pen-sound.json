@@ -1,0 +1,204 @@
+{
+	"slug": "2026-12-22-astra-pen-sound",
+	"title": "GPT-6.3 Astra가 만든 펜 소리 판독 프로그램, 휴대폰 녹음만으로 손글씨 단어 20개 중 11개",
+	"description": "개인 연구자 Strange Models가 휴대폰으로 녹음한 펜 소리를 GPT-6.3 Astra에 주자, Astra가 Codex에서 소리로 글씨를 읽는 프로그램을 만들었습니다. 무작위 단어 20개 중 11개를 첫 답으로 맞혔고, 처음 듣는 사람이 쓴 문장도 다섯 단어 모두 맞혔습니다.",
+	"publishedAt": "2026-12-22T11:22:05.070Z",
+	"updatedAt": "2026-12-22T10:22:33.73+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-astra-pen-sound/fe6fcd02a7221570a121aed3.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "펜 소리만으로 읽은 다른 사람의 손글씨 문장 (Strange Models)",
+			"caption": [
+				{
+					"text": "펜 소리만으로 읽은 다른 사람의 손글씨 문장 (Strange Models)"
+				}
+			],
+			"poster": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "펜으로 종이에 글씨를 쓰는 소리만 듣고 무엇을 썼는지 읽어 내는 프로그램을 OpenAI GPT-6.3 Astra가 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개인 연구자 Strange Models가 12월 21일 공개한 실험입니다. 평범한 휴대폰 마이크로 녹음한 자기 글씨 소리를 OpenAI의 AI 코딩 도구 Codex에서 Astra에게 주자, Astra가 글자마다 나는 소리를 비교하는 판독 프로그램을 직접 짰습니다. AI 모델을 새로 학습시키지 않고, 소리 모양을 견주는 계산만으로 읽는 방식입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글쓴이는 가려진 종이 위에서 펜이 움직이는 모습만 보고 AI가 글자를 맞히는 영상이 돌자, 소리만으로 해 볼 수 있을지 궁금했다고 합니다. 규칙은 방 안에 마이크를 여러 대 두지 않고 휴대폰 마이크 하나만 쓰는 것, 그리고 AI에게는 소리만 주는 것이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Astra가 한 번도 들어 본 적 없는 사람이 쓴 문장입니다. 프로그램이 처음 자동으로 읽은 답은 엉뚱했지만, Astra가 소리 그래프를 다시 보고 놓친 펜 접촉 세 번을 찾아낸 뒤 낸 첫 답 'Everything was null and void(모든 것이 무효였다)'는 다섯 단어 모두 맞았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글쓴이 본인의 글씨로 시험하던 때의 전환점은 buttery, extra, uncomfortable 세 단어와 'no more secrets'라는 문장을 모두 첫 답으로 맞혔을 때였습니다. buttery는 battery와 거의 같은 점수였고, uncomfortable은 처음에 4위였다가 m 가운데에서 한 번 더 튀는 소리를 같은 글자로 묶자 1위가 됐습니다. 글쓴이도 세 단어로는 표본이 너무 작다고 보고 무작위 단어 20개로 다시 시험했고, 그때 함께 쓴 문장 'the best way to fight fraud is with transparency'도 모두 맞혔습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-astra-pen-sound/ce9377e909d0de3d38c55e84.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "무작위 단어 20개 판독 결과 (Strange Models)",
+			"caption": [
+				{
+					"text": "무작위 단어 20개 판독 결과 (Strange Models)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글쓴이 본인이 쓴 무작위 단어 20개로는 첫 답으로 11개를 맞혔습니다. basketball, memorandum, undertake 같은 긴 단어는 맞혔고, pit은 left로, teacher는 trader로, sausage는 storage로 들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고용 글자 소리를 310개로, 사전을 8만 8,381개 단어로 늘려 다시 돌리자 13개를 맞혔습니다. 다만 이미 정답을 보고 프로그램을 고쳤기 때문에 결과는 11개로 둔다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-astra-pen-sound/5739db21b5f756019473f254.png",
+			"width": 1800,
+			"height": 1000,
+			"alt": "'void'의 i에 점을 찍은 것으로 보이는 소리 (Strange Models)",
+			"caption": [
+				{
+					"text": "'void'의 i에 점을 찍은 것으로 보이는 소리 (Strange Models)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra는 소리를 높낮이에 따라 셋으로 나눴습니다. 낮은 소리로 펜이 종이에 닿는 순간을 찾고, 중간 소리로 펜이 긁히는 소리를 잡고, 높은 소리로 손이 종이에 스치는 소리를 걸러 냈습니다. 그림의 빨간 점은 void의 i에 점을 찍은 것으로 보이는 소리입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글자의 끝이 늘 분명하지는 않습니다. 소문자 t를 쓰면 펜이 종이에 두 번 닿는데, 글자 두 개를 쓴 건지 t에 가로줄을 그은 건지 소리만으로는 알 수 없습니다. Astra는 두 가능성을 모두 남겨 둔 채, 단어 후보마다 소리를 어떻게 나눠야 가장 잘 맞는지 계산하고 흔한 영어 단어에 가산점을 줬습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra의 첫 시도는 세 단어를 Hello, World, ChatGPT로 찍어 모두 틀렸고, Anthropic Claude Fable 5.2는 세 단어 중 하나만 맞혔습니다. Fable 5.2는 가려진 종이가 펜을 따라 몇 픽셀씩 움직이는 걸 보고 펜 방향을 추적하려다, 가로획과 세로획이 같은 흔들림을 만든다는 걸 알고 그만뒀습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 처음 듣는 사람의 글씨는 한 문장뿐이었고, 익숙한 표현이라 운도 따랐을 수 있다고 글쓴이는 설명했습니다. 몇 걸음 떨어진 곳에서 녹음해도 읽히는지는 아직 시험하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.3 Astra는 ChatGPT Plus(한국 월 2만 9,000원)부터 Codex에서 쓸 수 있고, 파쇄기 조각에서 문서를 되살린 영상으로도 화제가 된 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글쓴이는 암 논문의 이미지 재사용을 찾을 때도 같은 방식으로 일한다고 합니다. AI가 알고리즘을 설계하고 구현한 뒤, 실패 원인을 찾고 결과 해석에도 참여하는 방식입니다. 답을 찾는 도구까지 AI가 만들어 쓰는 일은 점점 흔해질 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Can you hear what I wrote? (Strange Models)",
+					"href": "https://strangemodels.com/handwriting/"
+				},
+				{
+					"text": ", 모델: "
+				},
+				{
+					"text": "Introducing GPT-6.3 Astra (OpenAI)",
+					"href": "https://openai.com/index/introducing-gpt-6-3-astra/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "펜 소리만으로 읽은 다른 사람의 손글씨 문장 (Strange Models)",
+			"url": "/blog/2026-12-22-astra-pen-sound/12e5328ef9b414689d35fcff.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "무작위 단어 20개 판독 결과 (Strange Models)",
+			"url": "/blog/2026-12-22-astra-pen-sound/ce9377e909d0de3d38c55e84.png"
+		},
+		{
+			"kind": "png",
+			"caption": "'void'의 i에 점을 찍은 것으로 보이는 소리 (Strange Models)",
+			"url": "/blog/2026-12-22-astra-pen-sound/5739db21b5f756019473f254.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-22-astra-pen-sound",
+		"bodySha256": "6ba6e2543ee923d1349c4d5455ac16304781a2fed6b32927a268e080b126f3f8",
+		"source": "dashboard",
+		"savedAt": "2026-12-22T10:22:33.73+00:00"
+	}
+}
