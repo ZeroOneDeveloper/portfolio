@@ -1,0 +1,258 @@
+{
+	"slug": "2026-12-22-tencent-hy-world-3",
+	"title": "Tencent releases Hy World 3: one image becomes a walkable 3D world, and a shooter built with it cost under ₩4,000",
+	"description": "On December 22, Tencent released Hy World 3, which builds a walkable 3D space from text or a single image. Objects can still be pulled out and swapped after the space is built, and five games made with these spaces open directly in a browser.",
+	"publishedAt": "2026-12-22T13:22:06.518Z",
+	"updatedAt": "2026-12-22T12:27:09.552+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/c8ad5d0ceb6358f1efd72879.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Hy World 3 introduction video (Tencent)",
+			"caption": [
+				{
+					"text": "Hy World 3 introduction video (Tencent)"
+				}
+			],
+			"poster": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Give it a single image, and you get a 3D space you can walk into and move around in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 22, Tencent released Hy World 3, an AI that builds 3D worlds. It creates spaces such as rooms, streets and villages from text or images. You move around inside them by changing the viewpoint or moving a character. Even after a space is finished, you can pull out the objects in it one by one, move them, or swap them for other objects."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is Tencent's introduction. It shows objects in a room moving one at a time, then a comparison with the previous model, Hy World 2.1, and then game footage."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/10cacf2cb8692aa4fa3c996a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "3D village and penguin character made from a single image (Tencent)",
+			"caption": [
+				{
+					"text": "3D village and penguin character made from a single image (Tencent)"
+				}
+			],
+			"poster": "/blog/2026-12-22-tencent-hy-world-3/47a74542d7a68fd55bd6cb66.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is Tencent's demo video. A single drawing of a Christmas village is uploaded and becomes a 3D village you can look around. A penguin character is then added and walked around with the keyboard."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tencent says the model first generates a 360-degree panoramic image at 8K resolution and then converts it into a 3D space. An AI agent handles pulling out and swapping objects. You can also bring the scene into a 3D program such as Blender to rearrange the furniture."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hy World 3 has three parts: generation, 3D conversion and editing. From text or an image, it creates an 8K panorama and views from several viewpoints. It converts these into a 3D space in a single pass. An AI agent then splits the scene and swaps objects on request. Game developers can first block out a room with simple shapes and have the model fill the space to match that layout. Several spaces can also be joined into one world."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/672e44485aa158e309a0b3b2-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Human evaluation of 3D world generation models (Tencent's own evaluation)",
+			"caption": [
+				{
+					"text": "Human evaluation of 3D world generation models (Tencent's own evaluation)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tencent ran the performance evaluation itself. People with game art experience rated instruction following, shape, texture, how freely you can move around, and overall polish on a scale of 1 to 5. On the average score, Hy World 3 got 3.07. That is higher than Marble 1.1-Plus (2.67) from World Labs, the company of Professor Fei-Fei Li, often called the \"godmother of AI\", and NVIDIA Lyra 2.0 (1.50)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Tencent drew its line for practical use at 3 points, so Hy World 3 only just cleared it. No independent evaluation by an outside organization has been published yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the models compared, Marble 1.1-Plus is a model for large spaces that World Labs released in April. Lyra 2.0 is a research model NVIDIA unveiled the same month."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-22-tencent-hy-world-3/5925f81a867f733a9e9d31e5.png",
+			"width": 1438,
+			"height": 785,
+			"alt": "First-person shooter built in a Hy World 3 space (Tencent)",
+			"caption": [
+				{
+					"text": "First-person shooter built in a Hy World 3 space (Tencent)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tencent made five games in spaces built with Hy World 3, with its own AI, Hy4, writing in the controls and combat rules. Tencent says one of them, a first-person shooter, cost less than 20 yuan (about ₩4,000) to make in total."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The five games open directly in a PC browser without logging in (the interface is in Chinese). To build spaces yourself, you need to log in to Tencent's Chinese Hy 3D site with WeChat, QQ or email. Pricing has not been announced yet. Hy World 2.0, released in April, was open source, but Hy World 3 is so far available only through the site and the Tencent Cloud API."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The five games are a dungeon exploration and sword-fighting game, an exploration game set in a plaza above the clouds, a first-person shooter, a turn-based strategy game and a magic battle in a forest. Tencent explained that Hy World 3 built the spaces, its 3D generation model Hy 3D made the characters and objects, and Hy4 wrote the controls and combat rules. As a result, no one had to build the backgrounds piece by piece in code. The games use keyboard and mouse, so a PC browser is recommended. The shooter took about 30 seconds to load."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 21, Anthropic launched Claude 3D Builds, which designs objects for 3D printing. Now AI is building not only the objects but also the spaces they sit in. I think this will sharply cut the time and money it takes to make backgrounds for games and video."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Hy World 3 (Tencent)",
+					"href": "https://3d-models.hunyuan.tencent.com/world/"
+				},
+				{
+					"text": ", games: "
+				},
+				{
+					"text": "Hy World Game",
+					"href": "https://3d-models.hunyuan.tencent.com/world/world3_0/cos/gs_game/"
+				},
+				{
+					"text": ", create: "
+				},
+				{
+					"text": "Tencent Hy 3D",
+					"href": "https://3d.hunyuan.tencent.com/sceneTo3D"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Hy World 3 introduction video (Tencent)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/b6be7d26a5faa68d96fdf914.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "3D village and penguin character made from a single image (Tencent)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/47a74542d7a68fd55bd6cb66.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Human evaluation of 3D world generation models (Tencent's own evaluation)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/d537f6e707d41e3f7a4a7d57.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First-person shooter built in a Hy World 3 space (Tencent)",
+			"url": "/blog/2026-12-22-tencent-hy-world-3/5925f81a867f733a9e9d31e5.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-22-tencent-hy-world-3",
+	"sourceSha256": "d8ea1530cc6ad68edc2dd04ba49ea4f9568a30cac2d1874d4cc97a9cb4b21505",
+	"sourceUpdatedAt": "2026-12-22T12:27:09.552+00:00",
+	"translationPublishedAt": "2026-12-22T13:25:54.289Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-22T13:25:54.289Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-22T13:26:11.724Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-22-tencent-hy-world-3/d537f6e707d41e3f7a4a7d57.png",
+				"translated": "/blog/2026-12-22-tencent-hy-world-3/672e44485aa158e309a0b3b2-en.png",
+				"sourceSha256": "d537f6e707d41e3f7a4a7d574d7b258905c1857046a13b3c77e0f58a47c3b9db",
+				"translatedSha256": "672e44485aa158e309a0b3b2982344e36500995a34c64f31dc0f6ace1e6fcf71"
+			},
+			{
+				"source": "/blog/2026-12-22-tencent-hy-world-3/5925f81a867f733a9e9d31e5.png",
+				"translated": "/blog/2026-12-22-tencent-hy-world-3/5925f81a867f733a9e9d31e5.png",
+				"sourceSha256": "5925f81a867f733a9e9d31e59ffbf901ad950a55fa281f665256aba57a3bcf07",
+				"translatedSha256": "5925f81a867f733a9e9d31e59ffbf901ad950a55fa281f665256aba57a3bcf07"
+			}
+		]
+	}
+}
