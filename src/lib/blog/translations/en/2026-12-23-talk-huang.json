@@ -1,0 +1,262 @@
+{
+	"slug": "2026-12-23-talk-huang",
+	"title": "Jensen Huang says Nvidia will sell chips only to trusted partners and lease them, keeping ownership, where there are doubts",
+	"description": "In his first outside interview since returning, Nvidia CEO Jensen Huang said the company will sell AI chips only to highly trusted partners. Where there are doubts, it will keep ownership and effectively lease them. He also argued that 99% of cybersecurity work should be done with open-source and free models, and explained why he does not name a successor in advance.",
+	"publishedAt": "2026-12-23T01:42:04.380Z",
+	"updatedAt": "2026-12-22T20:40:09.505+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-talk-huang/ac8da4a0780412092f14a412.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-talk-huang/ac8da4a0780412092f14a412.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-talk-huang/2e799f5f898898725b8ea79e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Jensen Huang explaining a business model of leasing chips instead of selling them (No Priors)",
+			"caption": [
+				{
+					"text": "Jensen Huang explaining a business model of leasing chips instead of selling them (No Priors)"
+				}
+			],
+			"poster": "/blog/2026-12-23-talk-huang/ac8da4a0780412092f14a412.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nvidia CEO Jensen Huang said the company will sell AI chips only to highly trusted partners. Where there are doubts, it will not hand over ownership and will effectively lease the chips instead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The comments come from a 39-minute interview released on December 22 by No Priors, a US AI podcast. Sarah Guo and Gavin Baker hosted. It is Huang's first outside interview since he resigned on November 12 and returned 11 days later, on November 23."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The interview opens with an apology. Huang said he had been unfaithful to his wife and was ashamed. He said the mistake did not stay a personal matter and also hurt the company, its employees and the American people. He also said he is now 100% back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He then turned to a change in the business model. Until now, he said, Nvidia has sold its chips, and only to customers whose identity it knew and who complied with export controls. But as that responsibility passes to the next stage, leaks occur. So where there are doubts, Nvidia intends to keep ownership across the entire supply chain. He explained that by holding ownership, the company can know exactly where a chip is, both physically and digitally, until the end of its life."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Asked what this means for shareholders, he said Nvidia would effectively be leasing its products instead of selling them. Customers would face less of the capital burden of building large infrastructure, and Nvidia could earn revenue over a much longer period. He added that he hopes it will become one of the largest recurring-revenue businesses in the world."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The plan first became known on December 10 (local time) through remarks Huang had prepared for a closed-door hearing of the US House Intelligence Committee. According to AI Times, Nvidia plans to supply its latest AI system, Vera Rubin, to regional cloud providers overseas only in this way. The measure follows continued allegations that Nvidia chips were diverted to China. The lease terms have not been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think AI chips, too, are shifting from something you buy once to a service you keep renting."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-talk-huang/5d778a19e26b9b9c318e954d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Jensen Huang on why cybersecurity needs open-source models (No Priors)",
+			"caption": [
+				{
+					"text": "Jensen Huang on why cybersecurity needs open-source models (No Priors)"
+				}
+			],
+			"poster": "/blog/2026-12-23-talk-huang/8903dfe07f713c7497710074.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Co-host Gavin Baker relayed a criticism that some AI companies have lit the fire of cyber risk and now want very high margins to put it out. He asked why open source matters for security."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Huang answered that 99% of the cybersecurity work every company has to do should be done with open-source and free models. He said the most advanced and expensive models can be used for some of the work. His argument is that a swarm of free models has to defend against a single attacking AI model, and that this asymmetry is impossible unless the defender's costs are effectively zero."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also explained that AI is not a single model but a system that combines multiple technologies. He said an open-source model close to the frontier has more than enough capability to keep systems secure when it is paired with the right tools and a runtime environment that knows how to handle security problems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, Nvidia builds its own open-source model, Nemotron, and also supplies the chips that run such models. Huang did not give a specific basis for the 99% figure."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-talk-huang/a70430995085f859f5e36ac0.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Jensen Huang on why he does not name a successor in advance (No Priors)",
+			"caption": [
+				{
+					"text": "Jensen Huang on why he does not name a successor in advance (No Priors)"
+				}
+			],
+			"poster": "/blog/2026-12-23-talk-huang/890a462914895af469ab926a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nvidia's leadership team has about 60 people. Huang said that the moment he picks one successor, he is not lifting that person up but pulling the other 59 down. His reasoning is that the leaders are suddenly no longer equals, and some roles become more important than others."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, he acknowledged that the company was not prepared enough for his sudden absence. Referring to the \"hit by a bus\" scenario, he said that recently he really did feel as if he had been hit by a bus."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So he and the board created an \"interim chief operating team.\" It brings together supply chain, sales and the CFO to keep quarterly results and the business running without interruption even if there is no CEO. He said he has also put a succession plan in writing, shared it with the leadership team and the board, and will keep refining it. When he does step down someday, he said, he would like to tell the board a year ahead and look for the next CEO together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He was also asked whether working with 60 people slows down decisions. Huang said the idea that he makes every decision is a misconception and the opposite of the truth, and that his executives make most decisions themselves. In his view, having two or three people decide and tell everyone later takes power away from people, while bringing everyone into one room empowers them. Everyone needs to know what the problem was and why the decision was made, he said, so that each person can act on their own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said he will rebuild trust through action. Nvidia will have a chief compliance officer who reports directly to the board. It will also hire experts from intelligence agencies as employees for the first time and share information with the US government."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "RW2ExRs1U3o",
+			"title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+			"thumbnail": {
+				"src": "/blog/2026-12-23-talk-huang/b95140d1932b218da0b4dec1.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "No Priors YouTube",
+					"href": "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+				},
+				{
+					"text": ", Resignation and return: "
+				},
+				{
+					"text": "Nvidia's November 12 announcement",
+					"href": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "November 23 announcement",
+					"href": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+				},
+				{
+					"text": ", Leasing plan: "
+				},
+				{
+					"text": "AI Times",
+					"href": "https://www.aitimes.com/news/articleView.html?idxno=218333"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Jensen Huang explaining a business model of leasing chips instead of selling them (No Priors)",
+			"url": "/blog/2026-12-23-talk-huang/ac8da4a0780412092f14a412.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Jensen Huang on why cybersecurity needs open-source models (No Priors)",
+			"url": "/blog/2026-12-23-talk-huang/8903dfe07f713c7497710074.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Jensen Huang on why he does not name a successor in advance (No Priors)",
+			"url": "/blog/2026-12-23-talk-huang/890a462914895af469ab926a.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-23-talk-huang",
+	"sourceSha256": "26cbd2f34b182274aee7f50d8466ca6fbc4d6b6427e92ab2bc0ef67ac36ed8e7",
+	"sourceUpdatedAt": "2026-12-22T20:40:09.505+00:00",
+	"translationPublishedAt": "2026-12-23T01:45:17.342Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-23T01:45:17.342Z"
+	}
+}
