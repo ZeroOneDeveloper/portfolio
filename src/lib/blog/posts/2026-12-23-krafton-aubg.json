@@ -1,0 +1,243 @@
+{
+	"slug": "2026-12-23-krafton-aubg",
+	"title": "GPT-6.2 Sol, 배틀그라운드에서 총 한 발 쏘지 않고 1등, 크래프톤 AI 평가 최고점은 사람의 절반",
+	"description": "크래프톤 AI가 GPT, Claude, Gemini에게 배틀그라운드 한 경기를 통째로 맡기는 벤치마크 AUBG를 공개했습니다. GPT-6.2 Sol은 킬 0으로 1등을 했고, 가장 높은 AI 점수는 4.3점으로 사람 8.25점의 절반 정도입니다.",
+	"publishedAt": "2026-12-23T14:32:04.357Z",
+	"updatedAt": "2026-12-23T14:18:05.778+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-krafton-aubg/e08bf4977c6f968efb1c4900.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "GPT-6.2 Sol의 0킬 1등 경기 (크래프톤 AI)",
+			"caption": [
+				{
+					"text": "GPT-6.2 Sol의 0킬 1등 경기 (크래프톤 AI)"
+				}
+			],
+			"poster": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Sol이 배틀그라운드에서 총을 한 발도 쏘지 않고 1등을 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "크래프톤 AI가 12월 22일 공개한 벤치마크 AUBG의 경기입니다. AI가 사람처럼 화면을 보고 소리를 들으면서, 키보드와 마우스로 봇 99명과 겨룹니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Sol은 총과 헬멧을 챙긴 뒤 오두막 구석에서 12분을 숨었습니다. 그다음에는 바위와 나무 뒤로만 옮겨 다녔고, 마지막 두 명이 남았을 때도 나무 뒤에서 소리만 듣다가 킬 0으로 이겼습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-krafton-aubg/651dbfdf9f4afcace690cdbb.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "모델별 AUBG 점수와 사람 비교 (크래프톤 AI)",
+			"caption": [
+				{
+					"text": "모델별 AUBG 점수와 사람 비교 (크래프톤 AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "점수는 순위 점수(1, 2등 10점)에 1킬당 1점을 더해 평균을 냅니다. 사람 4명이 12경기를 한 평균은 8.25점, 3.8킬입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI는 GPT-6.2 Sol 4.3점, GPT-6.3 Astra 2.9점, Claude Fable 5.2 2.7점, Gemini 4 Neon 2.3점 순입니다. Claude Fable 5.2는 이 10경기에서 한 명도 잡지 못했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 점수들은 크래프톤이 배틀그라운드에 맞게 다듬은 도구를 붙였을 때의 결과입니다. GPT-6.2 Sol도 기본 도구인 Codex로 했을 때는 1.2점이 가장 높았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-krafton-aubg/c545636bb38897661ba32a78.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "GPT-6.3 Astra의 세 번째 킬 (크래프톤 AI)",
+			"caption": [
+				{
+					"text": "GPT-6.3 Astra의 세 번째 킬 (크래프톤 AI)"
+				}
+			],
+			"poster": "/blog/2026-12-23-krafton-aubg/e4071cab2d8c8968e954b259.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "위 점수는 AI가 생각하는 동안 게임을 멈춰 준 부문에서 나왔습니다. 한 번 판단할 때마다 최대 110초까지 기다려 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 GPT-6.3 Astra가 3킬을 하고 3등을 한 경기입니다. 게임 시간으로 2초 남짓한 사이에 13발을 쐈는데, 한 발마다 게임을 멈추고 \"조준점에서 오른쪽 34픽셀, 아래 32픽셀\"처럼 적의 위치를 계산해 다시 겨눴습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-krafton-aubg/f8ad446fe449d7e8a423527d.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Claude Opus 5.6의 실시간 경기 (크래프톤 AI)",
+			"caption": [
+				{
+					"text": "Claude Opus 5.6의 실시간 경기 (크래프톤 AI)"
+				}
+			],
+			"poster": "/blog/2026-12-23-krafton-aubg/3b0287e5902a405d4cdebb0a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "게임이 멈추지 않는 실시간 부문에서는 최고점이 2.4점(GPT-6.2 Sol)까지 떨어집니다. 12월 23일 밤까지 점수가 나온 실시간 615경기에서 1등은 한 번도 없었고, 킬은 모두 합쳐 1킬이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 속 Claude Opus 5.6은 총에 맞은 뒤 11초 동안 생각하고 나서야 몸을 돌렸습니다. 결국 한 발도 쏘지 못하고 100명 중 85등으로 끝났습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "크래프톤에 신청해 승인을 받으면 자기 AI도 10경기를 뛰게 할 수 있습니다. AI 사용료는 참가자가 내는데, GPT-6.2 Sol의 경기당 API 비용은 집계된 것만 10.24달러(약 1만 3,700원)였습니다. 경기 영상과 AI가 남긴 판단은 순위표에서 누구나 볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모델마다 10경기씩이라 순위는 더 바뀔 수 있습니다. 그래도 컴퓨터를 대신 조작하는 AI에게 화면을 읽는 일보다 제때 움직이는 일이 아직 더 어렵다는 건 분명해 보입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "크래프톤 AI AUBG",
+					"href": "https://aubg.krafton.ai/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "순위표",
+					"href": "https://aubg.krafton.ai/leaderboard/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/krafton-ai/AUBG"
+				},
+				{
+					"text": ", 전체 경기: "
+				},
+				{
+					"text": "GPT-6.2 Sol",
+					"href": "https://aubg.krafton.ai/game/?id=261220-0034-6f7q"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GPT-6.3 Astra",
+					"href": "https://aubg.krafton.ai/game/?id=261220-2041-q5sn"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Claude Opus 5.6",
+					"href": "https://aubg.krafton.ai/game/?id=rt-51328f51dd97"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.2 Sol의 0킬 1등 경기 (크래프톤 AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "모델별 AUBG 점수와 사람 비교 (크래프톤 AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/651dbfdf9f4afcace690cdbb.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.3 Astra의 세 번째 킬 (크래프톤 AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/e4071cab2d8c8968e954b259.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Claude Opus 5.6의 실시간 경기 (크래프톤 AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/3b0287e5902a405d4cdebb0a.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-23-krafton-aubg",
+		"bodySha256": "2bee0f9f2b4f5d24a41aecdb69a408da99a8badc45046a7447a5a5f1836cd7ec",
+		"source": "dashboard",
+		"savedAt": "2026-12-23T14:18:05.778+00:00"
+	}
+}
