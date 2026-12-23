@@ -1,0 +1,220 @@
+{
+	"slug": "2026-12-23-seoul-hangang-rescue-ai",
+	"title": "Seoul's AI rescue service Pungdeong hears a fall into the Han River and drops a life ring by drone in about two minutes",
+	"description": "The Seoul city government and Korea's Ministry of Science and ICT will run Pungdeong, an AI rescue service, at Banpo Bridge from February 2027. When sensors on the bridge piers detect the sound of someone falling into the water, a drone flies out and drops a life ring.",
+	"publishedAt": "2026-12-23T09:12:09.327Z",
+	"updatedAt": "2026-12-23T04:06:29.003+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Rescue drone taking off (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Rescue drone taking off (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When AI hears a person fall into the Han River in Seoul, a drone drops a life ring in about two minutes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is Pungdeong (Korean for 'splash'), a rescue service that the Seoul city government and Korea's Ministry of Science and ICT unveiled on December 23. Installation at Banpo Bridge is complete, and full operation begins in February 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two minutes is the time it took in preliminary tests in December from the AI detecting the sound to the drone dropping the life ring."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/1376e3416cd70e9f92ecdb8d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How a Pungdeong rescue works (Seoul Metropolitan Government, Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "How a Pungdeong rescue works (Seoul Metropolitan Government, Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Twenty-four AI sensors mounted on the piers of Banpo Bridge listen in real time for screams or the sound of someone falling into the water. The AI analyzes these sounds together with CCTV footage from the piers to estimate the location of the accident, then alerts the drone and the 119 Special Rescue Unit."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The drone takes off automatically from its own station, confirms the location of the person in the water and drops a life ring. At night, it shines a light to help the rescue team."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/8dacac69e6886a2267fd8f1b.jpg",
+			"width": 1600,
+			"height": 1200,
+			"alt": "Drone station (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Drone station (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The targets Seoul set in September were a location error of 10 m or less, alerts to 119 emergency services and the drone within 3 seconds, drone launch within 1 minute, and a life ring drop error of 5 m or less."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In September, the plan was to start operating in November, but that has been pushed back to February 2027. It has not yet been disclosed whether the drone can fly on days with heavy rain and strong wind, or how often the system mistakes other sounds for an accident."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first public demonstration will be held at 2 p.m. on December 24 at Sebitseom, next to Banpo Bridge. Seoul will run the service through December 2029 and will also consider expanding it to other Han River bridges."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rescuing people from the water is still the job of the 119 water rescue team. The role of the AI and the drone is to first send a life ring that the person can hold on to until the team arrives. I hope it works well at Banpo Bridge and is soon installed on other bridges too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Seoul Metropolitan Government press release",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472775"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ministry of Science and ICT press release",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188144"
+				},
+				{
+					"text": ", See also: "
+				},
+				{
+					"text": "Seoul Metropolitan Government press release, September",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=466098"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://n.news.naver.com/mnews/article/003/0014181804"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Rescue drone taking off (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How a Pungdeong rescue works (Seoul Metropolitan Government, Ministry of Science and ICT)",
+			"url": "/blog/2026-12-23-seoul-hangang-rescue-ai/3b3d84bd5f44fb3ac95554bb.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Drone station (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-23-seoul-hangang-rescue-ai/8dacac69e6886a2267fd8f1b.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-23-seoul-hangang-rescue-ai",
+	"sourceSha256": "863c44dc8a3f266087adf057f42e9d9f8688a49b4d1bf94cb4e7ddd0cc4f3830",
+	"sourceUpdatedAt": "2026-12-23T04:06:29.003+00:00",
+	"translationPublishedAt": "2026-12-23T09:15:48.973Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-23T09:15:48.973Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-23T09:16:07.051Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+				"translated": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+				"sourceSha256": "f09a757236d52e3203737e3e35fa08376844c0b0e68abd8b391d9c8b83a27ebb",
+				"translatedSha256": "f09a757236d52e3203737e3e35fa08376844c0b0e68abd8b391d9c8b83a27ebb"
+			},
+			{
+				"source": "/blog/2026-12-23-seoul-hangang-rescue-ai/3b3d84bd5f44fb3ac95554bb.png",
+				"translated": "/blog/2026-12-23-seoul-hangang-rescue-ai/1376e3416cd70e9f92ecdb8d-en.png",
+				"sourceSha256": "3b3d84bd5f44fb3ac95554bbfd1ce1809cd805a0df96878e142c06d77d6240d1",
+				"translatedSha256": "1376e3416cd70e9f92ecdb8d584fd2640476ebc706cf908ffa3c1d9473a36851"
+			},
+			{
+				"source": "/blog/2026-12-23-seoul-hangang-rescue-ai/8dacac69e6886a2267fd8f1b.jpg",
+				"translated": "/blog/2026-12-23-seoul-hangang-rescue-ai/8dacac69e6886a2267fd8f1b.jpg",
+				"sourceSha256": "8dacac69e6886a2267fd8f1bfa8a796fc63efea98cd43bdba58d46e97e0974aa",
+				"translatedSha256": "8dacac69e6886a2267fd8f1bfa8a796fc63efea98cd43bdba58d46e97e0974aa"
+			}
+		]
+	}
+}
