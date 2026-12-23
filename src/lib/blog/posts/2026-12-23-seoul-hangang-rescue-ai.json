@@ -1,0 +1,185 @@
+{
+	"slug": "2026-12-23-seoul-hangang-rescue-ai",
+	"title": "서울시 AI 인명구조 서비스 '풍덩', 한강에 빠지는 소리 듣고 약 2분 만에 드론으로 구명튜브 투하",
+	"description": "서울시와 과학기술정보통신부가 2027년 2월부터 반포대교에서 AI 인명구조 서비스 '풍덩'을 운영합니다. 교각의 센서가 물에 빠지는 소리를 감지하면 드론이 출동해 구명튜브를 떨어뜨립니다.",
+	"publishedAt": "2026-12-23T09:12:09.327Z",
+	"updatedAt": "2026-12-23T04:06:29.003+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+		"width": 1920,
+		"height": 1080,
+		"thumb": {
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+			"width": 1920,
+			"height": 1080
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg",
+			"width": 1920,
+			"height": 1080,
+			"alt": "이륙하는 인명구조 드론 (과학기술정보통신부)",
+			"caption": [
+				{
+					"text": "이륙하는 인명구조 드론 (과학기술정보통신부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한강에 사람이 빠지는 소리를 AI가 들으면, 드론이 약 2분 만에 구명튜브를 떨어뜨립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울시와 과학기술정보통신부가 12월 23일 공개한 인명구조 서비스 '풍덩'입니다. 반포대교에 설치를 마쳤고, 2027년 2월부터 정식으로 운영합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2분은 12월 사전 테스트에서 AI가 소리를 감지한 뒤 드론이 구명튜브를 투하하기까지 걸린 시간입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/3b3d84bd5f44fb3ac95554bb.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "'풍덩'의 구조 과정 (서울시, 과학기술정보통신부)",
+			"caption": [
+				{
+					"text": "'풍덩'의 구조 과정 (서울시, 과학기술정보통신부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반포대교 교각에 단 AI 센서 24개가 비명이나 물에 빠지는 소리를 실시간으로 듣습니다. AI는 이 소리와 교각 CCTV 영상을 함께 분석해 사고 위치를 추정하고, 드론과 119특수구조단에 알립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "드론은 전용 스테이션에서 자동으로 이륙해 물에 빠진 사람의 위치를 확인하고 구명튜브를 떨어뜨립니다. 밤에는 조명을 비춰 구조대를 돕습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-seoul-hangang-rescue-ai/8dacac69e6886a2267fd8f1b.jpg",
+			"width": 1600,
+			"height": 1200,
+			"alt": "드론 스테이션 (과학기술정보통신부)",
+			"caption": [
+				{
+					"text": "드론 스테이션 (과학기술정보통신부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울시가 9월에 세운 목표는 위치 오차 10m 이내, 119와 드론에 알리기까지 3초 이내, 드론 출동 1분 이내, 구명튜브 투하 오차 5m 이내입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "9월에는 11월부터 운영할 계획이었지만 2027년 2월로 미뤄졌습니다. 비바람이 강한 날에도 드론이 뜰 수 있는지, 다른 소리를 사고로 잘못 알아듣는 경우가 얼마나 되는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첫 시연회는 12월 24일 오후 2시 반포대교 옆 세빛섬에서 열립니다. 서울시는 2029년 12월까지 운영하면서 다른 한강 다리로 확대하는 방안도 검토합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "물에 빠진 사람을 구조하는 일은 여전히 119 수난구조대가 합니다. AI와 드론은 구조대가 도착하기 전까지 붙잡고 버틸 구명튜브를 먼저 보내는 역할입니다. 반포대교에서 잘 작동해서 다른 다리에도 빨리 설치되면 좋겠습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "서울시 보도자료",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472775"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "과학기술정보통신부 보도자료",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188144"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "서울시 9월 보도자료",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=466098"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴시스",
+					"href": "https://n.news.naver.com/mnews/article/003/0014181804"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "이륙하는 인명구조 드론 (과학기술정보통신부)",
+			"url": "/blog/2026-12-23-seoul-hangang-rescue-ai/f09a757236d52e3203737e3e.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "'풍덩'의 구조 과정 (서울시, 과학기술정보통신부)",
+			"url": "/blog/2026-12-23-seoul-hangang-rescue-ai/3b3d84bd5f44fb3ac95554bb.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "드론 스테이션 (과학기술정보통신부)",
+			"url": "/blog/2026-12-23-seoul-hangang-rescue-ai/8dacac69e6886a2267fd8f1b.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-23-seoul-hangang-rescue-ai",
+		"bodySha256": "bcb6e87573d0a53c2e56d5ab504ab9754992188ee2c6d0ae5a00856d19769633",
+		"source": "dashboard",
+		"savedAt": "2026-12-23T04:06:29.003+00:00"
+	}
+}
