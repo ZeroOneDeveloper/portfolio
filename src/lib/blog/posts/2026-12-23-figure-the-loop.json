@@ -1,0 +1,196 @@
+{
+	"slug": "2026-12-23-figure-the-loop",
+	"title": "Figure, 휴머노이드 로봇 400대가 24시간 설거지를 연습하는 'The Loop' 공개, 성공과 실패는 5분마다 공유",
+	"description": "로봇 회사 Figure가 12월 22일 휴머노이드 로봇 400대가 밤낮없이 설거지를 연습하는 시설 'The Loop'를 공개했습니다. 400대의 성공과 실패를 5분마다 한곳에 모아 AI를 다듬고, 새로 배운 동작을 로봇 전체에 돌려보냅니다.",
+	"publishedAt": "2026-12-23T10:12:03.797Z",
+	"updatedAt": "2026-12-22T22:16:14.478+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-figure-the-loop/604a5f7db9bb8e7508f713d8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "로봇 400대가 설거지를 연습하는 'The Loop' (Figure)",
+			"caption": [
+				{
+					"text": "로봇 400대가 설거지를 연습하는 'The Loop' (Figure)"
+				}
+			],
+			"poster": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "휴머노이드 로봇 400대가 한 건물에서 밤낮없이 설거지를 연습하고 있습니다. 한 대가 그릇을 놓친 경험까지 5분마다 한곳에 모여 400대의 교재가 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "BMW 공장에도 로봇을 보낸 미국 회사 Figure가 12월 22일 공개한 훈련 시설 'The Loop'입니다. 집 주방처럼 꾸민 싱크대와 식기세척기 앞에 로봇 Figure 03이 한 대씩 서서, 그릇을 씻고 식기세척기에 넣는 일을 되풀이합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-figure-the-loop/aa2422c822a763671e7abd9f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "5분마다 경험을 모아 다시 배우는 과정 (Figure)",
+			"caption": [
+				{
+					"text": "5분마다 경험을 모아 다시 배우는 과정 (Figure)"
+				}
+			],
+			"poster": "/blog/2026-12-23-figure-the-loop/de3860de7c27c575473e51ef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "5분마다 로봇 400대가 성공과 실패를 모두 올리면, Figure는 그 데이터로 가장 큰 AI 모델을 다듬고 새로 배운 동작을 무선으로 로봇 전체에 돌려보냅니다. 그리고 같은 일을 다시 시킵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이렇게 시행착오를 겪으며 잘된 행동을 늘려 가는 방식을 강화학습이라고 합니다. 사람은 저마다 겪어 봐야 배우지만, 로봇은 다른 로봇이 겪은 일을 그대로 넘겨받을 수 있습니다. 로봇이 많을수록 배울 거리도 늘어납니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-figure-the-loop/be70a6f811d2b33d9f0ee6a8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "400대를 한 건물에 모은 이유 (Figure)",
+			"caption": [
+				{
+					"text": "400대를 한 건물에 모은 이유 (Figure)"
+				}
+			],
+			"poster": "/blog/2026-12-23-figure-the-loop/26af244bf8135bb8336a6efb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "400대를 한 건물에 모은 건 비교 실험을 하기 위해서입니다. 비슷한 환경에서 로봇을 여러 조로 나눠 학습 방법을 견주면, 정말 나아졌는지 우연인지를 가릴 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Figure는 건물 하나의 로봇 400대에 통하는 방법을 찾으면 집 400곳, 언젠가는 수백만 곳에서도 통할 수 있다고 봅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 지금 설거지를 얼마나 잘하는지는 아직 공개되지 않았습니다. 미국 IT 매체 TechRadar는 영상 속 로봇들이 식기세척기를 아직 서툴게 채운다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Figure가 9월에 발표한 자체 테스트에서는 처음 가 본 집 30곳에서 거실 정리, 수건 개기, 침대 정리를 끝까지 해낸 비율이 56%였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다른 로봇 회사 Embo의 로봇도 식기세척기에서 그릇을 꺼내는 일은 성공률이 24%였습니다(외신 보도 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "집안일 로봇 경쟁은 한 대를 얼마나 잘 만드느냐에서 여러 대가 얼마나 빨리 함께 배우느냐로 옮겨 가는 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Introducing The Loop (Figure)",
+					"href": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "Figure 공식 유튜브",
+					"href": "https://www.youtube.com/watch?v=LBAOxETOE70"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "Helix 2.5, 집 30곳 테스트 (Figure)",
+					"href": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechRadar",
+					"href": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "로봇 400대가 설거지를 연습하는 'The Loop' (Figure)",
+			"url": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "5분마다 경험을 모아 다시 배우는 과정 (Figure)",
+			"url": "/blog/2026-12-23-figure-the-loop/de3860de7c27c575473e51ef.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "400대를 한 건물에 모은 이유 (Figure)",
+			"url": "/blog/2026-12-23-figure-the-loop/26af244bf8135bb8336a6efb.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-23-figure-the-loop",
+		"bodySha256": "e11f5ee87827431580f702e7722ba11fe9344181a18b050e6ac544d1b5dc7295",
+		"source": "dashboard",
+		"savedAt": "2026-12-22T22:16:14.478+00:00"
+	}
+}
