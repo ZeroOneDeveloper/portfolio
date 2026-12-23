@@ -1,0 +1,204 @@
+{
+	"slug": "2026-12-23-figure-the-loop",
+	"title": "Figure unveils The Loop, where 400 humanoid robots practice doing dishes 24 hours a day and share successes and failures every five minutes",
+	"description": "On December 22, robotics company Figure unveiled The Loop, a facility where 400 humanoid robots practice doing dishes day and night. Every five minutes, the successes and failures of all 400 are gathered in one place to refine the AI, and the newly learned behavior is sent back to every robot.",
+	"publishedAt": "2026-12-23T10:12:03.797Z",
+	"updatedAt": "2026-12-22T22:16:14.478+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-figure-the-loop/604a5f7db9bb8e7508f713d8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "The Loop, where 400 robots practice doing dishes (Figure)",
+			"caption": [
+				{
+					"text": "The Loop, where 400 robots practice doing dishes (Figure)"
+				}
+			],
+			"poster": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a single building, 400 humanoid robots are practicing doing dishes day and night. Even one robot's experience of dropping a dish is gathered in one place every five minutes and becomes learning material for all 400."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is The Loop, a training facility unveiled on December 22 by Figure, a US company that has also sent robots to a BMW plant. Figure 03 robots stand one at each station, in front of a sink and dishwasher set up like a home kitchen. They wash dishes and load them into the dishwasher, over and over."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-figure-the-loop/aa2422c822a763671e7abd9f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "how experience is gathered every five minutes for retraining (Figure)",
+			"caption": [
+				{
+					"text": "how experience is gathered every five minutes for retraining (Figure)"
+				}
+			],
+			"poster": "/blog/2026-12-23-figure-the-loop/de3860de7c27c575473e51ef.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Every five minutes, the 400 robots upload all their successes and failures. Figure uses that data to refine its largest AI model and sends the newly learned behavior back to every robot wirelessly. Then it has them do the same work again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Learning through trial and error like this, and doing more of what works, is called reinforcement learning. People each have to go through something themselves to learn it, but a robot can take on exactly what another robot has experienced. The more robots there are, the more there is to learn from."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-figure-the-loop/be70a6f811d2b33d9f0ee6a8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "why 400 robots were put in one building (Figure)",
+			"caption": [
+				{
+					"text": "why 400 robots were put in one building (Figure)"
+				}
+			],
+			"poster": "/blog/2026-12-23-figure-the-loop/26af244bf8135bb8336a6efb.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 400 robots were put in one building to run comparison experiments. Figure says that splitting the robots into groups in similar environments and comparing training methods lets it tell whether an improvement is real or just chance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Figure believes that if it finds a method that works for 400 robots in one building, it can also work in 400 homes and, someday, in millions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Figure has not yet disclosed how well the robots do the dishes today. US tech outlet TechRadar said the robots in the video are still clumsy at loading the dishwasher."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Figure's own tests, published in September, its robots tidied living rooms, folded towels and made beds in 30 homes they had never been in before. They completed those tasks from start to finish 56% of the time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A robot from another robotics company, Embo, had a 24% success rate at unloading dishes from a dishwasher (according to international press reports)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the competition in household robots is shifting from how well a company can build a single robot to how quickly many robots can learn together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Introducing The Loop (Figure)",
+					"href": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+				},
+				{
+					"text": ", Video: "
+				},
+				{
+					"text": "Figure's official YouTube channel",
+					"href": "https://www.youtube.com/watch?v=LBAOxETOE70"
+				},
+				{
+					"text": ", Reference: "
+				},
+				{
+					"text": "Helix 2.5, tested in 30 homes (Figure)",
+					"href": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechRadar",
+					"href": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "The Loop, where 400 robots practice doing dishes (Figure)",
+			"url": "/blog/2026-12-23-figure-the-loop/f23fbad354be393ad9a041f6.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "how experience is gathered every five minutes for retraining (Figure)",
+			"url": "/blog/2026-12-23-figure-the-loop/de3860de7c27c575473e51ef.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "why 400 robots were put in one building (Figure)",
+			"url": "/blog/2026-12-23-figure-the-loop/26af244bf8135bb8336a6efb.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-23-figure-the-loop",
+	"sourceSha256": "ba0a7cdd76c436d396384d4486c45bf3376fc8413523e83e88eafd792f35b2ec",
+	"sourceUpdatedAt": "2026-12-22T22:16:14.478+00:00",
+	"translationPublishedAt": "2026-12-23T10:17:39.406Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-23T10:17:39.406Z"
+	}
+}
