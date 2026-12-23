@@ -1,0 +1,202 @@
+{
+	"slug": "2026-12-23-michael-ai-dubbing",
+	"title": "마이클 잭슨 영화 「마이클」, 재촬영 대신 AI로 배우의 대사와 입 모양을 바꾼 장면 20여 컷",
+	"description": "전 세계에서 10억 달러를 번 영화 「마이클」이 3막을 다시 찍으면서, 앞부분 대사 20여 컷은 재촬영 대신 AI로 배우의 말과 입 모양을 바꿨다고 미국 영화 매체 Deadline이 12월 22일 보도했습니다. 라이언스게이트는 답변을 거절했습니다.",
+	"publishedAt": "2026-12-23T09:42:07.875Z",
+	"updatedAt": "2026-12-22T22:16:14.513+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-michael-ai-dubbing/befcc4a7a661013e4b3b9d39.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-michael-ai-dubbing/befcc4a7a661013e4b3b9d39.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-michael-ai-dubbing/27ce595303d86cc743962724.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "「폴: 600미터」의 대사와 입 모양을 바꾸는 과정 (Flawless)",
+			"caption": [
+				{
+					"text": "「폴: 600미터」의 대사와 입 모양을 바꾸는 과정 (Flawless)"
+				}
+			],
+			"poster": "/blog/2026-12-23-michael-ai-dubbing/befcc4a7a661013e4b3b9d39.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "전 세계에서 10억 달러(약 1조 3,400억 원)를 번 마이클 잭슨 영화 「마이클」에는 배우가 촬영장에서 하지 않은 대사가 들어 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 영화 매체 Deadline의 12월 22일 단독 보도입니다. 3막을 통째로 버리고 다시 찍으면서 앞부분 대사도 고쳐야 했고, 안톤 후쿠아 감독은 재촬영 대신 AI로 20여 컷의 대사와 입 모양을 바꿨습니다. 배우들의 동의는 모두 받았다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부 영상은 이 작업을 맡은 AI 회사 Flawless가 2022년 영화 「폴: 600미터」의 욕설 대사를 바꾼 과정입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-michael-ai-dubbing/6d282da2ba4b738060b89599.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "「마이클」에서 다시 찍은 부분과 AI로 고친 부분 (Deadline 보도 기준)",
+			"caption": [
+				{
+					"text": "「마이클」에서 다시 찍은 부분과 AI로 고친 부분 (Deadline 보도 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3막을 버린 이유는 오래전 합의 때문입니다. 원래 3막은 마이클 잭슨의 아동 성추행 의혹을 다뤘는데, 잭슨 재단이 의혹을 제기한 사람과 맺은 합의에는 그를 어떤 영화에도 등장시키거나 언급하지 않는다는 조건이 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새 3막과 이어지려면 1막과 2막의 대사도 달라져야 했습니다. 보통은 배우와 세트를 다시 불러야 하는 일인데, 이번에는 찍어 둔 화면을 그대로 두고 말과 입 모양만 바꿨습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-michael-ai-dubbing/fc18fa6b70e36e79c74e9e9e.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "AI 더빙을 설명하는 「폴: 600미터」 감독과 배우들 (Flawless)",
+			"caption": [
+				{
+					"text": "AI 더빙을 설명하는 「폴: 600미터」 감독과 배우들 (Flawless)"
+				}
+			],
+			"poster": "/blog/2026-12-23-michael-ai-dubbing/c9f69dad7da844149bc7c645.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 기술로 고친 「폴: 600미터」의 주연 배우 그레이스 캐럴라인 커리는 자기가 나온 영화인데도 \"어디가 바뀌었는지 전혀 모르겠다\"고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 영화는 욕설을 AI로 바꿔 관람 등급을 R(17세 미만은 보호자 동반)에서 PG-13(13세 미만은 보호자 주의)으로 낮췄습니다. Flawless에 따르면 작업에 걸린 시간은 2주가 안 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "「마이클」의 크레딧에는 Flawless의 이름이 없습니다. 라이언스게이트는 답변을 거절했고, 보도는 Flawless 전 직원 2명의 확인을 근거로 합니다. 마이클 잭슨의 조카 타지 잭슨은 Deadline이 \"끊임없이 흠집 내기 기사\"를 쓴다고 반발했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Flawless의 기술은 할리우드 작품 수백 편에 쓰였지만 비밀 유지 계약 때문에 대부분 알려지지 않았습니다. 회사는 투자자와 갈등을 겪다 10월에 문을 닫았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "앞으로는 영화에 AI를 썼는지보다, 썼다는 사실을 관객에게 알렸는지가 더 큰 쟁점이 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "「마이클」 AI 더빙 단독 보도 (Deadline)",
+					"href": "https://deadline.com/2026/12/lionsgate-ai-dubbing-michael-third-act-junked-1237255585/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Flawless 폐업 취재 (Deadline)",
+					"href": "https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "타지 잭슨의 반응 (Complex)",
+					"href": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/michael-biopic-ai-dubbing-flawless-lionsgate"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "대사 교체 과정",
+					"href": "https://www.youtube.com/watch?v=iQ1OPpj8gPA"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "감독과 배우 인터뷰 (Flawless)",
+					"href": "https://www.youtube.com/watch?v=SvdoF_EcA3E"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "「폴: 600미터」의 대사와 입 모양을 바꾸는 과정 (Flawless)",
+			"url": "/blog/2026-12-23-michael-ai-dubbing/befcc4a7a661013e4b3b9d39.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "「마이클」에서 다시 찍은 부분과 AI로 고친 부분 (Deadline 보도 기준)",
+			"url": "/blog/2026-12-23-michael-ai-dubbing/6d282da2ba4b738060b89599.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "AI 더빙을 설명하는 「폴: 600미터」 감독과 배우들 (Flawless)",
+			"url": "/blog/2026-12-23-michael-ai-dubbing/c9f69dad7da844149bc7c645.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-23-michael-ai-dubbing",
+		"bodySha256": "43f63c1af93d07042d355dd0454bb08f340692ecb0a71f7205e5c60ed252f766",
+		"source": "dashboard",
+		"savedAt": "2026-12-22T22:16:14.513+00:00"
+	}
+}
