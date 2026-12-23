@@ -1,0 +1,256 @@
+{
+	"slug": "2026-12-23-ai-call-center-survey",
+	"title": "89% of call center agents who took AI assistant calls report negative effects, as KB Kookmin Bank and Seoul's 120 Dasan Call Center end calls once the caller is confirmed to be AI",
+	"description": "In a survey of 708 call center agents in Korea by the Korean Confederation of Trade Unions (KCTU), 88.9% of those who had taken a call from an AI assistant in the past two weeks said they experienced negative effects such as stress. A growing number of banks and public institutions are also declining calls placed by AI.",
+	"publishedAt": "2026-12-23T10:52:05.371Z",
+	"updatedAt": "2026-12-23T10:24:19.676+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-ai-call-center-survey/dd0b0144c28f5b72046bbe5a.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-ai-call-center-survey/dd0b0144c28f5b72046bbe5a.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-ai-call-center-survey/0bb047c5f6e1c62f61b8b07d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Results of a survey of 708 call center agents (KCTU)",
+			"caption": [
+				{
+					"text": "Results of a survey of 708 call center agents (KCTU)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nine in ten call center agents in Korea who took calls placed by AI assistants said they experienced negative effects such as stress and a loss of self-worth."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The finding comes from a survey of 708 public- and private-sector call center agents that the Korean Confederation of Trade Unions (KCTU) conducted on December 17–18 and released on December 23. Of the 708, 540 (76.3%) had received a call from an AI assistant such as Pickle in the past two weeks, and 480 of those (88.9%) selected at least one negative effect."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some agents also said that when their tone of voice changed, the AI sighed or asked, \"Does it upset you to be helping me?\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The most common experience was the same or similar questions being repeated (37.3%). Unpleasant expressions such as sighs, disrespectfully casual speech and mocking laughter came next at 29.1%, followed by difficulty verifying the customer's identity and the authority to act on their behalf at 29.0%. Of the 494 agents who said they could compare these calls with those from human customers, 64.0% said calls with AI take longer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In some cases, when an agent said they could not help because personal information was involved, the AI kept asking questions, saying, \"Then I'll ask about something other than personal information.\" Agents say they apologize to AI callers or treat them courteously too, because they worry about call recordings and being penalized in evaluations."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "Hxy0IsdYam4",
+			"title": "[Exclusive] \"Hah, then...\" Sneering AI assistants leave the agents who answer their calls deflated / JTBC Newsroom",
+			"thumbnail": {
+				"src": "/blog/2026-12-23-ai-call-center-survey/d4416cb1898e4de3b690fab8.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-ai-call-center-survey/eb2887ae22f68124d33f4f3a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How each institution handles calls from AI assistants (Kukmin Ilbo, The Asia Business Daily)",
+			"caption": [
+				{
+					"text": "How each institution handles calls from AI assistants (Kukmin Ilbo, The Asia Business Daily)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "More institutions are declining to assist on calls placed by AI. Requests from AI assistants to the call centers of Korea's five largest banks rose from 61 in October to 2,039 in November. KB Kookmin, Woori and Hana end the call after an explanation once the caller is confirmed to be AI. Shinhan and NH NongHyup share only public information such as branch locations (Kukmin Ilbo)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seoul's 120 Dasan Call Center, since December 8, and the city's Gwanak District, since December 21, explain that the person must call directly and then hang up. However, 120 Dasan does assist when people with disabilities or others use AI in order to communicate. Yeongdeungpo District handles AI calls exactly as it does calls from people (The Asia Business Daily)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The burden also differed depending on whether agents could hang up right away. The share who said their workload and emotional labor had eased after response guidelines were introduced was 73.9% among agents who can hang up immediately and 35.7% among those without the authority to do so. In the private sector, 79.6% said they can hang up immediately, compared with 46.4% in the public sector."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, a union collected these responses over two days, so they are hard to treat as statistics for call centers as a whole. The survey also did not ask which app each call came from. In its December 10 update, Pickle addressed a problem that caused sighing sounds during calls (Newsis)."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-ai-call-center-survey/01d3bdd16a3ef178dad8660a.mp4",
+			"width": 864,
+			"height": 1080,
+			"alt": "A.All demo of placing a call on a user's behalf (SKT)",
+			"caption": [
+				{
+					"text": "A.All demo of placing a call on a user's behalf (SKT)"
+				}
+			],
+			"poster": "/blog/2026-12-23-ai-call-center-survey/3668cca98fbc12a14601343c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Korean government plans to prepare interim guidelines for the public sector by the end of December, and comprehensive measures covering the legal status and liability of AI assistants by the first quarter of 2027. The KCTU called for AI calls to be blocked in principle, and for agents to be guaranteed the right to hang up as soon as a caller is confirmed to be AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The ability to place calls on a user's behalf is also available in SKT's A.All, one of Korea's \"AI for All\" services. For now, I think it would be better for both the people placing calls and the people answering them to start with calls that need no identity verification, such as restaurant reservations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "KCTU press release",
+					"href": "https://nodong.org/statement/7956172"
+				},
+				{
+					"text": ", See also: "
+				},
+				{
+					"text": "Kukmin Ilbo",
+					"href": "https://www.kmib.co.kr/article/20261214501764"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Asia Business Daily",
+					"href": "https://view.asiae.co.kr/article/2026122208562079864"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261210_0003904120"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Raon News",
+					"href": "https://www.raonnews.com/news/article.html?no=63707"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ministry of Employment and Labor explanatory statement",
+					"href": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978648"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Results of a survey of 708 call center agents (KCTU)",
+			"url": "/blog/2026-12-23-ai-call-center-survey/dd0b0144c28f5b72046bbe5a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "How each institution handles calls from AI assistants (Kukmin Ilbo, The Asia Business Daily)",
+			"url": "/blog/2026-12-23-ai-call-center-survey/0d825a6373207050869e36da.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A.All demo of placing a call on a user's behalf (SKT)",
+			"url": "/blog/2026-12-23-ai-call-center-survey/3668cca98fbc12a14601343c.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-23-ai-call-center-survey",
+	"sourceSha256": "64bff6176aa15caaa0010c23891b7bba6d846b6d4f8acb02cb4d5df703d98ee5",
+	"sourceUpdatedAt": "2026-12-23T10:24:19.676+00:00",
+	"translationPublishedAt": "2026-12-23T12:50:08.484Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-23T12:50:08.484Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-23T12:50:30.758Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-23-ai-call-center-survey/dd0b0144c28f5b72046bbe5a.png",
+				"translated": "/blog/2026-12-23-ai-call-center-survey/0bb047c5f6e1c62f61b8b07d-en.png",
+				"sourceSha256": "dd0b0144c28f5b72046bbe5a8754ee13ba81ccfb9338bf4e1cdfc4562033052f",
+				"translatedSha256": "0bb047c5f6e1c62f61b8b07da9356352bda3f516d5013403bf3dd2c0ac8daf59"
+			},
+			{
+				"source": "/blog/2026-12-23-ai-call-center-survey/0d825a6373207050869e36da.png",
+				"translated": "/blog/2026-12-23-ai-call-center-survey/eb2887ae22f68124d33f4f3a-en.png",
+				"sourceSha256": "0d825a6373207050869e36da713c9b9410da4b90f09cca95b6a3e858a82e49f2",
+				"translatedSha256": "eb2887ae22f68124d33f4f3a606f10af288a443b0f8816e9954c17b34ff405d8"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
