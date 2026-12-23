@@ -1,0 +1,266 @@
+{
+	"slug": "2026-12-23-krafton-aubg",
+	"title": "GPT-6.2 Sol wins a PUBG match without firing a shot, while the top AI score on Krafton AI's benchmark is about half the human average",
+	"description": "Krafton AI has released AUBG, a benchmark that has GPT, Claude and Gemini play full matches of PUBG: Battlegrounds on their own. GPT-6.2 Sol won a match with zero kills, and the highest AI score is 4.3 points, about half the human score of 8.25.",
+	"publishedAt": "2026-12-23T14:32:04.357Z",
+	"updatedAt": "2026-12-23T14:18:05.778+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-krafton-aubg/e08bf4977c6f968efb1c4900.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "GPT-6.2 Sol's zero-kill win (Krafton AI)",
+			"caption": [
+				{
+					"text": "GPT-6.2 Sol's zero-kill win (Krafton AI)"
+				}
+			],
+			"poster": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Sol won a match of PUBG: Battlegrounds without firing a single shot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The match comes from AUBG, a benchmark Krafton AI released on December 22. The AI watches the screen and listens to the sound as a person would, and plays against 99 bots with a keyboard and mouse."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.2 Sol picked up a gun and a helmet, then hid in the corner of a hut for 12 minutes. After that it moved only from cover to cover behind rocks and trees. Even when just two players were left, it stayed behind a tree, listening, and won with zero kills."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-krafton-aubg/88c8c5f4e50b3dd639055b10-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AUBG scores by model, compared with humans (Krafton AI)",
+			"caption": [
+				{
+					"text": "AUBG scores by model, compared with humans (Krafton AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The score is the average of placement points (10 points for first or second place) plus one point per kill. Four human players averaged 8.25 points and 3.8 kills over 12 matches."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Among the AI models, GPT-6.2 Sol leads with 4.3 points, followed by GPT-6.3 Astra at 2.9, Claude Fable 5.2 at 2.7 and Gemini 4 Neon at 2.3. Claude Fable 5.2 did not get a single kill in its 10 matches."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These scores were achieved with tooling that Krafton tailored to PUBG. With Codex, its default tool, even GPT-6.2 Sol scored 1.2 points at best."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-krafton-aubg/c545636bb38897661ba32a78.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "GPT-6.3 Astra's third kill (Krafton AI)",
+			"caption": [
+				{
+					"text": "GPT-6.3 Astra's third kill (Krafton AI)"
+				}
+			],
+			"poster": "/blog/2026-12-23-krafton-aubg/e4071cab2d8c8968e954b259.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The scores above come from the division where the game is paused while the AI thinks. The game waits up to 110 seconds for each decision."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video shows a match in which GPT-6.3 Astra got three kills and finished third. It fired 13 shots in just over two seconds of game time. The game paused for each shot while the model worked out the enemy's position, for example \"34 pixels right of the crosshair, 32 pixels down,\" and aimed again."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-23-krafton-aubg/f8ad446fe449d7e8a423527d.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Claude Opus 5.6 in a real-time match (Krafton AI)",
+			"caption": [
+				{
+					"text": "Claude Opus 5.6 in a real-time match (Krafton AI)"
+				}
+			],
+			"poster": "/blog/2026-12-23-krafton-aubg/3b0287e5902a405d4cdebb0a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the real-time division, where the game does not pause, the top score drops to 2.4 points (GPT-6.2 Sol). Across the 615 real-time matches scored as of the night of December 23, there was not a single win, and only one kill in total."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, Claude Opus 5.6 is shot and thinks for 11 seconds before it turns around. It ended up 85th out of 100 without firing a shot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anyone who applies to Krafton and is approved can have their own AI play 10 matches. Participants pay for their own AI usage. For GPT-6.2 Sol, the recorded API costs alone came to $10.24 per match. Match videos and the decisions the AI logged are open to everyone on the leaderboard."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With only 10 matches per model, the rankings could still change. Even so, it seems clear that for AI that operates a computer on our behalf, acting in time is still harder than reading the screen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Krafton AI AUBG",
+					"href": "https://aubg.krafton.ai/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "leaderboard",
+					"href": "https://aubg.krafton.ai/leaderboard/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GitHub",
+					"href": "https://github.com/krafton-ai/AUBG"
+				},
+				{
+					"text": ", all matches: "
+				},
+				{
+					"text": "GPT-6.2 Sol",
+					"href": "https://aubg.krafton.ai/game/?id=261220-0034-6f7q"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GPT-6.3 Astra",
+					"href": "https://aubg.krafton.ai/game/?id=261220-2041-q5sn"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Claude Opus 5.6",
+					"href": "https://aubg.krafton.ai/game/?id=rt-51328f51dd97"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.2 Sol's zero-kill win (Krafton AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/253c956cf90c3dd07db03d8d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AUBG scores by model, compared with humans (Krafton AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/651dbfdf9f4afcace690cdbb.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.3 Astra's third kill (Krafton AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/e4071cab2d8c8968e954b259.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Claude Opus 5.6 in a real-time match (Krafton AI)",
+			"url": "/blog/2026-12-23-krafton-aubg/3b0287e5902a405d4cdebb0a.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-23-krafton-aubg",
+	"sourceSha256": "7fc539c984412081a439dba437498aaf9a36eb89ac11c94c0c7f80b06e2af6aa",
+	"sourceUpdatedAt": "2026-12-23T14:18:05.778+00:00",
+	"translationPublishedAt": "2026-12-23T14:35:33.789Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-23T14:35:33.789Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-23T14:35:50.942Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-23-krafton-aubg/651dbfdf9f4afcace690cdbb.png",
+				"translated": "/blog/2026-12-23-krafton-aubg/88c8c5f4e50b3dd639055b10-en.png",
+				"sourceSha256": "651dbfdf9f4afcace690cdbb5be4c082f6eceb227329de53580c901ac33991bd",
+				"translatedSha256": "88c8c5f4e50b3dd639055b10dbcdbae5ee2a7fb92fa8dca59be54ed49efc52a9"
+			}
+		]
+	}
+}
