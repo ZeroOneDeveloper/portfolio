@@ -1,0 +1,248 @@
+{
+	"slug": "2026-12-24-xqc-game-clone",
+	"title": "Popular streamer xQc used Claude to imitate, in 20 minutes, the opening section of a game a solo developer has spent over a year on",
+	"description": "On a December 21 stream, xQc, who has 12 million Twitch followers, used Claude to make a game resembling the unreleased indie title Basement to the Sky in about 20 minutes. The original developer says releasing a public demo has become risky.",
+	"publishedAt": "2026-12-24T03:12:03.107Z",
+	"updatedAt": "2026-12-24T02:18:01.399+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-xqc-game-clone/e98f27946f3b01e70a94b6e7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Rocket game xQc made with AI on stream (Reddit)",
+			"caption": [
+				{
+					"text": "Rocket game xQc made with AI on stream (Reddit)"
+				}
+			],
+			"poster": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On a December 21 stream, xQc, a streamer with more than 12 million Twitch followers, used Claude to make a game resembling an indie title that has not been released yet. It took about 20 minutes, according to the gaming outlet GameDaily."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The original is Basement to the Sky, a game about building rockets in a basement and launching them. June, a solo developer on leave from university, has been working on it for more than a year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Looking at the original's Steam page, xQc said, \"OK, but what if I stole this guy's game? I would feel terrible about it,\" and then started work, saying it would be fine as long as the result was not released."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-xqc-game-clone/f9afe0725bb12d6261088863.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Demo trailer for the original game, Basement to the Sky (Orange3000K)",
+			"caption": [
+				{
+					"text": "Demo trailer for the original game, Basement to the Sky (Orange3000K)"
+				}
+			],
+			"poster": "/blog/2026-12-24-xqc-game-clone/97203c4810cd3cdac1d38907.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The attached video shows the original. In an interview answered in Korean, June explained that xQc's version covers only the opening section, where players assemble and launch a water rocket. The original goes on to mixing solid fuel by hand and landing on the moon."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, June said that \"game ideas can't be copyrighted, and legally there's nothing I can do,\" and lamented that putting out a public demo now means risking having the concept cloned before the game even launches."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "xQc said the stream was a test of a new model and that there is no intention to release the game. xQc also said that the AI was not told to reference the original and that the assets were made from scratch, and challenged critics to explain what was stolen, according to the gaming outlet GamesRadar."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "June also used AI for the demo's background music, translation and a few textures. June says they are already paying to replace all of those with human-made work for the full release. June also asked people not to harass xQc."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In late October, Anthropic added a guideline to Claude Code: \"Do not build a recreation of a specific existing game, even if it is renamed.\" At the time, it applied to Claude Opus 5.5, according to the gaming outlet PC Gamer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model shown on xQc's stream is Opus 5.6. It is not yet known whether the same guideline applies to it. The prompt seen on stream reportedly did not name the original and instead described a \"game about building a rocket.\" The guideline does allow making games in the same genre."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-xqc-game-clone/c38ccfdac8c2f40fc03e239e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Number of games released on Steam (PC Gamer, SteamDB)",
+			"caption": [
+				{
+					"text": "Number of games released on Steam (PC Gamer, SteamDB)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some developers now hold back demos to avoid this. Drunken Goddess Reflux canceled its public demo in October over concerns about AI cloning and ran only private tests. It then sold 3 million copies within two weeks of its December release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "More than 35,000 games have been released on Steam this year, up from 21,000 last year. Valve, which runs Steam, canceled its February 2027 demo festival after release reviews became backlogged (PC Gamer)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A free demo used to be the best way for an unknown developer to get a game noticed. Now, I think, developers have to start by asking whether to release one at all."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Reddit post by the developer, June",
+					"href": "https://www.reddit.com/r/IndieGaming/comments/1yqwd5q/this_is_the_reality_for_solo_indie_devs_right_now/"
+				},
+				{
+					"text": ", References: "
+				},
+				{
+					"text": "GameDaily",
+					"href": "https://www.yahoo.com/entertainment/articles/xqc-used-ai-recreate-unreleased-151254932.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GamesRadar",
+					"href": "https://www.gamesradar.com/games/after-cloning-a-game-live-on-stream-xqc-tells-the-indie-dev-he-plagiarized-that-his-ai-generated-version-is-better-so-you-have-to-lock-in/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PC Gamer",
+					"href": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PC Gamer (Claude guideline)",
+					"href": "https://www.pcgamer.com/gaming-industry/anthropic-updates-claude-to-steer-it-away-from-letting-users-clone-games-following-weeks-of-steam-being-inundated-with-ai-slop/"
+				},
+				{
+					"text": ", Original game: "
+				},
+				{
+					"text": "Steam page",
+					"href": "https://store.steampowered.com/app/4258880/Basement_To_The_Sky/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Rocket game xQc made with AI on stream (Reddit)",
+			"url": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Demo trailer for the original game, Basement to the Sky (Orange3000K)",
+			"url": "/blog/2026-12-24-xqc-game-clone/97203c4810cd3cdac1d38907.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Number of games released on Steam (PC Gamer, SteamDB)",
+			"url": "/blog/2026-12-24-xqc-game-clone/2d8858a47ef1193b05e89423.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-xqc-game-clone",
+	"sourceSha256": "9f184f06970acb47b0eabe9df5a911e1f4fda388c663914410312ae2a129f674",
+	"sourceUpdatedAt": "2026-12-24T02:18:01.399+00:00",
+	"translationPublishedAt": "2026-12-24T03:17:07.595Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T03:17:07.595Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T03:17:26.589Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-xqc-game-clone/2d8858a47ef1193b05e89423.png",
+				"translated": "/blog/2026-12-24-xqc-game-clone/c38ccfdac8c2f40fc03e239e-en.png",
+				"sourceSha256": "2d8858a47ef1193b05e8942314d82d1f52d9138ac23052322c880a9ccb371623",
+				"translatedSha256": "c38ccfdac8c2f40fc03e239e99d5840be7bbcdca30609977829d6c33674fc9af"
+			}
+		]
+	}
+}
