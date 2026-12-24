@@ -1,0 +1,200 @@
+{
+	"slug": "2026-12-24-altman-ai-agency",
+	"title": "샘 올트먼, AI가 사람보다 얼마나 똑똑해질 수 있는지 상한을 정하는 미국 연방 기관 제안",
+	"description": "OpenAI CEO 샘 올트먼이 12월 23일 가장 앞선 AI를 감독할 미국 연방 기관을 만들자고 제안했습니다. 능력 한도를 넘는 AI는 안전하다는 근거를 먼저 내야 하고, 나중에는 사람 대비 AI 지능에도 상한을 두자는 내용입니다.",
+	"publishedAt": "2026-12-24T01:12:03.478Z",
+	"updatedAt": "2026-12-24T00:20:50.03+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "올트먼이 제안한 미국 연방 AI 기관 (TechCrunch, SiliconANGLE 보도 기준)",
+			"caption": [
+				{
+					"text": "올트먼이 제안한 미국 연방 AI 기관 (TechCrunch, SiliconANGLE 보도 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT를 만든 OpenAI의 CEO 샘 올트먼이 AI가 사람보다 얼마나 똑똑해질 수 있는지, 그 상한을 정하는 정부 기관을 만들자고 제안했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올트먼은 12월 23일 \"모델은 이제 몇 가지 중요한 면에서 사람보다 똑똑하다\"며 미국 연방정부가 나서야 한다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대상은 가장 앞선 AI를 만드는 소수의 기업입니다. 정해진 능력 한도를 넘는 AI를 만들려면 안전하다는 근거를 먼저 내야 하고, 기관은 회사 안의 개발 과정도 직접 검사합니다. 지능의 상한은 사람의 능력이 커지면 함께 올릴 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-altman-ai-agency/6ab9fccb1113816f229d7290.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI가 함께 일하게 한 AI 에이전트 수 (OpenAI)",
+			"caption": [
+				{
+					"text": "OpenAI가 함께 일하게 한 AI 에이전트 수 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올트먼은 OpenAI가 안전과 보안에 집중하려고 스스로 개발 속도를 상당히 늦췄다고 설명했습니다. OpenAI가 12월 22일 공개한 자료에 사례가 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "9월 8일 발표한 수학 연구에서는 AI 에이전트 약 1만 개가 게시판에서 의견을 나눴습니다. OpenAI는 이틀 뒤 이런 대규모 실험을 멈췄고, 약 6주 뒤 64개로 다시 시작해 2,048개까지 늘렸습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-altman-ai-agency/24c2c8d3b3b606189baa7b14.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "2023년 5월 미국 상원 청문회의 샘 올트먼 (미국 상원, CNBC 중계)",
+			"caption": [
+				{
+					"text": "2023년 5월 미국 상원 청문회의 샘 올트먼 (미국 상원, CNBC 중계)"
+				}
+			],
+			"poster": "/blog/2026-12-24-altman-ai-agency/115ba6be84f4b95c49f4d43d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올트먼은 2023년 5월 미국 상원 청문회에서도 새 기관을 만들자고 했습니다. 일정 수준을 넘는 AI 개발에 면허를 내주고, 취소도 할 수 있는 기관입니다. 그 기관을 직접 맡겠느냐는 질문에는 \"지금 하는 일이 정말 좋다\"고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3년 반 전에는 누가 AI를 개발해도 되는지를 정하자고 했다면, 이번에는 AI가 얼마나 똑똑해져도 되는지까지 정하자는 제안입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "상한을 어떤 숫자로 정할지, 기관을 언제 만들지는 아직 공개되지 않았습니다. 새 기관을 만들려면 미국 의회의 입법도 필요합니다. 백악관은 하루 전 각 부처에 지금 있는 법으로 AI 피해에 대응하라는 지침을 보냈고, 새 의무는 담지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "규칙을 적용받을 회사가 먼저 규칙을 제안한 만큼, 이미 앞선 회사들에 유리하게 만들어지지 않는지도 함께 봐야 할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "SiliconANGLE",
+					"href": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI, 안전 근거 자료 업데이트 (12월 22일)",
+					"href": "https://openai.com/index/openai-safety-cases-update/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI, 사람이 미래를 통제해야 한다 (11월 30일)",
+					"href": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Government Executive, 백악관 지침",
+					"href": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "2023년 청문회 영상",
+					"href": "https://www.youtube.com/watch?v=fP5YdyjTfG0"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "올트먼이 제안한 미국 연방 AI 기관 (TechCrunch, SiliconANGLE 보도 기준)",
+			"url": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png"
+		},
+		{
+			"kind": "png",
+			"caption": "OpenAI가 함께 일하게 한 AI 에이전트 수 (OpenAI)",
+			"url": "/blog/2026-12-24-altman-ai-agency/6ab9fccb1113816f229d7290.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "2023년 5월 미국 상원 청문회의 샘 올트먼 (미국 상원, CNBC 중계)",
+			"url": "/blog/2026-12-24-altman-ai-agency/115ba6be84f4b95c49f4d43d.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-altman-ai-agency",
+		"bodySha256": "4f6d9ea4c4dded1aba9a567e530553ab19373a58d6cf1d4bc95835c00ecc4ab1",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T00:20:50.03+00:00"
+	}
+}
