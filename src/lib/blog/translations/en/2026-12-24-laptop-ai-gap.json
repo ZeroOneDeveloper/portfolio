@@ -1,0 +1,210 @@
+{
+	"slug": "2026-12-24-laptop-ai-gap",
+	"title": "Open-source AI that runs on a MacBook scores on par with February's Claude Opus 4.6, trailing the best models by an average of 11.2 months",
+	"description": "Open-source models that run on a MacBook Pro with 48GB of memory have caught up with the best models of the time an average of 11.2 months later, according to an analysis by Epoch AI. The gap is 5 months in coding and 28.5 months in answering factual questions without search.",
+	"publishedAt": "2026-12-24T10:32:05.186Z",
+	"updatedAt": "2026-12-24T06:11:31.2+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-laptop-ai-gap/919da3af3a5f4dd13e7770c5-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "overall scores of the best models and open-source laptop models (Epoch AI)",
+			"caption": [
+				{
+					"text": "overall scores of the best models and open-source laptop models (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI with an overall score similar to that of Claude Opus 4.6, released this February, now runs on a MacBook without an internet connection."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This comes from an analysis published on December 22 by the AI research organization Epoch AI. Since January 2024, open-source models that run on a MacBook Pro with 48GB of memory have caught up with the best models of the time an average of 11.2 months later."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The current leader among them is Muse Glimmer 1.5, which Meta released on December 18. If the current trend continues, the level of Claude Fable 5, released in June, is also projected to be available on laptops by mid-2027."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-laptop-ai-gap/07b35fc33aa5157cb406c2c1-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "how far laptop models trail the best models, by area (Epoch AI)",
+			"caption": [
+				{
+					"text": "how far laptop models trail the best models, by area (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is a wide gap between what these models do well and what they do poorly. In coding and physical reasoning, they trail the best models by about 5 to 7 months. In a test of answering factual questions without web search, the gap is 28.5 months. That score is similar to that of Claude 3 Opus, released in early 2024."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is because how many facts a model remembers depends more on its size than on when it was released. It seems safer to give laptop models tasks such as coding or polishing text, and to pair them with search when checking facts."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-laptop-ai-gap/b1c95cc6571804af670aab28.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "a household budget app built with Muse Glimmer 1.5 (Meta)",
+			"caption": [
+				{
+					"text": "a household budget app built with Muse Glimmer 1.5 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-24-laptop-ai-gap/deb8338324cea7bcd7c43c29.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is a Muse Glimmer 1.5 demo released by Meta. Given five files, including card and bank account records, the model built a household budget app in 5 minutes and 20 seconds. It also found a $971.58 business travel expense that had been reimbursed twice. The demo ran on the Meta API, not on a laptop, and the data is fictional."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Epoch AI gave coding tasks of around an hour to Muse Glimmer 1.5, Inkling 2 Mini and Qwen4-35B-A3B on a 48GB MacBook Pro (M5 Pro). All three finished the coding in time. The slowest, Muse Glimmer 1.5, ran at 38 tokens per second, not far from GPT-6.2 Astra (45 tokens), which is used in the cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gap is not shrinking. Calculated from the trend lines, it widened from 6.3 months in January 2024 to 16.2 months in December 2026. Laptop models are improving steadily, but the best models are advancing faster."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 48GB MacBook Pro used in the test costs $3,299 in the US. A Mac mini with the same chip and memory costs $2,499."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If the AI we now use in the cloud will run on my own laptop in a little over a year, I think memory capacity will be the first thing I look at when choosing my next one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Epoch AI",
+					"href": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+				},
+				{
+					"text": ", video: "
+				},
+				{
+					"text": "Meta, Muse Glimmer 1.5",
+					"href": "https://research.meta.ai/blog/muse-glimmer-1-5"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "overall scores of the best models and open-source laptop models (Epoch AI)",
+			"url": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "how far laptop models trail the best models, by area (Epoch AI)",
+			"url": "/blog/2026-12-24-laptop-ai-gap/86718951d212ed8a5df09c70.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "a household budget app built with Muse Glimmer 1.5 (Meta)",
+			"url": "/blog/2026-12-24-laptop-ai-gap/deb8338324cea7bcd7c43c29.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-laptop-ai-gap",
+	"sourceSha256": "d4b1f9bd4b3d6b8441f5d2c4d9060bfb3ab320c248ba0a264521779a8423be5a",
+	"sourceUpdatedAt": "2026-12-24T06:11:31.2+00:00",
+	"translationPublishedAt": "2026-12-24T10:34:53.681Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T10:34:53.681Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T10:35:14.118Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png",
+				"translated": "/blog/2026-12-24-laptop-ai-gap/919da3af3a5f4dd13e7770c5-en.png",
+				"sourceSha256": "bc555234d17777e7434bc31d9046950e43e1674622025dfb4894f83beb7df316",
+				"translatedSha256": "919da3af3a5f4dd13e7770c58edd3fa076dd2a3ad9608d95667d12bbcc43915d"
+			},
+			{
+				"source": "/blog/2026-12-24-laptop-ai-gap/86718951d212ed8a5df09c70.png",
+				"translated": "/blog/2026-12-24-laptop-ai-gap/07b35fc33aa5157cb406c2c1-en.png",
+				"sourceSha256": "86718951d212ed8a5df09c705139c2a658f61c38949da42560d4f026cc672a3a",
+				"translatedSha256": "07b35fc33aa5157cb406c2c1e3d2063198712c66d60e51dbdae785ac54a0dae6"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
