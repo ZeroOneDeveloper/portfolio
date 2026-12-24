@@ -1,0 +1,182 @@
+{
+	"slug": "2026-12-23-shinchun-ai-entries",
+	"title": "경향신문 신춘문예 응모작 4건 중 1건은 AI 활용, 조선일보 본심에 오른 AI 활용작은 맞춤법만 맡긴 2편",
+	"description": "경향신문 신춘문예 응모작 4,514건 중 1,159건이 AI를 썼다고 밝혔습니다. AI 활용 내역을 가리고 심사한 조선일보에서는 본심에 오른 19명의 작품 중 2편만 AI를 썼고, 둘 다 맞춤법 확인이었습니다.",
+	"publishedAt": "2026-12-24T00:02:05.763Z",
+	"updatedAt": "2026-12-23T14:18:05.827+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "신춘문예 응모자가 밝힌 AI 활용 비율 (경향신문, 서울신문, 조선일보)",
+			"caption": [
+				{
+					"text": "신춘문예 응모자가 밝힌 AI 활용 비율 (경향신문, 서울신문, 조선일보)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올해 경향신문 신춘문예 응모작 4건 중 1건은 AI를 활용한 작품이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "경향신문이 12월 23일 공개한 집계입니다. 4,514건 가운데 1,159건(25.7%)이 AI를 썼다고 직접 밝혔고, 응모 편수는 1만 3,518편으로 지난해의 2배 가까이 늘었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "심사위원들은 AI를 이용한 작품 중에 완성도가 뛰어나다고 할 만한 작품은 아직 없었다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-shinchun-ai-entries/810a7eb1e884917a030b6c16.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "신춘문예 응모작의 AI 활용 용도 (경향신문)",
+			"caption": [
+				{
+					"text": "신춘문예 응모작의 AI 활용 용도 (경향신문)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI를 쓴 용도는 맞춤법 검사와 교정이 56.9%로 가장 많았습니다. 퇴고하면서 비평을 받은 경우가 46.3%, 문장 다듬기가 25.2%였고, 초안이나 문장 생성처럼 작품에 직접 쓴 경우는 10.2%였습니다(복수 응답)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "응모작이 늘어난 이유가 AI만은 아닐 수 있습니다. 경향신문은 올해 처음 온라인으로 접수했고 마감도 다른 신문보다 늦었습니다. 다만 몇몇 평론 원고에는 AI가 쓰는 별표(*) 기호가 지워지지 않은 채 남아 있었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "조선일보는 AI 활용 내역을 심사위원에게 가리고 소설과 시 예심을 치렀습니다. 전체 응모자 3,520명 중 472명(13.4%)이 AI를 썼다고 밝혔는데, 본심에 오른 19명의 작품 중에는 2편뿐이었습니다. 두 편 모두 AI에 맡긴 일은 맞춤법 확인이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울신문에서는 3,150명 중 646명이 AI를 썼다고 밝혔습니다. 시를 심사한 이광호 문학평론가는 AI에 퇴고를 맡긴 것으로 보이는 작품들이 \"너무 매끄럽고 밋밋해지는 경향이 나타났다\"고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "세 신문은 올해 처음으로 AI를 썼다면 어떤 도구를 어디까지 썼는지 적어 내게 했습니다. 동아일보, 문화일보, 세계일보, 한국일보는 AI 사용을 금지했습니다. 양쪽 모두 필요하면 응모자에게 집필 과정을 직접 묻습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "스스로 밝힌 숫자라 실제로는 더 많을 수 있습니다. 그래도 지금까지의 결과만 보면, AI에게는 맞춤법과 자료 확인을 맡기고 이야기와 문장은 직접 쓰는 편이 아직은 유리한 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "경향신문",
+					"href": "https://www.khan.co.kr/article/202612232018005"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "경향신문 기자메모",
+					"href": "https://www.khan.co.kr/article/202612232019015"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "조선일보",
+					"href": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JXZYQQS2VBBGXPYYPTGNSUXJ2M/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "서울신문 집계",
+					"href": "https://www.seoul.co.kr/news/life/publication-literature/2026/12/15/20261215014002"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "서울신문 심사평",
+					"href": "https://www.seoul.co.kr/news/life/publication-literature/2026/12/22/20261222014001"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "기자협회보",
+					"href": "http://www.journalist.or.kr/news/article.html?no=62311"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "신춘문예 응모자가 밝힌 AI 활용 비율 (경향신문, 서울신문, 조선일보)",
+			"url": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png"
+		},
+		{
+			"kind": "png",
+			"caption": "신춘문예 응모작의 AI 활용 용도 (경향신문)",
+			"url": "/blog/2026-12-23-shinchun-ai-entries/810a7eb1e884917a030b6c16.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-23-shinchun-ai-entries",
+		"bodySha256": "64b344274f4df8a5d2fb79710528423dcd45c65f9d443ef9f8730a9dace7ef62",
+		"source": "dashboard",
+		"savedAt": "2026-12-23T14:18:05.827+00:00"
+	}
+}
