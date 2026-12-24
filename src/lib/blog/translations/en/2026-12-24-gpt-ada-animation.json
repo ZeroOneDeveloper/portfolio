@@ -1,0 +1,223 @@
+{
+	"slug": "2026-12-24-gpt-ada-animation",
+	"title": "OpenAI shows a two-minute animation made with GPT-Ada, where a short request can change anything from the weather to a dinosaur's horns",
+	"description": "On December 23, OpenAI released animations made with GPT-Ada, along with the process behind them. Instead of generating a finished video directly, it builds the characters, backgrounds and camera one by one in 3D, so you can change just the weather or a dinosaur's horns by asking.",
+	"publishedAt": "2026-12-24T00:42:07.351Z",
+	"updatedAt": "2026-12-24T00:20:50.032+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/7ceb988f63aef868e238f079.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Collection of animations made with GPT-Ada (OpenAI)",
+			"caption": [
+				{
+					"text": "Collection of animations made with GPT-Ada (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This two-minute animation was made by people working together with OpenAI's AI model GPT-Ada."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The process OpenAI published on December 23 shows that GPT-Ada works differently from AI that generates a whole video in one go. It writes code and operates professional 3D tools to build the characters, backgrounds and camera movements one by one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That means that even after a scene is finished, you can adjust just the lighting or the moment a character smiles."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/22458275ae37db4d1d805c5b.mp4",
+			"width": 1920,
+			"height": 1010,
+			"alt": "Dinosaur scene changed with 11 prompts (OpenAI)",
+			"caption": [
+				{
+					"text": "Dinosaur scene changed with 11 prompts (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/28bbcb341dbcc02884d9d776.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The attached video shows the result of 11 requests applied in sequence to a single scene. Ask it to bring in a storm, and the weather changes. Ask it to give the dinosaur three horns, and the dinosaur becomes a Triceratops. The last request is to turn the dinosaur into a machine."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can keep refining the scene through conversation, or a person can take over partway through and edit it by hand."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/e886ebde760c6e3978b97272.mp4",
+			"width": 1600,
+			"height": 960,
+			"alt": "Underlying 3D structure and finished frames of the short “The Real Prize” (OpenAI)",
+			"caption": [
+				{
+					"text": "Underlying 3D structure and finished frames of the short “The Real Prize” (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/445c06576a285a744cf85816.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the left is the underlying 3D structure, and on the right is the finished picture. OpenAI released 42 shorts like this one, together with their 3D structure."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Movement and light also go through physics calculations. For a scene in which a red scarf blows in the wind and catches on a mountain goat's horn, the movement of the cloth was simulated from start to finish. For a scene in which lightning illuminates the clouds, more than 12 million light paths were calculated."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/8755385055aea1a9a65eda46.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "“The Manta Express,” a short with 55 sounds (OpenAI)",
+			"caption": [
+				{
+					"text": "“The Manta Express,” a short with 55 sounds (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/a6ad26a87f5af5b16078faf9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sound is also made to fit the scene. This 30-second video has 55 sounds timed to the movement on screen, including the beating of a manta ray's wings, chariot wheels and a child's laughter."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can try out different sounds with prompts and adjust the details by hand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, this is not yet a model that anyone can use. Only companies and research institutions selected by OpenAI have access to GPT-Ada, through the Voyager program. OpenAI has also not yet disclosed how much time and money went into these animations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once a scene can be changed with a short request, I think the difference in results will come from people who know what to change and how."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Animating worlds (OpenAI)",
+					"href": "https://openai.com/index/animating-worlds/"
+				},
+				{
+					"text": ", reference: "
+				},
+				{
+					"text": "OpenAI Voyager",
+					"href": "https://openai.com/index/voyager/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Inven Global",
+					"href": "https://www.invenglobal.com/articles/30422/make-the-dinosaur-mechanical-openai-shows-how-gpt-ada-animates-editable-worlds"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Collection of animations made with GPT-Ada (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Dinosaur scene changed with 11 prompts (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/28bbcb341dbcc02884d9d776.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Underlying 3D structure and finished frames of the short “The Real Prize” (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/445c06576a285a744cf85816.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "“The Manta Express,” a short with 55 sounds (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/a6ad26a87f5af5b16078faf9.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-gpt-ada-animation",
+	"sourceSha256": "bc3a5d882974b11349c2578814271cfe4d11c3bd5bed6aeac11c9965f9b17433",
+	"sourceUpdatedAt": "2026-12-24T00:20:50.032+00:00",
+	"translationPublishedAt": "2026-12-24T00:45:42.993Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T00:45:42.993Z"
+	}
+}
