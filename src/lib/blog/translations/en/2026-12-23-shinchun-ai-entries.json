@@ -1,0 +1,212 @@
+{
+	"slug": "2026-12-23-shinchun-ai-entries",
+	"title": "One in four entries to Kyunghyang Shinmun's spring literary contest used AI, while Chosun Ilbo's only two AI-assisted finalists used it just for spell-checking",
+	"description": "Of 4,514 entries to Kyunghyang Shinmun's spring literary contest, 1,159 disclosed using AI. At Chosun Ilbo, which judged entries with the AI disclosures hidden, only two of the works by the 19 writers in the final round had used AI, both for spell-checking.",
+	"publishedAt": "2026-12-24T00:02:05.763Z",
+	"updatedAt": "2026-12-23T14:18:05.827+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-shinchun-ai-entries/8fa9cf4e3abae306248ed49d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of spring literary contest entrants who disclosed using AI (Kyunghyang Shinmun, Seoul Shinmun, Chosun Ilbo)",
+			"caption": [
+				{
+					"text": "Share of spring literary contest entrants who disclosed using AI (Kyunghyang Shinmun, Seoul Shinmun, Chosun Ilbo)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One in four entries to this year's spring literary contest at Kyunghyang Shinmun, a Korean daily, was written with some use of AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The newspaper published the tally on December 23. Of 4,514 entries, 1,159 (25.7%) disclosed that they had used AI. The number of individual works submitted rose to 13,518, nearly double last year's total."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The judges said that none of the works made with AI could yet be called outstanding in quality."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-23-shinchun-ai-entries/a8631ef499aa173f5761e057-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What AI was used for in spring literary contest entries (Kyunghyang Shinmun)",
+			"caption": [
+				{
+					"text": "What AI was used for in spring literary contest entries (Kyunghyang Shinmun)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The most common use of AI was spell-checking and proofreading, at 56.9%. Getting critiques during revision came to 46.3%, and polishing sentences to 25.2%. Using AI directly in the work, such as to generate drafts or sentences, accounted for 10.2% (multiple answers allowed)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI may not be the only reason entries increased. Kyunghyang Shinmun accepted entries online for the first time this year, and its deadline was later than those of other newspapers. Still, some of the literary criticism manuscripts reportedly still contained the asterisks (*) that AI tools produce."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Chosun Ilbo hid the AI disclosures from its judges during the preliminary round for fiction and poetry. Of 3,520 total entrants, 472 (13.4%) said they had used AI, but only two of the works by the 19 writers who reached the final round had done so. In both cases, AI was used only to check spelling."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At Seoul Shinmun, 646 of 3,150 entrants said they had used AI. Literary critic Lee Kwang-ho, who judged the poetry, said that works that appeared to have been revised by AI \"tended to become too smooth and flat.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This year, for the first time, the three newspapers asked entrants who used AI to state which tools they used and to what extent. Dong-A Ilbo, Munhwa Ilbo, Segye Ilbo and Hankook Ilbo banned the use of AI. Both groups question entrants directly about their writing process when necessary."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These figures are self-reported, so the actual numbers may be higher. Still, judging only by the results so far, I think writers are better off for now leaving spelling and reference checks to AI and writing the story and sentences themselves."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "Kyunghyang Shinmun",
+					"href": "https://www.khan.co.kr/article/202612232018005"
+				},
+				{
+					"text": ", see also: "
+				},
+				{
+					"text": "Kyunghyang Shinmun reporter's note",
+					"href": "https://www.khan.co.kr/article/202612232019015"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Chosun Ilbo",
+					"href": "https://www.chosun.com/culture-life/culture_general/2026/12/11/JXZYQQS2VBBGXPYYPTGNSUXJ2M/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Seoul Shinmun tally",
+					"href": "https://www.seoul.co.kr/news/life/publication-literature/2026/12/15/20261215014002"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Seoul Shinmun judges' comments",
+					"href": "https://www.seoul.co.kr/news/life/publication-literature/2026/12/22/20261222014001"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Journalists Association of Korea newspaper",
+					"href": "http://www.journalist.or.kr/news/article.html?no=62311"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Share of spring literary contest entrants who disclosed using AI (Kyunghyang Shinmun, Seoul Shinmun, Chosun Ilbo)",
+			"url": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png"
+		},
+		{
+			"kind": "png",
+			"caption": "What AI was used for in spring literary contest entries (Kyunghyang Shinmun)",
+			"url": "/blog/2026-12-23-shinchun-ai-entries/810a7eb1e884917a030b6c16.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-23-shinchun-ai-entries",
+	"sourceSha256": "ff4ef536176cc728bbffa9eda2942f2087a1aaed376f170f5206eda04ef664d6",
+	"sourceUpdatedAt": "2026-12-23T14:18:05.827+00:00",
+	"translationPublishedAt": "2026-12-24T00:05:12.834Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T00:05:12.834Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T00:05:25.296Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-23-shinchun-ai-entries/a26b81bb2afc70014bfd1722.png",
+				"translated": "/blog/2026-12-23-shinchun-ai-entries/8fa9cf4e3abae306248ed49d-en.png",
+				"sourceSha256": "a26b81bb2afc70014bfd1722a0294f2b43d0d9cd13616e3be63c5795728b3378",
+				"translatedSha256": "8fa9cf4e3abae306248ed49d59dd5f62ec2f2bff743cef747fd477d2d35abf8f"
+			},
+			{
+				"source": "/blog/2026-12-23-shinchun-ai-entries/810a7eb1e884917a030b6c16.png",
+				"translated": "/blog/2026-12-23-shinchun-ai-entries/a8631ef499aa173f5761e057-en.png",
+				"sourceSha256": "810a7eb1e884917a030b6c16ea33e2022c52b8873e30006367916a00d6842db1",
+				"translatedSha256": "a8631ef499aa173f5761e057b28f10fe7aeea3a067579930d66fad5d69ead838"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
