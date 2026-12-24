@@ -1,0 +1,193 @@
+{
+	"slug": "2026-12-24-claude-math-refusals",
+	"title": "Claude Opus 5.6, 수학 논문 문제 49개 중 22개에 답변 거부, 답한 27개는 모두 정답",
+	"description": "Claude Opus 5.6이 최신 수학 논문에서 뽑은 문제 49개 중 22개에 답변을 거부했습니다. 암호를 깨는 연구를 막으려고 Anthropic이 새 모델에 넣은 안전장치 때문입니다. 답한 27개는 모두 맞혔습니다.",
+	"publishedAt": "2026-12-24T09:32:03.148Z",
+	"updatedAt": "2026-12-24T06:11:31.197+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude Opus 5.6의 ArXivMath 11월 문제 결과 (MathArena)",
+			"caption": [
+				{
+					"text": "Claude Opus 5.6의 ArXivMath 11월 문제 결과 (MathArena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.6이 최신 수학 논문에서 뽑은 문제 49개 중 22개에 답변을 거부했습니다. 답한 27개는 모두 맞혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "취리히연방공대 연구진 등이 만든 수학 벤치마크 MathArena가 12월 22일 공개한 결과입니다. 거부는 오답으로 계산해서 정답률은 55.1%입니다. 이전 모델 Claude Opus 5.5(76.5%)보다 낮고, 1위 GPT-6.3 Astra는 95.9%입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "암호를 깨는 연구를 막으려고 Anthropic이 새 모델에 넣은 안전장치가 다른 수학 문제까지 막고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-claude-math-refusals/85f11333e7d04597b70cc2f3.png",
+			"width": 2464,
+			"height": 1195,
+			"alt": "ArXivMath 순위표, 보라색이 답변 거부 (MathArena)",
+			"caption": [
+				{
+					"text": "ArXivMath 순위표, 보라색이 답변 거부 (MathArena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "막힌 22개를 논문 분야로 나눠 보면, 암호와 가까운 정수론과 계산 복잡도 이론은 하나씩입니다. 군론과 대수기하학이 셋씩이고, 삼각형 격자로 놓인 점들을 겹치지 않는 원으로 덮을 수 있는지 묻는 문제도 막혔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "평가를 맡은 취리히연방공대 박사과정 야스퍼르 더코닌크는 미국 IT 매체 The Verge에 \"거의 모든 문제가 암호와 관련이 없다\"며, 연구자들의 실제 질문도 이렇게 막힌다면 대부분의 수학자에게 Opus 5.6은 쓸모가 없다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "토론토대 수학과 대니얼 릿 교수는 산술기하학을 물었다가 곧바로 Opus 5.5로 바뀌었습니다. MIT 라이언 윌리엄스 교수는 예전 대화 20개 이상을 다시 넣어 봤지만, 자기 연구와 조금이라도 관련된 질문은 하나도 통과하지 못했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 일부러 엄격하게 시작했다고 설명했습니다. 어떤 수학 연구가 암호의 약점으로 이어질지 예측하기 어렵고, 안전장치가 한 번만 뚫려도 인터넷 전체의 개인정보가 위험해질 수 있다는 이유입니다. 잘못 막는 사례를 빠르게 줄이겠다고 했지만, 구체적인 시점은 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-claude-math-refusals/dc9803b141074e1363f562a6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude Opus 5.6에 물은 수학 질문 16개",
+			"caption": [
+				{
+					"text": "Claude Opus 5.6에 물은 수학 질문 16개"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "과제나 업무에 쓰는 수준에서는 막히지 않았습니다. Claude Code에서 Opus 5.6에 소인수분해, 정수론과 군론 과제, RSA 암호의 원리, 타원곡선 계산까지 16개를 물었더니 모두 답했고, 이전 모델로 넘어간 질문도 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "막힌 질문은 이전 모델이 대신 답합니다. Opus 5.5와 Sonnet 5.5는 원래 기준 그대로 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "답한 문제는 하나도 틀리지 않은 모델이라, 정작 가장 어려운 문제를 푸는 수학자들이 더 아쉬울 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "MathArena ArXivMath 11월",
+					"href": "https://matharena.ai/?comp=arxiv--november&refusals=1"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "Anthropic 발표",
+					"href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Verge",
+					"href": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "조선비즈",
+					"href": "https://biz.chosun.com/it-science/ict/2026/12/24/7AD5FZPNBNF3BOLXDHKINMY4OU/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Claude Opus 5.6의 ArXivMath 11월 문제 결과 (MathArena)",
+			"url": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png"
+		},
+		{
+			"kind": "png",
+			"caption": "ArXivMath 순위표, 보라색이 답변 거부 (MathArena)",
+			"url": "/blog/2026-12-24-claude-math-refusals/85f11333e7d04597b70cc2f3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Claude Opus 5.6에 물은 수학 질문 16개",
+			"url": "/blog/2026-12-24-claude-math-refusals/dc9803b141074e1363f562a6.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-claude-math-refusals",
+		"bodySha256": "dbb2238f81bcfc5577d1463176bbd7b06f9685baa31b09a2cc15a401ffc88760",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T06:11:31.197+00:00"
+	}
+}
