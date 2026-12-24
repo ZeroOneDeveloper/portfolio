@@ -1,0 +1,340 @@
+{
+	"slug": "2026-12-24-cybercab-first-owner",
+	"title": "Tesla delivers first Cybercab to a private customer, with the steering wheel-free car driving itself from factory to home",
+	"description": "On December 23, Tesla delivered a Cybercab, which has no steering wheel or pedals, to a private customer for the first time. The car costs $29,990, and it will not drive if the $299-a-month subscription is canceled.",
+	"publishedAt": "2026-12-24T14:52:05.639Z",
+	"updatedAt": "2026-12-24T10:16:22.837+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-cybercab-first-owner/d8e6e9f75d8325818170f4fc.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "The first privately owned Cybercab arriving at its owner's home (Matt Holm)",
+			"caption": [
+				{
+					"text": "The first privately owned Cybercab arriving at its owner's home (Matt Holm)"
+				}
+			],
+			"poster": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A car with no steering wheel and no pedals drove itself from the factory to its owner's home."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 23, Tesla delivered a Cybercab to a private customer for the first time. The first owner is Matt Holm, president of the Tesla owners club in Austin, Texas. After Holm signed the paperwork at home and called the car through the app, a Cybercab with no one inside arrived across from the house."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is Holm's own footage of the arrival. It is not yet known whether a car was following behind or whether Tesla staff were monitoring remotely."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-cybercab-first-owner/abcfb9048043332cc5bfd1ca-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Five-year costs of the Cybercab and Model Y (Electrek)",
+			"caption": [
+				{
+					"text": "Five-year costs of the Cybercab and Model Y (Electrek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The car costs $29,990. On top of that, owners pay a self-driving subscription of $299 every month. The first month is free, and the car will not drive if the subscription is canceled."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Electrek, a US electric vehicle news site, put the five-year cost at $47,631. That is similar to the roughly $46,000 for a five-seat Model Y with FSD, a self-driving feature that the driver must supervise, at $99 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Elon Musk also said in November that the monthly subscription was too expensive and should be closer to $115."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-cybercab-first-owner/253bb4628c7688f36a31be42-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cybercab purchase terms (Tesla contract, InsideEVs)",
+			"caption": [
+				{
+					"text": "Cybercab purchase terms (Tesla contract, InsideEVs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Owning the car does not mean using it freely. Under Tesla's contract terms, it can only drive within areas set by Tesla, and Tesla can shrink those areas at any time. For now, they cover parts of Austin, Dallas and Miami."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using the car for Uber or as a commercial robotaxi is prohibited. Reselling it requires Tesla's written consent, and Tesla may also buy the car back at a price it sets."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The car cannot be charged at home. Holm reports being told that if the car is sent to a staffed Supercharger, it will be charged and sent back."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-cybercab-first-owner/909d9221b0bc0dd3e15ac0df.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Cybercab introduction video (Tesla)",
+			"caption": [
+				{
+					"text": "Cybercab introduction video (Tesla)"
+				}
+			],
+			"poster": "/blog/2026-12-24-cybercab-first-owner/56305501d6ce8472e6127e69.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Cybercab seats two and has no side mirrors. To move the car a short distance in front of the house, the owner uses an on-screen joystick. Its speed is limited to about 3 km/h, and a warning says it is not for use on public roads."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The US National Highway Traffic Safety Administration (NHTSA) has been investigating since September whether this kind of car meets federal safety standards. It has not concluded that there is a violation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 15, a Cybercab driving without passengers in Round Rock, north of Austin, hit a road fixture while trying to avoid a collision. No one was injured."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-cybercab-first-owner/c084d2fb3f2a4e9d796ecec8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Elon Musk mentioning the bet at the December 3 shareholder meeting (Tesla)",
+			"caption": [
+				{
+					"text": "Elon Musk mentioning the bet at the December 3 shareholder meeting (Tesla)"
+				}
+			],
+			"poster": "/blog/2026-12-24-cybercab-first-owner/5a1afdbc76bcd1d4a6242f73.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There was also a bet riding on the first delivery. In 2024, YouTuber Marques Brownlee (MKBHD) promised a head shave if Tesla delivered a Cybercab priced at $30,000 or less to a customer by the end of 2026. At the December 3 shareholder meeting, Musk spoke of really hating to lose a bet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now, only a small number of invited customers can buy one. It looks closer to subscribing to a self-driving service than to buying a car."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "References: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Reuters (published by the Modesto Bee)",
+					"href": "https://www.modbee.com/news/nation-world/national/article318705311.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Electrek",
+					"href": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Electrek, contract terms",
+					"href": "https://electrek.co/2026/11/14/tesla-cybercab-autonomy-subscription-agreement-terms/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Drive Tesla",
+					"href": "https://driveteslacanada.ca/news/first-cybercab-delivery-matt-holm/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Not a Tesla App",
+					"href": "https://www.notateslaapp.com/news/5016/tesla-cybercab-ownership-rules-no-wraps-or-customizations-subscription-may-change"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "InsideEVs",
+					"href": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Business Insider",
+					"href": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NHTSA",
+					"href": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechCrunch, Round Rock crash",
+					"href": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tesla shareholder meeting video",
+					"href": "https://www.youtube.com/watch?v=HuN0vGI3xok"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "The first privately owned Cybercab arriving at its owner's home (Matt Holm)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Five-year costs of the Cybercab and Model Y (Electrek)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/10ff66615ad6532ea5b2f32d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Cybercab purchase terms (Tesla contract, InsideEVs)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/967c1cab813d403250b6dac5.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Cybercab introduction video (Tesla)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/56305501d6ce8472e6127e69.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Elon Musk mentioning the bet at the December 3 shareholder meeting (Tesla)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/5a1afdbc76bcd1d4a6242f73.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-cybercab-first-owner",
+	"sourceSha256": "92a0312248df0866148371ee3d633ba625f0550c9afcd306603a7d5073b9fec3",
+	"sourceUpdatedAt": "2026-12-24T10:16:22.837+00:00",
+	"translationPublishedAt": "2026-12-24T14:57:11.680Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T14:57:11.680Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T14:58:17.286Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-cybercab-first-owner/10ff66615ad6532ea5b2f32d.png",
+				"translated": "/blog/2026-12-24-cybercab-first-owner/abcfb9048043332cc5bfd1ca-en.png",
+				"sourceSha256": "10ff66615ad6532ea5b2f32da808cff5bbd2f96608dbd1eb6237bdc9e3185034",
+				"translatedSha256": "abcfb9048043332cc5bfd1caa8f45a7c283a6334141d5f6dce77ee7e7d9a57ec"
+			},
+			{
+				"source": "/blog/2026-12-24-cybercab-first-owner/967c1cab813d403250b6dac5.png",
+				"translated": "/blog/2026-12-24-cybercab-first-owner/253bb4628c7688f36a31be42-en.png",
+				"sourceSha256": "967c1cab813d403250b6dac53d4a35967a9ac7b4996d037e8567c56de5672ce0",
+				"translatedSha256": "253bb4628c7688f36a31be42b0c394156c9098626c74a03b77fc1f957910c1e5"
+			}
+		]
+	}
+}
