@@ -1,0 +1,207 @@
+{
+	"slug": "2026-12-24-seoul-youth-ai",
+	"title": "서울시, 19~29세 50만 명에게 유료 AI 1년 무료 이용권, 1월 4일 오전 10시 신청 시작",
+	"description": "서울시가 청년 50만 명에게 유료 AI를 1년간 무료로 제공하는 청년 AI 성장권의 신청을 1월 4일로 2주 앞당겼습니다. 1998~2008년생이면 1월 29일까지 신청할 수 있고, 50만 명이 넘으면 우선 선발 대상을 뺀 나머지는 선착순입니다.",
+	"publishedAt": "2026-12-24T05:05:24.273Z",
+	"updatedAt": "2026-12-24T04:17:52.547+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-seoul-youth-ai/8a9fbba8975ae7dca3606aeb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "청년 AI 성장권을 설명하는 피프티피프티 키나 (서울시)",
+			"caption": [
+				{
+					"text": "청년 AI 성장권을 설명하는 피프티피프티 키나 (서울시)"
+				}
+			],
+			"poster": "/blog/2026-12-24-seoul-youth-ai/f1d1b27e173fce6b86b2abb4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울에 사는 19~29세라면 유료 AI를 1년 동안 무료로 쓸 수 있습니다. 신청은 1월 4일 오전 10시에 시작합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울시가 12월 24일 '청년 AI 성장권'의 신청 시작일을 1월 18일에서 2주 앞당겼습니다. 1998~2008년생 50만 명에게 상용 AI의 유료 기능을 쓸 수 있는 전용 계정을 주는 사업이고, 이용 기간은 2027년 2월부터 2028년 1월까지입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1월 29일 오후 5시까지 청년몽땅정보통에서 신청하면 됩니다. 50만 명이 넘으면 기초생활수급자 등 사회배려청년을 먼저 뽑고, 나머지는 선착순입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "청년 AI 성장권 신청 방법 (서울시)",
+			"caption": [
+				{
+					"text": "청년 AI 성장권 신청 방법 (서울시)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "받은 뒤에도 조건이 있습니다. 15일 동안 계정을 활성화하지 않거나 15일 연속 접속하지 않으면, 미리 안내한 뒤 이용권을 회수해 다른 청년에게 줍니다. AI 윤리교육은 쓰기 전에 한 번, 그 뒤로는 분기마다 필수입니다. 이용자의 개인정보는 AI 모델 학습에 쓰지 못하게 막을 계획입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기초생활수급자, 차상위계층, 한부모가족, 장애 청년, 국가보훈대상자는 지금도 우선 신청할 수 있습니다. 자립준비청년과 가족돌봄청년 등은 1월 4일부터 신청하고, 전담기관에서 자격을 확인받으면 먼저 배정됩니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-seoul-youth-ai/9bfae13285f45c6916910f66.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "한 달 기준 1인당 예산과 ChatGPT 구독료 (서울시, OpenAI)",
+			"caption": [
+				{
+					"text": "한 달 기준 1인당 예산과 ChatGPT 구독료 (서울시, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어떤 AI를 받게 될지는 아직 공개되지 않았습니다. 동아일보에 따르면 서울시는 공개입찰로 기업을 고를 계획입니다. 오세훈 시장은 10월 설명회에서 OpenAI, Google 등과 1인당 월 2.5달러(약 3,300원) 수준을 협의했지만, 9월에 예산이 삭감된 뒤 협상이 어려워졌다고 했습니다(전자신문)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번에 확정된 예산은 266억 원입니다. 50만 명으로 나누면 교육 비용까지 합쳐 1인당 한 달 약 4,400원입니다. ChatGPT Go는 월 1만 3,000원, Plus는 월 2만 9,000원입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울시가 9~10월에 한 수요조사에서 19~29세 응답자 3,817명 중 39.2%는 이미 자기 돈으로 유료 AI를 구독하고 있었습니다. 구독하지 않는 청년의 75.4%는 비용이 부담된다고 답했습니다(19~39세 기준)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어떤 AI가 될지 모르는 상태에서 신청을 받는 점은 아쉽습니다. 그래도 이미 구독료를 내는 청년이 이만큼 많다면, 선착순 자리는 생각보다 빨리 찰 수도 있을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "신청: "
+				},
+				{
+					"text": "청년몽땅정보통",
+					"href": "https://youth.seoul.go.kr/youthConts.do?key=2608240001&sc_pbancSeCd=033"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "서울시 보도자료 (12월 24일)",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472850"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "서울시 보도자료 (12월 17일)",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472380"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "수요조사 결과 (서울시, 10월 27일)",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=468926"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "동아일보",
+					"href": "https://www.donga.com/news/Society/article/all/20261206/135149372/1"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "전자신문",
+					"href": "https://www.etnews.com/20261027000281"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "키나 설명 영상 (서울시)",
+					"href": "https://www.youtube.com/watch?v=tbnP7gMWYRw"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "청년 AI 성장권을 설명하는 피프티피프티 키나 (서울시)",
+			"url": "/blog/2026-12-24-seoul-youth-ai/f1d1b27e173fce6b86b2abb4.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "청년 AI 성장권 신청 방법 (서울시)",
+			"url": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "한 달 기준 1인당 예산과 ChatGPT 구독료 (서울시, OpenAI)",
+			"url": "/blog/2026-12-24-seoul-youth-ai/9bfae13285f45c6916910f66.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-seoul-youth-ai",
+		"bodySha256": "e6183a81a5923dcbae9d65767421d6ec6dd31fb9b5cd6732293ae151bf4fd264",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T04:17:52.547+00:00"
+	}
+}
