@@ -33,3 +33,6 @@ vite.config.ts.timestamp-*
 /static/blog/*
 !/static/blog/2026-11-27-the-judgment-layer/
 /static/blog/2026-11-27-the-judgment-layer/*.png
+
+# Small cover copies, written by the deploy before each build (src/lib/server/blog.ts)
+/src/lib/blog/thumbs.generated.json

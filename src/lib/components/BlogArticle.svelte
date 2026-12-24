@@ -21,15 +21,35 @@
 
 	let body = $state<HTMLElement>();
 
-	// The clips that were GIFs on Medium loop on their own; when motion is unwelcome they
-	// stay still, with controls to play them.
+	// The clips play on their own, but only while they are in view: a clip nobody scrolls to is
+	// never downloaded (they are most of the blog's traffic). When motion is unwelcome, or the
+	// browser won't start them by itself (iPhone Low Power Mode), they stay still, with controls.
 	$effect(() => {
 		// Read data.html so this runs again when the page moves on to another post.
-		if (!body || !data.html || !matchMedia(REDUCED_MOTION).matches) return;
-		for (const video of body.querySelectorAll('video')) {
-			video.pause();
-			video.controls = true;
+		if (!body || !data.html) return;
+		const videos = [...body.querySelectorAll('video')];
+		if (matchMedia(REDUCED_MOTION).matches) {
+			for (const video of videos) video.controls = true;
+			return;
 		}
+		const observer = new IntersectionObserver(
+			(entries) => {
+				for (const { target, isIntersecting } of entries) {
+					const video = target as HTMLVideoElement;
+					if (!isIntersecting) video.pause();
+					else if (!video.controls) {
+						video.muted = true;
+						video.play().catch((error: DOMException) => {
+							// AbortError is our own pause() arriving first, not a refusal.
+							if (error.name === 'NotAllowedError') video.controls = true;
+						});
+					}
+				}
+			},
+			{ rootMargin: '100px 0px' }
+		);
+		for (const video of videos) observer.observe(video);
+		return () => observer.disconnect();
 	});
 
 	// A YouTube video is its thumbnail, linking to YouTube, until it is clicked: then the

@@ -7,7 +7,7 @@ import {
 	englishReadingMinutes,
 	type Translation
 } from '$lib/blog/translation-policy';
-import type { Post, PostSummary } from '$lib/blog/types';
+import type { Picture, Post, PostSummary } from '$lib/blog/types';
 import { isPostFile, mediaUrl } from '$lib/blog/media';
 import legacyMedia from '$lib/blog/legacy-media-sha256.json';
 
@@ -21,6 +21,20 @@ export const posts: Post[] = Object.values(files).sort((a, b) =>
 	a.publishedAt < b.publishedAt ? 1 : -1
 );
 
+// Small copies of the covers, made by the deploy (zerone-dash scripts/blog-thumbs.mjs) right before the
+// build. The file is not in the repository: without it (a local build) the lists show the covers themselves.
+const smallCovers: Record<string, Picture> =
+	Object.values(
+		import.meta.glob<Record<string, Picture>>('/src/lib/blog/thumbs.generated.json', {
+			eager: true,
+			import: 'default'
+		})
+	)[0] ?? {};
+const listPicture = (picture: Picture): Picture => {
+	const small = smallCovers[picture.src] ?? picture;
+	return { ...small, src: mediaUrl(small.src) };
+};
+
 /** What a page shows of a post: its text aside, and nothing of where it came from. */
 export const summarize = (post: Post): PostSummary => ({
 	slug: post.slug,
@@ -33,7 +47,7 @@ export const summarize = (post: Post): PostSummary => ({
 	cover: post.cover && {
 		...post.cover,
 		src: mediaUrl(post.cover.src),
-		thumb: post.cover.thumb && { ...post.cover.thumb, src: mediaUrl(post.cover.thumb.src) }
+		thumb: post.cover.thumb && listPicture(post.cover.thumb)
 	},
 	language: post.language ?? 'ko',
 	draft: post.draft ?? false

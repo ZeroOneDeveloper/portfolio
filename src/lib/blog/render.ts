@@ -90,7 +90,8 @@ function block(entry: Block, options: Options, index: number): string {
 				return `<figure><a href="${src}"><img src="${poster}" width="${entry.width}" height="${entry.height}" alt="${escape(entry.alt)}"></a>${caption(entry.caption, options)}</figure>`;
 			}
 			const label = entry.alt ? ` aria-label="${escape(entry.alt)}"` : '';
-			return `<figure><video src="${src}" poster="${poster}" width="${entry.width}" height="${entry.height}" autoplay muted loop playsinline preload="metadata"${label}></video>${caption(entry.caption, options)}</figure>`;
+			// Nothing of the clip is fetched until it is in view: BlogArticle.svelte plays it then.
+			return `<figure><video src="${src}" poster="${poster}" width="${entry.width}" height="${entry.height}" muted loop playsinline preload="none"${label}></video>${caption(entry.caption, options)}</figure>`;
 		}
 		case 'youtube': {
 			// The thumbnail, linking to the video on YouTube. On the page, a click plays it in
