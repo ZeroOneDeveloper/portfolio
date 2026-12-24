@@ -1,0 +1,235 @@
+{
+	"slug": "2026-12-24-metareal-work-ban",
+	"title": "Japanese AI translation company Metareal imposes a \"work ban\" on all employees, marking down evaluations for hands-on work done without a request",
+	"description": "Metareal, a listed Japanese company, has in principle banned employees from doing work themselves without using AI, effective December 22. People may still do three kinds of work: setting the problem, making judgments, and dealing with people. Doing other work by hand without filing a request lowers an employee's performance evaluation.",
+	"publishedAt": "2026-12-24T08:32:08.170Z",
+	"updatedAt": "2026-12-24T08:10:47.758+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-metareal-work-ban/7c2f93c9a9dd4273abe34294-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What people and AI each do under the \"work ban\" (Metareal)",
+			"caption": [
+				{
+					"text": "What people and AI each do under the \"work ban\" (Metareal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A listed Japanese company has issued a \"work ban\" to all of its employees. Anyone who wants to do a task themselves instead of handing it to AI must first file a request explaining why. Doing it without a request lowers their performance evaluation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI translation company Metareal announced this in a disclosure on December 22. It applies to all employees of Metareal and its subsidiary Rozetta. According to the US outlet Business Insider, the two companies had about 70 employees as of February."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Employees may do three kinds of work themselves. The first is setting the problem, meaning deciding what to solve. The second is judgment, meaning deciding whether to do something and whether the result is good enough as it is. The third is work that involves dealing with people face to face."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-metareal-work-ban/f28c7fd557aa825e4882af40-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The steps required before doing work by hand (Metareal)",
+			"caption": [
+				{
+					"text": "The steps required before doing work by hand (Metareal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Preparing documents, compiling figures, copying information over, filling out application forms, and writing and editing are all AI's work. Employees who need an exception must file a request describing the task and why it cannot be left to AI. They may then do only the task they requested."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI is also handling management work. It checks with the people responsible on the progress of items decided in meetings, and chases them when needed. It also creates videos and tests explaining company policy, and follows up until every employee understands them. It holds one-on-one conversations with employees and analyzes whether their actual work is out of line with what they are good at."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-metareal-work-ban/9f58e783ed656a62f367fde1-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "CEO Junichi Goishi's explanation in the disclosure (Metareal)",
+			"caption": [
+				{
+					"text": "CEO Junichi Goishi's explanation in the disclosure (Metareal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CEO Junichi Goishi himself acknowledged that this is \"quite a rough measure.\" He compared it to the sword hunt in which Toyotomi Hideyoshi confiscated farmers' weapons, and explained that simply repeating \"let's make use of AI\" would never finish the job."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In 2021, the company also introduced an \"English ban,\" which barred employees from using foreign languages and left translation to AI. The group's total headcount fell from 229 in February 2025 to 172 in February 2026."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Metareal said AI is faster than people at this kind of work and produces higher quality, but no figures comparing the two have been released. Its revenue for March through August 2026 fell 14.5% from a year earlier, and its operating loss was ¥107.75 million. One reason given is that customers who used to order simple translations have moved to general-purpose AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If judgment is the work left to people, that judgment comes from the experience of having done the work themselves. For this rule to last, I think the company will also need to decide where new employees will gain that experience."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Disclosure: "
+				},
+				{
+					"text": "Notice on the introduction of the work ban (Metareal, December 22)",
+					"href": "https://www.metareal.jp/download/2026122201.pdf"
+				},
+				{
+					"text": ". See also: "
+				},
+				{
+					"text": "Interim results (Metareal, October 15)",
+					"href": "https://www.metareal.jp/download/2026101501.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Earnings presentation",
+					"href": "https://www.metareal.jp/download/2026101502.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Business Insider",
+					"href": "https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ITmedia",
+					"href": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "coki",
+					"href": "https://coki.jp/article/column/103964/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "What people and AI each do under the \"work ban\" (Metareal)",
+			"url": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The steps required before doing work by hand (Metareal)",
+			"url": "/blog/2026-12-24-metareal-work-ban/ba817ac9ab47d78925b616f8.png"
+		},
+		{
+			"kind": "png",
+			"caption": "CEO Junichi Goishi's explanation in the disclosure (Metareal)",
+			"url": "/blog/2026-12-24-metareal-work-ban/9916cfc2f9a307301b2a276f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-metareal-work-ban",
+	"sourceSha256": "e221e2960754c17f88cde6e397ff21cff18e6f3480a9d3fc93a7a32a041e0b9e",
+	"sourceUpdatedAt": "2026-12-24T08:10:47.758+00:00",
+	"translationPublishedAt": "2026-12-24T08:35:22.304Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T08:35:22.304Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T08:35:51.059Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png",
+				"translated": "/blog/2026-12-24-metareal-work-ban/7c2f93c9a9dd4273abe34294-en.png",
+				"sourceSha256": "abc93c6cdb560ee068e496ffcd6adc8509c95361a2df25cc5e12a50c3e54781f",
+				"translatedSha256": "7c2f93c9a9dd4273abe34294afa0485f365de3a402f6d795e9fc46f06d3a0365"
+			},
+			{
+				"source": "/blog/2026-12-24-metareal-work-ban/ba817ac9ab47d78925b616f8.png",
+				"translated": "/blog/2026-12-24-metareal-work-ban/f28c7fd557aa825e4882af40-en.png",
+				"sourceSha256": "ba817ac9ab47d78925b616f80cd33dfd933192c54924c52f030ce9ebf38a55c9",
+				"translatedSha256": "f28c7fd557aa825e4882af40a43d0cfe21f85421f39ef5d750a08da241386916"
+			},
+			{
+				"source": "/blog/2026-12-24-metareal-work-ban/9916cfc2f9a307301b2a276f.png",
+				"translated": "/blog/2026-12-24-metareal-work-ban/9f58e783ed656a62f367fde1-en.png",
+				"sourceSha256": "9916cfc2f9a307301b2a276f374e7a0d9b3bf5c0c4af3f5b9b36c5ca4a1fe2a3",
+				"translatedSha256": "9f58e783ed656a62f367fde111ff84b9f706facf4766f89f9ac71b1ded3fda18"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
