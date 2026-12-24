@@ -1,0 +1,237 @@
+{
+	"slug": "2026-12-24-seoul-youth-ai",
+	"title": "Seoul to give 500,000 people aged 19 to 29 a free year of paid AI, with applications opening January 4 at 10 a.m.",
+	"description": "Seoul has brought forward applications for its Youth AI Growth Pass by two weeks, to January 4. The program gives 500,000 young people free access to paid AI for one year. Anyone born between 1998 and 2008 can apply until January 29. If more than 500,000 people apply, places outside the priority groups are first come, first served.",
+	"publishedAt": "2026-12-24T05:05:24.273Z",
+	"updatedAt": "2026-12-24T04:17:52.547+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-seoul-youth-ai/8a9fbba8975ae7dca3606aeb.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Keena of FIFTY FIFTY explaining the Youth AI Growth Pass (Seoul Metropolitan Government)",
+			"caption": [
+				{
+					"text": "Keena of FIFTY FIFTY explaining the Youth AI Growth Pass (Seoul Metropolitan Government)"
+				}
+			],
+			"poster": "/blog/2026-12-24-seoul-youth-ai/f1d1b27e173fce6b86b2abb4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you live in Seoul and are aged 19 to 29, you can use paid AI free for a year. Applications open on January 4 at 10 a.m."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 24, the Seoul Metropolitan Government brought forward the start of applications for its Youth AI Growth Pass by two weeks from January 18. The program gives 500,000 people born between 1998 and 2008 dedicated accounts with access to the paid features of commercial AI services. The usage period runs from February 2027 to January 2028."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Applications are open until 5 p.m. on January 29 on Seoul's youth portal, Cheongnyeon Mongttang Jeongbotong. If more than 500,000 people apply, young people in social priority groups, such as basic livelihood security recipients, are selected first. The remaining places are first come, first served."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-seoul-youth-ai/cb8804640e49b2866c37a077-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How to apply for the Youth AI Growth Pass (Seoul Metropolitan Government)",
+			"caption": [
+				{
+					"text": "How to apply for the Youth AI Growth Pass (Seoul Metropolitan Government)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are also conditions after you receive a pass. If you do not activate the account within 15 days, or do not log in for 15 days in a row, the city will give notice, then take the pass back and give it to another young person. AI ethics training is mandatory once before first use and every quarter after that. The city plans to block users' personal data from being used to train AI models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Basic livelihood security recipients, near-poverty households, single-parent families, young people with disabilities and those eligible for national veterans' benefits can already apply as priority applicants. Other groups, including young people leaving care and those caring for family members, can apply from January 4. They are allocated places first once the agency in charge confirms their eligibility."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-seoul-youth-ai/41c233438b60925369e4eb60-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Monthly budget per person and ChatGPT subscription prices (Seoul Metropolitan Government, OpenAI)",
+			"caption": [
+				{
+					"text": "Monthly budget per person and ChatGPT subscription prices (Seoul Metropolitan Government, OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The city has not yet announced which AI people will receive. According to the Dong-A Ilbo, it plans to choose the provider through an open tender. At a briefing in October, Mayor Oh Se-hoon said the city had discussed a price of around $2.50 a month per person with companies including OpenAI and Google, but that negotiations became difficult after the budget was cut in September (ETNews)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The budget now confirmed is ₩26.6 billion. Divided among 500,000 people, that is about ₩4,400 a month per person, including training costs. In Korea, ChatGPT Go costs ₩13,000 a month and Plus costs ₩29,000 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a demand survey the city ran in September and October, 39.2% of the 3,817 respondents aged 19 to 29 were already paying for an AI subscription themselves. Among young people who do not subscribe, 75.4% said the cost was a burden (this figure covers ages 19 to 39)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is a pity that people have to apply without knowing which AI they will get. Still, if this many young people are already paying for subscriptions, I think the first-come, first-served places could fill up sooner than expected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Apply: "
+				},
+				{
+					"text": "Seoul youth portal (Cheongnyeon Mongttang Jeongbotong)",
+					"href": "https://youth.seoul.go.kr/youthConts.do?key=2608240001&sc_pbancSeCd=033"
+				},
+				{
+					"text": ". References: "
+				},
+				{
+					"text": "Seoul Metropolitan Government press release (December 24)",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472850"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Seoul Metropolitan Government press release (December 17)",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472380"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Demand survey results (Seoul Metropolitan Government, October 27)",
+					"href": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=468926"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Dong-A Ilbo",
+					"href": "https://www.donga.com/news/Society/article/all/20261206/135149372/1"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ETNews",
+					"href": "https://www.etnews.com/20261027000281"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Keena's explainer video (Seoul Metropolitan Government)",
+					"href": "https://www.youtube.com/watch?v=tbnP7gMWYRw"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Keena of FIFTY FIFTY explaining the Youth AI Growth Pass (Seoul Metropolitan Government)",
+			"url": "/blog/2026-12-24-seoul-youth-ai/f1d1b27e173fce6b86b2abb4.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How to apply for the Youth AI Growth Pass (Seoul Metropolitan Government)",
+			"url": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Monthly budget per person and ChatGPT subscription prices (Seoul Metropolitan Government, OpenAI)",
+			"url": "/blog/2026-12-24-seoul-youth-ai/9bfae13285f45c6916910f66.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-seoul-youth-ai",
+	"sourceSha256": "c63457acdee215275c2dfb4b1946167070d819f35b2fd59572b574643f293b78",
+	"sourceUpdatedAt": "2026-12-24T04:17:52.547+00:00",
+	"translationPublishedAt": "2026-12-24T05:09:16.885Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T05:09:16.885Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T05:09:35.503Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-seoul-youth-ai/c41daf2c119c2fcf79a691b6.png",
+				"translated": "/blog/2026-12-24-seoul-youth-ai/cb8804640e49b2866c37a077-en.png",
+				"sourceSha256": "c41daf2c119c2fcf79a691b65bbe5c470fd6071b6a7fd847e11863b2715c4cb5",
+				"translatedSha256": "cb8804640e49b2866c37a07759622b1a311bd6b56b9bed5f9f97803aa19a1010"
+			},
+			{
+				"source": "/blog/2026-12-24-seoul-youth-ai/9bfae13285f45c6916910f66.png",
+				"translated": "/blog/2026-12-24-seoul-youth-ai/41c233438b60925369e4eb60-en.png",
+				"sourceSha256": "9bfae13285f45c6916910f668c7929a01d049d3e9f7b2c82663e2fc9014b5c65",
+				"translatedSha256": "41c233438b60925369e4eb6048342cdde1bd36da63e513d8e95bad399be1ac90"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
