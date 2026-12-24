@@ -1,0 +1,195 @@
+{
+	"slug": "2026-12-24-openai-internal-models",
+	"title": "OpenAI, 발표한 적 없는 내부 모델 7개의 점수 공개, 출시된 모델이 같은 점수를 내기까지 평균 58일",
+	"description": "OpenAI가 12월 23일 연구 보고서를 업데이트하며 발표한 적 없는 내부 모델 7개의 점수를 공개했습니다. GPT-5.6이 출시된 날 OpenAI 내부에는 이미 5.1점 더 높은 모델이 있었습니다.",
+	"publishedAt": "2026-12-24T13:22:06.841Z",
+	"updatedAt": "2026-12-24T12:14:50.694+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI 내부 최고 점수와 출시된 모델의 최고 점수 (OpenAI)",
+			"caption": [
+				{
+					"text": "OpenAI 내부 최고 점수와 출시된 모델의 최고 점수 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 발표한 적 없는 내부 모델 7개의 점수를 12월 23일 공개했습니다. 7개 모두 등장할 때마다 OpenAI의 최고 점수를 새로 쓴 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-5.6이 출시된 7월 9일, OpenAI 내부에는 이미 5.1점 더 높은 모델이 있었습니다. GPT-5.5에서 GPT-5.6으로 넘어갈 때 오른 점수는 2.3점이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "점수는 여러 벤치마크를 하나로 합친 OpenAI의 자체 지표 기준입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-internal-models/3bd3c7ec47b4a5e0ff33f54b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "내부 모델 점수를 출시된 모델이 따라잡기까지 걸린 날 (OpenAI)",
+			"caption": [
+				{
+					"text": "내부 모델 점수를 출시된 모델이 따라잡기까지 걸린 날 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "내부 모델이 등장한 날부터 점수가 같거나 더 높은 OpenAI 모델이 출시된 날까지 계산해 보면, 6개는 짧게는 32일, 길게는 86일, 평균 58일이 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 9일 등장한 Gacrux(176.3점)보다 높은 모델은 12월 24일까지 누구나 쓸 수 있게 출시되지 않았습니다. GPT-6.3 Astra가 174.6점이고, 176.9점인 GPT-Ada는 OpenAI가 고른 기업과 연구 기관만 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gacrux 같은 이름은 별 이름에서 딴 별명입니다. 각 모델이 어떤 제품으로 이어졌는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-internal-models/2f8cdc9d4398f9f644a984aa.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "2025년 9.4점, 2026년 22.3점 상승 (OpenAI)",
+			"caption": [
+				{
+					"text": "2025년 9.4점, 2026년 22.3점 상승 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "성능이 오르는 속도도 빨라졌습니다. OpenAI의 최고 점수는 2025년 한 해 동안 9.4점, 2026년에는 12월 1일까지 22.3점 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연구원 한 명이 돌리는 실험은 11월 말 기준으로 2025년 평균의 2.83배입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "중요한 아이디어는 아직 대부분 사람이 냅니다. 설문에 답한 연구원들은 GPT-6 Astra의 핵심 아이디어가 모두 사람에게서 나왔다고 했습니다. 다음 모델인 GPT-6.2 Astra에서는 Codex와 대화하며 발전시킨 아이디어도 있었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "점수에는 오차가 있습니다. 문제 구성에 따라 Gacrux는 170.8~179.2점, GPT-6.3 Astra는 169.5~176.6점까지 달라질 수 있습니다. 표에는 OpenAI가 고른 내부 모델만 들어 있고, 내부 벤치마크도 섞여 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 표에서 지금 누구나 쓸 수 있는 모델 가운데 점수가 가장 높은 것은 Claude Opus 5.6(176.1점)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새 모델이 나올 때마다 놀라지만, 만든 회사 내부에서는 이미 한두 달 전에 넘어선 성능일 때가 많았던 것 같습니다. 샘 올트먼 CEO는 같은 날 안전에 집중하려고 개발 속도를 상당히 늦췄다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고: "
+				},
+				{
+					"text": "OpenAI 보고서 (12월 23일 업데이트)",
+					"href": "https://openai.com/index/research-acceleration-jagged-frontier/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI Voyager",
+					"href": "https://openai.com/index/voyager/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "OpenAI 내부 최고 점수와 출시된 모델의 최고 점수 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "내부 모델 점수를 출시된 모델이 따라잡기까지 걸린 날 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-internal-models/3bd3c7ec47b4a5e0ff33f54b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "2025년 9.4점, 2026년 22.3점 상승 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-internal-models/2f8cdc9d4398f9f644a984aa.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-openai-internal-models",
+		"bodySha256": "938243b14a557ea5c53f4d7cb07e841d579bd63cc34ed31bb10cd9dde0f30ae7",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T12:14:50.694+00:00"
+	}
+}
