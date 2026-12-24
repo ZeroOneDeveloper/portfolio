@@ -1,0 +1,263 @@
+{
+	"slug": "2026-12-24-mckinsey-ai-bill",
+	"title": "맥킨지, 1월부터 9월까지 AI 사용량 30배에 비용은 6배, 상위 1% 직원에게는 CFO가 직접 전화",
+	"description": "맥킨지 직원들의 AI 사용량이 1월부터 9월까지 30배, 비용은 약 6배로 늘었다고 파이낸셜타임스가 보도했습니다. 사용 한도를 정하는 대신 CFO가 상위 1% 직원에게 직접 전화하고, 일에 맞는 저렴한 모델을 쓰도록 교육합니다.",
+	"publishedAt": "2026-12-24T14:22:04.536Z",
+	"updatedAt": "2026-12-24T14:10:47.946+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "맥킨지 직원들의 토큰 사용량과 비용 증가 (파이낸셜타임스, 맥킨지)",
+			"caption": [
+				{
+					"text": "맥킨지 직원들의 토큰 사용량과 비용 증가 (파이낸셜타임스, 맥킨지)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맥킨지가 AI를 가장 많이 쓴 상위 1% 직원에게 전화를 걸어 사용량을 줄일 수 있는지 묻고 있습니다. 전화하는 사람은 최고재무책임자(CFO)와 글로벌 기술 총괄입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "파이낸셜타임스의 12월 23일 보도에 따르면, 맥킨지 직원들의 토큰 사용량은 1월부터 9월까지 30배로, 비용은 약 6배로 늘었습니다. 토큰은 AI가 읽고 쓰는 글의 단위이고, 쓴 만큼 요금이 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사용량은 일부 직원에게 몰려 있습니다. 맥킨지가 공개한 5월 기록에서는 가장 많이 쓴 10%가 전체의 약 65%를 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/110b99a2382d6bd59f0680fa.jpg",
+			"width": 1536,
+			"height": 864,
+			"alt": "AI Wrapped 2026 화면, 시험용 계정 (맥킨지)",
+			"caption": [
+				{
+					"text": "AI Wrapped 2026 화면, 시험용 계정 (맥킨지)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맥킨지는 사용 한도를 정하지 않았습니다. AI를 쓰지 말라는 뜻으로 들릴까 우려해서입니다. 대신 한 달에 1,000달러(약 133만 원) 넘게 쓰는 소수 직원은 따로 확인합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "직원은 자기가 쓴 토큰과 비용을 동료와 비교해 볼 수 있습니다. 올해는 스포티파이 연말 결산처럼 1년 사용 기록을 정리한 'AI Wrapped'도 3만 5,000명 넘는 직원에게 보냈습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부한 화면은 맥킨지가 공개한 시험용 계정입니다. 총비용 2,413.87달러(약 322만 원) 아래에 '고급 추론은 복잡한 일에 아껴 두고, 평범한 초안은 기본 모델로 시작하라'는 조언이 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/4d8c5757f295ac0e2ca493b3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "AI 비용을 로밍 요금에 비유하는 유발 아츠몬 CFO (로이터 통신)",
+			"caption": [
+				{
+					"text": "AI 비용을 로밍 요금에 비유하는 유발 아츠몬 CFO (로이터 통신)"
+				}
+			],
+			"poster": "/blog/2026-12-24-mckinsey-ai-bill/ef16b61fe052cea049907841.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유발 아츠몬 맥킨지 CFO는 7월 로이터 통신 인터뷰에서 AI 비용을 데이터 로밍 요금에 비유했습니다. 비행기 모드를 켜지 않고 비행기를 탄 것처럼, 별 쓸모 없는 일에 가장 비싼 것을 쓰고 있다는 설명입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맥킨지가 사용 기록을 분석한 결과도 비슷했습니다. 습관적으로 최고 성능 모델을 고르거나, 필요 이상으로 많은 자료를 한꺼번에 넣는 경우가 잦았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "성과를 낸 직원도 있었습니다. 한 직원은 AI 에이전트 여러 개로 약 6주 걸리던 인력 계획을 1주 반 정도 만에 끝냈습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/2652591ba6d43bb160d91f9b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "회사별 직원 1인당 AI 사용 비용 기준 (블룸버그, 디인포메이션, 파이낸셜타임스)",
+			"caption": [
+				{
+					"text": "회사별 직원 1인당 AI 사용 비용 기준 (블룸버그, 디인포메이션, 파이낸셜타임스)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맥킨지가 비용을 줄인 방법은 일을 나누는 것이었습니다. 한 내부 앱에서 핵심 추론은 최고 성능 모델이 하고, 나머지는 5~10배 저렴한 모델에 넘겼습니다. 필요한 품질의 약 95%를 유지하면서 비용은 절반 정도로 줄었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한도를 정한 회사도 있습니다. 애플은 일부 엔지니어에게 하루 200달러(약 27만 원), 테슬라는 일주일에 200달러, 우버는 코딩 도구마다 한 달 1,500달러(약 200만 원)로 정했다고 알려졌습니다. 셋 다 승인을 받으면 더 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맥킨지는 앞으로 1년 동안 토큰 비용이 2배로 늘어나는 정도를 목표로 잡았습니다. AI를 덜 쓰는 것이 아니라 비용이 느는 속도를 늦추려는 계획입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사에서 AI를 얼마나 많이 쓰는지 자랑하던 시기는 지나가고, 같은 일을 얼마에 끝냈는지 묻는 시기가 오는 것 같습니다. 아틀라시안 CEO처럼 밤새 수천 달러를 쓴 실수도 허용해야 한다고 보는 회사도 있어, 답은 회사마다 다를 듯싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보도: "
+				},
+				{
+					"text": "Financial Times (12월 23일, 유료)",
+					"href": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "한국경제",
+					"href": "https://www.hankyung.com/article/202612240310i"
+				},
+				{
+					"text": ". 맥킨지 자료: "
+				},
+				{
+					"text": "AI 비용 관리 사례 (11월 23일)",
+					"href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI Wrapped 제작기 (12월 17일)",
+					"href": "https://www.mckinsey.com/about-us/new-at-mckinsey-blog/the-making-of-mckinseys-ai-wrapped"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "Reuters CFO 인터뷰",
+					"href": "https://www.youtube.com/watch?v=1ggIiMNSJJI"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "애플 한도 (The Next Web)",
+					"href": "https://thenextweb.com/news/apple-cuts-employee-ai-token-budgets"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "테슬라 한도 (Electrek)",
+					"href": "https://electrek.co/2026/07/02/tesla-caps-employee-ai-spending-200-week/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "우버 한도 (SmarterX)",
+					"href": "https://smarterx.ai/smarterxblog/ai-token-budgets-uber-microsoft"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "맥킨지 직원들의 토큰 사용량과 비용 증가 (파이낸셜타임스, 맥킨지)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI Wrapped 2026 화면, 시험용 계정 (맥킨지)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/110b99a2382d6bd59f0680fa.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "AI 비용을 로밍 요금에 비유하는 유발 아츠몬 CFO (로이터 통신)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/ef16b61fe052cea049907841.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "회사별 직원 1인당 AI 사용 비용 기준 (블룸버그, 디인포메이션, 파이낸셜타임스)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/2652591ba6d43bb160d91f9b.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-mckinsey-ai-bill",
+		"bodySha256": "55bc80ee167551137be35e0bc21c7f1429fec40411bff518bfd34a59b04db9fc",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T14:10:47.946+00:00"
+	}
+}
