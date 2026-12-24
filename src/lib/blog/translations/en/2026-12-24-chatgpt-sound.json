@@ -1,0 +1,212 @@
+{
+	"slug": "2026-12-24-chatgpt-sound",
+	"title": "OpenAI launches sound generation in ChatGPT, turning text descriptions into sound effects and background music for videos and games",
+	"description": "OpenAI introduced sound generation in ChatGPT and Codex on December 23. From a text description, it creates sound effects, ambient sound, background music and narration in stereo. It is available on all paid plans, including Go, which costs ₩13,000 a month in Korea.",
+	"publishedAt": "2026-12-24T02:42:10.330Z",
+	"updatedAt": "2026-12-24T02:18:01.358+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-chatgpt-sound/fd188a9d765da4ce22c924bb.mp4",
+			"width": 1280,
+			"height": 640,
+			"alt": "Demo of sound effects made with Codex (OpenAI)",
+			"caption": [
+				{
+					"text": "Demo of sound effects made with Codex (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All the sound effects in this video were made by OpenAI's Codex."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI introduced sound generation in ChatGPT and Codex on December 23. You describe the sound you want in text, and it creates sound effects, ambient sound, background music or narration in stereo and adds it to your video or game."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For example, you can say, \"Have gentle rain fall throughout the scene, and add a creak when the door opens.\" If the result falls short, you revise it in words, such as \"Turn the rain down and delay the thunder by 2 seconds.\""
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-chatgpt-sound/c130227beee152a437692b27.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Adding sound to a silent video and revising it (Sulat)",
+			"caption": [
+				{
+					"text": "Adding sound to a silent video and revising it (Sulat)"
+				}
+			],
+			"poster": "/blog/2026-12-24-chatgpt-sound/09141dcdbb0d6efe87bb3c99.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a test that JP Caparas, an OpenAI ambassador, published in the tech outlet Sulat. He gave Codex a silent 6-second dinosaur video and asked it to watch the video and then add sound."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.3 Astra watched the video, chose the sounds of rain, an egg cracking and a parent dinosaur rumbling, and added them in 1 minute 47 seconds. A revision to turn down the rain and add thunder took 50 seconds."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-chatgpt-sound/1d0c0192c804e4a9cab8c629.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "Actual start times of three sounds given set times (Sulat)",
+			"caption": [
+				{
+					"text": "Actual start times of three sounds given set times (Sulat)"
+				}
+			],
+			"poster": "/blog/2026-12-24-chatgpt-sound/c92fc89213530fb057a462c4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also set when a sound plays. In the same test, nine sounds were given set times, as in \"a match at 2 seconds, a cup at 6 seconds, a door at 9.5 seconds.\" All nine landed within 0.2 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, these results come from generating each sound only once. The sound of a motorcycle passing by was about 1 second late at first, and about 1 second early when it was generated again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available on the web and in the desktop app on all paid plans, including Go, which costs ₩13,000 a month in Korea. There is no separate charge, and use counts against your plan's usage limits. In ChatGPT, you need to turn on Work and raise the reasoning level. GPT-6.3, the model used in the test, is available from Plus, which costs ₩29,000 a month in Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It does not support songs with vocals, lyrics, the style of a specific singer or voice cloning. You also cannot upload your own recordings to edit them or remove noise. The sounds it makes carry an inaudible watermark that marks them as AI-generated."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even when you made a video or game with AI, you had to find the sounds elsewhere and line them up one by one. I think that work can now be finished in the same chat window too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Registering background music made this way as your own song is a different matter, though. In Korea, the Korea Music Copyright Association (KOMCA) will accept registrations of songs made with the help of AI from January 4, but songs made only by entering prompts cannot be registered."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "OpenAI help article",
+					"href": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT release notes",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sound System Card",
+					"href": "https://deploymentsafety.openai.com/sound"
+				},
+				{
+					"text": ", Test: "
+				},
+				{
+					"text": "Sulat",
+					"href": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Demo of sound effects made with Codex (OpenAI)",
+			"url": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Adding sound to a silent video and revising it (Sulat)",
+			"url": "/blog/2026-12-24-chatgpt-sound/09141dcdbb0d6efe87bb3c99.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Actual start times of three sounds given set times (Sulat)",
+			"url": "/blog/2026-12-24-chatgpt-sound/c92fc89213530fb057a462c4.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-chatgpt-sound",
+	"sourceSha256": "47196b250d74099f37089fe9e4f8b6d2165ee4efe6c39571d09e7864e1fc5485",
+	"sourceUpdatedAt": "2026-12-24T02:18:01.358+00:00",
+	"translationPublishedAt": "2026-12-24T02:45:16.580Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T02:45:16.580Z"
+	}
+}
