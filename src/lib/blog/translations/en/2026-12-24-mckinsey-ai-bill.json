@@ -1,0 +1,299 @@
+{
+	"slug": "2026-12-24-mckinsey-ai-bill",
+	"title": "McKinsey's CFO personally calls the top 1% of AI users after usage grew 30-fold and costs sixfold from January to September",
+	"description": "AI usage by McKinsey employees grew 30-fold from January to September while costs rose about sixfold, the Financial Times reported. Instead of setting usage limits, the CFO personally calls the top 1% of users, and the firm trains employees to use cheaper models suited to the task.",
+	"publishedAt": "2026-12-24T14:22:04.536Z",
+	"updatedAt": "2026-12-24T14:10:47.946+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/e89dd1ffcbd2f41b3e518183-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Growth in token usage and costs among McKinsey employees (Financial Times, McKinsey)",
+			"caption": [
+				{
+					"text": "Growth in token usage and costs among McKinsey employees (Financial Times, McKinsey)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McKinsey is calling the 1% of employees who use AI the most and asking whether they can cut back. The callers are the chief financial officer (CFO) and the global head of technology."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a December 23 Financial Times report, token usage by McKinsey employees grew 30-fold from January to September, while costs rose about sixfold. Tokens are the units of text that AI reads and writes, and you are billed for what you use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Usage is concentrated among a small group of employees. In May records published by McKinsey, the top 10% of users accounted for about 65% of the total."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/110b99a2382d6bd59f0680fa.jpg",
+			"width": 1536,
+			"height": 864,
+			"alt": "AI Wrapped 2026 screen, test account (McKinsey)",
+			"caption": [
+				{
+					"text": "AI Wrapped 2026 screen, test account (McKinsey)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McKinsey has not set a usage limit. It was concerned that a limit would sound like a message not to use AI. Instead, it checks separately on the small number of employees who spend more than $1,000 a month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Employees can compare their own token usage and costs with those of their colleagues. This year, McKinsey also sent more than 35,000 employees an \"AI Wrapped\", a summary of their year of usage in the style of Spotify's year-end recap."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The attached screen is a test account published by McKinsey. Below a total cost of $2,413.87, it advises saving advanced reasoning for complex work and starting ordinary drafts with the default model."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/4d8c5757f295ac0e2ca493b3.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "CFO Yuval Atsmon comparing AI costs to roaming charges (Reuters)",
+			"caption": [
+				{
+					"text": "CFO Yuval Atsmon comparing AI costs to roaming charges (Reuters)"
+				}
+			],
+			"poster": "/blog/2026-12-24-mckinsey-ai-bill/ef16b61fe052cea049907841.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a July interview with Reuters, McKinsey CFO Yuval Atsmon compared AI costs to data roaming charges. He explained that it is like boarding a plane without turning on airplane mode: people are using the most expensive option for things of little use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McKinsey's own analysis of usage records pointed the same way. Employees often picked the most capable model out of habit, or fed in far more material at once than they needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some employees got real results. One used several AI agents to finish a workforce plan in about a week and a half, work that used to take about six weeks."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-mckinsey-ai-bill/f2dd4a0d8812741144f0bf70-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI spending thresholds per employee by company (Bloomberg, The Information, Financial Times)",
+			"caption": [
+				{
+					"text": "AI spending thresholds per employee by company (Bloomberg, The Information, Financial Times)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McKinsey cut costs by splitting up the work. In one internal app, the most capable model handles the core reasoning, and the rest goes to models that are 5 to 10 times cheaper. The firm says this kept about 95% of the required quality while cutting the cost to about half."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some companies have set limits. Apple reportedly set $200 a day for some engineers, Tesla $200 a week, and Uber $1,500 a month per coding tool. At all three, employees can spend more with approval."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "McKinsey's target for the next year is to keep growth in token costs to about double. The plan is not to use less AI but to slow the pace at which costs rise."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think the period when companies boasted about how much AI they use is passing, and a period of asking how much it cost to get the same work done is coming. Some companies take a different view, such as Atlassian, whose CEO believes even mistakes that burn thousands of dollars overnight should be tolerated, so the answer will probably differ from company to company."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reports: "
+				},
+				{
+					"text": "Financial Times (December 23, paywalled)",
+					"href": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Korea Economic Daily",
+					"href": "https://www.hankyung.com/article/202612240310i"
+				},
+				{
+					"text": ". McKinsey materials: "
+				},
+				{
+					"text": "AI cost management case study (November 23)",
+					"href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "How AI Wrapped was made (December 17)",
+					"href": "https://www.mckinsey.com/about-us/new-at-mckinsey-blog/the-making-of-mckinseys-ai-wrapped"
+				},
+				{
+					"text": ". See also: "
+				},
+				{
+					"text": "Reuters CFO interview",
+					"href": "https://www.youtube.com/watch?v=1ggIiMNSJJI"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Apple's limit (The Next Web)",
+					"href": "https://thenextweb.com/news/apple-cuts-employee-ai-token-budgets"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tesla's limit (Electrek)",
+					"href": "https://electrek.co/2026/07/02/tesla-caps-employee-ai-spending-200-week/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Uber's limit (SmarterX)",
+					"href": "https://smarterx.ai/smarterxblog/ai-token-budgets-uber-microsoft"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Growth in token usage and costs among McKinsey employees (Financial Times, McKinsey)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png"
+		},
+		{
+			"kind": "jpg",
+			"caption": "AI Wrapped 2026 screen, test account (McKinsey)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/110b99a2382d6bd59f0680fa.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "CFO Yuval Atsmon comparing AI costs to roaming charges (Reuters)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/ef16b61fe052cea049907841.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI spending thresholds per employee by company (Bloomberg, The Information, Financial Times)",
+			"url": "/blog/2026-12-24-mckinsey-ai-bill/2652591ba6d43bb160d91f9b.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-mckinsey-ai-bill",
+	"sourceSha256": "77c0f06fabfee0ae56702df94edab9ed06859fd15df6251bdc5b4672fa0ab2a1",
+	"sourceUpdatedAt": "2026-12-24T14:10:47.946+00:00",
+	"translationPublishedAt": "2026-12-24T14:25:20.132Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T14:25:20.132Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T14:25:42.270Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-mckinsey-ai-bill/aaf01d1a6cc2c5de08ae75e9.png",
+				"translated": "/blog/2026-12-24-mckinsey-ai-bill/e89dd1ffcbd2f41b3e518183-en.png",
+				"sourceSha256": "aaf01d1a6cc2c5de08ae75e98d803985f8359d8f06fa26553276f67b37154320",
+				"translatedSha256": "e89dd1ffcbd2f41b3e5181838e64e8f823f13f8e4ea99669317036b00ac0f189"
+			},
+			{
+				"source": "/blog/2026-12-24-mckinsey-ai-bill/110b99a2382d6bd59f0680fa.jpg",
+				"translated": "/blog/2026-12-24-mckinsey-ai-bill/110b99a2382d6bd59f0680fa.jpg",
+				"sourceSha256": "110b99a2382d6bd59f0680fad6e2dd2e62f580f9468e9d7bdf215e44b08ded99",
+				"translatedSha256": "110b99a2382d6bd59f0680fad6e2dd2e62f580f9468e9d7bdf215e44b08ded99"
+			},
+			{
+				"source": "/blog/2026-12-24-mckinsey-ai-bill/2652591ba6d43bb160d91f9b.png",
+				"translated": "/blog/2026-12-24-mckinsey-ai-bill/f2dd4a0d8812741144f0bf70-en.png",
+				"sourceSha256": "2652591ba6d43bb160d91f9ba57ecae187bdac8e0122eb589fa680003249ea7b",
+				"translatedSha256": "f2dd4a0d8812741144f0bf7077bd328c3640519813f605b749297c40eee2cc1e"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
