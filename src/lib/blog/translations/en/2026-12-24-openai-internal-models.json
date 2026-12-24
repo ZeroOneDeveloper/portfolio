@@ -1,0 +1,231 @@
+{
+	"slug": "2026-12-24-openai-internal-models",
+	"title": "OpenAI discloses scores for seven unannounced internal models, which released models took an average of 58 days to match",
+	"description": "OpenAI updated a research report on December 23 and disclosed the scores of seven internal models it had never announced. On the day GPT-5.6 was released, OpenAI already had a model internally that scored 5.1 points higher.",
+	"publishedAt": "2026-12-24T13:22:06.841Z",
+	"updatedAt": "2026-12-24T12:14:50.694+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-internal-models/95b15593d31310b94e6be24d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "OpenAI's top internal score and the top score among its released models (OpenAI)",
+			"caption": [
+				{
+					"text": "OpenAI's top internal score and the top score among its released models (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 23, OpenAI disclosed the scores of seven internal models it had never announced. Each of the seven set a new high score for OpenAI when it appeared."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On July 9, the day GPT-5.6 was released, OpenAI already had a model internally that scored 5.1 points higher. The gain from GPT-5.5 to GPT-5.6 was 2.3 points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The scores are based on OpenAI's own metric, which combines multiple benchmarks into one."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-internal-models/08a1ad1681e9da80c6d99cc6-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Days until a released model caught up with each internal model's score (OpenAI)",
+			"caption": [
+				{
+					"text": "Days until a released model caught up with each internal model's score (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I counted the days from when each internal model appeared to when OpenAI released a model with an equal or higher score. For six of them, it took between 32 and 86 days, with an average of 58."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of December 24, no model scoring higher than Gacrux (176.3 points), which appeared on November 9, had been released for anyone to use. GPT-6.3 Astra scores 174.6, and GPT-Ada, at 176.9, is available only to companies and research institutions selected by OpenAI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Names like Gacrux are nicknames taken from stars. OpenAI has not yet disclosed which product each model led to."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-internal-models/2f8cdc9d4398f9f644a984aa.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gains of 9.4 points in 2025 and 22.3 points in 2026 (OpenAI)",
+			"caption": [
+				{
+					"text": "Gains of 9.4 points in 2025 and 22.3 points in 2026 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The pace of improvement has also picked up. OpenAI's top score rose 9.4 points over the whole of 2025, and 22.3 points in 2026 through December 1."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of the end of November, the number of experiments run per researcher was 2.83 times the 2025 average."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Most of the important ideas still come from people. Researchers who responded to a survey said the key ideas behind GPT-6 Astra all came from humans. For the next model, GPT-6.2 Astra, they said some ideas were developed in conversation with Codex."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The scores have a margin of error. Depending on the mix of problems, Gacrux could fall anywhere from 170.8 to 179.2 points, and GPT-6.3 Astra from 169.5 to 176.6. The table includes only the internal models OpenAI chose, and internal benchmarks are part of the mix."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the same table, the highest-scoring model that anyone can use today is Claude Opus 5.6 (176.1 points)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Each new model surprises me, but it seems the company that built it had often already passed that level internally a month or two earlier. CEO Sam Altman said the same day that OpenAI had slowed development considerably to focus on safety."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reference: "
+				},
+				{
+					"text": "OpenAI report (updated December 23)",
+					"href": "https://openai.com/index/research-acceleration-jagged-frontier/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI Voyager",
+					"href": "https://openai.com/index/voyager/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "OpenAI's top internal score and the top score among its released models (OpenAI)",
+			"url": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Days until a released model caught up with each internal model's score (OpenAI)",
+			"url": "/blog/2026-12-24-openai-internal-models/3bd3c7ec47b4a5e0ff33f54b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Gains of 9.4 points in 2025 and 22.3 points in 2026 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-internal-models/2f8cdc9d4398f9f644a984aa.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-openai-internal-models",
+	"sourceSha256": "b6228a7d678c1cc3ab38ae230ea55d9d94d80d12690eff197e7edd4903f2a717",
+	"sourceUpdatedAt": "2026-12-24T12:14:50.694+00:00",
+	"translationPublishedAt": "2026-12-24T13:24:45.226Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T13:24:45.226Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T13:25:04.863Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-openai-internal-models/00da0ace89faf28a8afc5c8b.png",
+				"translated": "/blog/2026-12-24-openai-internal-models/95b15593d31310b94e6be24d-en.png",
+				"sourceSha256": "00da0ace89faf28a8afc5c8bc0da88484a3aff7448e45b3f3c58b27a6b3bfcd6",
+				"translatedSha256": "95b15593d31310b94e6be24da430f72c7dbbc54646619813f6908597ef7405c9"
+			},
+			{
+				"source": "/blog/2026-12-24-openai-internal-models/3bd3c7ec47b4a5e0ff33f54b.png",
+				"translated": "/blog/2026-12-24-openai-internal-models/08a1ad1681e9da80c6d99cc6-en.png",
+				"sourceSha256": "3bd3c7ec47b4a5e0ff33f54ba6f9a3589c7596f28f9c7134fde48e7cb0926274",
+				"translatedSha256": "08a1ad1681e9da80c6d99cc6e4ba6c78805d35f596569ba5e1c70b03dd068c45"
+			},
+			{
+				"source": "/blog/2026-12-24-openai-internal-models/2f8cdc9d4398f9f644a984aa.png",
+				"translated": "/blog/2026-12-24-openai-internal-models/2f8cdc9d4398f9f644a984aa.png",
+				"sourceSha256": "2f8cdc9d4398f9f644a984aa5805408caf3d85e78caf830ab01233948e8df34a",
+				"translatedSha256": "2f8cdc9d4398f9f644a984aa5805408caf3d85e78caf830ab01233948e8df34a"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
