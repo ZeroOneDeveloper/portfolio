@@ -1,0 +1,215 @@
+{
+	"slug": "2026-12-24-gpt-ada-animation",
+	"title": "OpenAI, GPT-Ada로 만든 2분 애니메이션 공개, 날씨부터 공룡 뿔까지 말 한마디로 수정",
+	"description": "OpenAI가 12월 23일 GPT-Ada로 만든 애니메이션과 작업 과정을 공개했습니다. 완성된 영상을 바로 뽑는 대신 캐릭터, 배경, 카메라를 3D로 하나씩 만들어서, 날씨나 공룡의 뿔만 말로 따로 고칠 수 있습니다.",
+	"publishedAt": "2026-12-24T00:42:07.351Z",
+	"updatedAt": "2026-12-24T00:20:50.032+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/7ceb988f63aef868e238f079.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "GPT-Ada로 만든 애니메이션 모음 (OpenAI)",
+			"caption": [
+				{
+					"text": "GPT-Ada로 만든 애니메이션 모음 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 2분짜리 애니메이션은 사람과 OpenAI의 AI 모델 GPT-Ada가 함께 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 23일 공개한 작업 과정을 보면, GPT-Ada는 영상을 통째로 뽑아 주는 AI와 다르게 일합니다. 코드를 쓰고 전문가용 3D 도구를 다뤄서 캐릭터, 배경, 카메라 움직임을 하나씩 만듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래서 장면을 완성한 뒤에도 조명이나 캐릭터가 웃는 타이밍만 따로 고칠 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/22458275ae37db4d1d805c5b.mp4",
+			"width": 1920,
+			"height": 1010,
+			"alt": "프롬프트 11개로 바꾼 공룡 장면 (OpenAI)",
+			"caption": [
+				{
+					"text": "프롬프트 11개로 바꾼 공룡 장면 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/28bbcb341dbcc02884d9d776.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부 영상은 장면 하나에 요청 11개를 차례로 넣은 결과입니다. \"폭풍우를 불러와 줘\"라고 하면 날씨가 바뀌고, \"공룡에게 뿔 세 개를 달아 줘\"라고 하면 공룡이 트리케라톱스가 됩니다. 마지막 요청은 \"공룡을 기계로 바꿔 줘\"입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대화로 계속 다듬어도 되고, 중간에 사람이 이어받아 손으로 고쳐도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/e886ebde760c6e3978b97272.mp4",
+			"width": 1600,
+			"height": 960,
+			"alt": "단편 「The Real Prize」의 3D 뼈대와 완성 화면 (OpenAI)",
+			"caption": [
+				{
+					"text": "단편 「The Real Prize」의 3D 뼈대와 완성 화면 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/445c06576a285a744cf85816.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "왼쪽이 3D 뼈대, 오른쪽이 완성된 화면입니다. OpenAI는 이런 단편 42편을 뼈대와 함께 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "움직임과 빛도 물리 계산을 거칩니다. 붉은 스카프가 바람에 날려 산양의 뿔에 걸리는 장면은 천의 움직임을 처음부터 끝까지 시뮬레이션했고, 번개가 구름을 비추는 장면에는 빛의 경로를 1,200만 개 넘게 계산했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-gpt-ada-animation/8755385055aea1a9a65eda46.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "소리 55개를 넣은 단편 「The Manta Express」 (OpenAI)",
+			"caption": [
+				{
+					"text": "소리 55개를 넣은 단편 「The Manta Express」 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-gpt-ada-animation/a6ad26a87f5af5b16078faf9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소리도 장면에 맞춰 만듭니다. 이 30초 영상에는 가오리의 날갯짓, 전차 바퀴, 아이의 웃음까지 소리 55개가 화면의 움직임에 맞춰 들어갔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프롬프트로 다른 소리를 시험해 보고, 세부는 손으로 조절할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 아직 누구나 쓸 수 있는 모델은 아닙니다. GPT-Ada는 OpenAI가 고른 기업과 연구 기관만 Voyager 프로그램으로 씁니다. 이번 애니메이션에 시간과 비용이 얼마나 들었는지도 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "말 한마디로 장면을 고칠 수 있게 되면, 결과물의 차이는 어디를 어떻게 고칠지 아는 사람에게서 나올 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Animating worlds (OpenAI)",
+					"href": "https://openai.com/index/animating-worlds/"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "OpenAI Voyager",
+					"href": "https://openai.com/index/voyager/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Inven Global",
+					"href": "https://www.invenglobal.com/articles/30422/make-the-dinosaur-mechanical-openai-shows-how-gpt-ada-animates-editable-worlds"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-Ada로 만든 애니메이션 모음 (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/2c57c697c7dc2870aeb81d3b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "프롬프트 11개로 바꾼 공룡 장면 (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/28bbcb341dbcc02884d9d776.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "단편 「The Real Prize」의 3D 뼈대와 완성 화면 (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/445c06576a285a744cf85816.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "소리 55개를 넣은 단편 「The Manta Express」 (OpenAI)",
+			"url": "/blog/2026-12-24-gpt-ada-animation/a6ad26a87f5af5b16078faf9.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-gpt-ada-animation",
+		"bodySha256": "7788b88134723dd183a9b064b1317615355f9c407763e0c7e38c30d0929374cd",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T00:20:50.032+00:00"
+	}
+}
