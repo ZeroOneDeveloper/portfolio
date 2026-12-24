@@ -1,0 +1,204 @@
+{
+	"slug": "2026-12-24-chatgpt-sound",
+	"title": "ChatGPT 사운드 생성 출시, 설명만 하면 영상과 게임에 넣을 효과음부터 배경 음악까지",
+	"description": "OpenAI가 12월 23일 ChatGPT와 Codex에 사운드 생성 기능을 도입했습니다. 글로 설명하면 효과음, 주변 소리, 배경 음악, 내레이션을 스테레오로 만들고, 월 1만 3,000원인 Go를 포함한 모든 유료 요금제에서 쓸 수 있습니다.",
+	"publishedAt": "2026-12-24T02:42:10.330Z",
+	"updatedAt": "2026-12-24T02:18:01.358+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-chatgpt-sound/fd188a9d765da4ce22c924bb.mp4",
+			"width": 1280,
+			"height": 640,
+			"alt": "Codex로 효과음을 만든 데모 (OpenAI)",
+			"caption": [
+				{
+					"text": "Codex로 효과음을 만든 데모 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 영상의 효과음은 모두 OpenAI의 Codex가 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 23일 ChatGPT와 Codex에 사운드 생성 기능을 도입했습니다. 듣고 싶은 소리를 글로 설명하면 효과음, 주변 소리, 배경 음악, 내레이션을 스테레오로 만들어 영상이나 게임에 넣어 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예를 들어 \"장면 내내 잔잔한 비가 내리고, 문이 열릴 때 삐걱거리는 소리를 넣어 줘\"라고 하면 됩니다. 결과가 아쉬우면 \"빗소리를 줄이고 천둥은 2초 늦춰 줘\"처럼 말로 고칩니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-chatgpt-sound/c130227beee152a437692b27.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "무성 영상에 소리를 넣고 고친 과정 (Sulat)",
+			"caption": [
+				{
+					"text": "무성 영상에 소리를 넣고 고친 과정 (Sulat)"
+				}
+			],
+			"poster": "/blog/2026-12-24-chatgpt-sound/09141dcdbb0d6efe87bb3c99.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI 앰배서더인 JP Caparas가 기술 매체 Sulat에 공개한 테스트입니다. 소리 없는 6초짜리 공룡 영상을 Codex에 주고, 보고 나서 소리를 넣어 달라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.3 Astra가 영상을 보고 빗소리, 알 깨지는 소리, 부모 공룡이 그르렁거리는 소리를 골라 1분 47초 만에 입혔습니다. 빗소리를 줄이고 천둥을 넣는 수정에는 50초가 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-chatgpt-sound/1d0c0192c804e4a9cab8c629.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "시각을 정해 준 소리 3개의 실제 시작 시각 (Sulat)",
+			"caption": [
+				{
+					"text": "시각을 정해 준 소리 3개의 실제 시작 시각 (Sulat)"
+				}
+			],
+			"poster": "/blog/2026-12-24-chatgpt-sound/c92fc89213530fb057a462c4.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소리가 날 시각도 정할 수 있습니다. 같은 테스트에서 \"2초에 성냥, 6초에 컵, 9.5초에 문\"처럼 시각을 정해 준 소리 9개가 모두 0.2초 안에 맞았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 한 번씩만 만들어 본 결과입니다. 앞을 지나가는 오토바이 소리는 처음에 1초쯤 늦었고, 다시 만들자 1초쯤 빨랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "월 1만 3,000원인 Go를 포함한 모든 유료 요금제에서 웹과 데스크톱 앱으로 쓸 수 있습니다. 따로 결제하지 않고 요금제 사용량에서 차감됩니다. ChatGPT에서는 Work를 켜고 추론 수준을 높여야 합니다. 테스트에 쓴 GPT-6.3은 월 2만 9,000원인 Plus부터 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "노래와 가사, 특정 가수의 스타일, 목소리 복제는 지원하지 않습니다. 가진 녹음을 올려 편집하거나 잡음을 지울 수도 없습니다. 만든 소리에는 AI로 만들었다는 표시가 귀에 들리지 않는 워터마크로 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상이나 게임을 AI로 만들어도 소리는 다른 곳에서 구해 와 하나씩 맞춰야 했는데, 이제 그 일도 같은 대화창에서 끝낼 수 있을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 이렇게 만든 배경 음악을 내 곡으로 등록하는 건 다른 문제입니다. 한국음악저작권협회는 1월 4일부터 AI 활용곡도 등록받지만, 프롬프트만 넣어 만든 곡은 등록할 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "OpenAI 도움말",
+					"href": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChatGPT 릴리스 노트",
+					"href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sound System Card",
+					"href": "https://deploymentsafety.openai.com/sound"
+				},
+				{
+					"text": ", 테스트: "
+				},
+				{
+					"text": "Sulat",
+					"href": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Codex로 효과음을 만든 데모 (OpenAI)",
+			"url": "/blog/2026-12-24-chatgpt-sound/89a4bba32bdf2d917e8fc053.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "무성 영상에 소리를 넣고 고친 과정 (Sulat)",
+			"url": "/blog/2026-12-24-chatgpt-sound/09141dcdbb0d6efe87bb3c99.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "시각을 정해 준 소리 3개의 실제 시작 시각 (Sulat)",
+			"url": "/blog/2026-12-24-chatgpt-sound/c92fc89213530fb057a462c4.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-chatgpt-sound",
+		"bodySha256": "d548f5132bd4bb5a1beec86d89fca15d4d6d9824b5edd129db556e944c4f4638",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T02:18:01.358+00:00"
+	}
+}
