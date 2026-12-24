@@ -1,0 +1,230 @@
+{
+	"slug": "2026-12-24-altman-ai-agency",
+	"title": "Sam Altman proposes a US federal agency to cap how much smarter than humans AI can become",
+	"description": "On December 23, OpenAI CEO Sam Altman proposed creating a US federal agency to oversee the most advanced AI. AI above a set capability threshold would first need evidence that it is safe, and later there would also be a cap on AI intelligence relative to humans.",
+	"publishedAt": "2026-12-24T01:12:03.478Z",
+	"updatedAt": "2026-12-24T00:20:50.03+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-altman-ai-agency/41a80124c98a18b17ee37e44-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The US federal AI agency Altman proposed (based on TechCrunch and SiliconANGLE reports)",
+			"caption": [
+				{
+					"text": "The US federal AI agency Altman proposed (based on TechCrunch and SiliconANGLE reports)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sam Altman, CEO of ChatGPT maker OpenAI, has proposed creating a government agency that would set a cap on how much smarter than humans AI can become."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 23, Altman said that models are now smarter than people in several important ways, and that the US federal government needs to step in."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The proposal targets the small number of companies building the most advanced AI. To build AI above a set capability threshold, they would first have to present evidence that it is safe, and the agency would also directly inspect the development process inside the companies. Altman says the cap on intelligence could be raised as human capabilities grow."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-altman-ai-agency/1181d524653edfd9b23efc67-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Number of AI agents OpenAI had working together (OpenAI)",
+			"caption": [
+				{
+					"text": "Number of AI agents OpenAI had working together (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Altman said OpenAI has voluntarily slowed its own development considerably to focus on safety and security. Material OpenAI published on December 22 includes an example."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the math research it announced on September 8, about 10,000 AI agents exchanged ideas on a message board. OpenAI halted experiments of this scale two days later, then restarted about six weeks after that with 64 agents and scaled up to 2,048."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-altman-ai-agency/24c2c8d3b3b606189baa7b14.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Sam Altman at a US Senate hearing in May 2023 (US Senate, CNBC broadcast)",
+			"caption": [
+				{
+					"text": "Sam Altman at a US Senate hearing in May 2023 (US Senate, CNBC broadcast)"
+				}
+			],
+			"poster": "/blog/2026-12-24-altman-ai-agency/115ba6be84f4b95c49f4d43d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Altman also called for a new agency at a US Senate hearing in May 2023. That agency would license AI development above a certain level and could also revoke those licenses. Asked whether he would run it himself, he answered, \"I love my current job.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Three and a half years ago, the proposal was to decide who may develop AI. This time, it extends to deciding how smart AI may become."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What number would define the cap, and when the agency would be created, have not been disclosed. Creating a new agency would also require legislation from the US Congress. A day earlier, the White House sent federal agencies guidance telling them to address AI harms under existing law, and it included no new obligations."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because a company that would be subject to the rules is the one proposing them first, I think we should also watch whether they end up favoring the companies that are already ahead."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "References: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "SiliconANGLE",
+					"href": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI, safety evidence update (December 22)",
+					"href": "https://openai.com/index/openai-safety-cases-update/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OpenAI, humans should control the future (November 30)",
+					"href": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Government Executive, White House guidance",
+					"href": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "2023 hearing video",
+					"href": "https://www.youtube.com/watch?v=fP5YdyjTfG0"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The US federal AI agency Altman proposed (based on TechCrunch and SiliconANGLE reports)",
+			"url": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Number of AI agents OpenAI had working together (OpenAI)",
+			"url": "/blog/2026-12-24-altman-ai-agency/6ab9fccb1113816f229d7290.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Sam Altman at a US Senate hearing in May 2023 (US Senate, CNBC broadcast)",
+			"url": "/blog/2026-12-24-altman-ai-agency/115ba6be84f4b95c49f4d43d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-altman-ai-agency",
+	"sourceSha256": "6cccb353c4bbd8dedc4204f1fdc427de4384b6968d498db30319aefc7b85229f",
+	"sourceUpdatedAt": "2026-12-24T00:20:50.03+00:00",
+	"translationPublishedAt": "2026-12-24T01:18:30.621Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T01:18:30.621Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T01:18:47.737Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-altman-ai-agency/2561a3c6dc650065d4bf22e1.png",
+				"translated": "/blog/2026-12-24-altman-ai-agency/41a80124c98a18b17ee37e44-en.png",
+				"sourceSha256": "2561a3c6dc650065d4bf22e1c84dc693e0d4c3f0d2a8d29e10d6e09a451338a1",
+				"translatedSha256": "41a80124c98a18b17ee37e4446d5595ba25f073cc8acf8c1367e529838fd2fb9"
+			},
+			{
+				"source": "/blog/2026-12-24-altman-ai-agency/6ab9fccb1113816f229d7290.png",
+				"translated": "/blog/2026-12-24-altman-ai-agency/1181d524653edfd9b23efc67-en.png",
+				"sourceSha256": "6ab9fccb1113816f229d729000b85b476e2d8062dd86e6c05a240a8f20369a8a",
+				"translatedSha256": "1181d524653edfd9b23efc67c1bc8e7882c195fedc59d0471469c8fe1d3f02fd"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
