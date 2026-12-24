@@ -1,0 +1,225 @@
+{
+	"slug": "2026-12-24-xqc-game-clone",
+	"title": "유명 스트리머 xQc, 1인 개발자가 1년 넘게 만든 게임의 첫 구간을 Claude로 20분 만에 모방",
+	"description": "트위치 팔로워 1,200만 명의 스트리머 xQc가 12월 21일 방송에서 미출시 인디게임 Basement to the Sky와 비슷한 게임을 Claude로 약 20분 만에 만들었습니다. 원작 개발자는 데모를 공개하는 일이 위험해졌다고 말합니다.",
+	"publishedAt": "2026-12-24T03:12:03.107Z",
+	"updatedAt": "2026-12-24T02:18:01.399+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-xqc-game-clone/e98f27946f3b01e70a94b6e7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "xQc가 방송에서 AI로 만든 로켓 게임 (Reddit)",
+			"caption": [
+				{
+					"text": "xQc가 방송에서 AI로 만든 로켓 게임 (Reddit)"
+				}
+			],
+			"poster": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "트위치 팔로워가 1,200만 명이 넘는 스트리머 xQc가 12월 21일 방송에서, 아직 출시되지 않은 인디게임과 비슷한 게임을 Claude로 만들었습니다. 약 20분 걸렸습니다(게임 매체 GameDaily)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원작은 지하실에서 로켓을 만들어 쏘아 올리는 게임 Basement to the Sky입니다. 대학을 휴학한 1인 개발자 June이 1년 넘게 만들고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "xQc는 원작의 스팀 페이지를 보며 \"이 사람 게임을 훔치면 어떨까? 그럼 진짜 미안할 텐데\"라고 말하고는, 출시만 안 하면 된다며 작업을 시작했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-xqc-game-clone/f9afe0725bb12d6261088863.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "원작 Basement to the Sky 데모 예고편 (Orange3000K)",
+			"caption": [
+				{
+					"text": "원작 Basement to the Sky 데모 예고편 (Orange3000K)"
+				}
+			],
+			"poster": "/blog/2026-12-24-xqc-game-clone/97203c4810cd3cdac1d38907.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부 영상이 원작입니다. June은 한국어로 답한 인터뷰에서, xQc가 만든 건 물로켓을 조립해 쏘는 첫 구간뿐이라고 설명했습니다. 원작은 고체 연료를 직접 섞고 달에 착륙하는 데까지 이어집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래도 June은 \"게임 아이디어에는 저작권이 없어서 법적으로 할 수 있는 일이 없다\"며, 데모를 공개하면 출시하기도 전에 콘셉트를 복제당할 위험이 생긴다고 토로했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "xQc는 새 모델을 시험해 본 것이고 출시할 생각은 없다고 밝혔습니다. 원작을 참고하라고 시키지 않았고 에셋도 새로 만들었다며, 무엇을 훔쳤는지 설명해 보라고 맞섰습니다(게임 매체 GamesRadar)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "June도 데모의 배경 음악과 번역, 텍스처 몇 개에는 AI를 썼습니다. 정식 출시 때는 모두 사람이 만든 것으로 바꾸려고 이미 비용을 들이고 있다고 합니다. June은 xQc를 괴롭히지 말아 달라고도 당부했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 10월 말 Claude Code에 \"이름을 바꾸더라도 특정한 기존 게임을 다시 만들지 말라\"는 지침을 넣었습니다. 당시 대상은 Claude Opus 5.5였습니다(게임 매체 PC Gamer)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "xQc의 방송 화면에 나온 모델은 Opus 5.6입니다. 같은 지침이 적용되는지는 아직 알려지지 않았습니다. 다만 방송에 나온 프롬프트에는 원작 이름이 없었고, \"로켓을 만드는 게임\"이라고 설명하는 식이었다고 합니다. 같은 장르의 게임을 만드는 건 지침에서도 허용합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-xqc-game-clone/2d8858a47ef1193b05e89423.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "스팀에 출시된 게임 수 (PC Gamer, SteamDB)",
+			"caption": [
+				{
+					"text": "스팀에 출시된 게임 수 (PC Gamer, SteamDB)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이런 일을 피하려고 데모를 숨기는 개발자도 생겼습니다. Drunken Goddess Reflux는 AI 복제를 걱정해 10월에 공개 데모를 취소하고 비공개 테스트만 거쳤는데, 12월 출시 2주 만에 300만 장이 팔렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올해 스팀에 출시된 게임은 3만 5,000개가 넘습니다. 지난해에는 2만 1,000개였습니다. 스팀을 운영하는 Valve는 출시 심사가 밀리자 2027년 2월 데모 축제를 취소했습니다(PC Gamer)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무료 데모는 이름 없는 개발자가 게임을 알리는 가장 좋은 방법이었는데, 이제는 공개할지부터 고민해야 하는 상황이 된 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "개발자 June의 Reddit 글",
+					"href": "https://www.reddit.com/r/IndieGaming/comments/1yqwd5q/this_is_the_reality_for_solo_indie_devs_right_now/"
+				},
+				{
+					"text": ", 참고: "
+				},
+				{
+					"text": "GameDaily",
+					"href": "https://www.yahoo.com/entertainment/articles/xqc-used-ai-recreate-unreleased-151254932.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "GamesRadar",
+					"href": "https://www.gamesradar.com/games/after-cloning-a-game-live-on-stream-xqc-tells-the-indie-dev-he-plagiarized-that-his-ai-generated-version-is-better-so-you-have-to-lock-in/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PC Gamer",
+					"href": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PC Gamer (Claude 지침)",
+					"href": "https://www.pcgamer.com/gaming-industry/anthropic-updates-claude-to-steer-it-away-from-letting-users-clone-games-following-weeks-of-steam-being-inundated-with-ai-slop/"
+				},
+				{
+					"text": ", 원작: "
+				},
+				{
+					"text": "스팀 페이지",
+					"href": "https://store.steampowered.com/app/4258880/Basement_To_The_Sky/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "xQc가 방송에서 AI로 만든 로켓 게임 (Reddit)",
+			"url": "/blog/2026-12-24-xqc-game-clone/6c1011e189d0e7d5f7b905d9.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "원작 Basement to the Sky 데모 예고편 (Orange3000K)",
+			"url": "/blog/2026-12-24-xqc-game-clone/97203c4810cd3cdac1d38907.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "스팀에 출시된 게임 수 (PC Gamer, SteamDB)",
+			"url": "/blog/2026-12-24-xqc-game-clone/2d8858a47ef1193b05e89423.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-xqc-game-clone",
+		"bodySha256": "87189ad1e5beb61d5a5750e79018c7348bbab8d03395099bce2729c465370131",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T02:18:01.399+00:00"
+	}
+}
