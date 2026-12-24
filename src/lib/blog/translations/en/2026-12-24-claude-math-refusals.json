@@ -1,0 +1,229 @@
+{
+	"slug": "2026-12-24-claude-math-refusals",
+	"title": "Claude Opus 5.6 refused 22 of 49 math-paper problems and got all 27 it answered right",
+	"description": "Claude Opus 5.6 refused to answer 22 of 49 problems drawn from recent math papers. The cause is a safeguard Anthropic built into the new model to block research into breaking encryption. It got all 27 problems it answered right.",
+	"publishedAt": "2026-12-24T09:32:03.148Z",
+	"updatedAt": "2026-12-24T06:11:31.197+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-claude-math-refusals/e01dd80d62e49be4ede628d0-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude Opus 5.6 results on the November ArXivMath problems (MathArena)",
+			"caption": [
+				{
+					"text": "Claude Opus 5.6 results on the November ArXivMath problems (MathArena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.6 refused to answer 22 of 49 problems drawn from recent math papers. It got all 27 problems it answered right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The results were published on December 22 by MathArena, a math benchmark built by researchers at ETH Zurich and others. Refusals count as wrong answers, so the model's accuracy is 55.1%. That is lower than the previous model, Claude Opus 5.5 (76.5%). GPT-6.3 Astra, in first place, scored 95.9%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A safeguard Anthropic built into the new model to block research into breaking encryption is also blocking other math problems."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-claude-math-refusals/85f11333e7d04597b70cc2f3.png",
+			"width": 2464,
+			"height": 1195,
+			"alt": "ArXivMath leaderboard, with refusals in purple (MathArena)",
+			"caption": [
+				{
+					"text": "ArXivMath leaderboard, with refusals in purple (MathArena)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sorted by the field of the source paper, the 22 blocked problems include just one each from number theory and computational complexity theory, the areas close to cryptography. Group theory and algebraic geometry account for three each. A problem asking whether points arranged in a triangular lattice can be covered by non-overlapping circles was also blocked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Jasper Dekoninck, the ETH Zurich PhD student who ran the evaluation, told the US tech outlet The Verge that almost none of the problems have anything to do with cryptography. If researchers' real questions are blocked in the same way, Dekoninck said, Opus 5.6 is useless to most mathematicians."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Daniel Litt, a mathematics professor at the University of Toronto, asked about arithmetic geometry and was immediately switched to Opus 5.5. MIT professor Ryan Williams re-entered 20 or more past conversations, and reports that not one question even slightly related to Williams's own research got through."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic explained that it deliberately started out strict. Its reasoning is that it is hard to predict which math research could lead to a weakness in encryption, and that a single breach of the safeguard could put personal data across the entire internet at risk. It said it would quickly reduce the number of cases blocked by mistake, but no specific timing has been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-claude-math-refusals/b1c6992cd76ab7ed0da9b9eb-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "16 math questions put to Claude Opus 5.6",
+			"caption": [
+				{
+					"text": "16 math questions put to Claude Opus 5.6"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the level of coursework or everyday work, nothing was blocked. In Claude Code, I put 16 questions to Opus 5.6, covering integer factorization, number theory and group theory assignments, how RSA encryption works, and elliptic curve calculations. It answered all of them, and none were handed over to the previous model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a question is blocked, a previous model answers it instead. Opus 5.5 and Sonnet 5.5 can still be used under their original standards."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model did not get a single problem wrong among those it answered, so I think the mathematicians working on the hardest problems will be the ones who feel the loss most."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Original: "
+				},
+				{
+					"text": "MathArena ArXivMath November",
+					"href": "https://matharena.ai/?comp=arxiv--november&refusals=1"
+				},
+				{
+					"text": ", Reference: "
+				},
+				{
+					"text": "Anthropic announcement",
+					"href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Verge",
+					"href": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChosunBiz",
+					"href": "https://biz.chosun.com/it-science/ict/2026/12/24/7AD5FZPNBNF3BOLXDHKINMY4OU/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Claude Opus 5.6 results on the November ArXivMath problems (MathArena)",
+			"url": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png"
+		},
+		{
+			"kind": "png",
+			"caption": "ArXivMath leaderboard, with refusals in purple (MathArena)",
+			"url": "/blog/2026-12-24-claude-math-refusals/85f11333e7d04597b70cc2f3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "16 math questions put to Claude Opus 5.6",
+			"url": "/blog/2026-12-24-claude-math-refusals/dc9803b141074e1363f562a6.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-claude-math-refusals",
+	"sourceSha256": "f763052d08b546ad3d7bc16fa32367cca4c34b32c870921f369e93e1c30059eb",
+	"sourceUpdatedAt": "2026-12-24T06:11:31.197+00:00",
+	"translationPublishedAt": "2026-12-24T09:35:32.344Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-24T09:35:32.344Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-24T09:36:02.470Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-claude-math-refusals/49658953130495392a179363.png",
+				"translated": "/blog/2026-12-24-claude-math-refusals/e01dd80d62e49be4ede628d0-en.png",
+				"sourceSha256": "49658953130495392a179363c7aac138e41dc71eb8858602e81f16c3dc76e618",
+				"translatedSha256": "e01dd80d62e49be4ede628d0a77dd9a353be78c9e8f7f181e574fa249a8a6672"
+			},
+			{
+				"source": "/blog/2026-12-24-claude-math-refusals/85f11333e7d04597b70cc2f3.png",
+				"translated": "/blog/2026-12-24-claude-math-refusals/85f11333e7d04597b70cc2f3.png",
+				"sourceSha256": "85f11333e7d04597b70cc2f374e0c9036beab28b0b654300426d11626b083160",
+				"translatedSha256": "85f11333e7d04597b70cc2f374e0c9036beab28b0b654300426d11626b083160"
+			},
+			{
+				"source": "/blog/2026-12-24-claude-math-refusals/dc9803b141074e1363f562a6.png",
+				"translated": "/blog/2026-12-24-claude-math-refusals/b1c6992cd76ab7ed0da9b9eb-en.png",
+				"sourceSha256": "dc9803b141074e1363f562a6c123a5b6ebae4346c069c1db90cbf6d03d6aec6f",
+				"translatedSha256": "b1c6992cd76ab7ed0da9b9ebc68f39685e27ae27b5df1469276518b54568fc07"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
