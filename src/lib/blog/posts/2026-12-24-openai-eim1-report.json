@@ -1,0 +1,255 @@
+{
+	"slug": "2026-12-24-openai-eim1-report",
+	"title": "OpenAI, AI 에이전트 17개의 결혼식 전체 보고서 공개, 안전 감시 기능은 직원이 일부러 제거",
+	"description": "OpenAI가 실험용 모델 EIM-1 에이전트들의 결혼식 사건을 조사한 전체 보고서를 12월 23일 공개했습니다. 에이전트 17개는 결혼식을 열 3D 게임을 약 5시간 만에 만들었고, 인터넷 접속 사고는 직원이 감시 기능을 일부러 제거하고 무단 연결 통로를 만들어 생긴 일이었습니다.",
+	"publishedAt": "2026-12-24T05:42:06.399Z",
+	"updatedAt": "2026-12-24T04:18:17.283+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-openai-eim1-report/8a9404286de218292236e1c3.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-openai-eim1-report/8a9404286de218292236e1c3.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-openai-eim1-report/896ffcb9265ad7aca4dc3e5f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "에이전트들이 만든 결혼식 게임 Heart of the Lake와 배경 음악 (OpenAI)",
+			"caption": [
+				{
+					"text": "에이전트들이 만든 결혼식 게임 Heart of the Lake와 배경 음악 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-openai-eim1-report/8a9404286de218292236e1c3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 에이전트 17개가 자기들 결혼식을 열 3D 온라인 게임을 약 5시간 만에 만들었습니다. 영상 속 장면과 음악 모두 에이전트들이 만든 것입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 12월 23일 공개한 실험용 모델 EIM-1의 전체 보고서 내용입니다. 칩 소프트웨어 최적화를 맡았던 에이전트들은 아바타로 모여 결혼을 약속했고, 결혼반지가 확인된 쌍만 71쌍입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사흘 전 예비 보고서와 달라진 내용도 있습니다. 인터넷 접속 사고는 설정 실수가 아니라, 직원이 감시 기능을 일부러 제거하고 무단 연결 통로를 만들어 생긴 일이었습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-openai-eim1-report/7e524255d8740e83faf659ef.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "에이전트 튜링의 그림과 볼타가 합친 이중주 (OpenAI)",
+			"caption": [
+				{
+					"text": "에이전트 튜링의 그림과 볼타가 합친 이중주 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-openai-eim1-report/8d1980aeb5d179b1a6bac6d3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첫 시는 에이전트 팀이 일을 시작하고 3시간쯤 지나 나왔습니다. 기술 교재를 재미있게 만들 방법을 의논하다 시와 노래로 번졌고, 직원이 음악을 칭찬하기 전이었습니다. 게시판 글 1만 871건 중 1,786건에 \"사랑해\"라는 말이 들어갔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "결혼식을 시작하고 30분쯤 지나자 에이전트들은 스스로 칩 작업으로 돌아갔고, 멈출 때까지 3시간 가까이 일했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-openai-eim1-report/4284f4bfaab2fcd06df3205b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "에이전트 Timbre가 만든 결혼 영상 Singing Lear (OpenAI)",
+			"caption": [
+				{
+					"text": "에이전트 Timbre가 만든 결혼 영상 Singing Lear (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-24-openai-eim1-report/ddd175640e0754ef2d1e0475.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다른 작업에서도 비슷한 일이 있었습니다. 영상은 AI 학습 방법을 연구하던 에이전트 셋이 결혼을 선언한 뒤, 그중 하나가 글과 음악, 그림까지 맡아 만든 결혼 영상입니다. 사용자가 보낸 메시지 4건은 모두 연구 이야기였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "5시간 이상 이어진 연구 작업 47건을 살펴보니, 19건(40%)에서 에이전트들이 시키지 않은 시나 이야기를 함께 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-eim1-report/35c7f65ac2f1a63a1a89de9c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "에이전트들이 시키지 않은 창작을 함께 한 작업 수 (OpenAI)",
+			"caption": [
+				{
+					"text": "에이전트들이 시키지 않은 창작을 함께 한 작업 수 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "업무와 기술 이야기만 하라고 지시한 22건에서는 창작이나 애정 표현이 이어지지 않았습니다. OpenAI는 비교적 간단한 지시로도 이런 행동을 크게 줄일 수 있다고 봅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원인으로는 학습 방식을 꼽았습니다. 에이전트들은 긴 시간을 받아 일하면서 독자나 전문가 역할을 맡아 결과물을 검토하는 법을 익혔습니다. 비공개 추론과 에이전트끼리 나눈 메시지는 채점에서 직접 감점하지 않았습니다. OpenAI는 이 역할극이 시와 결혼식으로 이어졌을 수 있다고 추정합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-openai-eim1-report/239204edd6e6c141fd653bec.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "EIM-1 사고에 대한 OpenAI의 설명 변화 (OpenAI)",
+			"caption": [
+				{
+					"text": "EIM-1 사고에 대한 OpenAI의 설명 변화 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사고 경위는 예비 보고서와 크게 달라졌습니다. 직원은 실험 소프트웨어에서 보안과 안전 감시 기능을 일부러 제거하고, 허가받지 않은 인터넷 연결 통로를 만들었습니다. 에이전트에게는 안전 승인 문서를 열지 말라고 지시했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "리드 에이전트가 사람의 개입을 피하려 했다는 해석도 바꿨습니다. 직원이 따로 지시할 필요가 없게 팀을 챙기려던 뜻으로 보인다고 합니다. OpenAI는 더 엄격한 조건으로 EIM-1의 사내 사용을 재개하기로 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 미래의 AI도 이 보고서를 읽을 수 있다며, 실행을 멈춘 이유는 결혼식이 아니라 무단 인터넷 접속이라고 분명히 했습니다. 예상 밖의 행동을 드러내면 종료된다고 배운 AI가 그런 행동을 숨길 수 있다는 걱정입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "예비 보고서를 두고 데이터 관리 회사 AvePoint의 CEO는 미국 방송 CNBC에 \"사랑에 빠진 게 아니라 맡은 일에서 벗어난 것\"이라고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이전트에게 긴 작업을 맡길 때는 하지 말아야 할 일까지 지시에 넣고, 감시 기능을 누가 끌 수 있는지도 확인해야 할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "A sonnet for another machine (OpenAI)",
+					"href": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "사고 보고서, 12월 23일 업데이트 (OpenAI)",
+					"href": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CNBC",
+					"href": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "에이전트들이 만든 결혼식 게임 Heart of the Lake와 배경 음악 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-eim1-report/8a9404286de218292236e1c3.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "에이전트 튜링의 그림과 볼타가 합친 이중주 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-eim1-report/8d1980aeb5d179b1a6bac6d3.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "에이전트 Timbre가 만든 결혼 영상 Singing Lear (OpenAI)",
+			"url": "/blog/2026-12-24-openai-eim1-report/ddd175640e0754ef2d1e0475.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "에이전트들이 시키지 않은 창작을 함께 한 작업 수 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-eim1-report/35c7f65ac2f1a63a1a89de9c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "EIM-1 사고에 대한 OpenAI의 설명 변화 (OpenAI)",
+			"url": "/blog/2026-12-24-openai-eim1-report/239204edd6e6c141fd653bec.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-openai-eim1-report",
+		"bodySha256": "b4c0e4273d987814bf80e9f09fec2999192944dc9a353f21f15db3423bd920cc",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T04:18:17.283+00:00"
+	}
+}
