@@ -1,0 +1,199 @@
+{
+	"slug": "2026-12-24-metareal-work-ban",
+	"title": "일본 AI 번역 회사 메타리얼, 전 직원 '작업 금지령' 시행, 신청 없이 직접 작업하면 인사평가 감점",
+	"description": "일본 상장사 메타리얼이 12월 22일부터 직원이 AI를 쓰지 않고 직접 작업하는 것을 원칙적으로 금지했습니다. 사람이 해도 되는 일은 과제 설정, 판단, 대인 업무 세 가지이고, 신청 없이 직접 작업하면 인사평가에서 감점합니다.",
+	"publishedAt": "2026-12-24T08:32:08.170Z",
+	"updatedAt": "2026-12-24T08:10:47.758+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "'작업 금지령'에서 사람과 AI가 하는 일 (메타리얼)",
+			"caption": [
+				{
+					"text": "'작업 금지령'에서 사람과 AI가 하는 일 (메타리얼)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일본의 한 상장사가 전 직원에게 '작업 금지령'을 내렸습니다. AI에 맡기지 않고 직접 하려면 이유를 써서 먼저 신청해야 하고, 신청 없이 하면 인사평가에서 감점합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 번역 회사 메타리얼이 12월 22일 공시한 내용입니다. 메타리얼과 자회사 로제타의 전 직원이 대상이고, 미국 매체 Business Insider에 따르면 두 회사 직원은 2월 기준 약 70명입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "직원이 직접 해도 되는 일은 세 가지입니다. 무엇을 풀지 정하는 과제 설정, 할지 말지와 이대로 괜찮은지를 정하는 판단, 사람을 직접 마주하는 대인 업무입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-metareal-work-ban/ba817ac9ab47d78925b616f8.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "직접 작업하려면 거쳐야 하는 순서 (메타리얼)",
+			"caption": [
+				{
+					"text": "직접 작업하려면 거쳐야 하는 순서 (메타리얼)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "자료 작성, 집계, 옮겨 적기, 신청서, 글쓰기와 고치기는 모두 AI의 일입니다. 예외가 필요하면 작업 내용과 AI에 맡길 수 없는 이유를 써서 신청하고, 신청한 작업만 직접 할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "관리 업무도 AI가 맡고 있습니다. 회의에서 정한 일이 얼마나 진행됐는지 담당자에게 확인하고 독촉합니다. 회사 방침을 설명하는 영상과 시험도 만들어 전 직원이 이해할 때까지 챙기고, 직원과 일대일로 대화해 잘하는 일과 실제 업무가 어긋나는지도 분석합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-metareal-work-ban/9916cfc2f9a307301b2a276f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "공시에 실린 고이시 준이치 대표의 설명 (메타리얼)",
+			"caption": [
+				{
+					"text": "공시에 실린 고이시 준이치 대표의 설명 (메타리얼)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "고이시 준이치 대표도 \"꽤 난폭한 조치\"라고 인정했습니다. 도요토미 히데요시가 농민의 무기를 거둬들인 칼 몰수령에 비유하면서, 'AI를 활용합시다'라는 말만 계속해서는 끝이 나지 않는다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 회사는 2021년에도 직원이 외국어를 쓰지 못하게 하고 번역을 AI에 맡기는 '영어 금지령'을 시행했습니다. 그룹 전체 직원은 2025년 2월 229명에서 2026년 2월 172명으로 줄었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "메타리얼은 작업에서는 AI가 사람보다 빠르고 품질도 높다고 했지만, 둘을 비교한 수치는 공개되지 않았습니다. 2026년 3~8월 매출은 1년 전보다 14.5% 줄었고, 영업손실은 1억 775만 엔(약 8억 9,000만 원)이었습니다. 간단한 번역을 맡기던 고객이 범용 AI로 옮겨 간 것이 이유 중 하나라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사람에게 남긴 일이 판단이라면, 그 판단력은 직접 작업해 본 경험에서 나옵니다. 이 규칙이 오래가려면 신입 직원이 그 경험을 어디서 쌓을지도 함께 정해야 할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공시: "
+				},
+				{
+					"text": "작업 금지령 시행 안내 (메타리얼, 12월 22일)",
+					"href": "https://www.metareal.jp/download/2026122201.pdf"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "중간 결산 (메타리얼, 10월 15일)",
+					"href": "https://www.metareal.jp/download/2026101501.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "결산 설명 자료",
+					"href": "https://www.metareal.jp/download/2026101502.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Business Insider",
+					"href": "https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ITmedia",
+					"href": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "coki",
+					"href": "https://coki.jp/article/column/103964/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "'작업 금지령'에서 사람과 AI가 하는 일 (메타리얼)",
+			"url": "/blog/2026-12-24-metareal-work-ban/abc93c6cdb560ee068e496ff.png"
+		},
+		{
+			"kind": "png",
+			"caption": "직접 작업하려면 거쳐야 하는 순서 (메타리얼)",
+			"url": "/blog/2026-12-24-metareal-work-ban/ba817ac9ab47d78925b616f8.png"
+		},
+		{
+			"kind": "png",
+			"caption": "공시에 실린 고이시 준이치 대표의 설명 (메타리얼)",
+			"url": "/blog/2026-12-24-metareal-work-ban/9916cfc2f9a307301b2a276f.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-metareal-work-ban",
+		"bodySha256": "4d2be09df5837628529b72c351c3de71c248ed120dd83d1221a7dce70ed18143",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T08:10:47.758+00:00"
+	}
+}
