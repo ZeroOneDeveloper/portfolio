@@ -1,0 +1,180 @@
+{
+	"slug": "2026-12-24-laptop-ai-gap",
+	"title": "맥북에서 실행되는 오픈소스 AI, 올해 2월 Claude Opus 4.6급 점수에 최고 모델과의 격차는 평균 11.2개월",
+	"description": "메모리 48GB 맥북 프로에서 실행되는 오픈소스 모델이 그때의 최고 모델을 평균 11.2개월 뒤에 따라잡았다는 Epoch AI의 분석입니다. 코딩은 5개월, 검색 없이 사실을 답하는 능력은 28.5개월 차이입니다.",
+	"publishedAt": "2026-12-24T10:32:05.186Z",
+	"updatedAt": "2026-12-24T06:11:31.2+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "최고 모델과 노트북용 오픈소스 모델의 종합 점수 (Epoch AI)",
+			"caption": [
+				{
+					"text": "최고 모델과 노트북용 오픈소스 모델의 종합 점수 (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올해 2월에 나온 Claude Opus 4.6과 비슷한 종합 점수를 받은 AI가 이제 맥북에서 인터넷 없이 실행됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 연구기관 Epoch AI가 12월 22일 공개한 분석입니다. 메모리 48GB 맥북 프로에서 실행되는 오픈소스 모델은 2024년 1월 이후 그때의 최고 모델을 평균 11.2개월 뒤에 따라잡았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금 가장 앞선 모델은 Meta가 12월 18일 공개한 Muse Glimmer 1.5입니다. 지금 추세가 이어지면 6월에 나온 Claude Fable 5 수준도 2027년 중반에는 노트북에서 쓸 수 있을 것으로 전망됩니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-laptop-ai-gap/86718951d212ed8a5df09c70.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "분야별로 최고 모델보다 뒤진 기간 (Epoch AI)",
+			"caption": [
+				{
+					"text": "분야별로 최고 모델보다 뒤진 기간 (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "잘하는 일과 못하는 일의 차이가 큽니다. 코딩과 물리 추론은 최고 모델보다 5~7개월 정도 뒤처지는데, 인터넷 검색 없이 사실을 답하는 평가에서는 28.5개월 차이가 납니다. 2024년 초에 나온 Claude 3 Opus와 비슷한 점수입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사실을 얼마나 기억하는지는 출시 시기보다 모델 크기에 달려 있기 때문입니다. 노트북 모델에는 코딩이나 글 다듬기를 맡기고, 사실 확인은 검색과 함께 쓰는 편이 안전해 보입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-laptop-ai-gap/b1c95cc6571804af670aab28.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Muse Glimmer 1.5로 만든 가계부 앱 (Meta)",
+			"caption": [
+				{
+					"text": "Muse Glimmer 1.5로 만든 가계부 앱 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-24-laptop-ai-gap/deb8338324cea7bcd7c43c29.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 Meta가 공개한 Muse Glimmer 1.5 데모입니다. 카드와 통장 내역 등 파일 5개를 주자 5분 20초 만에 가계부 앱을 만들었고, 두 번 환급된 출장비 971.58달러(약 130만 원)도 찾아냈습니다. 노트북이 아니라 Meta API로 실행했고, 데이터는 가상입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Epoch AI는 48GB 맥북 프로(M5 Pro)에서 Muse Glimmer 1.5, Inkling 2 Mini, Qwen4-35B-A3B에 1시간 안팎의 코딩 작업을 맡겼고, 셋 다 제시간에 코딩을 마쳤습니다. 가장 느린 Muse Glimmer 1.5가 1초에 38토큰으로, 클라우드에서 쓰는 GPT-6.2 Astra(45토큰)와 큰 차이가 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "격차가 줄고 있는 건 아닙니다. 추세선으로 계산하면 2024년 1월 6.3개월이던 차이가 2026년 12월에는 16.2개월로 벌어졌습니다. 노트북 모델도 꾸준히 좋아지지만, 최고 모델이 더 빨리 발전하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테스트에 쓴 48GB 맥북 프로는 미국 가격으로 3,299달러(약 442만 원), 같은 칩과 메모리의 맥 미니는 2,499달러(약 335만 원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금 클라우드에서 쓰는 AI를 1년 남짓 뒤에는 내 노트북에서 쓴다고 생각하면, 다음 노트북은 메모리 용량부터 검토하게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "원문: "
+				},
+				{
+					"text": "Epoch AI",
+					"href": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+				},
+				{
+					"text": ", 영상: "
+				},
+				{
+					"text": "Meta, Muse Glimmer 1.5",
+					"href": "https://research.meta.ai/blog/muse-glimmer-1-5"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "최고 모델과 노트북용 오픈소스 모델의 종합 점수 (Epoch AI)",
+			"url": "/blog/2026-12-24-laptop-ai-gap/bc555234d17777e7434bc31d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "분야별로 최고 모델보다 뒤진 기간 (Epoch AI)",
+			"url": "/blog/2026-12-24-laptop-ai-gap/86718951d212ed8a5df09c70.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Muse Glimmer 1.5로 만든 가계부 앱 (Meta)",
+			"url": "/blog/2026-12-24-laptop-ai-gap/deb8338324cea7bcd7c43c29.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-laptop-ai-gap",
+		"bodySha256": "6d9b1b9a01070e1f7c1558c3a68cd3d5c4dfd322c651292f9aefb7edbed4f738",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T06:11:31.2+00:00"
+	}
+}
