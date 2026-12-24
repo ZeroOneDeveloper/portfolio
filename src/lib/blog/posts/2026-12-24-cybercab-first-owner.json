@@ -1,0 +1,311 @@
+{
+	"slug": "2026-12-24-cybercab-first-owner",
+	"title": "테슬라 사이버캡 첫 개인 고객 인도, 운전대 없는 차가 공장에서 집 앞까지 스스로 주행",
+	"description": "테슬라가 12월 23일 운전대와 페달이 없는 사이버캡을 처음으로 개인 고객에게 인도했습니다. 차 값은 29,990달러(약 4,000만 원)이고, 월 299달러(약 40만 원)인 구독을 끊으면 차가 움직이지 않습니다.",
+	"publishedAt": "2026-12-24T14:52:05.639Z",
+	"updatedAt": "2026-12-24T10:16:22.837+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-cybercab-first-owner/d8e6e9f75d8325818170f4fc.mp4",
+			"width": 720,
+			"height": 1280,
+			"alt": "집 앞에 도착하는 첫 개인 소유 사이버캡 (Matt Holm)",
+			"caption": [
+				{
+					"text": "집 앞에 도착하는 첫 개인 소유 사이버캡 (Matt Holm)"
+				}
+			],
+			"poster": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "운전대도 페달도 없는 차가 공장에서 주인의 집 앞까지 스스로 운전해서 왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테슬라가 12월 23일 사이버캡을 처음으로 개인 고객에게 인도했습니다. 첫 주인은 미국 오스틴의 테슬라 오너스 클럽 회장 맷 홀름입니다. 집에서 서류에 서명하고 앱으로 차를 부르자, 사람이 타지 않은 사이버캡이 집 건너편에 도착했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 홀름이 찍은 도착 장면입니다. 뒤따르는 차나 원격으로 지켜보는 직원이 있었는지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-cybercab-first-owner/10ff66615ad6532ea5b2f32d.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "사이버캡과 Model Y의 5년 비용 (Electrek)",
+			"caption": [
+				{
+					"text": "사이버캡과 Model Y의 5년 비용 (Electrek)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "차 값은 29,990달러(약 4,000만 원)입니다. 여기에 자율주행 구독료 299달러(약 40만 원)를 매달 냅니다. 첫 달은 무료이고, 구독을 끊으면 차가 움직이지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 전기차 매체 Electrek은 5년 비용을 47,631달러(약 6,360만 원)로 계산했습니다. 5인승 Model Y에 월 99달러인 FSD(운전자가 지켜봐야 하는 자율주행 기능)를 더한 약 46,000달러와 비슷합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일론 머스크도 11월에 월 구독료가 너무 비싸다며 115달러(약 15만 원)에 가까워야 한다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-cybercab-first-owner/967c1cab813d403250b6dac5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "사이버캡 구매 조건 (테슬라 계약서, InsideEVs)",
+			"caption": [
+				{
+					"text": "사이버캡 구매 조건 (테슬라 계약서, InsideEVs)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "내 차여도 마음대로 쓰지는 못합니다. 테슬라 계약 조건에 따르면 테슬라가 정한 구역에서만 다닐 수 있고, 테슬라는 이 구역을 언제든 줄일 수 있습니다. 지금은 오스틴, 댈러스, 마이애미의 일부입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "우버나 로보택시 영업은 금지됩니다. 되팔려면 테슬라의 서면 동의가 필요하고, 테슬라가 값을 정해 차를 다시 사 갈 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "집에서는 충전할 수 없습니다. 홀름은 직원이 있는 슈퍼차저로 차를 보내면 충전해서 돌려보내 준다는 안내를 받았다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-cybercab-first-owner/909d9221b0bc0dd3e15ac0df.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "사이버캡 소개 영상 (테슬라)",
+			"caption": [
+				{
+					"text": "사이버캡 소개 영상 (테슬라)"
+				}
+			],
+			"poster": "/blog/2026-12-24-cybercab-first-owner/56305501d6ce8472e6127e69.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사이버캡은 2인승이고 사이드미러도 없습니다. 집 앞에서 차를 조금 옮길 때는 화면 속 조이스틱을 씁니다. 속도는 시속 약 3km까지이고, 일반 도로용이 아니라는 경고가 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 도로교통안전국(NHTSA)은 이런 차가 연방 안전 기준에 맞는지 9월부터 조사하고 있습니다. 위반이라는 결론이 나온 것은 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 15일에는 승객 없이 달리던 사이버캡이 오스틴 북쪽 라운드록에서 충돌을 피하려다 도로 시설물을 들이받았습니다. 다친 사람은 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-cybercab-first-owner/c084d2fb3f2a4e9d796ecec8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "내기를 언급하는 일론 머스크, 12월 3일 주주총회 (테슬라)",
+			"caption": [
+				{
+					"text": "내기를 언급하는 일론 머스크, 12월 3일 주주총회 (테슬라)"
+				}
+			],
+			"poster": "/blog/2026-12-24-cybercab-first-owner/5a1afdbc76bcd1d4a6242f73.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첫 인도에는 내기도 걸려 있었습니다. 유튜버 마르케스 브라운리(MKBHD)는 2024년에 테슬라가 2026년 안에 3만 달러 이하 사이버캡을 고객에게 인도하면 삭발하겠다고 했습니다. 머스크는 12월 3일 주주총회에서 내기에서 지는 게 정말 싫다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아직은 초청받은 소수만 살 수 있습니다. 차를 산다기보다 자율주행 서비스를 구독하는 쪽에 더 가까워 보입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고: "
+				},
+				{
+					"text": "TechCrunch",
+					"href": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "로이터 (Modesto Bee 게재)",
+					"href": "https://www.modbee.com/news/nation-world/national/article318705311.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Electrek",
+					"href": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Electrek, 계약 조건",
+					"href": "https://electrek.co/2026/11/14/tesla-cybercab-autonomy-subscription-agreement-terms/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Drive Tesla",
+					"href": "https://driveteslacanada.ca/news/first-cybercab-delivery-matt-holm/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Not a Tesla App",
+					"href": "https://www.notateslaapp.com/news/5016/tesla-cybercab-ownership-rules-no-wraps-or-customizations-subscription-may-change"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "InsideEVs",
+					"href": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Business Insider",
+					"href": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NHTSA",
+					"href": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechCrunch, 라운드록 사고",
+					"href": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "테슬라 주주총회 영상",
+					"href": "https://www.youtube.com/watch?v=HuN0vGI3xok"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "집 앞에 도착하는 첫 개인 소유 사이버캡 (Matt Holm)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/ef57fcbcab0ecb4ca5a36e1d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "사이버캡과 Model Y의 5년 비용 (Electrek)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/10ff66615ad6532ea5b2f32d.png"
+		},
+		{
+			"kind": "png",
+			"caption": "사이버캡 구매 조건 (테슬라 계약서, InsideEVs)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/967c1cab813d403250b6dac5.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "사이버캡 소개 영상 (테슬라)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/56305501d6ce8472e6127e69.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "내기를 언급하는 일론 머스크, 12월 3일 주주총회 (테슬라)",
+			"url": "/blog/2026-12-24-cybercab-first-owner/5a1afdbc76bcd1d4a6242f73.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-cybercab-first-owner",
+		"bodySha256": "ad8715e3d8483226047e8c95f132eeb5b34df9e0e3dc2cb7426bfe25671d145c",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T10:16:22.837+00:00"
+	}
+}
