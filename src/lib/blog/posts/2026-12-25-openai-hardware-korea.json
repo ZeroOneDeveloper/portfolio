@@ -1,0 +1,221 @@
+{
+	"slug": "2026-12-25-openai-hardware-korea",
+	"title": "OpenAI, AI 기기의 한국 출시를 준비할 마케팅 담당자 서울에서 채용, 나라별로 뽑는 곳은 한국과 일본뿐",
+	"description": "OpenAI가 서울에서 하드웨어 제품 마케팅 담당자를 뽑고 있습니다. 조니 아이브가 디자인하는 첫 소비자용 AI 기기는 2027년 2월 말 이후에 나옵니다.",
+	"publishedAt": "2026-12-25T12:02:04.128Z",
+	"updatedAt": "2026-12-25T02:17:54.419+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "서울 하드웨어 마케팅 채용 공고 (OpenAI)",
+			"caption": [
+				{
+					"text": "서울 하드웨어 마케팅 채용 공고 (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI가 서울에서 하드웨어 제품 마케팅 담당자를 뽑고 있습니다. 한국에서 누구에게 알릴지, 제품을 한국어로 어떻게 설명할지, 출시를 어떻게 준비할지 정하는 자리입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 25일 기준 OpenAI 채용 페이지에서 나라를 정해 하드웨어 마케팅을 맡기는 공고는 한국과 일본 두 곳뿐입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공고에 제품 이름은 나오지 않습니다. 다만 OpenAI는 애플에서 아이폰을 디자인한 조니 아이브와 첫 소비자용 AI 기기를 만들고 있고, 2027년 2월 말 이후에 출시합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-openai-hardware-korea/faf37f52abb43d188b469ac5.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "첫 소비자용 AI 기기에 대해 알려진 내용 (OpenAI, 블룸버그, 디인포메이션)",
+			"caption": [
+				{
+					"text": "첫 소비자용 AI 기기에 대해 알려진 내용 (OpenAI, 블룸버그, 디인포메이션)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 이 기기의 모습을 아직 공개하지 않았습니다. 2026년에 공개하려던 계획도 2027년으로 미뤘습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "블룸버그의 8월 보도에 따르면 화면이 없는 도넛 모양 스피커이고, 크기는 하키 퍽만 합니다. 배터리로 작동하고 카메라와 센서, 스스로 움직이는 부품이 들어갑니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가격은 300~400달러(약 40만~53만 원)가 거론됩니다. Meta가 12월에 출시한 AI 기기 Muse Charm은 299달러입니다. 미국 IT 매체 디인포메이션은 출시가 빨라야 3~4월이라고 보도했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-openai-hardware-korea/83444486afb28aec90d6dc76.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "제품 아이디어를 설명하는 조니 아이브, 2025년 10월 (OpenAI)",
+			"caption": [
+				{
+					"text": "제품 아이디어를 설명하는 조니 아이브, 2025년 10월 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-25-openai-hardware-korea/85ede7120b4a5ba20391c2fd.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "매장도 준비하고 있습니다. 샌프란시스코에서는 OpenAI가 운영할 체험 공간과 외부 매장의 판매 전략을 세울 사람을 최대 42만 3,000달러(약 5억 6,000만 원)에 지분을 더해 뽑습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "조니 아이브는 2025년 10월 대담에서 제품 아이디어가 15~20개 나왔고, 여러 기기로 이뤄진 제품군을 디자인하고 있다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국 출시 시기와 가격은 아직 공개되지 않았습니다. 그래도 제품을 공개하기 전부터 한국 담당자를 따로 뽑는 걸 보면, 한국 출시가 아주 늦지는 않을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공고: "
+				},
+				{
+					"text": "서울",
+					"href": "https://jobs.ashbyhq.com/openai/8afcc20f-c4ca-4c9e-959c-2447b1c5c8da"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "도쿄",
+					"href": "https://jobs.ashbyhq.com/openai/26aa2f13-c8b1-4abd-a94c-7be0c453d824"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "채널 리드",
+					"href": "https://jobs.ashbyhq.com/openai/544f33f5-c3f1-47db-b4c0-ef5f82ac618e"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "비주얼 머천트",
+					"href": "https://jobs.ashbyhq.com/openai/d7a54e99-137c-4608-af98-5ff88df54685"
+				},
+				{
+					"text": ". 보도: "
+				},
+				{
+					"text": "비즈니스 인사이더 (12월 24일)",
+					"href": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "포춘",
+					"href": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "블룸버그 (8월 6일)",
+					"href": "https://www.bloomberg.com/news/articles/2026-08-06/what-is-openai-s-device-a-doughnut-shaped-speaker-that-costs-over-300"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "연합뉴스",
+					"href": "https://www.yna.co.kr/view/AKR20261225021000009"
+				},
+				{
+					"text": ". 대담: "
+				},
+				{
+					"text": "OpenAI 유튜브",
+					"href": "https://www.youtube.com/watch?v=7cKbPLzNYws"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "서울 하드웨어 마케팅 채용 공고 (OpenAI)",
+			"url": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "첫 소비자용 AI 기기에 대해 알려진 내용 (OpenAI, 블룸버그, 디인포메이션)",
+			"url": "/blog/2026-12-25-openai-hardware-korea/faf37f52abb43d188b469ac5.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "제품 아이디어를 설명하는 조니 아이브, 2025년 10월 (OpenAI)",
+			"url": "/blog/2026-12-25-openai-hardware-korea/85ede7120b4a5ba20391c2fd.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-25-openai-hardware-korea",
+		"bodySha256": "69c78cab81b4085c26e56d569dcb035866d8ab754c3c81ae42c8c3bfa46737c1",
+		"source": "dashboard",
+		"savedAt": "2026-12-25T02:17:54.419+00:00"
+	}
+}
