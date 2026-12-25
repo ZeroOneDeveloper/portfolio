@@ -1,0 +1,256 @@
+{
+	"slug": "2026-12-25-ai-stock-trading",
+	"title": "AI 에이전트에 주식 맡긴 월스트리트저널 기자, 몇 주 만에 3분의 1 손실, 증권사 이토로의 AI 이용자 거래는 최대 50배",
+	"description": "월스트리트저널 기자가 AI 에이전트 4개에 1,000달러를 맡겼더니 몇 주 만에 약 3분의 1을 잃었습니다. 블룸버그에 따르면 온라인 증권사 이토로에서는 AI를 쓰는 고객이 쓰지 않는 고객보다 30~50배 자주 거래합니다.",
+	"publishedAt": "2026-12-25T06:42:06.824Z",
+	"updatedAt": "2026-12-25T02:17:54.417+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-ai-stock-trading/31973081d7c2385aa509d648.mp4",
+			"width": 1080,
+			"height": 1920,
+			"alt": "AI 에이전트 투자 실험 결과를 설명하는 Gunjan Banerji 기자 (월스트리트저널)",
+			"caption": [
+				{
+					"text": "AI 에이전트 투자 실험 결과를 설명하는 Gunjan Banerji 기자 (월스트리트저널)"
+				}
+			],
+			"poster": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "월스트리트저널 기자가 AI 에이전트 4개에 회삿돈 1,000달러(약 133만 원)를 주고 주식 투자를 맡겼습니다. 몇 주 만에 약 3분의 1을 잃었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "돈을 번 건 지수 펀드 위주로 안전하게 투자한 에이전트 하나였고, 수익률은 0.3%였습니다. 나머지 셋은 25~36%를 잃었습니다. 기자는 자동 매매를 하니 평소보다 훨씬 많이 거래하게 됐다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "블룸버그의 12월 24일 보도에 따르면, 온라인 증권사 이토로에서는 AI를 쓰는 고객이 쓰지 않는 고객보다 30~50배 자주 거래합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-ai-stock-trading/0f0bb733ebabfdd42a024e79.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 이용자의 거래 증가 (블룸버그, 월스트리트저널)",
+			"caption": [
+				{
+					"text": "AI 이용자의 거래 증가 (블룸버그, 월스트리트저널)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올해 로빈후드, 위불, 소파이, 이토로에서 AI 챗봇이나 에이전트를 쓴 고객은 200만 명이 넘습니다. 전체 고객의 약 6%입니다. 위불에서는 고객이 AI 챗봇을 처음 쓴 뒤 주문이 40% 넘게 늘었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 이토로의 수치는 원래 자주 거래하던 사람이 AI를 먼저 썼기 때문일 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 증권사 상당수는 고객 주문을 거래 업체에 넘기고 대가를 받습니다. 고객이 벌든 잃든, 거래가 늘면 증권사 수입도 늘어납니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-ai-stock-trading/1b572628b76cf744adeab93a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "전체 거래와 손실에서 옵션이 차지한 비중 (월스트리트저널)",
+			"caption": [
+				{
+					"text": "전체 거래와 손실에서 옵션이 차지한 비중 (월스트리트저널)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기자가 본 손실의 87%는 옵션에서 나왔습니다. 옵션은 정해진 가격에 주식을 사고팔 권리로, 전체 거래의 약 20%였습니다. 예상이 빗나가면 미리 낸 돈을 돌려받지 못합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "가장 많이 잃은 에이전트는 세일즈포스, 코인베이스, 엔비디아의 단기 옵션을 몇 시간 간격으로 사고팔았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "퀀트 투자사 AJO Vista의 하린드라 데 실바는 AI 에이전트도 누구나 보는 공개 정보로 판단하기 때문에, 찾아낸 기회가 이미 주가에 반영된 경우가 많다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-ai-stock-trading/130e5f538de6cedfe8857c66.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "AI 에이전트 매매 시연 (로빈후드)",
+			"caption": [
+				{
+					"text": "AI 에이전트 매매 시연 (로빈후드)"
+				}
+			],
+			"poster": "/blog/2026-12-25-ai-stock-trading/37a8b4078ea1fc48e9a1936f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국에서도 AI와 증권 계좌를 연결할 수 있습니다. 다올투자증권은 10월 1일 Claude 같은 AI와 대화하며 주식을 주문하는 서비스를 무료로 출시했고, 메리츠증권과 키움증권도 AI 연결 기능을 도입했습니다. 세 곳 모두 투자자가 주문 내용을 확인하고 승인해야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부한 로빈후드 시연에서도 AI가 100달러로 살 종목 8개를 고른 뒤, 주문해도 되는지 먼저 묻습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 종목 조사나 비중 조정까지만 AI에 맡기고, 주문 승인은 사람이 직접 하는 편이 나아 보입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보도: "
+				},
+				{
+					"text": "블룸버그 (12월 24일, 유료)",
+					"href": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "월스트리트저널 (12월 20일, 유료)",
+					"href": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "월스트리트저널 영상",
+					"href": "https://www.youtube.com/watch?v=tpUb4WSC968"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "Finance Magnates",
+					"href": "https://www.financemagnates.com/forex/brokers/brokers-ai-users-trade-more-often-but-they-are-only-6-of-clients/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "주간조선",
+					"href": "https://weekly.chosun.com/news/articleView.html?idxno=60955"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "로빈후드 시연",
+					"href": "https://www.youtube.com/watch?v=aZIeXz-43CA"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "다올투자증권 출시 (연합뉴스)",
+					"href": "https://n.news.naver.com/mnews/article/001/0016351679?sid=101"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "국내 증권사 AI 주문 (한국경제TV)",
+					"href": "https://n.news.naver.com/mnews/article/215/0001275426?sid=101"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "AI 에이전트 투자 실험 결과를 설명하는 Gunjan Banerji 기자 (월스트리트저널)",
+			"url": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 이용자의 거래 증가 (블룸버그, 월스트리트저널)",
+			"url": "/blog/2026-12-25-ai-stock-trading/0f0bb733ebabfdd42a024e79.png"
+		},
+		{
+			"kind": "png",
+			"caption": "전체 거래와 손실에서 옵션이 차지한 비중 (월스트리트저널)",
+			"url": "/blog/2026-12-25-ai-stock-trading/1b572628b76cf744adeab93a.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "AI 에이전트 매매 시연 (로빈후드)",
+			"url": "/blog/2026-12-25-ai-stock-trading/37a8b4078ea1fc48e9a1936f.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-25-ai-stock-trading",
+		"bodySha256": "0543c957c1fdbf91d75494035f06db68c797d926080d5f5d339a1faa4e669e33",
+		"source": "dashboard",
+		"savedAt": "2026-12-25T02:17:54.417+00:00"
+	}
+}
