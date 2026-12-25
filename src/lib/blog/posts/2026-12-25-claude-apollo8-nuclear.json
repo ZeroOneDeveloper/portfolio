@@ -1,0 +1,255 @@
+{
+	"slug": "2026-12-25-claude-apollo8-nuclear",
+	"title": "Claude Opus 5.6, 58년 전 아폴로 8호 지구 사진에서 중국 수소폭탄 실험 추정 섬광 발견",
+	"description": "Anthropic 연구원이 우주에서 찍힌 핵실험 사진을 찾아 달라고 하자, Claude Opus 5.6이 1968년 12월 27일 아폴로 8호가 찍은 지구 사진을 찾아냈습니다. 같은 날 중국이 터뜨린 3메가톤급 수소폭탄의 섬광으로 추정됩니다.",
+	"publishedAt": "2026-12-25T12:17:21.568Z",
+	"updatedAt": "2026-12-25T12:16:01.267+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/45dac962619907b8e5eaf499.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "아폴로 8호 지구 사진 속 섬광 확대 (NASA)",
+			"caption": [
+				{
+					"text": "아폴로 8호 지구 사진 속 섬광 확대 (NASA)"
+				}
+			],
+			"poster": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "58년 전 아폴로 8호가 찍은 지구 사진에 수소폭탄이 터진 순간으로 보이는 섬광이 있었습니다. 찾아낸 건 Claude Opus 5.6입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic 연구원 니타르샨 라지쿠마르가 12월 22일 공개했습니다. 우주에서 찍힌 핵실험 사진을 찾아 달라고 하자 Claude가 1968년 12월 27일 사진을 찾아냈다고 합니다. 달에서 돌아오던 아폴로 8호가 지구에서 약 10만 km 떨어진 곳에서 찍었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 중국은 서부 뤄부포 상공에서 3메가톤급 수소폭탄을 터뜨렸습니다. 히로시마 원자폭탄의 약 200배입니다. 라지쿠마르는 우주에서 찍힌 핵폭발 사진 중 공개된 것은 이 사진이 유일할 수 있다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/d50b09f325741952a04260f0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "같은 자리를 찍은 사진 4장 (NASA)",
+			"caption": [
+				{
+					"text": "같은 자리를 찍은 사진 4장 (NASA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연달아 찍은 사진 3장에서 섬광은 점점 작아집니다. 두 번째 사진은 빛을 더 오래 받아 지구 전체가 밝게 나왔는데도 섬광은 오히려 줄었습니다. 필름에 묻은 먼지라면 이렇게 변하지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "약 30분 뒤에 찍은 사진에는 같은 자리에 갈색 얼룩이 있습니다. 필름 스캔을 따로 분석한 두 사람은 폭발로 생긴 구름으로 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/6f2ecd4dd188c4e4cdd3e3f4.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "세 사람이 계산한 촬영 시각 (Ankit Panda, Viktor Bulybenko, Rupert Deese)",
+			"caption": [
+				{
+					"text": "세 사람이 계산한 촬영 시각 (Ankit Panda, Viktor Bulybenko, Rupert Deese)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "핵 정책 전문가 안킷 판다는 GPT-6.3 Astra로 촬영 시각을 계산했습니다. 사진에 보이는 호주의 소금 호수 5개를 우주선 궤도와 맞춰 보니 협정 세계시 07시 30분 17초(오차 90초)가 나왔습니다. 핵실험은 07시 30분 8초였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첫 계산에서는 17분이나 늦은 시각이 나왔습니다. 입력한 자료를 믿을 수 있는지 다시 확인하라고 하자, NASA 1969년 보고서의 표 하나에 틀린 값이 있었던 것으로 드러났습니다. AI의 계산이 이상할 때는 넣은 자료부터 확인해 볼 만한 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/c6eaaa9bccdeb1f6ab033a62.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "NASA 1969년 사진 목록 137쪽 (NASA)",
+			"caption": [
+				{
+					"text": "NASA 1969년 사진 목록 137쪽 (NASA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NASA의 1969년 사진 목록에는 이 사진이 달로 가는 길에 찍은 것으로 나와 있습니다. 실제로는 며칠 뒤 지구로 돌아오는 길에 찍었습니다. 40장을 한 줄로 묶은 설명도 '지구' 한 단어입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "섬광은 필름에서 약 0.1mm 크기라 먼지로 보기 쉽습니다. 1968년 12월 28일 뉴욕타임스 1면에는 아폴로 8호의 귀환과 중국의 핵실험 기사가 나란히 실렸지만, 이 사진과 핵실험을 연결한 공개 기록은 지금까지 발견되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 포인트도 몇 가지 있습니다. 공개된 분석 세 건은 모두 AI의 도움을 받았고, 그중 두 건은 아직 외부 검토를 받지 않았습니다. 셔터를 누른 정확한 시각도 기록이 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "폭발의 불덩이치고는 너무 크다는 반론에는 강한 빛이 렌즈와 필름에서 번진 것이라는 설명이 나왔습니다. 발견자는 Anthropic 직원이고, 시간과 장소를 확인해 준 제프리 루이스 스탠퍼드대 선임연구원도 과거 Anthropic에서 일했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "루이스는 뉴욕타임스에 \"성공할 가망이 없는 엄청난 작업이라 지금껏 아무도 하지 않았다\"며, AI가 이런 질문을 던지는 문턱을 낮춘다고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "분석: "
+				},
+				{
+					"text": "Rupert Deese",
+					"href": "https://rh.deese.org/posts/apollo-8-flash/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ankit Panda",
+					"href": "https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Viktor Bulybenko",
+					"href": "https://github.com/vbklgd/apollo8-chinese-nuclear-test"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "뉴욕타임스",
+					"href": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "세계일보",
+					"href": "https://m.segye.com/view/20261225504620"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Fstoppers",
+					"href": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NASA 사진 원본",
+					"href": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NASA 1969년 보고서",
+					"href": "https://ntrs.nasa.gov/citations/19700005062"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "아폴로 8호 지구 사진 속 섬광 확대 (NASA)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "같은 자리를 찍은 사진 4장 (NASA)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/d50b09f325741952a04260f0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "세 사람이 계산한 촬영 시각 (Ankit Panda, Viktor Bulybenko, Rupert Deese)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/6f2ecd4dd188c4e4cdd3e3f4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "NASA 1969년 사진 목록 137쪽 (NASA)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/c6eaaa9bccdeb1f6ab033a62.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-25-claude-apollo8-nuclear",
+		"bodySha256": "1897ec9d3d67f9aeae5bdcbb7f8c3598cf4e804dc9bb777f107019a35f77bfd4",
+		"source": "dashboard",
+		"savedAt": "2026-12-25T12:16:01.267+00:00"
+	}
+}
