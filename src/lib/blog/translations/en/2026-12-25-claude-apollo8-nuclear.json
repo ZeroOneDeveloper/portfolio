@@ -1,0 +1,290 @@
+{
+	"slug": "2026-12-25-claude-apollo8-nuclear",
+	"title": "Claude Opus 5.6 finds likely flash of a Chinese hydrogen bomb test in a 58-year-old Apollo 8 photo of Earth",
+	"description": "When an Anthropic researcher asked for photos of nuclear tests taken from space, Claude Opus 5.6 found a photo of Earth that Apollo 8 took on December 27, 1968. The flash in it is believed to come from the 3-megaton hydrogen bomb China detonated the same day.",
+	"publishedAt": "2026-12-25T12:17:21.568Z",
+	"updatedAt": "2026-12-25T12:16:01.267+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/45dac962619907b8e5eaf499.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Close-up of the flash in the Apollo 8 photo of Earth (NASA)",
+			"caption": [
+				{
+					"text": "Close-up of the flash in the Apollo 8 photo of Earth (NASA)"
+				}
+			],
+			"poster": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A photo of Earth that Apollo 8 took 58 years ago contains a flash that appears to be the moment a hydrogen bomb went off. It was Claude Opus 5.6 that found it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic researcher Nitarshan Rajkumar made the find public on December 22. According to Rajkumar, Claude found the December 27, 1968 photo when asked for photos of nuclear tests taken from space. Apollo 8 took it on the way back from the Moon, about 100,000 km from Earth."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That same day, China detonated a 3-megaton hydrogen bomb over Lop Nur in western China. That is about 200 times the yield of the Hiroshima bomb. Rajkumar said this may be the only public photo of a nuclear explosion taken from space."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/b7f7a1c37b7b97a5962880e0-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Four photos of the same spot (NASA)",
+			"caption": [
+				{
+					"text": "Four photos of the same spot (NASA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Across three consecutive photos, the flash gets smaller and smaller. The second photo had a longer exposure, so the whole Earth came out brighter, yet the flash still shrank. Dust on the film would not change this way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A photo taken about 30 minutes later shows a brown smudge at the same spot. Two people who separately analyzed the film scans took it to be the cloud from the explosion."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/255d968b7a1f11f09962e683-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Capture times calculated by three people (Ankit Panda, Viktor Bulybenko, Rupert Deese)",
+			"caption": [
+				{
+					"text": "Capture times calculated by three people (Ankit Panda, Viktor Bulybenko, Rupert Deese)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Nuclear policy expert Ankit Panda used GPT-6.3 Astra to calculate when the photo was taken. Matching five Australian salt lakes visible in the photo against the spacecraft's trajectory gave a time of 07:30:17 UTC, with a margin of error of 90 seconds. The nuclear test took place at 07:30:08."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first calculation gave a time that was 17 minutes too late. The model was then asked to recheck whether its input data could be trusted. It turned out that one table in a 1969 NASA report contained a wrong value. When an AI's calculation looks off, I think it is worth checking the input data first."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-claude-apollo8-nuclear/763161a79adf8539ef760324-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Page 137 of NASA's 1969 photo catalog (NASA)",
+			"caption": [
+				{
+					"text": "Page 137 of NASA's 1969 photo catalog (NASA)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NASA's 1969 photo catalog lists this photo as taken on the way to the Moon. In fact, it was taken days later, on the way back to Earth. The catalog groups 40 photos into a single line, and the description is one word: \"Earth.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The flash is about 0.1 mm across on the film, so it is easy to mistake for dust. On December 28, 1968, the front page of The New York Times ran stories on Apollo 8's return and China's nuclear test side by side, but no public record linking this photo to the test has been found so far."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are also a few points to weigh. All three published analyses were done with help from AI, and two of them have not yet been externally reviewed. There is also no record of the exact time the shutter was pressed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "One objection is that the flash is too large to be the explosion's fireball. The explanation offered is that the intense light spread in the lens and on the film. The person who found it is an Anthropic employee, and Jeffrey Lewis, a senior researcher at Stanford University who confirmed the time and location, also used to work at Anthropic."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Lewis told The New York Times that no one had done this until now because it was an enormous task with no prospect of success, and said that AI lowers the barrier to asking questions like this."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Analysis: "
+				},
+				{
+					"text": "Rupert Deese",
+					"href": "https://rh.deese.org/posts/apollo-8-flash/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ankit Panda",
+					"href": "https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Viktor Bulybenko",
+					"href": "https://github.com/vbklgd/apollo8-chinese-nuclear-test"
+				},
+				{
+					"text": ". References: "
+				},
+				{
+					"text": "The New York Times",
+					"href": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Segye Ilbo",
+					"href": "https://m.segye.com/view/20261225504620"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Fstoppers",
+					"href": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "original NASA photo",
+					"href": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "1969 NASA report",
+					"href": "https://ntrs.nasa.gov/citations/19700005062"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Close-up of the flash in the Apollo 8 photo of Earth (NASA)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/ef4a579806ed72ef2635265a.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Four photos of the same spot (NASA)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/d50b09f325741952a04260f0.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Capture times calculated by three people (Ankit Panda, Viktor Bulybenko, Rupert Deese)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/6f2ecd4dd188c4e4cdd3e3f4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Page 137 of NASA's 1969 photo catalog (NASA)",
+			"url": "/blog/2026-12-25-claude-apollo8-nuclear/c6eaaa9bccdeb1f6ab033a62.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-25-claude-apollo8-nuclear",
+	"sourceSha256": "872b280caa773f30da0bb96807eca34d65738b9ecdef28692f742d552f05f25e",
+	"sourceUpdatedAt": "2026-12-25T12:16:01.267+00:00",
+	"translationPublishedAt": "2026-12-25T12:21:01.692Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T12:21:01.692Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T12:21:23.589Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-25-claude-apollo8-nuclear/d50b09f325741952a04260f0.png",
+				"translated": "/blog/2026-12-25-claude-apollo8-nuclear/b7f7a1c37b7b97a5962880e0-en.png",
+				"sourceSha256": "d50b09f325741952a04260f0ef5004ab6a123f171e8ab61e850d8dcad88817ea",
+				"translatedSha256": "b7f7a1c37b7b97a5962880e0328c2e02405df2154e8da8d3790bc799abe57316"
+			},
+			{
+				"source": "/blog/2026-12-25-claude-apollo8-nuclear/6f2ecd4dd188c4e4cdd3e3f4.png",
+				"translated": "/blog/2026-12-25-claude-apollo8-nuclear/255d968b7a1f11f09962e683-en.png",
+				"sourceSha256": "6f2ecd4dd188c4e4cdd3e3f44dc1d9e03610f801f24e4893c44c75e58a6aff01",
+				"translatedSha256": "255d968b7a1f11f09962e6832fca448575f9020a5663f46be1b31cc4dc2b7b15"
+			},
+			{
+				"source": "/blog/2026-12-25-claude-apollo8-nuclear/c6eaaa9bccdeb1f6ab033a62.png",
+				"translated": "/blog/2026-12-25-claude-apollo8-nuclear/763161a79adf8539ef760324-en.png",
+				"sourceSha256": "c6eaaa9bccdeb1f6ab033a6237c83faa6d89f437762c0c04213dbbcd5e88a96c",
+				"translatedSha256": "763161a79adf8539ef760324c07150b0e6802bf51e0ed5af7eaa3993271a77fc"
+			}
+		]
+	}
+}
