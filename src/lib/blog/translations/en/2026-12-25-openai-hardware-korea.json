@@ -1,0 +1,251 @@
+{
+	"slug": "2026-12-25-openai-hardware-korea",
+	"title": "OpenAI is hiring a marketer in Seoul to prepare its AI device launch in Korea, with country-specific roles only in Korea and Japan",
+	"description": "OpenAI is hiring a hardware product marketer in Seoul. Its first consumer AI device, designed by Jony Ive, will arrive after the end of February 2027.",
+	"publishedAt": "2026-12-25T12:02:04.128Z",
+	"updatedAt": "2026-12-25T02:17:54.419+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-openai-hardware-korea/95675b1355f757256de8478d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Job posting for the hardware marketing role in Seoul (OpenAI)",
+			"caption": [
+				{
+					"text": "Job posting for the hardware marketing role in Seoul (OpenAI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI is hiring a hardware product marketer in Seoul. The person in this role will decide who to reach in Korea, how to explain the product in Korean, and how to prepare for the launch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As of December 25, Korea and Japan are the only two countries with their own hardware marketing roles on OpenAI's careers page."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The posting does not name a product. However, OpenAI is building its first consumer AI device with Jony Ive, who designed the iPhone at Apple, and it will launch after the end of February 2027."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-openai-hardware-korea/2298fd5c93d515af359124bd-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What is known about the first consumer AI device (OpenAI, Bloomberg, The Information)",
+			"caption": [
+				{
+					"text": "What is known about the first consumer AI device (OpenAI, Bloomberg, The Information)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI has not yet shown what the device looks like. It had planned to unveil it in 2026, but pushed that back to 2027 as well."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to an August report by Bloomberg, it is a donut-shaped speaker with no screen, about the size of a hockey puck. It runs on a battery and includes camera hardware, sensors and parts that move on their own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A price of $300 to $400 has been mentioned. Muse Charm, the AI device Meta released in December, costs $299. The Information, a US tech publication, reported that the launch would come in March or April at the earliest."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-openai-hardware-korea/83444486afb28aec90d6dc76.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Jony Ive describing product ideas, October 2025 (OpenAI)",
+			"caption": [
+				{
+					"text": "Jony Ive describing product ideas, October 2025 (OpenAI)"
+				}
+			],
+			"poster": "/blog/2026-12-25-openai-hardware-korea/85ede7120b4a5ba20391c2fd.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI is also preparing for retail. In San Francisco, it is hiring someone to set the sales strategy for experience spaces it will run itself and for third-party stores, with pay of up to $423,000 plus equity."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In an October 2025 conversation, Jony Ive said that 15 to 20 product ideas had emerged and that he was designing a family of devices."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The launch date and price for Korea have not been announced. Still, since OpenAI is hiring a dedicated person for Korea before it has even unveiled the product, I think the Korean launch will not come too late."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Job postings: "
+				},
+				{
+					"text": "Seoul",
+					"href": "https://jobs.ashbyhq.com/openai/8afcc20f-c4ca-4c9e-959c-2447b1c5c8da"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tokyo",
+					"href": "https://jobs.ashbyhq.com/openai/26aa2f13-c8b1-4abd-a94c-7be0c453d824"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Channel Lead",
+					"href": "https://jobs.ashbyhq.com/openai/544f33f5-c3f1-47db-b4c0-ef5f82ac618e"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Visual Merchant",
+					"href": "https://jobs.ashbyhq.com/openai/d7a54e99-137c-4608-af98-5ff88df54685"
+				},
+				{
+					"text": ". Coverage: "
+				},
+				{
+					"text": "Business Insider (December 24)",
+					"href": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Fortune",
+					"href": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bloomberg (August 6)",
+					"href": "https://www.bloomberg.com/news/articles/2026-08-06/what-is-openai-s-device-a-doughnut-shaped-speaker-that-costs-over-300"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Yonhap News Agency",
+					"href": "https://www.yna.co.kr/view/AKR20261225021000009"
+				},
+				{
+					"text": ". Conversation: "
+				},
+				{
+					"text": "OpenAI on YouTube",
+					"href": "https://www.youtube.com/watch?v=7cKbPLzNYws"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Job posting for the hardware marketing role in Seoul (OpenAI)",
+			"url": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "What is known about the first consumer AI device (OpenAI, Bloomberg, The Information)",
+			"url": "/blog/2026-12-25-openai-hardware-korea/faf37f52abb43d188b469ac5.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Jony Ive describing product ideas, October 2025 (OpenAI)",
+			"url": "/blog/2026-12-25-openai-hardware-korea/85ede7120b4a5ba20391c2fd.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-25-openai-hardware-korea",
+	"sourceSha256": "b351f683086c7fd39145648dca375f3971b4d6db0945fb4365b4790ce564bb88",
+	"sourceUpdatedAt": "2026-12-25T02:17:54.419+00:00",
+	"translationPublishedAt": "2026-12-25T12:04:56.590Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T12:04:56.590Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T12:05:17.159Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-25-openai-hardware-korea/f142e35a5f93bd42e2e0a73a.png",
+				"translated": "/blog/2026-12-25-openai-hardware-korea/95675b1355f757256de8478d-en.png",
+				"sourceSha256": "f142e35a5f93bd42e2e0a73a1972db4ab866d9135c42c7a20c4767e213a848e1",
+				"translatedSha256": "95675b1355f757256de8478d19b3b07836684c20d44f94d11aac723ad3cfbe3c"
+			},
+			{
+				"source": "/blog/2026-12-25-openai-hardware-korea/faf37f52abb43d188b469ac5.png",
+				"translated": "/blog/2026-12-25-openai-hardware-korea/2298fd5c93d515af359124bd-en.png",
+				"sourceSha256": "faf37f52abb43d188b469ac5c3867bf5a3910f3bae0eb8c41aac219b17664bf2",
+				"translatedSha256": "2298fd5c93d515af359124bd2381113f5f7fa2c7ab4b418dc5b4aa770d18e0f5"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
