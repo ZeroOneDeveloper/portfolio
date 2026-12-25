@@ -1,0 +1,280 @@
+{
+	"slug": "2026-12-24-meta-glasses-ban",
+	"title": "네덜란드 법원, Meta AI 안경 즉시 판매 금지, 어기면 하루 10만 유로(약 1억 4,000만 원)",
+	"description": "암스테르담 법원이 12월 24일 카메라가 달린 Meta AI 안경의 네덜란드 판매를 금지했습니다. 평범한 안경처럼 보여 주변 사람을 몰래 찍기 쉽고, 촬영 표시등도 효과가 부족하다는 이유입니다. Meta는 항소하겠다고 밝혔습니다.",
+	"publishedAt": "2026-12-25T00:02:09.540Z",
+	"updatedAt": "2026-12-24T12:14:50.651+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-meta-glasses-ban/fccefad69bbf9e6c38dc40e9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Meta 카메라 안경의 표시등 설명 (Consumentenbond)",
+			"caption": [
+				{
+					"text": "Meta 카메라 안경의 표시등 설명 (Consumentenbond)"
+				}
+			],
+			"poster": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "네덜란드에서 Meta의 AI 안경을 팔 수 없게 됐습니다. 암스테르담 법원이 12월 24일, 카메라로 주변 사람을 몰래 찍기 쉽다며 판매를 즉시 금지했습니다. 레이밴과 오클리 이름으로 나온 제품도 포함됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "네덜란드에 사는 사람이 찍힌 영상을 법적 근거 없이 AI 학습에 쓰는 것도 금지했습니다. 명령을 어기면 1월 18일부터 하루 10만 유로(약 1억 4,000만 원), 최대 1,000만 유로(약 143억 원)를 내야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "소송을 낸 단체 Offlimits는 법원이 AI 안경 판매를 금지한 것은 이번이 처음이라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-meta-glasses-ban/84c50e28b3872cf225d58e20.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "평범해 보이는 겉모습을 지적한 판결문 (암스테르담 법원)",
+			"caption": [
+				{
+					"text": "평범해 보이는 겉모습을 지적한 판결문 (암스테르담 법원)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "법원은 안경이 너무 평범하게 생겼다는 점을 문제로 꼽았습니다. 이제 \"평범해 보이는 안경\"이 모두 Meta 안경일 수 있다고 생각해야 하고, 그만큼 남의 시선을 의식하지 않고 지내기 어려워진다는 설명입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "촬영할 때 깜빡이는 표시등도 효과가 부족하다고 봤습니다. 착용자가 AI에게 \"내가 보는 것을 설명해 줘\"라고 물을 때는 카메라가 주변을 찍어도 표시등이 켜지지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-meta-glasses-ban/3382a6b9d683034775658852.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "법원이 받아들인 요구와 기각한 요구 (암스테르담 법원)",
+			"caption": [
+				{
+					"text": "법원이 받아들인 요구와 기각한 요구 (암스테르담 법원)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta는 안경을 잘못 쓰는 사람은 아주 적고 책임도 그 사람들에게 있다고 주장했습니다. 법원은 눈에 잘 띄지 않는 카메라를 달아 일상용으로 판매한 회사에도 책임이 있다고 판단했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모든 요구가 받아들여지지는 않았습니다. 이미 팔린 안경의 촬영 기능을 막아 달라는 요구는 기각됐고, 지금 가진 안경을 쓰는 것도 금지하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "본재판 전에 내린 임시 결정이라 결과가 바뀔 수 있습니다. Meta는 유럽 규정을 지켰고 스마트폰보다 사생활 보호 장치가 낫다며 항소하겠다고 밝혔습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-meta-glasses-ban/6e15688309d4a1c40e4dbc72.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "카메라 없는 안경을 소개하는 마크 저커버그 (Meta)",
+			"caption": [
+				{
+					"text": "카메라 없는 안경을 소개하는 마크 저커버그 (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-24-meta-glasses-ban/69ea205c22d8d3abb9c95377.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta는 9월 23일 카메라를 뺀 오디오 안경도 공개했습니다. 마크 저커버그 CEO는 카메라가 없으면 \"다른 안경과 똑같아 보일 수 있다\"고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그런데 Meta는 홈페이지에서 카메라가 달린 안경도 평범한 안경처럼 보인다고 소개해 왔습니다. 법원은 이 소개를 근거로, 카메라가 분명히 보인다는 Meta의 주장을 받아들이지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-meta-glasses-ban/ebf90ccc34ab9482f5c0150a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "네덜란드와 한국의 AI 안경 촬영 규칙 (암스테르담 법원, 개인정보보호위원회)",
+			"caption": [
+				{
+					"text": "네덜란드와 한국의 AI 안경 촬영 규칙 (암스테르담 법원, 개인정보보호위원회)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국에서는 Meta가 5월 25일, 삼성전자가 12월 10일 AI 안경을 출시했습니다. 개인정보보호위원회는 12월 18일 제조사에 촬영 표시 기능을 넣고 쉽게 끄지 못하게 만들라고 권고했지만 법적 구속력은 없습니다. 촬영 사실을 알리지 않으면 1,000만 원 이하 과태료를 물리는 법안은 11월 국회에 발의됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 안경을 고를 때 이제 번역이나 화질만큼, 옆 사람이 촬영을 알아챌 수 있는지도 보게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고: "
+				},
+				{
+					"text": "암스테르담 법원 판결문",
+					"href": "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBAMS:2026:12601"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "법원 발표",
+					"href": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Offlimits",
+					"href": "https://offlimits.nl/nieuws/rechter-verbiedt-verkoop-gluurbril-meta-in-nederland"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Firewall",
+					"href": "https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "로이터 (Devdiscourse 게재)",
+					"href": "https://www.devdiscourse.com/article/international/4025654-meta-will-appeal-order-to-halt-sales-of-smart-glasses-in-netherlands"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Meta Connect 영상",
+					"href": "https://www.youtube.com/watch?v=SdKFDIAGF24"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "개인정보보호위원회",
+					"href": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12742"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "블로터",
+					"href": "https://www.bloter.net/news/articleView.html?idxno=681882"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "세계일보",
+					"href": "https://www.segye.com/newsView/20261220508285"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Meta 카메라 안경의 표시등 설명 (Consumentenbond)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "평범해 보이는 겉모습을 지적한 판결문 (암스테르담 법원)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/84c50e28b3872cf225d58e20.png"
+		},
+		{
+			"kind": "png",
+			"caption": "법원이 받아들인 요구와 기각한 요구 (암스테르담 법원)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/3382a6b9d683034775658852.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "카메라 없는 안경을 소개하는 마크 저커버그 (Meta)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/69ea205c22d8d3abb9c95377.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "네덜란드와 한국의 AI 안경 촬영 규칙 (암스테르담 법원, 개인정보보호위원회)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/ebf90ccc34ab9482f5c0150a.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-24-meta-glasses-ban",
+		"bodySha256": "f6974dc3591af09d7706041bebeff8678400f086a0ce492fec383cf02d6efee5",
+		"source": "dashboard",
+		"savedAt": "2026-12-24T12:14:50.651+00:00"
+	}
+}
