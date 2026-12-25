@@ -1,0 +1,254 @@
+{
+	"slug": "2026-12-25-artificial-amazon",
+	"title": "'Artificial', the $45 million Sam Altman film Amazon gave up distributing after its CEO watched it, opens in the US on December 25",
+	"description": "Amazon CEO Andy Jassy watched \"Artificial\", the OpenAI film the company spent $45 million to make, and then discussed giving up its distribution, The Wall Street Journal reported. The film opens in the US on December 25 through the independent distributor Neon.",
+	"publishedAt": "2026-12-25T11:02:06.789Z",
+	"updatedAt": "2026-12-25T00:51:39.385+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-artificial-amazon/e9b201b26779883118fd35fd.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Scene from the trailer for \"Artificial\" (Neon)",
+			"caption": [
+				{
+					"text": "Scene from the trailer for \"Artificial\" (Neon)"
+				}
+			],
+			"poster": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the film, Sam Altman is asked whether he can lie, and answers that he can if it is for a greater purpose. The film is \"Artificial\", about the birth of OpenAI, with Andrew Garfield as Altman."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon spent $45 million to make the film, but the independent distributor Neon is handling its December 25 US release."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a December 24 report by The Wall Street Journal, Amazon CEO Andy Jassy watched the film and then discussed giving up its distribution with the head of the studio. It is reportedly rare for Jassy to weigh in on a film's release."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-artificial-amazon/99cfd4d3c5c536616c7f1f96-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Timeline of the making of \"Artificial\" and the deals between Amazon and OpenAI (The Wall Street Journal, OpenAI, AP)",
+			"caption": [
+				{
+					"text": "Timeline of the making of \"Artificial\" and the deals between Amazon and OpenAI (The Wall Street Journal, OpenAI, AP)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "While the film was being made, Amazon and OpenAI signed one large deal after another. In November 2025, OpenAI agreed to spend $38 billion on Amazon's cloud. In February 2026, Amazon agreed to invest up to $50 billion in OpenAI. Amazon gave up distribution four months later, in June."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the report does not say that Jassy ordered the move or that OpenAI asked for it. Altman also said he had not contacted Amazon about the film."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-artificial-amazon/df53ebb69cc6ecb9bfa8d106.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Released still from \"Artificial\" (Neon, Rotten Tomatoes)",
+			"caption": [
+				{
+					"text": "Released still from \"Artificial\" (Neon, Rotten Tomatoes)"
+				}
+			],
+			"poster": "/blog/2026-12-25-artificial-amazon/9861475b4a1bfb4cb97932c3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Amazon's explanation is different. At an event in November, studio head Mike Hopkins said the finished film did not quite match expectations, and that Amazon thought another company could promote it better."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Producer Jennifer Fox said a cut nearly identical to the final version scored well at a test screening. The script could include only events that had already been reported, and lawyers reviewed it line by line."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the attached clip, Altman says he cares about safety more than anyone, but that he cannot be so careful that he lets Elon Musk be the first to build human-level AI (AGI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Netflix and A24 also passed on the film. Neon, which distributed \"Parasite\" in the US, took it on without paying an advance, and instead committed to spending more than $10 million on marketing and distribution."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Rotten Tomatoes, 90% of 91 critics gave it a positive review, and it was nominated in three Golden Globe categories. It opens across the US on January 8. A release date in Korea has not been announced."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fox said the film was made to ask who controls AI, but its path to release ended up raising the question of who decides which stories get shown. I think that question will last longer than the film itself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reports: "
+				},
+				{
+					"text": "The Wall Street Journal (December 24, paywalled)",
+					"href": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Next Web",
+					"href": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "New York Post",
+					"href": "https://nypost.com/2026/12/24/business/amazon-dumped-45m-movie-about-openais-sam-altman/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Hollywood Reporter",
+					"href": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/"
+				},
+				{
+					"text": ". See also: "
+				},
+				{
+					"text": "OpenAI and Amazon agreement",
+					"href": "https://openai.com/index/amazon-partnership/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Neon distribution rights (AP)",
+					"href": "https://abcnews.com/Technology/wireStory/openai-film-artificial-dropped-amazon-finds-new-home-134359806"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Rotten Tomatoes",
+					"href": "https://www.rottentomatoes.com/m/artificial_2026"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Official trailer",
+					"href": "https://www.youtube.com/watch?v=ufeJbTNq-BI"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Scene from the trailer for \"Artificial\" (Neon)",
+			"url": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Timeline of the making of \"Artificial\" and the deals between Amazon and OpenAI (The Wall Street Journal, OpenAI, AP)",
+			"url": "/blog/2026-12-25-artificial-amazon/11eba15c8a80cd99844c1ba0.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Released still from \"Artificial\" (Neon, Rotten Tomatoes)",
+			"url": "/blog/2026-12-25-artificial-amazon/9861475b4a1bfb4cb97932c3.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-25-artificial-amazon",
+	"sourceSha256": "b8a65aab60c4e0b4b80ef4ca11660195aa532a9aecd9cee902a723f3b71c3307",
+	"sourceUpdatedAt": "2026-12-25T00:51:39.385+00:00",
+	"translationPublishedAt": "2026-12-25T11:05:15.438Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T11:05:15.438Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T11:05:36.428Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-25-artificial-amazon/11eba15c8a80cd99844c1ba0.png",
+				"translated": "/blog/2026-12-25-artificial-amazon/99cfd4d3c5c536616c7f1f96-en.png",
+				"sourceSha256": "11eba15c8a80cd99844c1ba0b60e9fd86873d2a098b97953274f8ee357cf168c",
+				"translatedSha256": "99cfd4d3c5c536616c7f1f96ce75189460ef3fa044bba058cccc4704cb2ddf66"
+			}
+		]
+	}
+}
