@@ -1,0 +1,285 @@
+{
+	"slug": "2026-12-25-ai-stock-trading",
+	"title": "Wall Street Journal reporter let AI agents trade stocks and lost a third of the money in weeks, while AI users at brokerage eToro trade up to 50 times as often as non-users",
+	"description": "A Wall Street Journal reporter entrusted $1,000 to four AI agents and lost about a third of it within weeks. According to Bloomberg, customers who use AI at the online brokerage eToro trade 30 to 50 times as often as those who do not.",
+	"publishedAt": "2026-12-25T06:42:06.824Z",
+	"updatedAt": "2026-12-25T02:17:54.417+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-ai-stock-trading/31973081d7c2385aa509d648.mp4",
+			"width": 1080,
+			"height": 1920,
+			"alt": "reporter Gunjan Banerji explaining the results of the AI agent investing experiment (The Wall Street Journal)",
+			"caption": [
+				{
+					"text": "reporter Gunjan Banerji explaining the results of the AI agent investing experiment (The Wall Street Journal)"
+				}
+			],
+			"poster": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A Wall Street Journal reporter gave four AI agents $1,000 of the company's money and let them invest in stocks. Within weeks, about a third of it was gone."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Only one agent made money. It invested conservatively, mainly in index funds, and returned 0.3%. The other three lost 25% to 36%. The reporter said that automated trading led to far more trades than usual."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a December 24 Bloomberg report, customers who use AI at the online brokerage eToro trade 30 to 50 times as often as those who do not."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-ai-stock-trading/726937743ad488786abb065d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "increase in trading among AI users (Bloomberg, The Wall Street Journal)",
+			"caption": [
+				{
+					"text": "increase in trading among AI users (Bloomberg, The Wall Street Journal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This year, more than 2 million customers have used AI chatbots or agents at Robinhood, Webull, SoFi and eToro. That is about 6% of all their customers. At Webull, customers' orders rose more than 40% after they first used the AI chatbot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the eToro figure may also reflect that people who already traded often were the first to use AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Many US brokerages route customer orders to trading firms and are paid for doing so. Whether customers win or lose, more trading means more revenue for the brokerage."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-ai-stock-trading/b2136ed6a980216fb3349ec8-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "options as a share of all trades and of losses (The Wall Street Journal)",
+			"caption": [
+				{
+					"text": "options as a share of all trades and of losses (The Wall Street Journal)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Options accounted for 87% of the reporter's losses. An option is the right to buy or sell a stock at a set price, and options made up about 20% of all trades. If the bet turns out wrong, the money paid up front is not returned."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The agent that lost the most bought and sold short-term options on Salesforce, Coinbase and Nvidia every few hours."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Harindra de Silva of the quantitative investment firm AJO Vista explained that AI agents also base their decisions on public information anyone can see, so the opportunities they find are often already reflected in the stock price."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-ai-stock-trading/130e5f538de6cedfe8857c66.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "demo of AI agent trading (Robinhood)",
+			"caption": [
+				{
+					"text": "demo of AI agent trading (Robinhood)"
+				}
+			],
+			"poster": "/blog/2026-12-25-ai-stock-trading/37a8b4078ea1fc48e9a1936f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, too, investors can connect AI to a brokerage account. On October 1, Daol Investment & Securities launched a free service for ordering stocks through a conversation with an AI such as Claude. Meritz Securities and Kiwoom Securities have also introduced features for connecting AI. All three require the investor to review and approve each order."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the attached Robinhood demo as well, the AI picks eight stocks to buy with $100, then asks for permission before placing the order."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now, I think it is better to leave AI only the stock research and portfolio weighting, and to have a person approve the orders."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reports: "
+				},
+				{
+					"text": "Bloomberg (December 24, paywalled)",
+					"href": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Wall Street Journal (December 20, paywalled)",
+					"href": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Wall Street Journal video",
+					"href": "https://www.youtube.com/watch?v=tpUb4WSC968"
+				},
+				{
+					"text": ". See also: "
+				},
+				{
+					"text": "Finance Magnates",
+					"href": "https://www.financemagnates.com/forex/brokers/brokers-ai-users-trade-more-often-but-they-are-only-6-of-clients/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Weekly Chosun",
+					"href": "https://weekly.chosun.com/news/articleView.html?idxno=60955"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Robinhood demo",
+					"href": "https://www.youtube.com/watch?v=aZIeXz-43CA"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Daol Investment & Securities launch (Yonhap News Agency)",
+					"href": "https://n.news.naver.com/mnews/article/001/0016351679?sid=101"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI ordering at Korean brokerages (Korea Economic TV)",
+					"href": "https://n.news.naver.com/mnews/article/215/0001275426?sid=101"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "reporter Gunjan Banerji explaining the results of the AI agent investing experiment (The Wall Street Journal)",
+			"url": "/blog/2026-12-25-ai-stock-trading/477adbe9e23229837fcbc58d.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "increase in trading among AI users (Bloomberg, The Wall Street Journal)",
+			"url": "/blog/2026-12-25-ai-stock-trading/0f0bb733ebabfdd42a024e79.png"
+		},
+		{
+			"kind": "png",
+			"caption": "options as a share of all trades and of losses (The Wall Street Journal)",
+			"url": "/blog/2026-12-25-ai-stock-trading/1b572628b76cf744adeab93a.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "demo of AI agent trading (Robinhood)",
+			"url": "/blog/2026-12-25-ai-stock-trading/37a8b4078ea1fc48e9a1936f.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-25-ai-stock-trading",
+	"sourceSha256": "dfad3aa49a2020a70962e8329d3d1723bdf2d05dbf65b25e944dfab982620daa",
+	"sourceUpdatedAt": "2026-12-25T02:17:54.417+00:00",
+	"translationPublishedAt": "2026-12-25T06:45:06.788Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T06:45:06.788Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T06:45:25.725Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-25-ai-stock-trading/0f0bb733ebabfdd42a024e79.png",
+				"translated": "/blog/2026-12-25-ai-stock-trading/726937743ad488786abb065d-en.png",
+				"sourceSha256": "0f0bb733ebabfdd42a024e7949c30216bc5684bdd6a62e983a2e69a214d1109d",
+				"translatedSha256": "726937743ad488786abb065d7e671703fd4e7ea7ed8cc21227ec188384d9b4a7"
+			},
+			{
+				"source": "/blog/2026-12-25-ai-stock-trading/1b572628b76cf744adeab93a.png",
+				"translated": "/blog/2026-12-25-ai-stock-trading/b2136ed6a980216fb3349ec8-en.png",
+				"sourceSha256": "1b572628b76cf744adeab93af300f9bdf4877fae170c30a9d6255222145694f1",
+				"translatedSha256": "b2136ed6a980216fb3349ec87a59605017c54412225ace5c34f98b5bfc19d47c"
+			}
+		]
+	}
+}
