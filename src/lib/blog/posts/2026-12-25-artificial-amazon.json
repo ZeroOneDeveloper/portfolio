@@ -1,0 +1,231 @@
+{
+	"slug": "2026-12-25-artificial-amazon",
+	"title": "아마존이 CEO 관람 뒤 배급을 포기한 600억 원짜리 샘 올트먼 영화 '아티피셜', 12월 25일 미국 개봉",
+	"description": "아마존이 4,500만 달러를 들여 만든 OpenAI 영화 '아티피셜'을 CEO 앤디 재시가 본 뒤 배급 포기를 논의했다고 월스트리트저널이 보도했습니다. 영화는 독립 배급사 Neon을 통해 12월 25일 미국에서 개봉합니다.",
+	"publishedAt": "2026-12-25T11:02:06.789Z",
+	"updatedAt": "2026-12-25T00:51:39.385+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-artificial-amazon/e9b201b26779883118fd35fd.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "영화 '아티피셜' 예고편 중 (Neon)",
+			"caption": [
+				{
+					"text": "영화 '아티피셜' 예고편 중 (Neon)"
+				}
+			],
+			"poster": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영화 속 샘 올트먼은 거짓말을 할 수 있느냐는 질문에 '더 큰 목적을 위해서라면'이라고 답합니다. OpenAI의 탄생을 다룬 영화 '아티피셜'이고, 앤드루 가필드가 올트먼을 연기했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 영화는 아마존이 4,500만 달러(약 600억 원)를 들여 만들었지만, 12월 25일 미국 개봉은 독립 배급사 Neon이 맡았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "월스트리트저널의 12월 24일 보도에 따르면, 아마존 CEO 앤디 재시가 영화를 본 뒤 스튜디오 책임자와 배급을 포기하는 문제를 논의했습니다. 재시가 영화 개봉에 의견을 내는 일은 드물다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-artificial-amazon/11eba15c8a80cd99844c1ba0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "아티피셜 제작과 아마존, OpenAI의 계약 일정 (월스트리트저널, OpenAI, AP)",
+			"caption": [
+				{
+					"text": "아티피셜 제작과 아마존, OpenAI의 계약 일정 (월스트리트저널, OpenAI, AP)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영화를 만드는 사이 아마존과 OpenAI는 큰 계약을 연달아 맺었습니다. OpenAI는 2025년 11월 아마존 클라우드에 380억 달러(약 51조 원)를 쓰기로 했고, 아마존은 2026년 2월 OpenAI에 최대 500억 달러(약 67조 원)를 투자하기로 했습니다. 배급 포기는 넉 달 뒤인 6월이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 재시가 포기를 지시했다거나 OpenAI가 요청했다는 내용은 보도에 나오지 않습니다. 올트먼도 이 영화 일로 아마존에 연락한 적이 없다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-artificial-amazon/df53ebb69cc6ecb9bfa8d106.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "영화 '아티피셜' 공개 장면 (Neon, 로튼토마토)",
+			"caption": [
+				{
+					"text": "영화 '아티피셜' 공개 장면 (Neon, 로튼토마토)"
+				}
+			],
+			"poster": "/blog/2026-12-25-artificial-amazon/9861475b4a1bfb4cb97932c3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아마존의 설명은 다릅니다. 마이크 홉킨스 스튜디오 책임자는 11월 행사에서 완성된 영화가 '기대와 잘 맞지 않았다'며, 다른 회사가 더 잘 알릴 수 있다고 봤다고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "제작자 제니퍼 폭스는 최종본과 거의 같은 편집본이 시사회에서 좋은 점수를 받았다고 했습니다. 대본에는 이미 보도된 사건만 담을 수 있었고, 변호사들이 한 줄씩 검토했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첨부한 장면에서 올트먼은 안전을 누구보다 신경 쓴다면서도, 너무 조심하다가 일론 머스크가 먼저 사람 수준의 AI(AGI)를 만들게 둘 수는 없다고 말합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넷플릭스와 A24도 이 영화를 거절했습니다. 영화 '기생충'을 미국에 배급한 Neon은 선급금 없이 맡는 대신, 홍보와 배급에 1,000만 달러(약 133억 원) 넘게 쓰기로 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "로튼토마토에서는 평론가 91명 중 90%가 호평했고, 골든글로브 3개 부문 후보에도 올랐습니다. 미국 전역에서는 1월 8일 개봉합니다. 한국 개봉 일정은 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "폭스는 AI를 누가 통제하는지 묻는 영화를 만들었는데, 개봉 과정에서 어떤 이야기를 보여 줄지는 누가 정하는지 묻게 됐다고 말했습니다. 영화보다 이 질문이 더 오래 남을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보도: "
+				},
+				{
+					"text": "월스트리트저널 (12월 24일, 유료)",
+					"href": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Next Web",
+					"href": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴욕포스트",
+					"href": "https://nypost.com/2026/12/24/business/amazon-dumped-45m-movie-about-openais-sam-altman/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "할리우드 리포터",
+					"href": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "OpenAI와 아마존 계약",
+					"href": "https://openai.com/index/amazon-partnership/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Neon 배급권 (AP)",
+					"href": "https://abcnews.com/Technology/wireStory/openai-film-artificial-dropped-amazon-finds-new-home-134359806"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "로튼토마토",
+					"href": "https://www.rottentomatoes.com/m/artificial_2026"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "공식 예고편",
+					"href": "https://www.youtube.com/watch?v=ufeJbTNq-BI"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "영화 '아티피셜' 예고편 중 (Neon)",
+			"url": "/blog/2026-12-25-artificial-amazon/8d9b2c7d4efe22f2bf2df849.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "아티피셜 제작과 아마존, OpenAI의 계약 일정 (월스트리트저널, OpenAI, AP)",
+			"url": "/blog/2026-12-25-artificial-amazon/11eba15c8a80cd99844c1ba0.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "영화 '아티피셜' 공개 장면 (Neon, 로튼토마토)",
+			"url": "/blog/2026-12-25-artificial-amazon/9861475b4a1bfb4cb97932c3.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-25-artificial-amazon",
+		"bodySha256": "65d19b2c26ea24d8e1e744c5bcdc8ae7957a886c1b1de298cde8b68995ac4ef5",
+		"source": "dashboard",
+		"savedAt": "2026-12-25T00:51:39.385+00:00"
+	}
+}
