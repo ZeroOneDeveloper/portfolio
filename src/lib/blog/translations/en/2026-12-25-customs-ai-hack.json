@@ -1,0 +1,282 @@
+{
+	"slug": "2026-12-25-customs-ai-hack",
+	"title": "Hack of Korea's traveler customs declaration site shows signs of AI use, with names and first three passport number characters of about 860,000 people believed leaked",
+	"description": "The Korea Customs Service's traveler declaration website was hacked, and the personal information of about 860,000 people is believed to have leaked. The agency concluded that the hack used AI, and it has sent a KakaoTalk notice to everyone whose data may have leaked.",
+	"publishedAt": "2026-12-25T09:02:08.710Z",
+	"updatedAt": "2026-12-25T08:08:42.564+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-customs-ai-hack/ad7ab8bcf879391fff18f734.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-customs-ai-hack/ad7ab8bcf879391fff18f734.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-customs-ai-hack/f9d81b0edfeb1b21d8d7c11b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Six types of information believed to have leaked (Korea Customs Service)",
+			"caption": [
+				{
+					"text": "Six types of information believed to have leaked (Korea Customs Service)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you have ever filled out a Korean customs declaration through a QR code after a trip abroad, your personal information may have leaked. The Korea Customs Service's traveler declaration website was hacked, and the information of about 860,000 people is believed to have leaked. The agency concluded that the hack used AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the Korea Customs Service's December 25 announcement, the information believed to have leaked is names, dates of birth, the first three characters of passport numbers, some customs declaration details, the number of accompanying family members, and whether the person was a crew member. The last six characters of the passport numbers were masked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The records had built up over about five years, since the website opened in 2021. The Korea Customs Service has sent a KakaoTalk notice to everyone whose data may have leaked."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-customs-ai-hack/640033cdfde108e750fb333d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Opening the traveler customs declaration website with a QR code, from a September 2022 guide video (Korea Customs Service)",
+			"caption": [
+				{
+					"text": "Opening the traveler customs declaration website with a QR code, from a September 2022 guide video (Korea Customs Service)"
+				}
+			],
+			"poster": "/blog/2026-12-25-customs-ai-hack/f8246145729ef50c5c4c0a3b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The hacked site is the web page travelers use to make a customs declaration by phone when they enter Korea. As the attached video shows, scanning a QR code at the airport lets you fill out the form without an app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Until April 2023, travelers had to fill out a declaration on arrival in Korea even if they had nothing to declare. If you used this website then, you may be among those affected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to KBS, the hack is believed to have started on December 20. The Korea Customs Service detected and blocked abnormal access at around 5 p.m. on December 22, and disclosed the breach on December 25."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-customs-ai-hack/73dc2baaa856d8531e697ac0-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Personal data breach reports by month in 2026 (Personal Information Protection Commission)",
+			"caption": [
+				{
+					"text": "Personal data breach reports by month in 2026 (Personal Information Protection Commission)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, 1,508 personal data breaches were reported from January to November this year, 3.4 times the 447 reported in all of 2025. November alone had 487 reports, more than the whole of 2025. Counting only hacking reports, the number rose tenfold, from 41 in July to 418 in November."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Korean government said that attacks using AI are growing rapidly in speed and scope as they become automated. Australia took a number of online services at its tax office and other government agencies offline from the evening of December 23 to prepare for AI hacking."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, how AI was used in this hack has not been disclosed yet. The Korea Customs Service says it is difficult to reveal the specific methods because they could be misused."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Someone who knows your name, date of birth and even your declaration details can make a text message such as \"Your customs duty is unpaid\" look real. The Korea Customs Service also urged people to watch out for phishing that impersonates the agency and for smishing (scams that steal information through links in text messages)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Instead of tapping a link, it is safer to call the Korea Customs Service customer support center yourself and check (dial 125 in Korea with no area code, weekdays). Customs does not ask for duties or clearance fees to be sent to a personal bank account."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Seeing travel records from several years ago leak all at once, I think deleting personal information on time once it is no longer needed matters as much as preventing hacks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reports: "
+				},
+				{
+					"text": "Yonhap News Agency",
+					"href": "https://www.yna.co.kr/view/AKR20261225038052002"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "KBS",
+					"href": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748507"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tax & Finance Newspaper",
+					"href": "https://www.tfmedia.co.kr/news/article.html?no=210109"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "News Today",
+					"href": "https://www.news2day.co.kr/article/20261225500072"
+				},
+				{
+					"text": ". References: "
+				},
+				{
+					"text": "Korean government cybersecurity measures (December 18)",
+					"href": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12740"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Number of hacking reports (iNews24)",
+					"href": "http://www.inews24.com/view/9991026"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Australia's online service suspension (Yonhap News Agency)",
+					"href": "https://www.yna.co.kr/view/AKR20261225047100084"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "End of the mandatory declaration form (Korea Policy Briefing)",
+					"href": "https://www.korea.kr/news/policyNewsView.do?newsId=148914356"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Korea Customs Service guide video",
+					"href": "https://www.youtube.com/watch?v=b8lB3Cs47pE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "How to deal with scams impersonating the Korea Customs Service",
+					"href": "https://www.youtube.com/watch?v=gBqfR5kOvqk"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Six types of information believed to have leaked (Korea Customs Service)",
+			"url": "/blog/2026-12-25-customs-ai-hack/ad7ab8bcf879391fff18f734.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Opening the traveler customs declaration website with a QR code, from a September 2022 guide video (Korea Customs Service)",
+			"url": "/blog/2026-12-25-customs-ai-hack/f8246145729ef50c5c4c0a3b.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Personal data breach reports by month in 2026 (Personal Information Protection Commission)",
+			"url": "/blog/2026-12-25-customs-ai-hack/3558faaf5c979aeeac09c591.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-25-customs-ai-hack",
+	"sourceSha256": "e467c04d6c1b0f3201ba33eafcada3e0f56394a0bfe6a720de76bd4dd9a4266c",
+	"sourceUpdatedAt": "2026-12-25T08:08:42.564+00:00",
+	"translationPublishedAt": "2026-12-25T09:05:26.949Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T09:05:26.949Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T09:05:54.309Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-25-customs-ai-hack/ad7ab8bcf879391fff18f734.png",
+				"translated": "/blog/2026-12-25-customs-ai-hack/f9d81b0edfeb1b21d8d7c11b-en.png",
+				"sourceSha256": "ad7ab8bcf879391fff18f73469c3de814cef36ded65200d4b2e8fb5cf3406d1f",
+				"translatedSha256": "f9d81b0edfeb1b21d8d7c11bb7d7eb97a995de00e2dbbdb9b715cbb61f845e66"
+			},
+			{
+				"source": "/blog/2026-12-25-customs-ai-hack/3558faaf5c979aeeac09c591.png",
+				"translated": "/blog/2026-12-25-customs-ai-hack/73dc2baaa856d8531e697ac0-en.png",
+				"sourceSha256": "3558faaf5c979aeeac09c5915c9d10ea00e197409aff6d6898980a0f3bbfda99",
+				"translatedSha256": "73dc2baaa856d8531e697ac06a67fdd01ea3bebe8c0dacb31867c1172586c8b5"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
