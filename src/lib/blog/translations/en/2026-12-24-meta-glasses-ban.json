@@ -1,0 +1,315 @@
+{
+	"slug": "2026-12-24-meta-glasses-ban",
+	"title": "Dutch court bans sales of Meta AI glasses immediately, with a penalty of €100,000 a day for violations",
+	"description": "On December 24, an Amsterdam court banned sales of Meta's camera-equipped AI glasses in the Netherlands. It said they look like ordinary glasses, which makes it easy to film people nearby without their knowledge, and that the recording light is not effective enough. Meta said it will appeal.",
+	"publishedAt": "2026-12-25T00:02:09.540Z",
+	"updatedAt": "2026-12-24T12:14:50.651+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-meta-glasses-ban/fccefad69bbf9e6c38dc40e9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "the recording light on Meta's camera glasses explained (Consumentenbond)",
+			"caption": [
+				{
+					"text": "the recording light on Meta's camera glasses explained (Consumentenbond)"
+				}
+			],
+			"poster": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta's AI glasses can no longer be sold in the Netherlands. On December 24, an Amsterdam court banned sales with immediate effect, saying the camera makes it easy to film people nearby without their knowledge. The ban includes the models sold under the Ray-Ban and Oakley names."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The court also barred the use of footage showing people who live in the Netherlands for AI training without a legal basis. If the order is violated, Meta must pay €100,000 a day from January 18, up to a maximum of €10 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Offlimits, an organization that brought the case, said this is the first time a court has banned sales of AI glasses."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-meta-glasses-ban/8d5078397c67505ad96a737b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "the ruling's passage on the glasses' ordinary appearance (Amsterdam District Court)",
+			"caption": [
+				{
+					"text": "the ruling's passage on the glasses' ordinary appearance (Amsterdam District Court)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The court saw a problem in how ordinary the glasses look. It said people must now assume that every \"normal-looking pair of glasses\" may be Meta glasses, and that this makes it harder to go about life without feeling watched."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also found that the light that blinks during recording is not effective enough. When the wearer asks the AI to \"describe what I'm seeing,\" the light does not turn on, even though the camera is capturing the surroundings."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-meta-glasses-ban/a6f15b7d83ce9857d5a58019-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "the claims the court granted and rejected (Amsterdam District Court)",
+			"caption": [
+				{
+					"text": "the claims the court granted and rejected (Amsterdam District Court)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Meta argued that very few people misuse the glasses and that the responsibility lies with them. The court held that the company is also responsible, because it fitted the glasses with a camera that is hard to notice and sold them for everyday use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not every claim was granted. The court rejected a request to block the recording function on glasses already sold, and it did not prohibit people from using the glasses they already own."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is a provisional ruling issued before the main proceedings, so the outcome could change. Meta said it will appeal, arguing that it complied with European rules and that its privacy safeguards are better than those on smartphones."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-24-meta-glasses-ban/6e15688309d4a1c40e4dbc72.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Mark Zuckerberg introducing the camera-free glasses (Meta)",
+			"caption": [
+				{
+					"text": "Mark Zuckerberg introducing the camera-free glasses (Meta)"
+				}
+			],
+			"poster": "/blog/2026-12-24-meta-glasses-ban/69ea205c22d8d3abb9c95377.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On September 23, Meta also unveiled audio glasses without a camera. CEO Mark Zuckerberg said that without cameras, they \"can look like any other glasses.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On its website, however, Meta has also described its camera-equipped glasses as looking like ordinary glasses. Citing that description, the court rejected Meta's argument that the camera is clearly visible."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-meta-glasses-ban/91514009596778267e920b52-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "rules on recording with AI glasses in the Netherlands and South Korea (Amsterdam District Court, Personal Information Protection Commission)",
+			"caption": [
+				{
+					"text": "rules on recording with AI glasses in the Netherlands and South Korea (Amsterdam District Court, Personal Information Protection Commission)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In South Korea, Meta launched its AI glasses on May 25 and Samsung Electronics launched its own on December 10. On December 18, Korea's Personal Information Protection Commission advised manufacturers to include a recording indicator and make it hard to disable, but the recommendation is not legally binding. A bill that would impose an administrative fine of up to ₩10 million for failing to let people know they are being recorded was introduced in Korea's National Assembly in November."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think that when people choose AI glasses, they will now consider whether those next to them can tell they are being recorded, as much as translation or image quality."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Amsterdam District Court ruling",
+					"href": "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBAMS:2026:12601"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Court announcement",
+					"href": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Offlimits",
+					"href": "https://offlimits.nl/nieuws/rechter-verbiedt-verkoop-gluurbril-meta-in-nederland"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Firewall",
+					"href": "https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Reuters (via Devdiscourse)",
+					"href": "https://www.devdiscourse.com/article/international/4025654-meta-will-appeal-order-to-halt-sales-of-smart-glasses-in-netherlands"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Meta Connect video",
+					"href": "https://www.youtube.com/watch?v=SdKFDIAGF24"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Personal Information Protection Commission",
+					"href": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12742"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Bloter",
+					"href": "https://www.bloter.net/news/articleView.html?idxno=681882"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Segye Ilbo",
+					"href": "https://www.segye.com/newsView/20261220508285"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "the recording light on Meta's camera glasses explained (Consumentenbond)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/32dfcd5f509fcb90db5cc498.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "the ruling's passage on the glasses' ordinary appearance (Amsterdam District Court)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/84c50e28b3872cf225d58e20.png"
+		},
+		{
+			"kind": "png",
+			"caption": "the claims the court granted and rejected (Amsterdam District Court)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/3382a6b9d683034775658852.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Mark Zuckerberg introducing the camera-free glasses (Meta)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/69ea205c22d8d3abb9c95377.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "rules on recording with AI glasses in the Netherlands and South Korea (Amsterdam District Court, Personal Information Protection Commission)",
+			"url": "/blog/2026-12-24-meta-glasses-ban/ebf90ccc34ab9482f5c0150a.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-meta-glasses-ban",
+	"sourceSha256": "7c36946832492b0ef281ef44b24cb428e27136633ad7f9213013a792a0700b1d",
+	"sourceUpdatedAt": "2026-12-24T12:14:50.651+00:00",
+	"translationPublishedAt": "2026-12-25T00:06:48.323Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T00:06:48.323Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T00:07:08.507Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-meta-glasses-ban/84c50e28b3872cf225d58e20.png",
+				"translated": "/blog/2026-12-24-meta-glasses-ban/8d5078397c67505ad96a737b-en.png",
+				"sourceSha256": "84c50e28b3872cf225d58e20a0d5cd08ee0db37f9ec6810ad611c313df1f5a1a",
+				"translatedSha256": "8d5078397c67505ad96a737b756220d9aa8323823cc0ce54e83b2420b2141bef"
+			},
+			{
+				"source": "/blog/2026-12-24-meta-glasses-ban/3382a6b9d683034775658852.png",
+				"translated": "/blog/2026-12-24-meta-glasses-ban/a6f15b7d83ce9857d5a58019-en.png",
+				"sourceSha256": "3382a6b9d6830347756588525e4963adb1780915416ef81ec42e582c3863b790",
+				"translatedSha256": "a6f15b7d83ce9857d5a58019436935457881f19c2a304aa3718bccdaa18a6048"
+			},
+			{
+				"source": "/blog/2026-12-24-meta-glasses-ban/ebf90ccc34ab9482f5c0150a.png",
+				"translated": "/blog/2026-12-24-meta-glasses-ban/91514009596778267e920b52-en.png",
+				"sourceSha256": "ebf90ccc34ab9482f5c0150a25184b8bf98d5eb210b80a3bd4a67d9bdb4f48a0",
+				"translatedSha256": "91514009596778267e920b52e678b0d77398fc22011d89d14273e4368620c7bd"
+			}
+		]
+	}
+}
