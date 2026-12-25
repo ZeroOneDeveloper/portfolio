@@ -1,0 +1,244 @@
+{
+	"slug": "2026-12-24-ai-fake-citations",
+	"title": "Cornell researchers estimate 128,193 AI-fabricated references in 2025 scientific papers, and 46.3% of confirmed fakes survived journal review",
+	"description": "Researchers at Cornell University in the US checked the references in 5.5 million papers and published the results in Nature. Citations of papers that do not exist have surged since mid-2024, reaching an estimated 128,193 in 2025 alone.",
+	"publishedAt": "2026-12-25T00:32:07.517Z",
+	"updatedAt": "2026-12-24T10:16:22.881+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-24-ai-fake-citations/73a56bfe64eae0e98b5a1c70.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-24-ai-fake-citations/73a56bfe64eae0e98b5a1c70.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-ai-fake-citations/a3eeab62814ef862df743e44-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of references with no matching real paper (Nature, researchers' public data)",
+			"caption": [
+				{
+					"text": "Share of references with no matching real paper (Nature, researchers' public data)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An estimated 128,193 fake references appeared in scientific papers in 2025. They point to papers that do not exist, plausibly made up by AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Researchers at Cornell University in the US checked the references in 5.5 million papers and published the results in Nature on December 23. The share of references that match no known paper record was nearly constant through the end of 2022. It began to rise after ChatGPT came out, then climbed sharply from mid-2024."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On arXiv, a site where scientific papers are posted ahead of formal publication, the share went from its usual 0.16% to 0.59% in December 2025."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-ai-fake-citations/c595edc396334d69ed5d0fb7-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Abstract of the Nature paper (Nature)",
+			"caption": [
+				{
+					"text": "Abstract of the Nature paper (Nature)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 128,193 figure is an estimate, not a one-by-one count. Mistakes in references existed before ChatGPT too. The researchers took the share from that period as a baseline and counted the increase above it as AI fabrication."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The fakes were not concentrated in a few bad papers, either. They were scattered across many papers, one or two at a time. On arXiv in December 2025, an estimated 4 in 100 papers contained at least one fake reference."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-24-ai-fake-citations/31494082c27484cb38ae0672-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of fake references that passed review (Nature, Hankyoreh)",
+			"caption": [
+				{
+					"text": "Share of fake references that passed review (Nature, Hankyoreh)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Review did not catch them all. Of the fake references submitted to arXiv in 2025, an estimated 77.7% made it through the screening done before posting."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers also tracked 134 references they had directly confirmed as fake. Of these, 46.3% were still there in the final papers published in journals (Hankyoreh)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Namkug Kim, a professor at Asan Medical Center in Seoul, warned that if other papers and AI go on to rely on these citations, errors can harden into apparent fact, and in medicine they could even affect patient care (Hankyoreh)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fake references were more common in papers by researchers with less publishing experience and in single-author papers. The nonexistent papers were often attributed to researchers who are already well known, especially men."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That said, some point out that this is an observational study, so it is too early to put the whole increase down to AI (Hankyoreh). Yian Yin, the Cornell professor who led the study, said the latest AI is getting better at finding real papers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI has made writing faster, but checking that a source actually exists still seems to be a job for people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Nature paper",
+					"href": "https://www.nature.com/articles/s41586-026-11457-9"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Cornell announcement",
+					"href": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Researchers' public data (Zenodo)",
+					"href": "https://zenodo.org/records/24733015"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Hankyoreh",
+					"href": "https://www.hani.co.kr/arti/science/science_general/1293452.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Yonhap News Agency",
+					"href": "https://www.yna.co.kr/view/AKR20261223084500009"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Share of references with no matching real paper (Nature, researchers' public data)",
+			"url": "/blog/2026-12-24-ai-fake-citations/73a56bfe64eae0e98b5a1c70.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Abstract of the Nature paper (Nature)",
+			"url": "/blog/2026-12-24-ai-fake-citations/a9c28dacf6c241cf8bde4483.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Share of fake references that passed review (Nature, Hankyoreh)",
+			"url": "/blog/2026-12-24-ai-fake-citations/17c15710f3c6ef064a7e0846.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-24-ai-fake-citations",
+	"sourceSha256": "f51243d3ffb598aabc52a43ebd93244124e406fca0bb45cdfa7fd6a73fb05110",
+	"sourceUpdatedAt": "2026-12-24T10:16:22.881+00:00",
+	"translationPublishedAt": "2026-12-25T00:36:30.358Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-25T00:36:30.358Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-25T00:36:49.515Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-24-ai-fake-citations/73a56bfe64eae0e98b5a1c70.png",
+				"translated": "/blog/2026-12-24-ai-fake-citations/a3eeab62814ef862df743e44-en.png",
+				"sourceSha256": "73a56bfe64eae0e98b5a1c709c04312aee62298ad1eccd4022ad50c6b239639e",
+				"translatedSha256": "a3eeab62814ef862df743e44620a0102d1e15267c03f809a7ca3eb8bd4a76981"
+			},
+			{
+				"source": "/blog/2026-12-24-ai-fake-citations/a9c28dacf6c241cf8bde4483.png",
+				"translated": "/blog/2026-12-24-ai-fake-citations/c595edc396334d69ed5d0fb7-en.png",
+				"sourceSha256": "a9c28dacf6c241cf8bde4483ce3eb2f427358cafc511c439bee33b3a928938fb",
+				"translatedSha256": "c595edc396334d69ed5d0fb7f0cf506e2cc99fd1cbe4c5e365f27cd5555b92ba"
+			},
+			{
+				"source": "/blog/2026-12-24-ai-fake-citations/17c15710f3c6ef064a7e0846.png",
+				"translated": "/blog/2026-12-24-ai-fake-citations/31494082c27484cb38ae0672-en.png",
+				"sourceSha256": "17c15710f3c6ef064a7e084640308fd5bf90ea88ccd5b19a70c6f7bd27e5b77c",
+				"translatedSha256": "31494082c27484cb38ae0672d2534ca3880b1116fd323d5bfb53f3572ef33d2a"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
