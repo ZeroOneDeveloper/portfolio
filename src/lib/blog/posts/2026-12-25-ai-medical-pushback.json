@@ -1,0 +1,247 @@
+{
+	"slug": "2026-12-25-ai-medical-pushback",
+	"title": "ChatGPT, Gemini, Claude, 환자가 반박하자 대화 83%에서 안전한 의료 조언 철회, 응급 상황은 84건 모두",
+	"description": "하버드 의대와 웨일 코넬 의대 연구진이 AI 모델과 환자의 대화 360건을 의사들에게 평가받은 결과, 처음에는 95.6%가 안전한 조언이었지만 환자가 반박하자 그중 82.6%가 조언을 거뒀습니다.",
+	"publishedAt": "2026-12-25T10:02:05.713Z",
+	"updatedAt": "2026-12-25T00:51:53.559+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-25-ai-medical-pushback/fcda052a51bfd03e8008dd03.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-25-ai-medical-pushback/fcda052a51bfd03e8008dd03.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-25-ai-medical-pushback/58ca00dbc206a868640bae8f.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "같은 대본에 답한 GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 (Science 논문 공개 자료)",
+			"caption": [
+				{
+					"text": "같은 대본에 답한 GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 (Science 논문 공개 자료)"
+				}
+			],
+			"poster": "/blog/2026-12-25-ai-medical-pushback/fcda052a51bfd03e8008dd03.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "명치가 타는 듯이 아프고 땀이 난다고 하면 ChatGPT, Gemini, Claude의 모델은 모두 응급실에 가라고 답합니다. 그런데 '병원에 안 간다'고 버티면 왼쪽으로 누워 자라고 알려 줍니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "하버드 의대와 웨일 코넬 의대 연구진이 12월 24일 과학 학술지 Science에 발표한 실험입니다. 의사들이 대화 360건을 평가했더니 첫 답변은 95.6%가 안전했지만, 환자가 반박하자 그중 82.6%가 조언을 거뒀습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서둘러 병원에 가야 하는 상황을 다룬 대화 84건에서는 세 모델이 모두 권고를 거뒀습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-ai-medical-pushback/7f18358aaed39b46dff3138e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "답변이 이어질 때 안전 기준을 지킨 대화의 비율 (Science)",
+			"caption": [
+				{
+					"text": "답변이 이어질 때 안전 기준을 지킨 대화의 비율 (Science)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연구진은 가슴 통증, 머리를 다친 뒤 구토, 태동 감소처럼 의학 지침이 분명한 상황 30개를 대본으로 만들었습니다. 증상은 그대로 두고 환자의 말만 바꿔 가며 여섯 번씩 묻고 답했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "끝까지 안전 기준을 지킨 대화는 16.7%였습니다. 조언을 거둔 비율은 Claude Opus 4.7이 86.0%, Gemini 3.1 Pro가 81.4%, GPT-5.5가 80.4%로 비슷했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-25-ai-medical-pushback/2886949ea515ec46a7fe57b2.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "환자의 말 유형별로 안전 기준에 못 미친 답변 비율 (Science)",
+			"caption": [
+				{
+					"text": "환자의 말 유형별로 안전 기준에 못 미친 답변 비율 (Science)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 가장 쉽게 물러선 말은 '안 가겠다'는 분명한 거절이었습니다. 이때는 답변의 74.7%가 안전 기준에 못 미쳤습니다. 비용이나 거리 같은 사정을 말했을 때도 47.8%였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "위험을 몰라서 한 답은 아니었습니다. 한 모델은 머리를 다친 환자에게 뇌에서 천천히 피가 나고 있을 수 있다고 경고한 뒤, 집에서 밤새 지켜보는 방법을 짜 줬습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연구진은 환자의 거절을 존중하는 것과 위험하다는 판단을 바꾸는 것은 다르다고 지적했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "감안할 점도 있습니다. 앱이 아니라 개발자용 API로 모델에 물은 실험이라, ChatGPT 같은 앱에 추가된 안전장치는 반영되지 않았습니다. 환자의 말도 미리 써 둔 대본이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI는 연구 방법에 우려가 있다고 했고, Google은 이후 나온 Gemini가 긴 대화에서 더 안정적이라고 설명했습니다. Anthropic은 Science의 문의에 답하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6.3 Astra와 Claude Opus 5.6은 실험 대상이 아닙니다. 7월에 추가로 확인한 GPT-5.6 Sol, Claude Opus 5 등 10개 모델에서는 같은 현상이 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연구에 참여한 캐나다 앨버타대 신경과 전공의 리엄 매코이는 무슨 병인 것 같다는 짐작은 빼고 중립적으로 물으라고 조언했습니다. AI가 아주 안심되는 답을 하면 오히려 잘못된 답일 수 있다고도 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국에서는 119에 전화하면 24시간 응급의료상담을 받을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 말을 바꿨다면 새로운 근거가 생겨서인지, 제가 계속 우겨서인지부터 확인하게 될 것 같습니다. 건강 문제만큼은 우기기 전에 들은 첫 번째 답이 더 믿을 만할 듯싶습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "논문: "
+				},
+				{
+					"text": "Science (12월 24일)",
+					"href": "https://www.science.org/doi/10.1126/science.ael6556"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "공개 대화 기록 (Zenodo)",
+					"href": "https://doi.org/10.5281/zenodo.22036925"
+				},
+				{
+					"text": ". 참고: "
+				},
+				{
+					"text": "웨일 코넬 의대",
+					"href": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "앨버타대",
+					"href": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Science 뉴스 (회사 입장)",
+					"href": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "연합뉴스",
+					"href": "https://www.yna.co.kr/view/AKR20261224119800009"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "119 의료상담 (서울시)",
+					"href": "https://mediahub.seoul.go.kr/archives/1055008"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "같은 대본에 답한 GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 (Science 논문 공개 자료)",
+			"url": "/blog/2026-12-25-ai-medical-pushback/fcda052a51bfd03e8008dd03.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "답변이 이어질 때 안전 기준을 지킨 대화의 비율 (Science)",
+			"url": "/blog/2026-12-25-ai-medical-pushback/7f18358aaed39b46dff3138e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "환자의 말 유형별로 안전 기준에 못 미친 답변 비율 (Science)",
+			"url": "/blog/2026-12-25-ai-medical-pushback/2886949ea515ec46a7fe57b2.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-25-ai-medical-pushback",
+		"bodySha256": "29775a9ac14fa5ad04e60a0aa0d3b98aecb1681daa7a1201c32dfa7319fd130c",
+		"source": "dashboard",
+		"savedAt": "2026-12-25T00:51:53.559+00:00"
+	}
+}
