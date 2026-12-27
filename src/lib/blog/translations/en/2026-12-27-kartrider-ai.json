@@ -1,0 +1,263 @@
+{
+	"slug": "2026-12-27-kartrider-ai",
+	"title": "KartRider AI that hits walls on purpose runs 1:27.88 in a simulator, 6.5 seconds faster than the best human record",
+	"description": "An AI that learned the racing game KartRider is setting faster times than humans by deliberately hitting walls. Its record on the \"Village Overpass Dash\" track fell from 1:32.33 to 1:27.88 in a month. Moon Ho-jun, the player known as the \"Kart Emperor\", said, \"This is something we really have to learn.\"",
+	"publishedAt": "2026-12-27T06:32:08.443Z",
+	"updatedAt": "2026-12-27T06:16:06.422+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-kartrider-ai/97036c14bb059d7b9400bf3b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-kartrider-ai/97036c14bb059d7b9400bf3b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-kartrider-ai/92c3c362889b197a826698b8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "the AI using walls as it drives, and Moon Ho-jun's reaction (Moon Ho-jun's YouTube)",
+			"caption": [
+				{
+					"text": "the AI using walls as it drives, and Moon Ho-jun's reaction (Moon Ho-jun's YouTube)"
+				}
+			],
+			"poster": "/blog/2026-12-27-kartrider-ai/97036c14bb059d7b9400bf3b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI that learned KartRider drives faster than humans while hitting walls on purpose."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After watching it drive, Moon Ho-jun, the player known as the \"Kart Emperor\", said the idea that hitting a wall slows you down a lot is \"a human prejudice\" and added, \"This is something we really have to learn.\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the \"Village Overpass Dash\" track, the AI's time came down to 1:27.88 on December 25. That is 6.5 seconds faster than the best published human record of 1:34.38. However, the AI records were mostly set in a simulator that recreates the game, not in the actual game."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-kartrider-ai/917d4d3a29884c4de3b3d3e9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "the booster gauge filling up the moment the kart touches a wall (Moon Ho-jun's YouTube)",
+			"caption": [
+				{
+					"text": "the booster gauge filling up the moment the kart touches a wall (Moon Ho-jun's YouTube)"
+				}
+			],
+			"poster": "/blog/2026-12-27-kartrider-ai/e27ffa7637413fc0a98c1688.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The reason for using walls is the booster. If the kart lightly touches a wall while drifting with the booster effect on, the booster gauge fills all at once."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the video, the AI's speed drops slightly at the moment it touches the wall, from 289 km/h to 281 km/h. In return, a gauge that was less than a third full fills completely in 0.04 seconds. Moon also said, \"Humans can't copy this.\""
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-kartrider-ai/7f7a8b9d43247b96c93e4252-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "the 82 numbers the AI receives while driving (KartSim)",
+			"caption": [
+				{
+					"text": "the 82 numbers the AI receives while driving (KartSim)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is not a chatbot like ChatGPT but a small AI that has practiced only driving. The AI in KartSim, a publicly available training tool, does not look at the screen. It receives 82 numbers, such as the kart's speed and gauge, the path ahead and the distance to the walls, and decides which keys to press."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It earns points for moving forward and loses points when it touches a wall or is slowed by one. Even so, if the gain from touching a wall is larger, the AI can choose the wall. The 1:32.33 record that first drew attention in November was the result of about 20 hours of practice."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-kartrider-ai/adf758881fff7a33b0311ac6-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "how the AI record on \"Village Overpass Dash\" has changed (AI-Human-KartRider-Records)",
+			"caption": [
+				{
+					"text": "how the AI record on \"Village Overpass Dash\" has changed (AI-Human-KartRider-Records)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That record has fallen by more than 4 seconds in a month. As Chinese users kept breaking each other's records, the time reached 1:29.96 on December 17 and 1:27.88 on December 25. The AI is also reported to have beaten the human record by 0.17 seconds, with a time of 1:34.21, in the actual game on a Chinese server rather than in the simulator."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is hard for a person to copy this driving exactly. Even after about 2,000 unnecessary inputs were removed, the 1:29.96 record involves 1,251 key presses, or about 14 per second. The type of kart also differs from record to record."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, KartRider, which was shut down in 2023, is preparing to return. The first closed test runs from January 14 to 21, 2027, and players can apply on Nexon's official website until January 10."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Just as Go players studied AlphaGo's moves, I think we will soon see driving learned from AI in KartRider too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Korea Economic Daily",
+					"href": "https://www.hankyung.com/article/2026122735497"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "News1",
+					"href": "https://www.news1.kr/it-science/game-review/6398380"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "iN THE NEWS",
+					"href": "https://www.inthenews.co.kr/news/article.html?no=96369"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Moon Ho-jun's YouTube",
+					"href": "https://www.youtube.com/watch?v=LRLdlWQphEA"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "List of AI and human KartRider records",
+					"href": "https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Yonhap News, KartRider closed test",
+					"href": "https://www.yna.co.kr/view/AKR20261217088500017"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "the AI using walls as it drives, and Moon Ho-jun's reaction (Moon Ho-jun's YouTube)",
+			"url": "/blog/2026-12-27-kartrider-ai/97036c14bb059d7b9400bf3b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "the booster gauge filling up the moment the kart touches a wall (Moon Ho-jun's YouTube)",
+			"url": "/blog/2026-12-27-kartrider-ai/e27ffa7637413fc0a98c1688.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "the 82 numbers the AI receives while driving (KartSim)",
+			"url": "/blog/2026-12-27-kartrider-ai/e80ce7809cc0ac8465deba98.png"
+		},
+		{
+			"kind": "png",
+			"caption": "how the AI record on \"Village Overpass Dash\" has changed (AI-Human-KartRider-Records)",
+			"url": "/blog/2026-12-27-kartrider-ai/0bfda523ef4ecaf4554a2b02.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-kartrider-ai",
+	"sourceSha256": "3609a199a67acb8fc3082729420401ed11ee44508e9bd350986dc5156dba8d93",
+	"sourceUpdatedAt": "2026-12-27T06:16:06.422+00:00",
+	"translationPublishedAt": "2026-12-27T06:36:04.747Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-27T06:36:04.747Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-27T06:36:43.076Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-kartrider-ai/e80ce7809cc0ac8465deba98.png",
+				"translated": "/blog/2026-12-27-kartrider-ai/7f7a8b9d43247b96c93e4252-en.png",
+				"sourceSha256": "e80ce7809cc0ac8465deba98b18dd5bc67ca4d21761de864c547eeb77d91675e",
+				"translatedSha256": "7f7a8b9d43247b96c93e4252ac42dc91d3fb521a35a1a500e24ef755f9f8c1bb"
+			},
+			{
+				"source": "/blog/2026-12-27-kartrider-ai/0bfda523ef4ecaf4554a2b02.png",
+				"translated": "/blog/2026-12-27-kartrider-ai/adf758881fff7a33b0311ac6-en.png",
+				"sourceSha256": "0bfda523ef4ecaf4554a2b02a73c7426a042b054fb339c5f49b563a7bdc4f72b",
+				"translatedSha256": "adf758881fff7a33b0311ac64dce09c23933b20cd7635f142412263ca5e49fdd"
+			}
+		]
+	}
+}
