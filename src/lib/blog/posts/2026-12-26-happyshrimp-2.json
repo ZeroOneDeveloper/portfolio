@@ -1,0 +1,268 @@
+{
+	"slug": "2026-12-26-happyshrimp-2",
+	"title": "Alibaba 음악 AI HappyShrimp 2.0 출시, 중국 설 노래를 '새해 복 많이 받으세요' 한국어 트로트로 편곡",
+	"description": "Alibaba가 12월 25일 음악 AI HappyShrimp 2.0을 출시했습니다. 참고 음원에서 멜로디, 목소리, 장르를 따로 골라 새 노래를 만들고, 완성된 곡의 가사 한 줄이나 목소리만 바꿀 수도 있습니다. 한 곡은 최대 10분입니다.",
+	"publishedAt": "2026-12-27T02:22:04.925Z",
+	"updatedAt": "2026-12-26T14:44:37.497+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/cbd0cad6881ecac24f050c1d.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "중국 설 노래 '공희공희'와 한국어 트로트 버전 (Alibaba)",
+			"caption": [
+				{
+					"text": "중국 설 노래 '공희공희'와 한국어 트로트 버전 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "중국 설 노래를 넣고 한국 트로트로 바꿔 달라고 했더니 후렴이 '새해 복 많이 받으세요'가 됐습니다. Alibaba가 12월 25일 출시한 음악 AI HappyShrimp 2.0의 공식 시연입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고 음원을 3개까지 넣고 멜로디, 목소리, 장르를 각각 다른 음원에서 가져올 수 있습니다. 한 번에 만드는 길이는 최대 10분입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "웹사이트는 한국에서도 열리고, 무료 요금제에서 2.0을 체험할 수 있습니다. 12월 31일까지는 무료로도 참고 음원을 2개까지 넣을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/f62a1f66cea22a7bb25872ef.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "허밍 녹음과 완성곡 (Alibaba)",
+			"caption": [
+				{
+					"text": "허밍 녹음과 완성곡 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/031cc3a7491bb35f6fd21cb5.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "악기를 다루지 못해도 흥얼거린 멜로디로 노래를 만들 수 있습니다. 영상은 16초짜리 허밍 녹음의 앞부분과, 그 멜로디로 만든 스페인어 노래입니다. Alibaba에 따르면 흥얼거린 네 구절이 후렴에서 다시 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/b5352aa828fe7a9135437a9f.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "한국어 노래 두 곡 (HappyShrimp)",
+			"caption": [
+				{
+					"text": "한국어 노래 두 곡 (HappyShrimp)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/11e0fff189fb2b80b236a4b1.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국어 가사도 씁니다. HappyShrimp 첫 화면에 소개된 두 곡으로, '발끝으로 그리움을 그려'는 스페인 플라멩코이고 '마지막 불을 끄기 전'은 등대지기의 마지막 근무를 그린 아일랜드 민요입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 번째 곡의 프롬프트에는 원래 남자 보컬의 음색과 한국어 발음만 쓰고, 가사와 멜로디는 새로 써 달라고 돼 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/dd9cfcfa9069c2e38a058bbf.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "가사 한 줄과 목소리만 바꾼 노래 (Alibaba)",
+			"caption": [
+				{
+					"text": "가사 한 줄과 목소리만 바꾼 노래 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/ab945ef6d40f3d42e844b9ae.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "완성된 노래에서 원하는 부분만 고칠 수도 있습니다. 영상 앞부분에서는 낙엽을 노래하던 한 줄만 비 이야기로 바뀌고, 앞뒤 가사와 반주는 그대로 이어집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "뒷부분은 20초짜리 여자 목소리 녹음을 넣어 남자가 부른 노래의 목소리만 바꾼 결과입니다. Alibaba는 음색뿐 아니라 창법과 발음 습관, 지역 억양까지 따라 한다고 설명합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-26-happyshrimp-2/5fec8227776fcbde6e70a23f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 음악 서비스 3곳의 가장 싼 유료 요금제 (각 회사 요금 페이지)",
+			"caption": [
+				{
+					"text": "AI 음악 서비스 3곳의 가장 싼 유료 요금제 (각 회사 요금 페이지)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유료 요금제는 월 5달러(약 6,700원)에 최대 150곡부터입니다. Google Flow Music은 월 8달러, Suno는 월 10달러부터라 월 요금은 HappyShrimp가 가장 낮습니다. 다만 곡당으로 계산하면 약 45원으로, 약 18원인 Flow Music보다 비쌉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "무료 요금제로 만든 곡은 상업적으로 쓸 수 없습니다. 개발자용 API는 곡당 0.2~0.4위안(약 40~80원)이고, 아직 중국 베이징 서버에서만 제공됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "목소리까지 따라 하는 만큼 권리도 확인해야 합니다. Alibaba의 API 안내서는 다른 사람의 목소리나 노래, 가사를 쓰려면 먼저 허락을 받으라고 합니다. 곡 끝에는 AI가 만들었다는 음성 안내가 기본으로 들어가지만, 설정에서 끌 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시연곡은 Alibaba가 골라 공개한 것이고, 독립 평가는 아직 찾지 못했습니다. 국내에서는 1월 4일부터 AI 활용곡도 저작권 등록을 할 수 있지만, 프롬프트만 넣은 곡은 등록할 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "HappyShrimp",
+					"href": "https://www.happyshrimp.ai/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "요금제",
+					"href": "https://www.happyshrimp.ai/membership"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Alibaba Cloud 안내서",
+					"href": "https://help.aliyun.com/en/model-studio/happyshrimp-guide"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Qianwen 모델 페이지",
+					"href": "https://www.qianwenai.com/models/happyshrimp-2.0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Decoder",
+					"href": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google Flow Music 요금",
+					"href": "https://www.flowmusic.app/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Suno 요금",
+					"href": "https://suno.com/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "중국 설 노래 '공희공희'와 한국어 트로트 버전 (Alibaba)",
+			"url": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "허밍 녹음과 완성곡 (Alibaba)",
+			"url": "/blog/2026-12-26-happyshrimp-2/031cc3a7491bb35f6fd21cb5.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "한국어 노래 두 곡 (HappyShrimp)",
+			"url": "/blog/2026-12-26-happyshrimp-2/11e0fff189fb2b80b236a4b1.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "가사 한 줄과 목소리만 바꾼 노래 (Alibaba)",
+			"url": "/blog/2026-12-26-happyshrimp-2/ab945ef6d40f3d42e844b9ae.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 음악 서비스 3곳의 가장 싼 유료 요금제 (각 회사 요금 페이지)",
+			"url": "/blog/2026-12-26-happyshrimp-2/5fec8227776fcbde6e70a23f.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-26-happyshrimp-2",
+		"bodySha256": "f255eee961cfc2730eb9dfe0226d48f6e43b1dcdf61772dcd11e3f0d1b333058",
+		"source": "dashboard",
+		"savedAt": "2026-12-26T14:44:37.497+00:00"
+	}
+}
