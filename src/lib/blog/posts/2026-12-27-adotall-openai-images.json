@@ -1,0 +1,234 @@
+{
+	"slug": "2026-12-27-adotall-openai-images",
+	"title": "SKT '모두의 AI' 에이닷올, 그림은 OpenAI 모델이 생성, 올린 사진은 미국 Microsoft로 전송해 7일 이내 삭제",
+	"description": "정부의 무료 AI '모두의 AI' 가운데 SKT 에이닷올은 그림을 만들 때 OpenAI의 GPT 모델을 씁니다. 개인정보 처리방침에 따르면 이때 대화방에 올린 파일은 미국 Microsoft로 전송되고 7일 이내에 삭제됩니다. 앱스토어에는 데이터가 국내에서 안전하게 처리된다고 소개돼 있습니다.",
+	"publishedAt": "2026-12-27T12:42:04.077Z",
+	"updatedAt": "2026-12-27T12:13:14.239+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "에이닷올에서 만든 그림을 Google SynthID Detector로 확인한 화면",
+			"caption": [
+				{
+					"text": "에이닷올에서 만든 그림을 Google SynthID Detector로 확인한 화면"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SKT '모두의 AI' 에이닷올에 그림을 부탁하면 미국 OpenAI의 GPT 모델이 그립니다. 이때 대화방에 올린 사진도 미국으로 전송됩니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/2dacf983ad141de2d89c24a4.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "에이닷올 개인정보 처리방침 14항, 국외 이전 (SK텔레콤)",
+			"caption": [
+				{
+					"text": "에이닷올 개인정보 처리방침 14항, 국외 이전 (SK텔레콤)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이닷올 개인정보 처리방침 14항에 나온 내용입니다. 이용자가 그림을 요청하면 대화방에 올린 파일은 미국 Microsoft로 이전되고, 'Azure OpenAI를 이용한 이미지 생성'에 쓰인 뒤 7일 이내에 삭제됩니다. Azure OpenAI는 Microsoft가 자사 클라우드에서 제공하는 OpenAI 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시사저널이 12월 27일 보도한 확인 결과도 같습니다. 에이닷올이 만든 그림을 OpenAI의 출처 확인 도구에 넣자 OpenAI의 gpt-image-2.6-flare 모델로 만들었다고 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "저도 에이닷올에서 만든 그림을 Google의 SynthID Detector에 넣어 봤습니다. 눈에 보이지 않는 워터마크가 발견됐고, OpenAI로 만들거나 편집한 파일이라는 결과가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/9d358d04fd3d8ab5f01ea38c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "에이닷올 안내 문구와 개인정보 처리방침 (SK텔레콤)",
+			"caption": [
+				{
+					"text": "에이닷올 안내 문구와 개인정보 처리방침 (SK텔레콤)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "앱 안내만 봐서는 알기 어렵습니다. 앱스토어에는 \"데이터도 국내에서 안전하게 처리돼요\"라고 나오고, FAQ는 국내 기업들이 자체 개발한 독자 AI 모델을 사용한다고 소개합니다. 올린 사진의 배경을 밤으로 바꿔 달라고 해 보라는 FAQ에도 해외로 전송된다는 설명은 나와 있지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시사저널이 여러 번 물었을 때도 에이닷올은 OpenAI 모델을 쓰지 않는다고 답했습니다. SKT는 AI가 웹 검색 결과를 참고해 답한 것이라며, 안내를 바로잡겠다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/2517e27fa4d22738263aecc0.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "해외로 이전될 수 있는 에이닷올 정보 (SK텔레콤)",
+			"caption": [
+				{
+					"text": "해외로 이전될 수 있는 에이닷올 정보 (SK텔레콤)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "해외로 갈 수 있는 정보는 사진만이 아닙니다. 채팅 내용과 글로 바꾼 통화 내용도 Microsoft로 이전되는 항목에 있습니다. 답변과 통화 요약을 만드는 데 쓰고, 처리한 뒤 삭제한다고 합니다. 이전을 거부하면 에이닷올을 쓸 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 모든 대화가 해외로 가는지, 어떤 질문에 어떤 모델이 답하는지는 아직 공개되지 않았습니다. SKT는 그림을 만들 때 원문 대화는 보내지 않고 모델이 다시 쓴 최소한의 지시만 보내며, 학습에도 쓰이지 않는다고 설명했습니다(시사저널)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "해외 모델을 쓰는 것 자체는 사업 조건에 어긋나지 않습니다. 과학기술정보통신부는 7월 '모두의 AI' 참여 기업을 모집하면서 정부 기준에 맞는 국산 모델을 50% 이상 쓴다는 조건을 걸었고, 해외 모델은 꼭 필요한 기능에만 허용했습니다. 해외 모델에 드는 비용은 정부 지원에서 제외됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SKT는 국내 모델이 아직 상용 서비스를 준비하는 단계라 검증된 외부 모델을 일부 활용했고, 앞으로 국내 모델을 쓰는 범위를 늘리겠다고 합니다. KT 이음큐브와 카카오 톡톡박사에는 그림을 만드는 기능이 없습니다(시사저널)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "에이닷올 FAQ에 따르면 대화를 지워도 올린 사진은 바로 삭제되지 않고, 올린 지 7일이 지나야 삭제됩니다. 얼굴이나 서류가 나온 사진이라면 올리기 전에 알아 둘 만한 내용입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국산 AI 서비스도 기능에 따라 해외 모델을 쓸 수 있습니다. 처리방침뿐 아니라 사진을 올리는 화면에서도 어디로 전송되는지 알려 주면 좋을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "네이버 AI 비서 버드도 맡긴 요청을 OpenAI와 Google 모델로 처리합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "에이닷올 개인정보 처리방침",
+					"href": "https://all.adot.ai/privacy"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "시사저널 (12월 27일)",
+					"href": "https://www.sisajournal.com/news/articleView.html?idxno=398849"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "에이닷올 앱스토어",
+					"href": "https://apps.apple.com/kr/app/id1615345993"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "과학기술정보통신부 보도자료 (7월)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187572"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "에이닷올에서 만든 그림을 Google SynthID Detector로 확인한 화면",
+			"url": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png"
+		},
+		{
+			"kind": "png",
+			"caption": "에이닷올 개인정보 처리방침 14항, 국외 이전 (SK텔레콤)",
+			"url": "/blog/2026-12-27-adotall-openai-images/2dacf983ad141de2d89c24a4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "에이닷올 안내 문구와 개인정보 처리방침 (SK텔레콤)",
+			"url": "/blog/2026-12-27-adotall-openai-images/9d358d04fd3d8ab5f01ea38c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "해외로 이전될 수 있는 에이닷올 정보 (SK텔레콤)",
+			"url": "/blog/2026-12-27-adotall-openai-images/2517e27fa4d22738263aecc0.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-27-adotall-openai-images",
+		"bodySha256": "803322dff5854f2e6263024a229c1f2cf640c12344712e1673e4c2220d6bd2de",
+		"source": "dashboard",
+		"savedAt": "2026-12-27T12:13:14.239+00:00"
+	}
+}
