@@ -1,0 +1,212 @@
+{
+	"slug": "2026-12-27-cu-chatgpt-stock",
+	"title": "CU brings store stock lookup to ChatGPT and Claude, down to how many meringue rolls are left nearby",
+	"description": "Korean convenience store chain CU has launched a service for looking up products, promotions, stores and stock in ChatGPT, Claude and Kakao Tools. Ask \"Check meringue roll stock at CU stores near Gangnam Station\" and it shows nearby stores, the price and the number left. Ordering and payment are done in the Pocket CU app.",
+	"publishedAt": "2026-12-27T03:32:07.483Z",
+	"updatedAt": "2026-12-27T02:36:40.445+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-cu-chatgpt-stock/ebdfd6238e5979dc4a912818.jpg",
+		"width": 1000,
+		"height": 777,
+		"thumb": {
+			"src": "/blog/2026-12-27-cu-chatgpt-stock/ebdfd6238e5979dc4a912818.jpg",
+			"width": 1000,
+			"height": 777
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-cu-chatgpt-stock/ebdfd6238e5979dc4a912818.jpg",
+			"width": 1000,
+			"height": 777,
+			"alt": "Example screen of a meringue roll stock lookup (BGF Retail)",
+			"caption": [
+				{
+					"text": "Example screen of a meringue roll stock lookup (BGF Retail)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "\"Check meringue roll stock at CU stores near Gangnam Station\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ask ChatGPT this now, and it shows nearby stores, the price and the number left. In the example screen released by BGF Retail, the CU Nonhyeon Jeil store has one pistachio meringue roll left, priced at ₩4,900."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CU said on December 27 that it had connected Pocket CU's product, promotion, store and stock information to ChatGPT, Claude and Kakao Tools starting in December. It says it is the only convenience store chain to have connected all four."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-cu-chatgpt-stock/dd32b9409620d339f30cebe6.png",
+			"width": 1540,
+			"height": 722,
+			"alt": "The Pocket CU plugin screen in ChatGPT (BGF Retail)",
+			"caption": [
+				{
+					"text": "The Pocket CU plugin screen in ChatGPT (BGF Retail)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In ChatGPT, you search for Pocket CU in the plugin menu and connect it. The connect button appears on free accounts too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can find ice cream on a buy-two-get-one-free promotion or protein drinks for ₩3,000 or less. You can also ask which stores accept parcels for delivery."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-cu-chatgpt-stock/58667537daf38f0f8cc2eed7-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What the Pocket CU plugin can and cannot do (BGF Retail)",
+			"caption": [
+				{
+					"text": "What the Pocket CU plugin can and cannot do (BGF Retail)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You cannot order or pay in the chat. Tapping a product takes you to the Pocket CU app, where you request delivery or pickup. Checking stock does not reserve the item. Alcohol, tobacco, lottery tickets, gift certificates and health supplements do not come up in searches."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A notice also says that once you connect the plugin, ChatGPT may share relevant conversations and memories with Pocket CU."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "CU also plans to connect the service to the AI assistant Pickle. I think people will use it first to find popular desserts that often sell out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Yonhap News Agency",
+					"href": "https://www.yna.co.kr/view/AKR20261227012000030"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Edaily",
+					"href": "https://www.edaily.co.kr/News/Read?newsId=01282486645682784&mediaCodeNo=257"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Etoday",
+					"href": "https://www.etoday.co.kr/news/view/2665462"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Pocket CU plugin for ChatGPT",
+					"href": "https://chatgpt.com/plugins/plugin_asdk_app_6ad58095b7d48191a7eec7c56084a60e"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "jpg",
+			"caption": "Example screen of a meringue roll stock lookup (BGF Retail)",
+			"url": "/blog/2026-12-27-cu-chatgpt-stock/ebdfd6238e5979dc4a912818.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "The Pocket CU plugin screen in ChatGPT (BGF Retail)",
+			"url": "/blog/2026-12-27-cu-chatgpt-stock/dd32b9409620d339f30cebe6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "What the Pocket CU plugin can and cannot do (BGF Retail)",
+			"url": "/blog/2026-12-27-cu-chatgpt-stock/8404a8636698b1538c42d544.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-cu-chatgpt-stock",
+	"sourceSha256": "29534c537d38432d041cf26f2875514af26568df6688dcb08e1bff7578226d8a",
+	"sourceUpdatedAt": "2026-12-27T02:36:40.445+00:00",
+	"translationPublishedAt": "2026-12-27T03:36:06.747Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-27T03:36:06.747Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-27T03:36:28.785Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-cu-chatgpt-stock/ebdfd6238e5979dc4a912818.jpg",
+				"translated": "/blog/2026-12-27-cu-chatgpt-stock/ebdfd6238e5979dc4a912818.jpg",
+				"sourceSha256": "ebdfd6238e5979dc4a91281842dba2389ab83dae3bcb585d6f56e021c3ae9e8d",
+				"translatedSha256": "ebdfd6238e5979dc4a91281842dba2389ab83dae3bcb585d6f56e021c3ae9e8d"
+			},
+			{
+				"source": "/blog/2026-12-27-cu-chatgpt-stock/dd32b9409620d339f30cebe6.png",
+				"translated": "/blog/2026-12-27-cu-chatgpt-stock/dd32b9409620d339f30cebe6.png",
+				"sourceSha256": "dd32b9409620d339f30cebe68553954d71a995e9940b128112eb50d13e4a9e88",
+				"translatedSha256": "dd32b9409620d339f30cebe68553954d71a995e9940b128112eb50d13e4a9e88"
+			},
+			{
+				"source": "/blog/2026-12-27-cu-chatgpt-stock/8404a8636698b1538c42d544.png",
+				"translated": "/blog/2026-12-27-cu-chatgpt-stock/58667537daf38f0f8cc2eed7-en.png",
+				"sourceSha256": "8404a8636698b1538c42d544dcbd34b7233565a11e683c92067ba01d6e932a2e",
+				"translatedSha256": "58667537daf38f0f8cc2eed7e05f7b99506240bb5eda580ef96f9abdf4c32d25"
+			}
+		]
+	}
+}
