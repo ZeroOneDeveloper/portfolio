@@ -1,0 +1,276 @@
+{
+	"slug": "2026-12-27-adotall-openai-images",
+	"title": "SKT's 'AI for All' app A.dot All generates images with an OpenAI model and sends uploaded photos to Microsoft in the US, where they are deleted within 7 days",
+	"description": "A.dot All, SKT's app in the Korean government's free 'AI for All' program, uses OpenAI's GPT model to create images. According to its privacy policy, files uploaded to the chat are sent to Microsoft in the US when this happens and are deleted within 7 days. The App Store page says data is processed safely in Korea.",
+	"publishedAt": "2026-12-27T12:42:04.077Z",
+	"updatedAt": "2026-12-27T12:13:14.239+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/4c8388372144a4fb32309e33-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Google SynthID Detector result for an image made in A.dot All",
+			"caption": [
+				{
+					"text": "Google SynthID Detector result for an image made in A.dot All"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When you ask A.dot All, SKT's 'AI for All' app, for an image, a GPT model from OpenAI in the US draws it. Photos uploaded to the chat are also sent to the US at that point."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/6ed9c37ec8f655a3fb3f4d0f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Clause 14 of the A.dot All privacy policy, on overseas transfers (SK Telecom)",
+			"caption": [
+				{
+					"text": "Clause 14 of the A.dot All privacy policy, on overseas transfers (SK Telecom)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is stated in clause 14 of the A.dot All privacy policy. When a user requests an image, files uploaded to the chat are transferred to Microsoft in the US, used for 'image generation with Azure OpenAI', and deleted within 7 days. Azure OpenAI is Microsoft's offering of OpenAI models on its own cloud."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A check reported by Sisa Journal on December 27 found the same thing. When an image made by A.dot All was put into OpenAI's provenance checking tool, the result said it was made with OpenAI's gpt-image-2.6-flare model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I also put an image made in A.dot All into Google's SynthID Detector. It found an invisible watermark, and the result said the file was created or edited with OpenAI."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/2e5931f8b333764d3cedb534-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "A.dot All's product descriptions and privacy policy (SK Telecom)",
+			"caption": [
+				{
+					"text": "A.dot All's product descriptions and privacy policy (SK Telecom)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is hard to tell from the app's own descriptions. The App Store page says \"your data is also processed safely in Korea\", and the FAQ says the app uses independent AI models developed in-house by Korean companies. Even the FAQ entry that suggests asking the app to change the background of an uploaded photo to night does not say that the photo is sent overseas."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When Sisa Journal asked several times, A.dot All also answered that it does not use OpenAI models. SKT explained that the AI had based its answer on web search results, and said it would correct the information given to users."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-adotall-openai-images/521895b549c76450ada538dd-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "A.dot All data that can be transferred overseas (SK Telecom)",
+			"caption": [
+				{
+					"text": "A.dot All data that can be transferred overseas (SK Telecom)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Photos are not the only data that can go overseas. Chat messages and call transcripts are also on the list of items transferred to Microsoft. The policy says they are used to generate answers and call summaries, and are deleted after processing. If you refuse the transfer, you cannot use A.dot All."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, it has not yet been disclosed whether all conversations go overseas, or which model answers which questions. SKT said that when generating images it does not send the original conversation, only a minimal prompt rewritten by the model, and that this is not used for training (Sisa Journal)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using foreign models does not in itself break the program's rules. When Korea's Ministry of Science and ICT recruited companies for 'AI for All' in July, it required them to use Korean models that meet government criteria for at least 50%, and allowed foreign models only for essential functions. The cost of foreign models is excluded from government support."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SKT says it used some proven external models because Korean models are still being prepared for commercial service, and that it will expand its use of Korean models. KT's Eum Cube and Kakao's TokTok Baksa do not have an image generation feature (Sisa Journal)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the A.dot All FAQ, deleting a conversation does not immediately delete the photos you uploaded. They are deleted only once 7 days have passed since the upload. This is worth knowing before you upload a photo that shows a face or a document."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Korean AI services can also use foreign models for some features. I think it would be good if the photo upload screen, and not just the privacy policy, told users where their photos are sent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver's AI assistant Bird also uses OpenAI and Google models to process the requests users give it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "A.dot All privacy policy",
+					"href": "https://all.adot.ai/privacy"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sisa Journal (December 27)",
+					"href": "https://www.sisajournal.com/news/articleView.html?idxno=398849"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "A.dot All on the App Store",
+					"href": "https://apps.apple.com/kr/app/id1615345993"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Ministry of Science and ICT press release (July)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3187572"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Google SynthID Detector result for an image made in A.dot All",
+			"url": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Clause 14 of the A.dot All privacy policy, on overseas transfers (SK Telecom)",
+			"url": "/blog/2026-12-27-adotall-openai-images/2dacf983ad141de2d89c24a4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "A.dot All's product descriptions and privacy policy (SK Telecom)",
+			"url": "/blog/2026-12-27-adotall-openai-images/9d358d04fd3d8ab5f01ea38c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "A.dot All data that can be transferred overseas (SK Telecom)",
+			"url": "/blog/2026-12-27-adotall-openai-images/2517e27fa4d22738263aecc0.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-adotall-openai-images",
+	"sourceSha256": "b0133877c89227159667d83ea48df094d67418d31a52118049c44cd54dbc411a",
+	"sourceUpdatedAt": "2026-12-27T12:13:14.239+00:00",
+	"translationPublishedAt": "2026-12-27T12:45:37.095Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-27T12:45:37.095Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-27T12:45:59.565Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-adotall-openai-images/e1de57a7ea0df2e085be0415.png",
+				"translated": "/blog/2026-12-27-adotall-openai-images/4c8388372144a4fb32309e33-en.png",
+				"sourceSha256": "e1de57a7ea0df2e085be0415765272094af470465741964091f238fdc429e09e",
+				"translatedSha256": "4c8388372144a4fb32309e3393e816ba46856289c36493bc641bd2ad0b5e1c0b"
+			},
+			{
+				"source": "/blog/2026-12-27-adotall-openai-images/2dacf983ad141de2d89c24a4.png",
+				"translated": "/blog/2026-12-27-adotall-openai-images/6ed9c37ec8f655a3fb3f4d0f-en.png",
+				"sourceSha256": "2dacf983ad141de2d89c24a4d9c62fb17efb30273bb718bf2bc7f06ee44d1a68",
+				"translatedSha256": "6ed9c37ec8f655a3fb3f4d0f3a6a1f5301c673ec17855f9b2f3e4a5cf907e072"
+			},
+			{
+				"source": "/blog/2026-12-27-adotall-openai-images/9d358d04fd3d8ab5f01ea38c.png",
+				"translated": "/blog/2026-12-27-adotall-openai-images/2e5931f8b333764d3cedb534-en.png",
+				"sourceSha256": "9d358d04fd3d8ab5f01ea38cfef25a4a3e2fa7287d4f6a5a521a5db5fa1e7510",
+				"translatedSha256": "2e5931f8b333764d3cedb53492f0164e164c8ef7c5c0cadbd10f047633560d7a"
+			},
+			{
+				"source": "/blog/2026-12-27-adotall-openai-images/2517e27fa4d22738263aecc0.png",
+				"translated": "/blog/2026-12-27-adotall-openai-images/521895b549c76450ada538dd-en.png",
+				"sourceSha256": "2517e27fa4d22738263aecc0370e1ce5f08dd051cdbefd6098be357f40e9290d",
+				"translatedSha256": "521895b549c76450ada538dd83df510bc4661e568a2da11db14d0c25a1c974ef"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
