@@ -1,0 +1,291 @@
+{
+	"slug": "2026-12-26-happyshrimp-2",
+	"title": "Alibaba launches music AI HappyShrimp 2.0, rearranging a Chinese New Year song as Korean trot with a 'Happy New Year' chorus",
+	"description": "Alibaba released its music AI HappyShrimp 2.0 on December 25. It can take the melody, voice and genre separately from reference tracks to make a new song, and it can change just one line of lyrics or just the voice in a finished song. A song can be up to 10 minutes long.",
+	"publishedAt": "2026-12-27T02:22:04.925Z",
+	"updatedAt": "2026-12-26T14:44:37.497+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/cbd0cad6881ecac24f050c1d.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "The Chinese New Year song 'Gong Xi Gong Xi' and its Korean trot version (Alibaba)",
+			"caption": [
+				{
+					"text": "The Chinese New Year song 'Gong Xi Gong Xi' and its Korean trot version (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Given a Chinese New Year song and asked to turn it into Korean trot, the model came back with a chorus that sings 'saehae bok mani badeuseyo,' Korean for 'Happy New Year.' This is an official demo of HappyShrimp 2.0, the music AI Alibaba released on December 25."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can add up to three reference tracks and take the melody, voice and genre each from a different one. A single generation can be up to 10 minutes long."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The website also opens in Korea, and you can try 2.0 on the free plan. Through December 31, free users can add up to two reference tracks as well."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/f62a1f66cea22a7bb25872ef.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "A humming recording and the finished song (Alibaba)",
+			"caption": [
+				{
+					"text": "A humming recording and the finished song (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/031cc3a7491bb35f6fd21cb5.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even if you don't play an instrument, you can make a song from a melody you hum. The video has the opening of a 16-second humming recording, followed by a Spanish-language song made from that melody. According to Alibaba, the four hummed phrases return in the chorus."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/b5352aa828fe7a9135437a9f.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Two Korean-language songs (HappyShrimp)",
+			"caption": [
+				{
+					"text": "Two Korean-language songs (HappyShrimp)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/11e0fff189fb2b80b236a4b1.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also writes lyrics in Korean. These two songs are featured on the HappyShrimp home page. 'Drawing Longing with My Toes' is Spanish flamenco, and 'Before Putting Out the Last Light' is an Irish folk song about a lighthouse keeper's final shift."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The prompt for the second song asks the model to use only the original male vocal's timbre and Korean pronunciation, and to write new lyrics and a new melody."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-26-happyshrimp-2/dd9cfcfa9069c2e38a058bbf.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "A song with only one lyric line changed, and one with only the voice changed (Alibaba)",
+			"caption": [
+				{
+					"text": "A song with only one lyric line changed, and one with only the voice changed (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-26-happyshrimp-2/ab945ef6d40f3d42e844b9ae.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also edit only the part you want in a finished song. In the first half of the video, a single line about fallen leaves is changed to one about rain, while the lyrics before and after it and the backing track carry on unchanged."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The second half shows the result of adding a 20-second recording of a woman's voice to change only the voice in a song sung by a man. Alibaba says the model follows not just the timbre but also the singing style, pronunciation habits and regional accent."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-26-happyshrimp-2/2cfb9d6725f6a459a971746d-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The cheapest paid plans of three AI music services (each company's pricing page)",
+			"caption": [
+				{
+					"text": "The cheapest paid plans of three AI music services (each company's pricing page)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Paid plans start at $5 a month for up to 150 songs. Google Flow Music starts at $8 a month and Suno at $10 a month, so HappyShrimp has the lowest monthly price. Per song, however, it works out to about ₩45, which is more than Flow Music at about ₩18."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Songs made on the free plan cannot be used commercially. The developer API costs 0.2 to 0.4 yuan per song (about ₩40 to ₩80), and for now it is available only from servers in Beijing, China."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Because it can imitate voices too, you also need to check the rights. Alibaba's API guide says to get permission first if you want to use someone else's voice, song or lyrics. By default, a spoken notice that the song was made by AI is added at the end, but it can be turned off in the settings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The demo songs were selected and published by Alibaba, and I have not yet found an independent evaluation. In Korea, songs made with the help of AI can be registered for copyright from January 4, but songs made only by entering a prompt cannot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "HappyShrimp",
+					"href": "https://www.happyshrimp.ai/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Pricing plans",
+					"href": "https://www.happyshrimp.ai/membership"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Alibaba Cloud guide",
+					"href": "https://help.aliyun.com/en/model-studio/happyshrimp-guide"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Qianwen model page",
+					"href": "https://www.qianwenai.com/models/happyshrimp-2.0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Decoder",
+					"href": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google Flow Music pricing",
+					"href": "https://www.flowmusic.app/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Suno pricing",
+					"href": "https://suno.com/pricing"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "The Chinese New Year song 'Gong Xi Gong Xi' and its Korean trot version (Alibaba)",
+			"url": "/blog/2026-12-26-happyshrimp-2/20db2865137ad05cc9d74cd5.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A humming recording and the finished song (Alibaba)",
+			"url": "/blog/2026-12-26-happyshrimp-2/031cc3a7491bb35f6fd21cb5.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Two Korean-language songs (HappyShrimp)",
+			"url": "/blog/2026-12-26-happyshrimp-2/11e0fff189fb2b80b236a4b1.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "A song with only one lyric line changed, and one with only the voice changed (Alibaba)",
+			"url": "/blog/2026-12-26-happyshrimp-2/ab945ef6d40f3d42e844b9ae.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "The cheapest paid plans of three AI music services (each company's pricing page)",
+			"url": "/blog/2026-12-26-happyshrimp-2/5fec8227776fcbde6e70a23f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-26-happyshrimp-2",
+	"sourceSha256": "bce9dc1813408c202e7dc1f9f094cad2ab24edfe4d7247d0a9d5f57bdf099954",
+	"sourceUpdatedAt": "2026-12-26T14:44:37.497+00:00",
+	"translationPublishedAt": "2026-12-27T02:26:13.659Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-27T02:26:13.659Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-27T02:26:40.776Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-26-happyshrimp-2/5fec8227776fcbde6e70a23f.png",
+				"translated": "/blog/2026-12-26-happyshrimp-2/2cfb9d6725f6a459a971746d-en.png",
+				"sourceSha256": "5fec8227776fcbde6e70a23f0f13be0f14bde8fc09974d985f750ad0ac250092",
+				"translatedSha256": "2cfb9d6725f6a459a971746df5dc68d5dfac54b6bf243da185f995b44a3b1511"
+			}
+		]
+	}
+}
