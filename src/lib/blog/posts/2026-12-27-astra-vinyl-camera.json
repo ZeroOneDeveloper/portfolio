@@ -1,0 +1,184 @@
+{
+	"slug": "2026-12-27-astra-vinyl-camera",
+	"title": "GPT-6.3 Astra가 짠 프로그램, 아이폰으로 66초 찍은 LP 홈에서 브루노 마스 노래 한 곡을 통째로 복원",
+	"description": "개발자 Matt Beton이 LP를 돌리면서 아이폰으로 찍고, GPT-6.3 Astra가 짠 프로그램으로 영상 속 홈에서 노래를 되살렸습니다. 공개된 사진 3,936장과 프로그램을 그대로 실행하자 2분 55초 만에 3분 46초짜리 노래가 나왔습니다.",
+	"publishedAt": "2026-12-27T01:42:03.609Z",
+	"updatedAt": "2026-12-26T22:30:58.868+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-astra-vinyl-camera/fd2a29afc7f3f30bd59c15f4.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "아이폰으로 찍은 홈과 되살린 소리 (Matt Beton 공개 데이터)",
+			"caption": [
+				{
+					"text": "아이폰으로 찍은 홈과 되살린 소리 (Matt Beton 공개 데이터)"
+				}
+			],
+			"poster": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아이폰으로 LP의 홈을 66초 찍었더니, 노래 한 곡이 통째로 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개발자 Matt Beton이 12월 22일 공개한 실험입니다. 브루노 마스의 「24K Magic」 LP를 돌리면서 아이폰 17 Pro Max로 가까이 찍고, 영상에서 소리를 계산하는 프로그램은 GPT-6.3 Astra가 짰습니다. 바늘도, 녹음된 소리도 쓰지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Beton이 공개한 사진 3,936장과 프로그램을 그대로 실행하자 2분 55초 만에 3분 46초짜리 노래가 나왔습니다. 첨부한 영상에서 들리는 소리가 그 결과입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-astra-vinyl-camera/8052fd8f37d66bcd8696f7e9.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "홈을 찍은 사진이 음악이 되는 과정 (Matt Beton 공개 데이터)",
+			"caption": [
+				{
+					"text": "홈을 찍은 사진이 음악이 되는 과정 (Matt Beton 공개 데이터)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "LP의 홈은 음악에 따라 좌우로 흔들립니다. 턴테이블 바늘은 그 흔들림을 따라가며 소리를 냅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 프로그램은 바늘 대신 사진으로 흔들림을 쟀습니다. 같은 홈을 찍은 사진 약 35장을 겹쳐 잡음을 줄이고, 홈의 위치를 1픽셀보다 잘게 계산했습니다. 사진 한 장에 홈이 120줄 넘게 담겨서 66초만 찍고도 한 곡이 전부 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 이미 아는 노래를 떠올려 만든 것 아니냐는 의문도 나왔습니다. 공개된 코드에는 소리를 생성하는 AI가 없고, 사진에서 홈의 위치를 계산하는 과정만 있습니다. 되살린 소리를 원곡 음원과 비교하니 5초부터 3분 5초 사이 9곳에서 같은 시각에 같은 소리가 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 음질은 전화 통화보다 먹먹합니다. 높은 소리는 약 2,300Hz까지만 남았습니다. 보정값도 이 음반에 맞춰져 있어서 다른 LP는 처음부터 다시 맞춰야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사진으로 음반을 읽는 기술은 전부터 있었습니다. 미국 의회도서관은 2006년부터 IRENE이라는 전용 장비로 깨지거나 낡은 음반을 찍어 소리를 되살려 왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이번에는 휴대폰으로 찍었고, 계산 프로그램은 AI가 짰습니다. Beton은 사람 손으로는 거의 불가능했을 작업이라고 설명합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월에는 GPT-6.3 Astra로 만든 프로그램이 펜 소리만 듣고 손글씨 단어 20개 중 11개를 맞히기도 했습니다. 전용 장비가 필요하던 일을 휴대폰과 AI로 먼저 시도해 볼 수 있는 분야가 늘어날 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Matt Beton 블로그",
+					"href": "https://mattbeton.com/blog/vinyl-reconstruction.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "공개 데이터와 코드",
+					"href": "https://huggingface.co/datasets/mattbeton/vinyl-reconstruction"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechRadar",
+					"href": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Next Web",
+					"href": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "미국 의회도서관",
+					"href": "https://blogs.loc.gov/loc/2012/03/unlocking-sounds-of-the-past/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "아이폰으로 찍은 홈과 되살린 소리 (Matt Beton 공개 데이터)",
+			"url": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "홈을 찍은 사진이 음악이 되는 과정 (Matt Beton 공개 데이터)",
+			"url": "/blog/2026-12-27-astra-vinyl-camera/8052fd8f37d66bcd8696f7e9.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-27-astra-vinyl-camera",
+		"bodySha256": "a6a941d43aa6df881c043e9eb4a3de3a7cbe8d81128e00ab67ea6169336a163e",
+		"source": "dashboard",
+		"savedAt": "2026-12-26T22:30:58.868+00:00"
+	}
+}
