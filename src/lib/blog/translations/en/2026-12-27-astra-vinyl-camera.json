@@ -1,0 +1,207 @@
+{
+	"slug": "2026-12-27-astra-vinyl-camera",
+	"title": "A program written by GPT-6.3 Astra restored a full Bruno Mars song from 66 seconds of iPhone footage of an LP's grooves",
+	"description": "Developer Matt Beton filmed a spinning LP with an iPhone, and a program written by GPT-6.3 Astra recovered the song from the grooves in the video. When I ran the published 3,936 photos and program as they were, a 3-minute-46-second song came out in 2 minutes 55 seconds.",
+	"publishedAt": "2026-12-27T01:42:03.609Z",
+	"updatedAt": "2026-12-26T22:30:58.868+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-astra-vinyl-camera/fd2a29afc7f3f30bd59c15f4.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Grooves filmed with an iPhone and the recovered sound (Matt Beton's public data)",
+			"caption": [
+				{
+					"text": "Grooves filmed with an iPhone and the recovered sound (Matt Beton's public data)"
+				}
+			],
+			"poster": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Filming an LP's grooves with an iPhone for 66 seconds was enough to recover an entire song."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Developer Matt Beton published the experiment on December 22. He filmed Bruno Mars's \"24K Magic\" LP up close with an iPhone 17 Pro Max as it spun, and GPT-6.3 Astra wrote the program that calculates the sound from the video. No needle and no recorded audio were used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I ran the 3,936 photos and the program Beton published as they were, a 3-minute-46-second song came out in 2 minutes 55 seconds. The sound in the attached video is the result."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-astra-vinyl-camera/b3f78c8c33615d6fc2d19cd1-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How photos of the grooves become music (Matt Beton's public data)",
+			"caption": [
+				{
+					"text": "How photos of the grooves become music (Matt Beton's public data)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The groove of an LP wavers from side to side with the music. A turntable's needle follows that movement to produce sound."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This program measured the movement from photos instead of with a needle. It combined about 35 photos of the same stretch of groove to reduce noise, then calculated the groove's position to a fraction of a pixel. Each photo captured more than 120 groove lines, which is why 66 seconds of filming was enough for the whole song."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some people asked whether the AI had simply reproduced a song it already knew. The published code contains no AI that generates sound, only the steps that calculate the groove's position from the photos. When the recovered sound was compared with the original recording, the same sounds appeared at the same times at nine points between 0:05 and 3:05."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The sound is more muffled than a phone call, however. High frequencies survive only up to about 2,300 Hz. The calibration values are also specific to this record, so any other LP would have to be calibrated from scratch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reading records from images is not new. Since 2006, the US Library of Congress has used a dedicated system called IRENE to image broken or worn records and recover their sound."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This time, the filming was done with a phone and the program was written by AI. Beton says the work would have been nearly impossible to do by hand."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Also in December, a program built with GPT-6.3 Astra correctly identified 11 of 20 handwritten words from the sound of the pen alone. I think there will be more fields where work that once needed dedicated equipment can first be tried with a phone and AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Matt Beton's blog",
+					"href": "https://mattbeton.com/blog/vinyl-reconstruction.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Public data and code",
+					"href": "https://huggingface.co/datasets/mattbeton/vinyl-reconstruction"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechRadar",
+					"href": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Next Web",
+					"href": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "US Library of Congress",
+					"href": "https://blogs.loc.gov/loc/2012/03/unlocking-sounds-of-the-past/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Grooves filmed with an iPhone and the recovered sound (Matt Beton's public data)",
+			"url": "/blog/2026-12-27-astra-vinyl-camera/73fa6d92a5438a8ffd3e0bf9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How photos of the grooves become music (Matt Beton's public data)",
+			"url": "/blog/2026-12-27-astra-vinyl-camera/8052fd8f37d66bcd8696f7e9.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-astra-vinyl-camera",
+	"sourceSha256": "950fa213c7d9d0f32a409c77ea65d92d4945f0e1734bc88738472815651244f9",
+	"sourceUpdatedAt": "2026-12-26T22:30:58.868+00:00",
+	"translationPublishedAt": "2026-12-27T01:47:23.007Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-27T01:47:23.007Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-27T01:47:47.350Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-astra-vinyl-camera/8052fd8f37d66bcd8696f7e9.png",
+				"translated": "/blog/2026-12-27-astra-vinyl-camera/b3f78c8c33615d6fc2d19cd1-en.png",
+				"sourceSha256": "8052fd8f37d66bcd8696f7e9b799ecb326012b62841e61a0465a55f38b3ba339",
+				"translatedSha256": "b3f78c8c33615d6fc2d19cd1cd5c01710cf905b915201abb54ff676710639a65"
+			}
+		]
+	}
+}
