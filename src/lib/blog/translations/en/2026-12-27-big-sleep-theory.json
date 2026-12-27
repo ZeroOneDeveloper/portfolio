@@ -1,0 +1,273 @@
+{
+	"slug": "2026-12-27-big-sleep-theory",
+	"title": "Paper tests the AI-era 'Big Sleep Theory': waiting for the next AI makes a one-month job take 4.6 times as long, but cuts a one-year job by 19%",
+	"description": "A paper released on December 23 uses 34 records of AI prices to test the Big Sleep Theory, the idea that you might as well sleep until the next AI comes out. For work tied to a specific AI, always waiting before starting made one-month jobs take 4.6 times as long on average, while one-year jobs finished 19% sooner. The paper concludes that work you can still use after switching AIs, such as data and prompts, is better started now.",
+	"publishedAt": "2026-12-27T10:12:05.765Z",
+	"updatedAt": "2026-12-27T10:09:34.264+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-big-sleep-theory/24bcf414fb0dc9bc08f43abd.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-big-sleep-theory/24bcf414fb0dc9bc08f43abd.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-big-sleep-theory/20ef4cd576929230c41a9a3b.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "a one-year job and a one-month job, waiting versus starting now (The Big Sleep Theory)",
+			"caption": [
+				{
+					"text": "a one-year job and a one-month job, waiting versus starting now (The Big Sleep Theory)"
+				}
+			],
+			"poster": "/blog/2026-12-27-big-sleep-theory/24bcf414fb0dc9bc08f43abd.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "\"The next AI will do it better anyway, so let's just sleep.\" A new paper takes this popular idea, the Big Sleep Theory, and works through the math seriously."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you always wait for the next AI, a one-month job takes 4.6 times as long on average as it would if you started now. A one-year job, by contrast, finishes 19% sooner."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Two researchers in Singapore based the calculation on 34 records of AI price declines since March 2023 and released it on December 23. The figures apply to work that is tied to one AI once it starts, such as training an AI model. The paper has not yet been peer reviewed."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-big-sleep-theory/0fbac5258c6d7485788b5a8a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "interview with Anthropic co-founder Jack Clark (Sky News)",
+			"caption": [
+				{
+					"text": "interview with Anthropic co-founder Jack Clark (Sky News)"
+				}
+			],
+			"poster": "/blog/2026-12-27-big-sleep-theory/0168ec3f97c7e40917361eed.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Big Sleep Theory is a joke that started in October this year on the Chinese social network Xiaohongshu. The idea is to look after your health and sleep well while you wait for a better model."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Similar remarks are coming out of Silicon Valley. In a Sky News interview on December 15, Anthropic co-founder Jack Clark said next year will feel like 10 times this year, so people should get some sleep over Christmas. Boris Cherny, who created Claude Code, said his team members sometimes put off building new features by a month or two."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-big-sleep-theory/e562f78dd6e0e6613c77c338-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "time to finish when you always wait for the next AI (The Big Sleep Theory)",
+			"caption": [
+				{
+					"text": "time to finish when you always wait for the next AI (The Big Sleep Theory)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Whether to wait depends on the size of the job. The cost of using AI at the same level of capability has halved every 2.5 months on average. The paper assumes that when the cost halves, the work also takes half the time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even on that assumption, an eight-month job came out about the same whether you waited or started now, and anything shorter finished sooner if you started now."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The threshold the paper recommends is about seven months. You wait only on jobs larger than that, until new AI brings them below seven months. Under this rule, one-year jobs finished 30% sooner on average."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-big-sleep-theory/81999c076b5ae8e50c534cac-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "when to start a one-year job, by type of work (The Big Sleep Theory)",
+			"caption": [
+				{
+					"text": "when to start a one-year job, by type of work (The Big Sleep Theory)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The answer also depends on the type of work. Data, evaluation questions, prompts and work procedures mostly carry over when you switch AIs, so it is better to start on them now. Preparing to use ChatGPT or Claude at work looks closer to this category."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Training an AI model yourself or training a robot has to be redone from scratch if you switch to a new model. For a one-year job of this kind, the paper says to wait about four months but to collect data in the meantime."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you consider a month of work as costly as a month's delay to the deadline, the seven-month threshold shortens to 3.6 months."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The work of those who started early was not wasted either. The computer verification of Fermat's Last Theorem, begun in 2024 as a five-year project, was completed first by Anthropic's AI in September this year. It took 11 days, and that AI also drew on some of the proofs people had already built."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The authors add that if everyone sleeps, there will be no next AI to wait for."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The more unsure you are about whether to wait on a job, the more it makes sense, I think, to start by building materials you can hand straight to the next AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "arXiv paper",
+					"href": "https://arxiv.org/abs/2612.38354"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "36Kr",
+					"href": "https://eu.36kr.com/en/p/4120443324682242"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sky News interview",
+					"href": "https://www.youtube.com/watch?v=4JYEDaWYfY0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "MBC News",
+					"href": "https://imnews.imbc.com/news/2026/world/article/10003392_36925.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "a one-year job and a one-month job, waiting versus starting now (The Big Sleep Theory)",
+			"url": "/blog/2026-12-27-big-sleep-theory/24bcf414fb0dc9bc08f43abd.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "interview with Anthropic co-founder Jack Clark (Sky News)",
+			"url": "/blog/2026-12-27-big-sleep-theory/0168ec3f97c7e40917361eed.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "time to finish when you always wait for the next AI (The Big Sleep Theory)",
+			"url": "/blog/2026-12-27-big-sleep-theory/563b1bd776fcad185df9201e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "when to start a one-year job, by type of work (The Big Sleep Theory)",
+			"url": "/blog/2026-12-27-big-sleep-theory/d9d0945c3ff457ec02cc9c84.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-big-sleep-theory",
+	"sourceSha256": "aa4c24f47979b52040090003fab108c88bacef81234981928319112540b67591",
+	"sourceUpdatedAt": "2026-12-27T10:09:34.264+00:00",
+	"translationPublishedAt": "2026-12-27T10:16:10.262Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-27T10:16:10.262Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-27T10:16:39.488Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-big-sleep-theory/563b1bd776fcad185df9201e.png",
+				"translated": "/blog/2026-12-27-big-sleep-theory/e562f78dd6e0e6613c77c338-en.png",
+				"sourceSha256": "563b1bd776fcad185df9201e7e75331ec6e7873d1cc2c7657c294cce98bbf03f",
+				"translatedSha256": "e562f78dd6e0e6613c77c33823875585f1883f8b68af621fc7b8895d4b839ae5"
+			},
+			{
+				"source": "/blog/2026-12-27-big-sleep-theory/d9d0945c3ff457ec02cc9c84.png",
+				"translated": "/blog/2026-12-27-big-sleep-theory/81999c076b5ae8e50c534cac-en.png",
+				"sourceSha256": "d9d0945c3ff457ec02cc9c8415dc4e7afdf13ac1d511f2f26ffbb6531aff9070",
+				"translatedSha256": "81999c076b5ae8e50c534cac1813bfbf631984904d5dcc2ff07d018317936fcc"
+			}
+		]
+	}
+}
