@@ -1,0 +1,185 @@
+{
+	"slug": "2026-12-27-astra-mosaic-chat",
+	"title": "GPT-6.3 Astra reads a pixelated password in a chat screenshot within two minutes, but fails when it is covered with a solid black box",
+	"description": "I redacted a fake chat containing a password and a contract deposit in seven ways and asked GPT-6.3 Astra for the original sentences. It read small-block pixelation, blur and a semi-transparent pen exactly both times, but could not read the digits under large-block pixelation or a solid black box.",
+	"publishedAt": "2026-12-28T05:02:03.869Z",
+	"updatedAt": "2026-12-27T04:25:33.684+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-astra-mosaic-chat/b0d44e030fdda585bc8f49de.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-astra-mosaic-chat/b0d44e030fdda585bc8f49de.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-astra-mosaic-chat/20bdd47fb8b9c76d96015f27.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Result of asking GPT-6.3 Astra about a pixelated fake chat",
+			"caption": [
+				{
+					"text": "Result of asking GPT-6.3 Astra about a pixelated fake chat"
+				}
+			],
+			"poster": "/blog/2026-12-27-astra-mosaic-chat/b0d44e030fdda585bc8f49de.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even if you pixelate a screenshot, AI can work out the text."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I made a fake chat containing a password and a contract deposit, pixelated two sentences, and asked GPT-6.3 Astra for the original text. Both times, within two minutes, it got the password 4827 and the ₩37 million deposit right, along with the exact wording of the sentences."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In China, tests that ask Astra to work out redacted chats have been spreading since mid-December. On December 27, CCTV reported advice from police to crop out the part you want to hide or cover it completely with a solid color."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-astra-mosaic-chat/1174b4b9c3080cfad489593b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Seven redaction methods and GPT-6.3 Astra's results",
+			"caption": [
+				{
+					"text": "Seven redaction methods and GPT-6.3 Astra's results"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I redacted the same chat in seven ways and asked twice for each. Astra read small-block pixelation, medium-block pixelation, blur and a semi-transparent black pen exactly both times. With the semi-transparent pen, the text was still faintly visible, so it finished within 25 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Once each pixelation block was enlarged to two-thirds of the character size, it could not read the digits. With a solid black box, it only guessed from context that the message was giving a password. It could not work out the digits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pixelation does not erase text. It leaves the average color of each block. Astra wrote out candidate sentences in a similar font, applied the same pixelation, and picked the candidate whose block brightness was the closest match. For a four-digit number, there are only 10,000 candidates."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Research on recovering pixelated and blurred text already existed in 2016. Now it no longer takes expert knowledge. In this test, too, I only uploaded the screenshot and typed a single question."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It does not always get it right. For an eight-character reservation number mixing letters and digits, it was correct only one time out of two, even with small-block pixelation. A paper released on December 18 also includes failures on uncommon names and coarse pixelation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, the paper's assessment is that short numbers and common sentences are easily recovered. When you share a screenshot, it looks safer to crop out passwords and amounts or cover them with a solid box than to pixelate them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "arXiv paper",
+					"href": "https://arxiv.org/abs/2612.29847"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CCTV News (Sina)",
+					"href": "https://www.sina.cn/news/detail/5380644340500112.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Yicai test (Tencent News)",
+					"href": "https://news.qq.com/rain/a/20261218A092RR00"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Result of asking GPT-6.3 Astra about a pixelated fake chat",
+			"url": "/blog/2026-12-27-astra-mosaic-chat/b0d44e030fdda585bc8f49de.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Seven redaction methods and GPT-6.3 Astra's results",
+			"url": "/blog/2026-12-27-astra-mosaic-chat/1ec309ae9212ceb4fa42d1a9.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-astra-mosaic-chat",
+	"sourceSha256": "bdbb40bf3bf7446fc1bd479c826babee52dfe909a1e3ae506ad77f8a0d5b2d16",
+	"sourceUpdatedAt": "2026-12-27T04:25:33.684+00:00",
+	"translationPublishedAt": "2026-12-28T05:15:22.156Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-28T05:15:22.156Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-28T05:15:43.270Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-astra-mosaic-chat/1ec309ae9212ceb4fa42d1a9.png",
+				"translated": "/blog/2026-12-27-astra-mosaic-chat/1174b4b9c3080cfad489593b-en.png",
+				"sourceSha256": "1ec309ae9212ceb4fa42d1a9dcba32ff8f78518fd7741739b5a5a94afec07244",
+				"translatedSha256": "1174b4b9c3080cfad489593b79c887ec80b2441d19db7bb758069fc9e5e8f86b"
+			}
+		]
+	}
+}
