@@ -1,0 +1,272 @@
+{
+	"slug": "2026-12-27-cliff-booth-wagon",
+	"title": "브래드 피트 새 영화의 AI 의혹 장면, 넷플릭스 공개본에서 마차에 거꾸로 앉은 두 사람만 삭제",
+	"description": "브래드 피트 주연 「클리프 부스의 더 뻔뻔한 모험」에서 AI로 만든 것 아니냐는 의혹을 받은 마차 장면이 12월 23일 넷플릭스 공개본에서 바뀌었습니다. 말을 등지고 앉아 있던 두 사람이 사라지고 빈 마차만 남았습니다. AI로 만든 장면인지, 왜 바꿨는지는 아직 공개되지 않았습니다.",
+	"publishedAt": "2026-12-28T06:02:07.289Z",
+	"updatedAt": "2026-12-27T14:14:15.871+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-cliff-booth-wagon/3fb1f394cad962b37e215186.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-cliff-booth-wagon/3fb1f394cad962b37e215186.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-cliff-booth-wagon/520e529551e6f3297eeb50a2.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "「클리프 부스의 더 뻔뻔한 모험」 마차 장면 비교 (Netflix, What's on Netflix)",
+			"caption": [
+				{
+					"text": "「클리프 부스의 더 뻔뻔한 모험」 마차 장면 비교 (Netflix, What's on Netflix)"
+				}
+			],
+			"poster": "/blog/2026-12-27-cliff-booth-wagon/3fb1f394cad962b37e215186.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "브래드 피트 새 영화에서 AI로 만든 것 아니냐는 의혹을 받은 마차 장면이 넷플릭스에서 달라졌습니다. 말을 등지고 앉아 있던 두 사람은 사라지고 빈 마차만 남았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "데이비드 핀처 감독의 「클리프 부스의 더 뻔뻔한 모험」 속 장면입니다. 말이 두 사람 등 뒤에 있어, 11월 예고편이 나온 뒤로 AI가 마차를 거꾸로 그린 것 같다는 비판을 받았습니다. 극장에서는 그대로 상영됐고, 12월 23일 넷플릭스 공개본에서 바뀐 것을 넷플릭스 전문 매체 What's on Netflix가 확인했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 AI로 만든 장면인지, 왜 바꿨는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-cliff-booth-wagon/be73eecbbc8fb533d9471595.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "마차 장면을 분석하는 시각효과 전문가들 (Corridor Crew)",
+			"caption": [
+				{
+					"text": "마차 장면을 분석하는 시각효과 전문가들 (Corridor Crew)"
+				}
+			],
+			"poster": "/blog/2026-12-27-cliff-booth-wagon/c0aeba879327c06c95ced12f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시각효과 전문가들의 유튜브 채널 Corridor Crew는 이 장면이 실제 스턴트를 여러 번 찍어 이어 붙인 것이고, 배경에는 생성형 AI가 들어간 것 같다고 봤습니다. 뒤쪽의 말 한 마리가 뒷걸음질하다가 그림자와 함께 사라지기 때문입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 사람이 거꾸로 앉은 이유를 두고는 의견이 갈렸습니다. 감독이 스턴트를 보라고 해서 몸을 돌렸을 수도 있다는 의견과, 사라지는 말이 AI라면 마차도 AI일 것 같다는 의견이 함께 나왔습니다. 모두 확인된 사실이 아니라 추측이라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-cliff-booth-wagon/c3565faf699f004da5a6e0bd.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "핀처 감독이 AI로 했다고 설명한 작업 (Variety, THR)",
+			"caption": [
+				{
+					"text": "핀처 감독이 AI로 했다고 설명한 작업 (Variety, THR)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "브래드 피트와 스콧 칸이 해변을 걷는 장면은 두 배우 없이 촬영했습니다. 배경만 먼저 찍고, 전신 스캔으로 만든 디지털 대역을 나중에 넣었습니다. 핀처 감독이 영국 일간지 Telegraph 인터뷰에서 직접 설명한 내용입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "49세인 스콧 칸은 주름을 지우고 귀와 코 크기를 바꿔 24세로 만들었고, 가발과 시선도 AI로 고쳤습니다. 감독은 \"여러분이 알아채지 못할 수도 있는 것들을 고치고 있다\"고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넷플릭스 공동 CEO 테드 서랜도스도 12월 7일 이 영화의 AI를 두고 \"논쟁하는 사람 대부분은 어디에 썼는지 찾지 못한다\"고 말했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-cliff-booth-wagon/7085815b6761f1d36d5f204b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "「클리프 부스의 더 뻔뻔한 모험」 공개 일정 (What's on Netflix)",
+			"caption": [
+				{
+					"text": "「클리프 부스의 더 뻔뻔한 모험」 공개 일정 (What's on Netflix)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "극장 관객은 최종본이 아닌 영화를 봤을 수도 있습니다. 핀처 감독은 영국 언론 Independent 기자가 미리 본 영화가 완성본이 아니라고 했습니다. IMAX 개봉을 하기로 하면서 후반 작업 기간이 6주 줄었다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "11월 팟캐스트에서는 AI로 입 모양을 맞춘 장면 몇 개가 잘되지 않았다며, 넷플릭스에 올라갈 때쯤이면 나아질 것이라고 했습니다. 마차 장면을 두고 한 말은 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국내에서는 12월 9일 IMAX로 먼저 개봉했습니다. 극장에서 보셨다면 넷플릭스에서 이 장면을 비교해 볼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "넷플릭스는 올해 300편이 넘는 작품에 생성형 AI를 썼다고 8월에 공개했습니다(미국 연예 매체 Variety)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 장면을 고치기 쉬워질수록, 이미 공개한 영화가 조용히 바뀌는 일도 늘어날 것 같습니다. 어느 장면을 왜 바꿨는지 알려 주는 안내가 있으면 좋을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "마이클 잭슨 영화 「마이클」도 재촬영 대신 AI로 배우의 대사와 입 모양을 바꿨습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "What's on Netflix (12월 23일)",
+					"href": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PetaPixel (12월 27일)",
+					"href": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "공식 예고편",
+					"href": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Corridor Crew",
+					"href": "https://www.youtube.com/watch?v=ZsLXEuYCUfA&t=395s"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Variety",
+					"href": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Hollywood Reporter",
+					"href": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Independent",
+					"href": "https://www.independent.co.uk/arts-entertainment/films/features/david-fincher-interview-cliff-booth-netflix-brad-pitt-b3096355.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TheWrap",
+					"href": "https://www.thewrap.com/creative-content/movies/ted-sarandos-ai-made-david-fincher-cliff-booth-possible/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "「클리프 부스의 더 뻔뻔한 모험」 마차 장면 비교 (Netflix, What's on Netflix)",
+			"url": "/blog/2026-12-27-cliff-booth-wagon/3fb1f394cad962b37e215186.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "마차 장면을 분석하는 시각효과 전문가들 (Corridor Crew)",
+			"url": "/blog/2026-12-27-cliff-booth-wagon/c0aeba879327c06c95ced12f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "핀처 감독이 AI로 했다고 설명한 작업 (Variety, THR)",
+			"url": "/blog/2026-12-27-cliff-booth-wagon/c3565faf699f004da5a6e0bd.png"
+		},
+		{
+			"kind": "png",
+			"caption": "「클리프 부스의 더 뻔뻔한 모험」 공개 일정 (What's on Netflix)",
+			"url": "/blog/2026-12-27-cliff-booth-wagon/7085815b6761f1d36d5f204b.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-27-cliff-booth-wagon",
+		"bodySha256": "6d42cc1ff3f671add2cc9792438034f91b26c707c2b5608346794519bc1e3c98",
+		"source": "dashboard",
+		"savedAt": "2026-12-27T14:14:15.871+00:00"
+	}
+}
