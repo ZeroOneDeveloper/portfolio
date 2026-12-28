@@ -1,0 +1,223 @@
+{
+	"slug": "2026-12-28-claude-desktop-device-check",
+	"title": "Claude 데스크톱 앱에 숨어 있던 PC 점검 기능, 확인 항목 최대 136개, 논란 뒤 새 버전에서 삭제",
+	"description": "Claude 데스크톱 앱에서 PC 정보를 최대 136개 항목까지 확인할 수 있는 숨은 점검 기능이 발견됐습니다. Anthropic은 계정 농장과 재판매를 막기 위한 테스트였고 대화는 읽지 않았다고 설명했습니다. 12월 28일 나온 새 버전에는 관련 파일이 없습니다.",
+	"publishedAt": "2026-12-28T07:52:04.445Z",
+	"updatedAt": "2026-12-28T06:18:23.501+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Claude 데스크톱 앱의 점검 기능이 확인할 수 있던 정보 (LiteLoaderCC, B1anYu)",
+			"caption": [
+				{
+					"text": "Claude 데스크톱 앱의 점검 기능이 확인할 수 있던 정보 (LiteLoaderCC, B1anYu)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 데스크톱 앱에 PC 정보를 점검하는 기능이 숨어 있었습니다. 논란이 되자 Anthropic은 이 기능을 껐고, 12월 28일 나온 새 버전에는 관련 파일이 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개발자들이 앱에서 '엄버 핀치(umber-finch)'라는 암호화된 파일을 찾아냈습니다. 이 파일을 따로 실행하자 PC 정보를 153번 조회해 136개 항목의 보고서를 만들었습니다. Windows 기기 ID, 보안 칩 공개 키, 백신과 디스크 암호화 상태, 열린 포트, 시간대와 사용자 이름이 조회 대상이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude 창에서 5초 동안 키보드를 누르고 마우스를 움직인 횟수도 셌습니다. 어떤 키를 눌렀는지는 기록하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-claude-desktop-device-check/cc936677de4a76b5d32551bc.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "점검 기능에 대한 설명 (Anthropic)",
+			"caption": [
+				{
+					"text": "점검 기능에 대한 설명 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic의 애디 오스마니는 12월 27일, 계정 농장과 Claude 이용 권한을 되파는 사람을 찾기 위한 테스트였다고 설명했습니다. 계정 농장은 가짜 계정을 대량으로 만들어 운영하는 곳을 말합니다. 일부 데스크톱 계정에서만 진행했고, 대화는 읽지 않았으며, 테스트는 껐다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "분석한 개발자도 대화나 입력한 글자를 읽는 조회는 찾지 못했습니다. 다만 모든 명령을 해독하지는 못했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "136개가 모두 전송됐다는 뜻은 아닙니다. 개발자가 실제 통신을 기록했을 때 Anthropic 서버가 요청한 항목은 26개였습니다. 앱은 읽을 수 있는 정보 20개와 암호화된 데이터를 보냈고, 암호화된 부분의 내용은 확인되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "계정 몇 개를 점검했는지, 이미 모은 정보를 어떻게 처리할지는 아직 공개되지 않았습니다. 개발자들은 이용자가 이 기능을 끄는 설정도 찾지 못했습니다. 개인정보 처리방침에는 기기 유형, 시간대, 식별자를 수집한다고 나와 있지만 키보드와 마우스 조작 횟수는 언급되지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-claude-desktop-device-check/530e87db2c2967fdfda7609f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "버전별 점검 파일 크기 (Claude 데스크톱 Linux 설치 파일)",
+			"caption": [
+				{
+					"text": "버전별 점검 파일 크기 (Claude 데스크톱 Linux 설치 파일)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic의 공식 설치 파일을 버전별로 비교했습니다. 이 파일은 12월 15일 버전에 처음 추가됐고, 12월 24일 버전에서는 크기가 5배 가까이 늘었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 28일에 올라온 19.39161.8(Windows, Mac, Linux)과 20.3155.2(Windows, Linux)에는 이 파일도, 파일을 실행하는 코드도 없습니다. 12월 24일에 나온 20.3155.1에는 남아 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "부정 이용을 막으려고 기기 정보를 확인하는 일은 흔합니다. 온라인 결제 회사 Stripe도 기기 정보와 마우스 움직임을 확인하는데, 무엇을 왜 모으는지, 사이트 운영자가 어떻게 끄는지 공개 문서로 안내합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "오스마니는 이 점검을 정식으로 도입하면 작동 방식을 더 공개하겠다고 했습니다. 그때는 켜기 전에 먼저 알려 주면 좋을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SKT의 '모두의 AI' 에이닷올도 올린 사진이 미국으로 전송된다는 내용이 앱 소개가 아니라 개인정보 처리방침에 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "LiteLoaderCC 분석 (GitHub)",
+					"href": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "B1anYu macOS 분석 (GitHub)",
+					"href": "https://github.com/B1anYu/claude-telemetry-audit/blob/main/telemetry/desktop.md"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CASRAI",
+					"href": "https://casrai.org/news/claude-desktop-device-check-umber-finch-turned-off-2026"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sulat",
+					"href": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Anthropic 개인정보 처리방침",
+					"href": "https://www.anthropic.com/legal/privacy"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Stripe 문서",
+					"href": "https://docs.stripe.com/disputes/prevention/advanced-fraud-detection"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Claude 데스크톱 앱의 점검 기능이 확인할 수 있던 정보 (LiteLoaderCC, B1anYu)",
+			"url": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png"
+		},
+		{
+			"kind": "png",
+			"caption": "점검 기능에 대한 설명 (Anthropic)",
+			"url": "/blog/2026-12-28-claude-desktop-device-check/cc936677de4a76b5d32551bc.png"
+		},
+		{
+			"kind": "png",
+			"caption": "버전별 점검 파일 크기 (Claude 데스크톱 Linux 설치 파일)",
+			"url": "/blog/2026-12-28-claude-desktop-device-check/530e87db2c2967fdfda7609f.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-28-claude-desktop-device-check",
+		"bodySha256": "c230ee41970755f1467e28dd8372928e0aeb783b9a7b1c3673d7090c012036c1",
+		"source": "dashboard",
+		"savedAt": "2026-12-28T06:18:23.501+00:00"
+	}
+}
