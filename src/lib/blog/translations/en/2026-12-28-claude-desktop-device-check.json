@@ -1,0 +1,259 @@
+{
+	"slug": "2026-12-28-claude-desktop-device-check",
+	"title": "Anthropic removes hidden PC check of up to 136 items from new Claude desktop app version after controversy",
+	"description": "A hidden check that could look at up to 136 items of PC information was found in the Claude desktop app. Anthropic said it was a test meant to stop account farms and reselling, and that it did not read conversations. The new version released on December 28 does not contain the related files.",
+	"publishedAt": "2026-12-28T07:52:04.445Z",
+	"updatedAt": "2026-12-28T06:18:23.501+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-claude-desktop-device-check/32d46d30112af3805d06429f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Information the check in the Claude desktop app could look at (LiteLoaderCC, B1anYu)",
+			"caption": [
+				{
+					"text": "Information the check in the Claude desktop app could look at (LiteLoaderCC, B1anYu)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Claude desktop app contained a hidden feature that checked PC information. After it caused controversy, Anthropic turned the feature off, and the new version released on December 28 does not contain the related files."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Developers found an encrypted file called 'umber-finch' in the app. When they ran the file separately, it made 153 queries about the PC and produced a report with 136 items. The queries covered the Windows device ID, the security chip's public key, antivirus and disk encryption status, open ports, the time zone and the user name."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It also counted key presses and mouse movements in the Claude window over five seconds. It did not record which keys were pressed."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-claude-desktop-device-check/99de8b33753e623afc6921b2-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Explanation of the check (Anthropic)",
+			"caption": [
+				{
+					"text": "Explanation of the check (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 27, Anthropic's Addy Osmani said it was a test to find account farms and people who resell access to Claude. Account farms are operations that create and run fake accounts in bulk. He said the test ran only on some desktop accounts, did not read conversations and has been turned off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The developers who analyzed it also found no queries that read conversations or typed text. However, they were not able to decode every command."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This does not mean that all 136 items were sent. When a developer recorded the actual traffic, Anthropic's server requested 26 items. The app sent 20 readable pieces of information along with encrypted data, and the contents of the encrypted part have not been confirmed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic has not yet disclosed how many accounts were checked or what it will do with the information already collected. The developers also found no setting that lets users turn the feature off. The privacy policy says Anthropic collects device type, time zone and identifiers, but it does not mention counts of keyboard and mouse activity."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-claude-desktop-device-check/23985925a0805cab3f4d7e64-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Size of the check file by version (Claude desktop Linux installers)",
+			"caption": [
+				{
+					"text": "Size of the check file by version (Claude desktop Linux installers)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I compared Anthropic's official installers version by version. The file was first added in the December 15 version, and in the December 24 version it grew to nearly five times its earlier size."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Versions 19.39161.8 (Windows, Mac, Linux) and 20.3155.2 (Windows, Linux), posted on December 28, contain neither the file nor the code that runs it. The file is still present in 20.3155.1, released on December 24."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Checking device information to prevent abuse is common. The online payments company Stripe also checks device information and mouse movements, but its public documentation explains what it collects and why, and how site operators can turn it off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Osmani said that if the check is formally introduced, Anthropic will share more about how it works. If that happens, I think it would be good to tell users before turning it on."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With A.dot All, SKT's 'AI for All' service in Korea, the fact that uploaded photos are sent to the US was likewise found in the privacy policy, not in the app description."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "LiteLoaderCC analysis (GitHub)",
+					"href": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "B1anYu macOS analysis (GitHub)",
+					"href": "https://github.com/B1anYu/claude-telemetry-audit/blob/main/telemetry/desktop.md"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CASRAI",
+					"href": "https://casrai.org/news/claude-desktop-device-check-umber-finch-turned-off-2026"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sulat",
+					"href": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Anthropic privacy policy",
+					"href": "https://www.anthropic.com/legal/privacy"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Stripe documentation",
+					"href": "https://docs.stripe.com/disputes/prevention/advanced-fraud-detection"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Information the check in the Claude desktop app could look at (LiteLoaderCC, B1anYu)",
+			"url": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Explanation of the check (Anthropic)",
+			"url": "/blog/2026-12-28-claude-desktop-device-check/cc936677de4a76b5d32551bc.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Size of the check file by version (Claude desktop Linux installers)",
+			"url": "/blog/2026-12-28-claude-desktop-device-check/530e87db2c2967fdfda7609f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-28-claude-desktop-device-check",
+	"sourceSha256": "67dc98b412264c6dd06ed23555b97485bfa2f71e0e46249d883eccef29597255",
+	"sourceUpdatedAt": "2026-12-28T06:18:23.501+00:00",
+	"translationPublishedAt": "2026-12-28T07:56:58.927Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-28T07:56:58.927Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-28T07:57:35.134Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-28-claude-desktop-device-check/afbf07d751aa197246e173b9.png",
+				"translated": "/blog/2026-12-28-claude-desktop-device-check/32d46d30112af3805d06429f-en.png",
+				"sourceSha256": "afbf07d751aa197246e173b94a4eae0bc06a4fd53d79d9fb5fc1aadcafa90572",
+				"translatedSha256": "32d46d30112af3805d06429f8308b7606d7b333b7a563068d3674510ae9ddff0"
+			},
+			{
+				"source": "/blog/2026-12-28-claude-desktop-device-check/cc936677de4a76b5d32551bc.png",
+				"translated": "/blog/2026-12-28-claude-desktop-device-check/99de8b33753e623afc6921b2-en.png",
+				"sourceSha256": "cc936677de4a76b5d32551bcc6cb5244570b96fc278361cdecb8c90ee9f6c901",
+				"translatedSha256": "99de8b33753e623afc6921b21b022e1df8046037ffb115948c33ce7bff19b1f2"
+			},
+			{
+				"source": "/blog/2026-12-28-claude-desktop-device-check/530e87db2c2967fdfda7609f.png",
+				"translated": "/blog/2026-12-28-claude-desktop-device-check/23985925a0805cab3f4d7e64-en.png",
+				"sourceSha256": "530e87db2c2967fdfda7609f1d4621bf815c7d979ac6d1898dba150879276959",
+				"translatedSha256": "23985925a0805cab3f4d7e645305c984b1d6469633dd1d8335aba4e84747fd7f"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
