@@ -1,0 +1,243 @@
+{
+	"slug": "2026-12-28-fable-on-laptop-2027",
+	"title": "내년 하반기면 노트북에서도 Claude Fable 5급 AI",
+	"description": "노트북에서 실행되는 오픈소스 모델이 지금 속도로 좋아지면 2027년 7월 말쯤 Claude Fable 5 점수를 따라잡습니다. 오차를 감안해도 5월에서 11월 사이입니다. 올해도 비슷한 일이 있었습니다.",
+	"publishedAt": "2026-12-28T09:02:08.269Z",
+	"updatedAt": "2026-12-28T04:02:56.681+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "노트북용 오픈소스 모델이 Claude Fable 5 점수에 도달하는 시점 전망 (Epoch AI)",
+			"caption": [
+				{
+					"text": "노트북용 오픈소스 모델이 Claude Fable 5 점수에 도달하는 시점 전망 (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올해도 며칠 안 남았습니다. "
+				},
+				{
+					"text": "대수면 이론",
+					"href": "https://zero0ne.dev/blog/2026-12-27-big-sleep-theory"
+				},
+				{
+					"text": "처럼 재밌는 이론이 있어서 공유해보고자 합니다! ㅎㅎ"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "내년 이맘때면 Claude Fable 5급 AI를 인터넷 없이 제 노트북에서 쓰고 있을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Epoch AI라는 연구기관이 벤치마크 여러 개를 합쳐서 계산하는 종합 점수(ECI)가 있는데요. 노트북에서 실행되는 오픈소스 모델이 지금 속도로 계속 좋아지면, 2027년 7월 말쯤 Fable 5 점수(163.6점)를 따라잡습니다. 오차를 감안해도 5월에서 11월 사이입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fable 5는 올해 6월에 출시됐을 때 ECI가 가장 높았던 모델입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/96e81a071b0d3a610e670efa.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "2025년 12월과 2026년 12월의 최고 점수 (Epoch AI)",
+			"caption": [
+				{
+					"text": "2025년 12월과 2026년 12월의 최고 점수 (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "설마 싶은데, 올해 이미 비슷한 일이 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "작년 12월에 ECI가 가장 높았던 모델이 GPT-5.2 Pro(157.2점)였는데요. 지금 48GB 맥북 프로에서 실행되는 Meta Muse Glimmer 1.5가 156.3점입니다. 0.9점 차이까지 왔습니다!"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1년 전만 해도 노트북에서 실행되는 모델은 138.1점이 최고였습니다. 한 해 동안 18점이나 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/177a4470cd483e791c2d5c31.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "모델별로 노트북에서 같은 점수가 나오는 시점 전망 (Epoch AI)",
+			"caption": [
+				{
+					"text": "모델별로 노트북에서 같은 점수가 나오는 시점 전망 (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그럼 요즘 나온 모델은 언제쯤 노트북으로 올까요? 같은 방법으로 계산하면 이렇게 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.1급은 2027년 10월"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6 Astra급은 2027년 12월"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.2급은 2028년 3월"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "물론 그동안 최고 모델도 가만히 있지는 않을 겁니다. 내년 7월 말이면 184점 정도로 올라가 있을 것 같습니다. 노트북이 Fable 5를 따라잡을 때쯤이면 최고 모델은 또 20점쯤 앞서 있는 겁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "감안할 점도 있습니다. 종합 점수가 같다고 모든 일을 똑같이 잘하는 건 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금 노트북 모델이 코딩은 최고 모델보다 5개월 정도 늦는데, 검색 없이 사실을 맞히는 문제는 28.5개월이나 늦습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "계산에 들어간 노트북 모델도 12개뿐이라, 새 모델 하나만 나와도 날짜가 꽤 달라질 수 있습니다. 그리고 기준으로 삼은 48GB 맥북 프로는 미국 가격으로 3,299달러(약 441만 원)라, 싼 노트북은 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "제가 가장 기대하는 건 회사 문서나 고객 자료처럼 밖으로 보낼 수 없어서 AI에 못 맡기던 일들입니다. 노트북 안에서 다 처리되면 파일을 외부 서버로 보낼 필요가 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "내년 연말에 이 글을 다시 꺼내서 얼마나 맞았는지 비교해 보겠습니다!"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "올 한 해 제 글 읽어 주셔서 감사합니다. 다들 고생 많으셨고, 새해 복 많이 받으세요!"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Epoch AI (12월 22일)",
+					"href": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "노트북용 오픈소스 모델이 Claude Fable 5 점수에 도달하는 시점 전망 (Epoch AI)",
+			"url": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "2025년 12월과 2026년 12월의 최고 점수 (Epoch AI)",
+			"url": "/blog/2026-12-28-fable-on-laptop-2027/96e81a071b0d3a610e670efa.png"
+		},
+		{
+			"kind": "png",
+			"caption": "모델별로 노트북에서 같은 점수가 나오는 시점 전망 (Epoch AI)",
+			"url": "/blog/2026-12-28-fable-on-laptop-2027/177a4470cd483e791c2d5c31.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-28-fable-on-laptop-2027",
+		"bodySha256": "faa1344c50cc7898f88281ccf298b50d7329dcd2342bfc327deac92b85151b7f",
+		"source": "dashboard",
+		"savedAt": "2026-12-28T04:02:56.681+00:00"
+	}
+}
