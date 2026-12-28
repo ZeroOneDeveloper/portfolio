@@ -1,0 +1,279 @@
+{
+	"slug": "2026-12-28-fable-on-laptop-2027",
+	"title": "Laptops could run Claude Fable 5-level AI by the second half of 2027",
+	"description": "If open-source models that run on a laptop keep improving at their current pace, they will match Claude Fable 5's score around the end of July 2027. Allowing for the margin of error, the range is May to November. Something similar already happened this year.",
+	"publishedAt": "2026-12-28T09:02:08.269Z",
+	"updatedAt": "2026-12-28T04:02:56.681+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/401b26b935f8d2081d977328-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Projection of when open-source laptop models reach Claude Fable 5's score (Epoch AI)",
+			"caption": [
+				{
+					"text": "Projection of when open-source laptop models reach Claude Fable 5's score (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are only a few days left in the year. There is a theory as fun as the "
+				},
+				{
+					"text": "Great Sleep theory",
+					"href": "https://zero0ne.dev/blog/2026-12-27-big-sleep-theory"
+				},
+				{
+					"text": ", and I'd like to share it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "By this time next year, I think I will be using Claude Fable 5-level AI on my own laptop, without an internet connection."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Epoch AI, a research institute, calculates an overall score called the ECI by combining several benchmarks. If open-source models that run on a laptop keep improving at their current pace, they will match Fable 5's score (163.6) around the end of July 2027. Allowing for the margin of error, the range is May to November."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fable 5 had the highest ECI of any model when it was released in June this year."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/20ea17e3886435a9ffd28ddd-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Top scores in December 2025 and December 2026 (Epoch AI)",
+			"caption": [
+				{
+					"text": "Top scores in December 2025 and December 2026 (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It may sound unlikely, but something similar already happened this year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In December 2025, the model with the highest ECI was GPT-5.2 Pro, at 157.2. Today, Meta Muse Glimmer 1.5, which runs on a 48GB MacBook Pro, scores 156.3. The gap is down to 0.9 points."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Just a year ago, the best score for a model running on a laptop was 138.1. That is a gain of 18 points in one year."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-fable-on-laptop-2027/a98802fb6f991ca5e1ec7563-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Projection of when laptops reach the same score as each model (Epoch AI)",
+			"caption": [
+				{
+					"text": "Projection of when laptops reach the same score as each model (Epoch AI)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So when will the latest models' level of performance come to laptops? The same method gives these dates."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.1 level: October 2027"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "GPT-6 Astra level: December 2027"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.2 level: March 2028"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of course, the top models will not stand still in the meantime. By the end of July 2027, I expect the best score to have risen to around 184. By the time laptops catch up with Fable 5, the top model will be about 20 points ahead again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are some caveats. The same overall score does not mean a model is equally good at every task."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Today's laptop models trail the top models by about 5 months in coding, but by 28.5 months on factual questions answered without search."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The calculation also includes only 12 laptop models, so a single new release could shift the dates quite a bit. And the 48GB MacBook Pro used as the baseline costs $3,299 in the US, so it is not a cheap laptop."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What I look forward to most is the work we could not hand to AI because the material cannot leave the company, such as internal documents and customer data. If everything is processed on the laptop, there is no need to send files to an outside server."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At the end of next year, I will come back to this post and check how accurate it was."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Thank you for reading my posts this year. You have all worked hard, and I wish you a happy New Year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Source: "
+				},
+				{
+					"text": "Epoch AI (December 22)",
+					"href": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Projection of when open-source laptop models reach Claude Fable 5's score (Epoch AI)",
+			"url": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Top scores in December 2025 and December 2026 (Epoch AI)",
+			"url": "/blog/2026-12-28-fable-on-laptop-2027/96e81a071b0d3a610e670efa.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Projection of when laptops reach the same score as each model (Epoch AI)",
+			"url": "/blog/2026-12-28-fable-on-laptop-2027/177a4470cd483e791c2d5c31.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-28-fable-on-laptop-2027",
+	"sourceSha256": "f453d2072275c7e2c8dac93b12e38d5140e891cda7573f5ab1aa87383e44b782",
+	"sourceUpdatedAt": "2026-12-28T04:02:56.681+00:00",
+	"translationPublishedAt": "2026-12-28T09:05:25.326Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-28T09:05:25.326Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-28T09:05:49.422Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-28-fable-on-laptop-2027/f448171e4de1f16a0cdfa6a6.png",
+				"translated": "/blog/2026-12-28-fable-on-laptop-2027/401b26b935f8d2081d977328-en.png",
+				"sourceSha256": "f448171e4de1f16a0cdfa6a60e1a2554686f2f2d4c36fe76dfada06c4771be76",
+				"translatedSha256": "401b26b935f8d2081d977328cd82a4e594eb53eeb435708606786226c970b2bb"
+			},
+			{
+				"source": "/blog/2026-12-28-fable-on-laptop-2027/96e81a071b0d3a610e670efa.png",
+				"translated": "/blog/2026-12-28-fable-on-laptop-2027/20ea17e3886435a9ffd28ddd-en.png",
+				"sourceSha256": "96e81a071b0d3a610e670efaa96b9c916261cf0524b46b280bc186c6512bbc6f",
+				"translatedSha256": "20ea17e3886435a9ffd28ddd165a8d67949e25241c7b06c1fde135cee08f0de4"
+			},
+			{
+				"source": "/blog/2026-12-28-fable-on-laptop-2027/177a4470cd483e791c2d5c31.png",
+				"translated": "/blog/2026-12-28-fable-on-laptop-2027/a98802fb6f991ca5e1ec7563-en.png",
+				"sourceSha256": "177a4470cd483e791c2d5c31d72c3670657587b9931d73f577337d5a2a2621a9",
+				"translatedSha256": "a98802fb6f991ca5e1ec7563f9dab43eef791fdb21500921e88a4fb01f788de3"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
