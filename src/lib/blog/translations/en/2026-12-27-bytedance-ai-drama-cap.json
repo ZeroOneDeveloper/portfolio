@@ -1,0 +1,256 @@
+{
+	"slug": "2026-12-27-bytedance-ai-drama-cap",
+	"title": "ByteDance, maker of Seedance, sets upload limits on AI dramas with similar plots, as over 94% of China's roughly 550,000 short dramas this year are AI-made",
+	"description": "Douyin, run by ByteDance, will set monthly upload limits for accounts that have posted many AI dramas with heavily similar plots. The first notices go out on December 28. About 550,000 short dramas were released in China from January to October this year, roughly 17 times the total for all of last year, and more than 94% were made with AI.",
+	"publishedAt": "2026-12-28T03:52:12.535Z",
+	"updatedAt": "2026-12-27T04:25:33.684+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-27-bytedance-ai-drama-cap/c2d4deeb04e8e328e797f849.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-27-bytedance-ai-drama-cap/c2d4deeb04e8e328e797f849.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-bytedance-ai-drama-cap/9bf94f0c113ac15316032e4f.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "China's short drama industry, which has moved from live-action shoots to AI production (Sixth Tone)",
+			"caption": [
+				{
+					"text": "China's short drama industry, which has moved from live-action shoots to AI production (Sixth Tone)"
+				}
+			],
+			"poster": "/blog/2026-12-27-bytedance-ai-drama-cap/c2d4deeb04e8e328e797f849.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ByteDance, the company behind the video AI Seedance, is limiting how many AI dramas accounts can upload."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "About 550,000 short dramas were released in China from January to October this year. That is roughly 17 times the total for all of last year, and more than 94% were made with AI. At one hour per title, it would take more than 60 years to watch them all without a break."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 26, Douyin, the Chinese version of TikTok run by ByteDance, announced that it will set a monthly limit for accounts that have uploaded many AI dramas with similar plots. The first notices go out on December 28."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-bytedance-ai-drama-cap/273b5f2abae947afb831a438-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How this month's upload limit is calculated (Douyin)",
+			"caption": [
+				{
+					"text": "How this month's upload limit is calculated (Douyin)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The limit is the number of titles an account uploaded last month minus the number judged heavily similar. If an account uploaded 30 titles last month and 20 were judged similar, it can upload only 10 this month."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The rule covers titles whose plot, core conflict and key scenes overlap heavily with other works, and which viewers have also flagged as similar. Changing the registered name or opening a new account to get around the limit is also prohibited."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-27-bytedance-ai-drama-cap/2cfdc718936fd459d66126c5.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "An AI drama studio that makes one title a day (Sixth Tone)",
+			"caption": [
+				{
+					"text": "An AI drama studio that makes one title a day (Sixth Tone)"
+				}
+			],
+			"poster": "/blog/2026-12-27-bytedance-ai-drama-cap/e39685f1cf79c400339d6317.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Making these dramas has become that much easier. At one studio in Jiangsu province shown in the video, a single person handles everything from the script to the finished cut, and the studio says it usually completes one short drama for TikTok a day."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The head of a production company in Shenzhen told CCTV that a live-action drama for overseas markets cost $200,000 to $300,000 to make last year, while making one with AI this year costs around $10,000."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-27-bytedance-ai-drama-cap/47b652892117e7ed0644d8a5-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Distribution of views for AI short dramas in October (DataEye)",
+			"caption": [
+				{
+					"text": "Distribution of views for AI short dramas in October (DataEye)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "More production did not mean more viewing. Market research firm DataEye looked at about 235,900 AI short dramas on Douyin-affiliated apps in October and found that 91.6% gained 1 million views or fewer over the month. Only 727 titles, or 0.31%, passed 100 million."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Research by the Chinese business outlet Yicai found that revenue per 10,000 views for AI comic dramas also fell, from 30 to 100 yuan (about ₩6,000 to ₩20,000) in the second half of last year to 5 to 10 yuan (about ₩1,000 to ₩2,000) this November."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The stories have grown alike, too. In April, a research institute at the Chinese newspaper Southern Metropolis Daily analyzed 100 popular AI comic dramas and found that about 90% followed the same structure: a downtrodden protagonist gains power and gets even. China's broadcasting regulator has cleared out 280,000 similar works this year."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As the cost of making video falls, I think writing a story that differs from everyone else's will become more valuable."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Yicai (Sina)",
+					"href": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmpue6675545.shtml"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ITHome (iFeng)",
+					"href": "https://tech.ifeng.com/c/8zAeH4tLg7B"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Paper, CCTV Finance",
+					"href": "https://www.thepaper.cn/newsDetail_forward_34796361"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Yicai Business School (Huxiu)",
+					"href": "https://www.huxiu.com/article/4915242.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Sixth Tone video",
+					"href": "https://www.youtube.com/watch?v=ERXDmLqmS94"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "China's short drama industry, which has moved from live-action shoots to AI production (Sixth Tone)",
+			"url": "/blog/2026-12-27-bytedance-ai-drama-cap/c2d4deeb04e8e328e797f849.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How this month's upload limit is calculated (Douyin)",
+			"url": "/blog/2026-12-27-bytedance-ai-drama-cap/66dd372a6baffe60f32c044f.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "An AI drama studio that makes one title a day (Sixth Tone)",
+			"url": "/blog/2026-12-27-bytedance-ai-drama-cap/e39685f1cf79c400339d6317.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Distribution of views for AI short dramas in October (DataEye)",
+			"url": "/blog/2026-12-27-bytedance-ai-drama-cap/b305ca22d1c8ccb86db9f7f9.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-27-bytedance-ai-drama-cap",
+	"sourceSha256": "d47f63c5a3e34ca8498a47798f5c72294430c00a4f54da79a91a5067091719a4",
+	"sourceUpdatedAt": "2026-12-27T04:25:33.684+00:00",
+	"translationPublishedAt": "2026-12-28T03:57:32.421Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-28T03:57:32.421Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-28T03:59:47.173Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-27-bytedance-ai-drama-cap/66dd372a6baffe60f32c044f.png",
+				"translated": "/blog/2026-12-27-bytedance-ai-drama-cap/273b5f2abae947afb831a438-en.png",
+				"sourceSha256": "66dd372a6baffe60f32c044fb98a7605657d7a34c57be469f3e7bf1925a65668",
+				"translatedSha256": "273b5f2abae947afb831a43879288e341fb17df25c3e49a787cb2d9b7e8ff7fd"
+			},
+			{
+				"source": "/blog/2026-12-27-bytedance-ai-drama-cap/b305ca22d1c8ccb86db9f7f9.png",
+				"translated": "/blog/2026-12-27-bytedance-ai-drama-cap/47b652892117e7ed0644d8a5-en.png",
+				"sourceSha256": "b305ca22d1c8ccb86db9f7f9ea65a955480a16cacda771bb883ebe0e31fd82e8",
+				"translatedSha256": "47b652892117e7ed0644d8a5fc10df33f42608c0b5fbdebc2f34da489cdf6f67"
+			}
+		]
+	}
+}
