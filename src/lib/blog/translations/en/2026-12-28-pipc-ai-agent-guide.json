@@ -1,0 +1,230 @@
+{
+	"slug": "2026-12-28-pipc-ai-agent-guide",
+	"title": "South Korea's privacy regulator publishes AI assistant guidelines, saying companies must still protect personal data even after a user taps approve",
+	"description": "South Korea's Personal Information Protection Commission published a guide on December 28 that sets out how AI assistants should handle personal data. A company's responsibilities and duties do not go away just because the AI behaved unexpectedly or the user approved the action. The guide recommends that assistants get confirmation first for things that are hard to undo, such as payments and phone calls.",
+	"publishedAt": "2026-12-28T10:02:06.116Z",
+	"updatedAt": "2026-12-28T08:10:34.278+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-pipc-ai-agent-guide/c591882a7828a6bdae6c46be.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-pipc-ai-agent-guide/c591882a7828a6bdae6c46be.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-pipc-ai-agent-guide/21009350692907a6605b4351-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Examples of unexpected behavior by AI assistants (Personal Information Protection Commission)",
+			"caption": [
+				{
+					"text": "Examples of unexpected behavior by AI assistants (Personal Information Protection Commission)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When an AI assistant sends personal data to the wrong place, the company's duty to protect that data does not go away just because the user tapped the approve button."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That standard comes from the 'Guide to Personal Information Processing for Agentic AI,' which South Korea's Personal Information Protection Commission published on December 28. It was written as more AI assistants, such as Pickle, Muse and A.All, handle bookings and shopping for people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The guide gives examples. In one, an AI assistant calls a place to stay and also mentions a medical appointment that has nothing to do with the booking. In another, it attaches a copy of a passport to a booking confirmation email."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-pipc-ai-agent-guide/e4316eebde8ed2bdf0e429b9.png",
+			"width": 1774,
+			"height": 802,
+			"alt": "Example of using only the information needed to find the lowest price (Personal Information Protection Commission)",
+			"caption": [
+				{
+					"text": "Example of using only the information needed to find the lowest price (Personal Information Protection Commission)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The fact that the AI behaved unexpectedly does not by itself release the company from responsibility either. What matters is whether the company limited access permissions, checked before actions were carried out, and stopped abnormal behavior."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI assistant should use only the information it needs for the task it was given. If it is asked to find the cheapest place to buy something, it looks only at prices, coupons and the area needed to calculate shipping. It does not use the person's name, phone number or full address."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-pipc-ai-agent-guide/121097f08d36df4a3d98ecf6-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Confirmation rules for each action when an assistant books accommodation (Personal Information Protection Commission)",
+			"caption": [
+				{
+					"text": "Confirmation rules for each action when an assistant books accommodation (Personal Information Protection Commission)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The guide also separates what an assistant can do on its own from what it should not. It can check schedules, compare prices and write drafts by itself. For sending contact details to the accommodation, making a call or making a payment, the guide recommends that it get confirmation first or stay within conditions the user has approved in advance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some of this is also relevant to company work. If a recruiter approves the AI's list of rejected candidates as is, without reviewing it, the result can be considered an automated decision made by AI, even though a person was involved. In that case, applicants can ask for an explanation of the decision."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Not all of the responsibility falls on the company. It is judged by looking at who processed the information, why the problem occurred and whether the law was broken. Cases where a user deliberately told the assistant to do something illegal are treated differently."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is not a new regulation. The document sets out how Korea's existing Personal Information Protection Act applies to AI assistants. It also applies to foreign companies that offer services in Korea, such as Meta and OpenAI (Aju Business Daily)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Users should be told what an AI assistant remembers, and they should be able to view, correct and delete the stored information themselves. If you use an AI assistant for work, I think it is a good idea to start with the mailboxes and calendars you have connected and keep only the ones you really need."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Calls from AI assistants are also a burden for the people who receive them. In a survey of call center agents, 89% said they had been negatively affected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Personal Information Protection Commission press release and guide",
+					"href": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Aju Business Daily",
+					"href": "https://www.ajunews.com/view/20261228151003188"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Boan News",
+					"href": "https://www.boannews.com/news/articleView.html?idxno=148271"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Examples of unexpected behavior by AI assistants (Personal Information Protection Commission)",
+			"url": "/blog/2026-12-28-pipc-ai-agent-guide/c591882a7828a6bdae6c46be.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Example of using only the information needed to find the lowest price (Personal Information Protection Commission)",
+			"url": "/blog/2026-12-28-pipc-ai-agent-guide/e4316eebde8ed2bdf0e429b9.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Confirmation rules for each action when an assistant books accommodation (Personal Information Protection Commission)",
+			"url": "/blog/2026-12-28-pipc-ai-agent-guide/41fde270761113710fe6b39f.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-28-pipc-ai-agent-guide",
+	"sourceSha256": "52c048039e4f56707c4388f3bd8828acdac95d7fd10879c0c75a64fa63511818",
+	"sourceUpdatedAt": "2026-12-28T08:10:34.278+00:00",
+	"translationPublishedAt": "2026-12-28T10:07:21.886Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-28T10:07:21.886Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-28T10:07:48.570Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-28-pipc-ai-agent-guide/c591882a7828a6bdae6c46be.png",
+				"translated": "/blog/2026-12-28-pipc-ai-agent-guide/21009350692907a6605b4351-en.png",
+				"sourceSha256": "c591882a7828a6bdae6c46be07e74b4aa5c517e79c6cedc0e92b06baeae2fa20",
+				"translatedSha256": "21009350692907a6605b43515983675ce65bc945b5078879bdef079542c38221"
+			},
+			{
+				"source": "/blog/2026-12-28-pipc-ai-agent-guide/e4316eebde8ed2bdf0e429b9.png",
+				"translated": "/blog/2026-12-28-pipc-ai-agent-guide/e4316eebde8ed2bdf0e429b9.png",
+				"sourceSha256": "e4316eebde8ed2bdf0e429b976a0858648746d90864f4badc07bcec47243ab56",
+				"translatedSha256": "e4316eebde8ed2bdf0e429b976a0858648746d90864f4badc07bcec47243ab56"
+			},
+			{
+				"source": "/blog/2026-12-28-pipc-ai-agent-guide/41fde270761113710fe6b39f.png",
+				"translated": "/blog/2026-12-28-pipc-ai-agent-guide/121097f08d36df4a3d98ecf6-en.png",
+				"sourceSha256": "41fde270761113710fe6b39f8a1584f8a65f5b92ea904b425acdc16a68cf5ba8",
+				"translatedSha256": "121097f08d36df4a3d98ecf6def5f342dcbcc56262aaab332f93d16a16a92302"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
