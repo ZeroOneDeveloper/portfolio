@@ -1,0 +1,282 @@
+{
+	"slug": "2026-12-30-gemini-4-code-theft",
+	"title": "Google says code for two Gemini 4 models was stolen in a Christmas hack, has not said whether the weights, the core of the models, were taken",
+	"description": "Google said on December 29 that a cloud test environment was hacked on December 24–25 and that copies of the code for Gemini 4 Carbon and Gemini 4 Hydrogen were taken. There is no sign that customer or user data was accessed. Google has not yet disclosed whether the weights, the core of the models, were also taken.",
+	"publishedAt": "2026-12-30T03:22:03.119Z",
+	"updatedAt": "2026-12-30T02:36:41.051+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-gemini-4-code-theft/7154920054ab54191efd91cc.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-gemini-4-code-theft/7154920054ab54191efd91cc.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-gemini-4-code-theft/1341acd37a63bdd56e99e40a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The Gemini 4 code leak: what is confirmed and what is still unknown (Google)",
+			"caption": [
+				{
+					"text": "The Gemini 4 code leak: what is confirmed and what is still unknown (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Hackers stole the code for two of Google's Gemini 4 models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 24–25, over the Christmas holiday, a cloud test environment hosting Gemini models was breached. The hacker got in through a vulnerability related to employee credentials and took copies of the code for Gemini 4 Carbon and Gemini 4 Hydrogen. Google disclosed this on its official blog on December 29."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is no sign of unauthorized access to customer or user data, and services are running normally. Google did not ask users to take any action."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-gemini-4-code-theft/d838f19d7901a2c09c612455-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The official statement of December 29 (Google)",
+			"caption": [
+				{
+					"text": "The official statement of December 29 (Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, parent company Alphabet reported the incident to the U.S. Securities and Exchange Commission under the 'material cybersecurity incident' item. It is not yet known who the hacker is."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Financial Times, the British business daily, reported that the FBI is investigating. The FBI would neither confirm nor deny it."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-gemini-4-code-theft/bdfb25f008e18481cc480be7-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The difference between code and weights (Reuters, Financial Times)",
+			"caption": [
+				{
+					"text": "The difference between code and weights (Reuters, Financial Times)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The extent of the damage depends on whether the 'weights' were also taken. Weights are the numbers an AI model learns through training, and they are the core of the model. Google has not yet disclosed whether they were included."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A researcher at security company SentinelOne told Reuters that if what was taken is code for running the models, it is not a major concern, but if it is the weights, the problem is on an entirely different level."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the Financial Times, a person familiar with the incident said it would be difficult to recreate the two models from the leaked code alone."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-gemini-4-code-theft/b2db9a27dcf811db1f6d2292-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Intrusions at AI companies disclosed in the second half of the year (Hacktron, SecurityWeek, Google)",
+			"caption": [
+				{
+					"text": "Intrusions at AI companies disclosed in the second half of the year (Hacktron, SecurityWeek, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "French AI company Mistral has also been notifying customers since December 24 that some workspaces in its coding tool Vibe were breached in early November, and that customer code and files may have been exposed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In July, the security research team Hacktron used Claude to find a vulnerability at OpenAI, then went through an employee's ChatGPT account to reach an internal code repository. The team caused no damage and reported it right away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At Google the way in was employee credentials, and at OpenAI it was an employee account. These cases show that even a large AI company can be breached through a single employee's login."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you have connected email, internal documents or GitHub to the AI you use at work, I think it is a good idea to turn on two-factor authentication and disconnect anything you no longer use."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Google's official announcement",
+					"href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Alphabet filing (SEC)",
+					"href": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Financial Times",
+					"href": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Reuters (The Journal Record)",
+					"href": "https://journalrecord.com/2026/12/29/google-gemini-ai-model-code-theft-security-breach/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "SecurityWeek",
+					"href": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Hacktron",
+					"href": "https://www.hacktron.ai/blog/hacking-openai"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The Gemini 4 code leak: what is confirmed and what is still unknown (Google)",
+			"url": "/blog/2026-12-30-gemini-4-code-theft/7154920054ab54191efd91cc.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The official statement of December 29 (Google)",
+			"url": "/blog/2026-12-30-gemini-4-code-theft/eb52e26295859104ef2b1fdf.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The difference between code and weights (Reuters, Financial Times)",
+			"url": "/blog/2026-12-30-gemini-4-code-theft/7910bca2f1a74a711efb13fd.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Intrusions at AI companies disclosed in the second half of the year (Hacktron, SecurityWeek, Google)",
+			"url": "/blog/2026-12-30-gemini-4-code-theft/88f5dbf0350759ccd5456cb8.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-30-gemini-4-code-theft",
+	"sourceSha256": "af61397caa17becddb52f7e470bc0915f45ac027719c2cbf5c3e1280371c698e",
+	"sourceUpdatedAt": "2026-12-30T02:36:41.051+00:00",
+	"translationPublishedAt": "2026-12-30T03:26:37.297Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-30T03:26:37.297Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-30T03:27:01.338Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-30-gemini-4-code-theft/7154920054ab54191efd91cc.png",
+				"translated": "/blog/2026-12-30-gemini-4-code-theft/1341acd37a63bdd56e99e40a-en.png",
+				"sourceSha256": "7154920054ab54191efd91cc1b45de2298732d828ea79e0aaea33a8578744dd7",
+				"translatedSha256": "1341acd37a63bdd56e99e40a038983c5e3039f69bc161725ba887add2165b5be"
+			},
+			{
+				"source": "/blog/2026-12-30-gemini-4-code-theft/eb52e26295859104ef2b1fdf.png",
+				"translated": "/blog/2026-12-30-gemini-4-code-theft/d838f19d7901a2c09c612455-en.png",
+				"sourceSha256": "eb52e26295859104ef2b1fdfbc0f2cf512b1221b339c57fc97a685e78fb525c0",
+				"translatedSha256": "d838f19d7901a2c09c6124554f3f317d9546af2e91beaafafa9be6200012aacf"
+			},
+			{
+				"source": "/blog/2026-12-30-gemini-4-code-theft/7910bca2f1a74a711efb13fd.png",
+				"translated": "/blog/2026-12-30-gemini-4-code-theft/bdfb25f008e18481cc480be7-en.png",
+				"sourceSha256": "7910bca2f1a74a711efb13fd1d4eaeb5567eca12056d2934c9738ceaf851b481",
+				"translatedSha256": "bdfb25f008e18481cc480be7a4a47627347227110c324d65274a6a97e28fb386"
+			},
+			{
+				"source": "/blog/2026-12-30-gemini-4-code-theft/88f5dbf0350759ccd5456cb8.png",
+				"translated": "/blog/2026-12-30-gemini-4-code-theft/b2db9a27dcf811db1f6d2292-en.png",
+				"sourceSha256": "88f5dbf0350759ccd5456cb846216408aed18a2e393b41c846d527b3c3991298",
+				"translatedSha256": "b2db9a27dcf811db1f6d229212f27677d61d263da22030b887ef301c17dd295c"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
