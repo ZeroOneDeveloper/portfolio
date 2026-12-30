@@ -1,0 +1,272 @@
+{
+	"slug": "2026-12-30-qwen-image-3-5",
+	"title": "Alibaba releases Qwen-Image-3.5, which keeps the Mona Lisa's face the same through 500 outfit changes, at $0.020 per edit",
+	"description": "Alibaba released its image AI Qwen-Image-3.5 on December 30. Its key feature is that it preserves the untouched parts of an image even after more than 100 edits. Editing a 1K image once costs $0.020, 43% less than Google Nano Banana 3.",
+	"publishedAt": "2026-12-30T12:14:30.544Z",
+	"updatedAt": "2026-12-30T12:12:40.623+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-qwen-image-3-5/cf4727be2ecd5c57ce53cf74.mp4",
+			"width": 1080,
+			"height": 1598,
+			"alt": "500 outfit changes on the Mona Lisa (Alibaba)",
+			"caption": [
+				{
+					"text": "500 outfit changes on the Mona Lisa (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Mona Lisa's outfit was changed 500 times, and her face stayed the same."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is an official demo of Qwen-Image-3.5, the image AI Alibaba released on December 30. Alibaba says that even when an edited image is edited again and again, the untouched parts are preserved pixel for pixel through more than 100 edits."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Editing a 1K image once costs $0.020, 43% less than Google Nano Banana 3."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-qwen-image-3-5/e82b381f75764d0cc4087619.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "365 edits to a 2026 calendar (Alibaba)",
+			"caption": [
+				{
+					"text": "365 edits to a 2026 calendar (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-30-qwen-image-3-5/d6fb91b47af7c4b02e1a71c7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba explained that until now, as few as three to five edits could change a face or blur the text."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This video is a demo in which a 2026 calendar was edited 365 times, one day at a time. The season outside the window keeps changing, while the branch in the glass bottle stays in the same place."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cropping just the face from the Mona Lisa video and comparing frames shows that even the cracks in the paint are still there at the 500th edit. The colors vary slightly with the lighting. No figures have been published yet on how much the image changes with each edit."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-qwen-image-3-5/2e08e605688ee6c585cfa98a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "API price per image (Alibaba Cloud, Google)",
+			"caption": [
+				{
+					"text": "API price per image (Alibaba Cloud, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Generating a new 1K image costs $0.012, about a third of the price of Nano Banana 3 ($0.034)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gap narrows for edits. Input images are also charged at $0.008 each, which brings one edit to $0.020. Nano Banana 3 costs $0.035. Making 500 edits would cost about $10."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On Arena, which ranks models by user votes, it scored 1,481 in single-image editing. That is close to Nano Banana 3 (1,470), within the margin of error. OpenAI GPT-Image-2.5 Sunburst is in first place (1,517)."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-qwen-image-3-5/18316a94c1e4f1b930b90c59.png",
+			"width": 796,
+			"height": 1598,
+			"alt": "English and Korean versions of the same poster (Alibaba)",
+			"caption": [
+				{
+					"text": "English and Korean versions of the same poster (Alibaba)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another example shows one poster converted into several languages. In the Korean version, the city became Seoul, the venue became Olympic Hall and the price became ₩69,000, while the background artwork stayed the same."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It accepts up to 10 reference images at a time and can directly generate images with transparent backgrounds. However, the transparent background and repeated editing options cannot be turned on together."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For now, it is available through Alibaba Cloud's API (a way to call it from other programs), and it is not an open-source model. The repeated editing option is off by default and has to be turned on separately. In Arena's category for generating new images from text alone, it ranks eighth."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With product photos or social media card posts, handling several rounds of \"please fix just this part\" takes more time than making the first version. When choosing an image AI from now on, I think we will compare how an image looks after ten edits as much as how the first one looks."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Qwen-Image-3.5 official announcement (Alibaba Qwen)",
+					"href": "https://qwen.ai/blog?id=qwen-image-3.5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Pricing (QwenCloud)",
+					"href": "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "API documentation (Alibaba Cloud)",
+					"href": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-generation-and-editing-api-reference"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gemini API pricing (Google)",
+					"href": "https://ai.google.dev/gemini-api/docs/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Image editing leaderboard (Arena)",
+					"href": "https://arena.ai/leaderboard/image/image-edit/single-image"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "500 outfit changes on the Mona Lisa (Alibaba)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "365 edits to a 2026 calendar (Alibaba)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/d6fb91b47af7c4b02e1a71c7.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "API price per image (Alibaba Cloud, Google)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/dab825eee62aa4ecf156e525.png"
+		},
+		{
+			"kind": "png",
+			"caption": "English and Korean versions of the same poster (Alibaba)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/18316a94c1e4f1b930b90c59.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-30-qwen-image-3-5",
+	"sourceSha256": "203c402712d2a4c50b8fffb3183c3735aecd87200c28cafd89f976599f179ecb",
+	"sourceUpdatedAt": "2026-12-30T12:12:40.623+00:00",
+	"translationPublishedAt": "2026-12-30T12:17:52.564Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-30T12:17:52.564Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-30T12:18:16.311Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-30-qwen-image-3-5/dab825eee62aa4ecf156e525.png",
+				"translated": "/blog/2026-12-30-qwen-image-3-5/2e08e605688ee6c585cfa98a-en.png",
+				"sourceSha256": "dab825eee62aa4ecf156e5258aa9134cb7eed8b15e502ed22469a57f93016d28",
+				"translatedSha256": "2e08e605688ee6c585cfa98aa26b3adbc64074351f6c6be3fda349aa63840df8"
+			},
+			{
+				"source": "/blog/2026-12-30-qwen-image-3-5/18316a94c1e4f1b930b90c59.png",
+				"translated": "/blog/2026-12-30-qwen-image-3-5/18316a94c1e4f1b930b90c59.png",
+				"sourceSha256": "18316a94c1e4f1b930b90c592a495d2263b858f7a156189e69cb269258884389",
+				"translatedSha256": "18316a94c1e4f1b930b90c592a495d2263b858f7a156189e69cb269258884389"
+			}
+		]
+	}
+}
