@@ -1,0 +1,194 @@
+{
+	"slug": "2026-12-30-spotify-ai-artists",
+	"title": "Spotify 대표 AI 가수 18팀, 월간 청취자 반년 만에 1,430만 명에서 490만 명으로 66% 감소",
+	"description": "AI 음악 추적 사이트 Soulless Music이 Spotify의 대표 AI 가수 18팀을 집계한 결과, 월간 청취자 합계가 6월 29일 1,430만 명에서 12월 30일 490만 명으로 66% 줄었습니다. 같은 기간 머무르는 49만 7,000명까지 청취자를 모았습니다.",
+	"publishedAt": "2026-12-30T14:22:05.565Z",
+	"updatedAt": "2026-12-30T14:08:10.422+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-spotify-ai-artists/2d5735633aa78035e011e28f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-spotify-ai-artists/2d5735633aa78035e011e28f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-spotify-ai-artists/6f05cf2e42fd2ae1622a523f.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "AI 가수 18팀의 Spotify 월간 청취자 (Soulless Music)",
+			"caption": [
+				{
+					"text": "AI 가수 18팀의 Spotify 월간 청취자 (Soulless Music)"
+				}
+			],
+			"poster": "/blog/2026-12-30-spotify-ai-artists/2d5735633aa78035e011e28f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Spotify 대표 AI 가수 18팀의 월간 청취자가 반년 만에 1,430만 명에서 490만 명으로 66% 줄었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 음악 추적 사이트 Soulless Music이 6월 29일과 12월 30일의 Spotify 수치를 비교한 결과입니다. 18팀 중 17팀이 줄었고, 10팀은 청취자를 절반 넘게 잃었습니다. 6월에 160만 명이 듣던 V A E L O R A는 22만 명이 됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "월간 청취자는 최근 28일 동안 한 번이라도 재생한 사람 수입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-spotify-ai-artists/15e7db7f58321d60b6e2920f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 가수와 사람 가수의 청취자 변화 (Soulless Music)",
+			"caption": [
+				{
+					"text": "AI 가수와 사람 가수의 청취자 변화 (Soulless Music)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "합계에서 뺀 계정이 하나 있습니다. 스트로마에의 「Papaoutai」를 AI로 커버한 곡이 인기인 mikeeysmind로, 지금도 1,270만 명이 듣습니다. 이 계정까지 더하면 감소 폭은 42%입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사람 가수도 줄었지만 차이가 큽니다. 6월에 1만 명 이상이 듣던 팀끼리 비교하면 AI 가수 72팀은 보통 47%, 사람 가수 24팀은 19% 감소했습니다. 이 사람 가수들은 AI로 의심받아 사이트에 등록된 팀이라 대략적인 비교입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-spotify-ai-artists/4d54ca89fbffb866d977d2ef.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Deezer의 AI 음악 비중 (Deezer)",
+			"caption": [
+				{
+					"text": "Deezer의 AI 음악 비중 (Deezer)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Soulless Music은 원인을 단정하지 않았지만, 음원 서비스들이 추천 기준을 바꾼 시기와 겹친다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Spotify는 10월 20일, AI로 찍어낸 저품질 곡과 스팸을 올해 5,000만 곡 넘게 추천에서 제외했다고 발표했습니다. AI로 만든 가상 가수로 표시된 계정도 이용자가 팔로우하지 않으면 기본적으로 추천하지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프랑스 음원 서비스 Deezer에는 AI 음악이 하루 약 9만 곡씩 올라옵니다. 많은 날은 새 곡의 절반이 넘지만 재생 비중은 1~3%입니다. 12월 21일에는 AI 음악을 숨기는 필터도 도입했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국의 머무르는 12월 30일 기준 월간 청취자가 49만 7,000명으로, 위의 18팀과 비교하면 세 번째로 많은 규모입니다. 「꿈꾸던 어른이 되었나요?」는 12월 28일 Spotify 한국 일간 차트에서 4위였습니다. 사람이 가사를 쓰고, 멜로디와 보컬은 음악 AI 수노(Suno)로 만든 뒤 후반 작업을 거친 곡입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 만들었다는 이유로 외면받는다기보다, 추천으로 스쳐 듣던 곡부터 잊히는 것 같습니다. 찾아서 다시 듣는 곡에는 AI를 썼더라도 사람이 고르고 고친 시간이 들어 있다고 생각합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "AI 가수 청취자 집계 (Soulless Music)",
+					"href": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Spotify 공식 발표",
+					"href": "https://newsroom.spotify.com/2026-10-20/prioritizing-human-artistry/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Deezer 공식 발표",
+					"href": "https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Spotify 한국 일간 차트 (Kworb)",
+					"href": "https://kworb.net/spotify/country/kr_daily.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "AI 가수 18팀의 Spotify 월간 청취자 (Soulless Music)",
+			"url": "/blog/2026-12-30-spotify-ai-artists/2d5735633aa78035e011e28f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 가수와 사람 가수의 청취자 변화 (Soulless Music)",
+			"url": "/blog/2026-12-30-spotify-ai-artists/15e7db7f58321d60b6e2920f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Deezer의 AI 음악 비중 (Deezer)",
+			"url": "/blog/2026-12-30-spotify-ai-artists/4d54ca89fbffb866d977d2ef.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-30-spotify-ai-artists",
+		"bodySha256": "a2fc0ac285030b6fc7ed20b29ef925da52d222344ebff7e22c2196dc9e6ee975",
+		"source": "dashboard",
+		"savedAt": "2026-12-30T14:08:10.422+00:00"
+	}
+}
