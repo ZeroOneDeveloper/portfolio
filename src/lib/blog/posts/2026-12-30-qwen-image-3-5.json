@@ -1,0 +1,243 @@
+{
+	"slug": "2026-12-30-qwen-image-3-5",
+	"title": "Alibaba Qwen-Image-3.5 출시, 모나리자 옷을 500번 바꿔도 얼굴은 그대로, 수정 한 번에 약 27원",
+	"description": "Alibaba가 12월 30일 이미지 AI Qwen-Image-3.5를 출시했습니다. 같은 이미지를 100번 넘게 고쳐도 손대지 않은 부분을 유지하는 것이 특징이고, 1K 이미지를 한 번 고치는 값은 0.020달러(약 27원)로 Google Nano Banana 3보다 43% 저렴합니다.",
+	"publishedAt": "2026-12-30T12:14:30.544Z",
+	"updatedAt": "2026-12-30T12:12:40.623+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-qwen-image-3-5/cf4727be2ecd5c57ce53cf74.mp4",
+			"width": 1080,
+			"height": 1598,
+			"alt": "모나리자 옷 바꾸기 500번 (Alibaba)",
+			"caption": [
+				{
+					"text": "모나리자 옷 바꾸기 500번 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모나리자의 옷을 500번 갈아입혔는데 얼굴은 그대로입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba가 12월 30일 출시한 이미지 AI Qwen-Image-3.5의 공식 데모입니다. 고친 이미지를 이어서 또 고쳐도, 손대지 않은 부분은 100번이 넘도록 픽셀 단위로 유지된다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "1K 이미지를 한 번 고치는 값은 0.020달러(약 27원)로, Google Nano Banana 3보다 43% 저렴합니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-qwen-image-3-5/e82b381f75764d0cc4087619.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "2026년 달력 365번 수정 (Alibaba)",
+			"caption": [
+				{
+					"text": "2026년 달력 365번 수정 (Alibaba)"
+				}
+			],
+			"poster": "/blog/2026-12-30-qwen-image-3-5/d6fb91b47af7c4b02e1a71c7.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba는 지금까지 세 번에서 다섯 번만 고쳐도 얼굴이 바뀌거나 글자가 흐려질 수 있었다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 영상은 2026년 달력을 하루씩 365번 고친 데모입니다. 창밖 계절은 계속 바뀌는데 유리병 속 나뭇가지는 같은 자리에 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모나리자 영상에서 얼굴만 잘라 비교하면, 500번째에도 물감이 갈라진 자국까지 남아 있습니다. 색감은 조명에 따라 조금씩 다릅니다. 수정할 때마다 얼마나 달라지는지 잰 수치는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-qwen-image-3-5/dab825eee62aa4ecf156e525.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "이미지 한 장의 API 가격 (Alibaba Cloud, Google)",
+			"caption": [
+				{
+					"text": "이미지 한 장의 API 가격 (Alibaba Cloud, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "새 이미지는 1K 한 장에 0.012달러(약 16원)로 Nano Banana 3(0.034달러)의 3분의 1 수준입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "고칠 때는 차이가 줄어듭니다. 넣는 이미지에도 한 장에 0.008달러를 받아서, 한 번에 0.020달러입니다. Nano Banana 3는 0.035달러입니다. 500번을 고치면 약 10달러(약 1만 3,000원)입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이용자 투표로 순위를 매기는 Arena의 이미지 한 장 편집 점수는 1,481점으로, Nano Banana 3(1,470점)와 오차 범위 안에서 비슷합니다. 1위는 OpenAI GPT-Image-2.5 Sunburst(1,517점)입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-qwen-image-3-5/18316a94c1e4f1b930b90c59.png",
+			"width": 796,
+			"height": 1598,
+			"alt": "같은 포스터의 영어와 한국어 버전 (Alibaba)",
+			"caption": [
+				{
+					"text": "같은 포스터의 영어와 한국어 버전 (Alibaba)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "포스터 한 장을 여러 언어로 바꾼 예시도 있습니다. 한국어 포스터에서는 도시가 서울, 공연장이 올림픽홀, 가격이 6만 9,000원으로 바뀌었고 배경 그림은 그대로입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "참고 이미지는 한 번에 10장까지 넣을 수 있고, 배경이 투명한 이미지도 바로 만듭니다. 다만 투명 배경과 반복 편집 옵션은 함께 켤 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금은 Alibaba Cloud의 API(다른 프로그램에서 불러 쓰는 방식)로 쓸 수 있고, 오픈소스 모델은 아닙니다. 반복 편집 옵션은 기본으로 꺼져 있어서 따로 켜야 합니다. 글만 입력해 새 이미지를 만드는 Arena 부문에서는 8위입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "상품 사진이나 카드뉴스는 처음 만들 때보다 '여기만 고쳐 주세요'를 여러 번 처리할 때 시간이 더 걸립니다. 앞으로 이미지 AI를 고를 때는 첫 장만큼 열 번 고친 뒤의 모습도 비교하게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Qwen-Image-3.5 공식 발표 (Alibaba Qwen)",
+					"href": "https://qwen.ai/blog?id=qwen-image-3.5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "가격 (QwenCloud)",
+					"href": "https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "API 문서 (Alibaba Cloud)",
+					"href": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-generation-and-editing-api-reference"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Gemini API 가격 (Google)",
+					"href": "https://ai.google.dev/gemini-api/docs/pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "이미지 편집 순위 (Arena)",
+					"href": "https://arena.ai/leaderboard/image/image-edit/single-image"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "모나리자 옷 바꾸기 500번 (Alibaba)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/89fbef5079b13de96811c4ad.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "2026년 달력 365번 수정 (Alibaba)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/d6fb91b47af7c4b02e1a71c7.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "이미지 한 장의 API 가격 (Alibaba Cloud, Google)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/dab825eee62aa4ecf156e525.png"
+		},
+		{
+			"kind": "png",
+			"caption": "같은 포스터의 영어와 한국어 버전 (Alibaba)",
+			"url": "/blog/2026-12-30-qwen-image-3-5/18316a94c1e4f1b930b90c59.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-30-qwen-image-3-5",
+		"bodySha256": "c0bdc6d9d2392d5a26da76e03d7e1b6279bd71ebae982d1bb6588a6fa6a5ff29",
+		"source": "dashboard",
+		"savedAt": "2026-12-30T12:12:40.623+00:00"
+	}
+}
