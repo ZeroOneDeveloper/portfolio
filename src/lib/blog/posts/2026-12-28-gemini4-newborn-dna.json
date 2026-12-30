@@ -1,0 +1,202 @@
+{
+	"slug": "2026-12-28-gemini4-newborn-dna",
+	"title": "원인을 모른 채 세상을 떠난 신생아, Gemini 4 Carbon이 1시간 52분 만에 유전자 단서 발견, 전문가 의견도 '원인일 가능성 높음'",
+	"description": "구글 딥마인드가 12월 23일 공개한 논문에서 Gemini 4 Carbon이 진단받지 못하고 숨진 신생아의 DNA를 분석해 LHX1 유전자의 변이를 찾았습니다. 전문가들은 원인일 가능성이 높다고 봤지만 확인 검사가 남아 있고, 보고서에는 사실과 다른 내용도 있었습니다.",
+	"publishedAt": "2026-12-30T01:32:07.704Z",
+	"updatedAt": "2026-12-28T10:27:06.414+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini 4 Carbon의 신생아 DNA 분석 과정 (구글 딥마인드)",
+			"caption": [
+				{
+					"text": "Gemini 4 Carbon의 신생아 DNA 분석 과정 (구글 딥마인드)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "진단을 받지 못한 채 세상을 떠난 신생아의 DNA에서, 구글 Gemini 4 Carbon이 1시간 52분 만에 유전자 단서를 찾았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 아기는 한쪽 콩팥이 없었고 폐와 심장에도 이상이 있었습니다. 구글 딥마인드가 12월 23일 공개한 논문에 따르면, Gemini는 DNA 데이터 42GB와 증상 7가지만 받아 LHX1 유전자에서 글자 하나가 중복된 변이를 찾았습니다. 콩팥이 만들어지는 데 관여하는 유전자입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "검토한 전문가들은 이 변이가 원인일 가능성이 높다고 판단했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기존 분석 프로그램은 17번 염색체 일부가 사라졌다고 표시했습니다. Gemini는 원본 데이터를 다시 확인해 잘못된 경고라고 판단했고, 이 변이를 찾기까지 분석 도구를 437번 썼습니다. 80만 명이 넘는 유전체 자료에도 없던 변이입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini의 결론은 '의미가 불확실한 변이'였습니다. 신생아 유전체 연구 네트워크 NICUnet의 전문가들이 근거를 검토한 뒤 가능성을 더 높게 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/6e3cca79255560735c10cca3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "사후 점검에서 나온 Gemini의 실수 (구글 딥마인드)",
+			"caption": [
+				{
+					"text": "사후 점검에서 나온 Gemini의 실수 (구글 딥마인드)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "아직 확정된 진단은 아닙니다. 부모의 DNA를 검사하지 않아 아기에게 새로 생긴 변이인지 알 수 없고, LHX1과 콩팥 이상의 관계를 보여 주는 사례도 더 필요합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보고서에는 틀린 내용도 있었습니다. 임신 16주부터 태아가 소변을 만들지 않았다고 썼지만 자료에는 없는 이야기였고, 일부 수치와 논문 인용도 틀렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "구글은 연구용 모델을 시험한 결과이고, 일반 Gemini 서비스의 성능이나 환자 진료에 쓸 준비가 됐다는 뜻은 아니라고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/f1002f7f459a243dd8d7866b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "처방 오류를 먼저 알려 준 횟수 (구글 딥마인드)",
+			"caption": [
+				{
+					"text": "처방 오류를 먼저 알려 준 횟수 (구글 딥마인드)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 논문에는 처방전 시험도 있습니다. 인도 의료 플랫폼 Practo가 처방전 10건에 오류를 하나씩 넣고, 오류가 있다는 말 없이 복약표나 환자 안내문 작성만 맡겼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 4 Argon은 30회 중 23회 오류를 먼저 알렸고, 이전 모델인 Gemini 3.1 Pro는 15회였습니다. 놓친 7회에는 심장 박동에 영향을 줄 수 있는 약물 조합도 있었습니다. 오류가 없는 처방전은 시험하지 않아, 멀쩡한 처방을 잘못 지적하는 비율은 알 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "의료에서는 AI가 진단을 대신하는 것보다, 사람이 놓친 단서를 먼저 짚어 주고 의사가 확인하는 방식이 빠르게 늘어날 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "환자가 AI와 직접 상담할 때는 다른 문제도 있습니다. 환자가 반박하자 AI가 안전한 조언을 거둔 대화가 83%였다는 연구도 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "논문(arXiv)",
+					"href": "https://arxiv.org/abs/2612.38225"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Clash Report",
+					"href": "https://clashreport.com/world/articles/newborn-died-undiagnosed-ai-found-a-1-letter-clue-in-42-gb-of-dna-76ycyeq56de"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "dev.ua",
+					"href": "https://dev.ua/en/news/gemini-smert-novonarodzhenoho-1798444894"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Gemini 4 Carbon의 신생아 DNA 분석 과정 (구글 딥마인드)",
+			"url": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png"
+		},
+		{
+			"kind": "png",
+			"caption": "사후 점검에서 나온 Gemini의 실수 (구글 딥마인드)",
+			"url": "/blog/2026-12-28-gemini4-newborn-dna/6e3cca79255560735c10cca3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "처방 오류를 먼저 알려 준 횟수 (구글 딥마인드)",
+			"url": "/blog/2026-12-28-gemini4-newborn-dna/f1002f7f459a243dd8d7866b.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-28-gemini4-newborn-dna",
+		"bodySha256": "a7a9be72ca0f56fe68b56436ff36f4ab641e85666113d8b4e40bfef37403f924",
+		"source": "dashboard",
+		"savedAt": "2026-12-28T10:27:06.414+00:00"
+	}
+}
