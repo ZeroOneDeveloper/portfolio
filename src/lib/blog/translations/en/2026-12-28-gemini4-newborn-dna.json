@@ -1,0 +1,238 @@
+{
+	"slug": "2026-12-28-gemini4-newborn-dna",
+	"title": "Google's Gemini 4 Carbon finds genetic clue in 1 hour 52 minutes for newborn who died undiagnosed, and experts call it a likely cause",
+	"description": "In a paper released on December 23, Google DeepMind reports that Gemini 4 Carbon analyzed the DNA of a newborn who died without a diagnosis and found a variant in the LHX1 gene. Experts judged it a likely cause, but confirmatory testing has not been done, and the model's report also contained factual errors.",
+	"publishedAt": "2026-12-30T01:32:07.704Z",
+	"updatedAt": "2026-12-28T10:27:06.414+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/1b278c0ee4f3e40071be1706-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How Gemini 4 Carbon analyzed the newborn's DNA (Google DeepMind)",
+			"caption": [
+				{
+					"text": "How Gemini 4 Carbon analyzed the newborn's DNA (Google DeepMind)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google's Gemini 4 Carbon found a genetic clue in 1 hour 52 minutes in the DNA of a newborn who died without a diagnosis."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The baby was missing one kidney and also had lung and heart abnormalities. According to a paper Google DeepMind released on December 23, Gemini was given only 42 GB of DNA data and a list of seven symptoms. It found a variant in the LHX1 gene in which a single letter is duplicated. The gene is involved in kidney formation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Experts who reviewed the variant judged it likely to be the cause."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Existing analysis software had flagged a missing section of chromosome 17. Gemini went back to the raw data and concluded that this was a false alarm. It made 437 calls to analysis tools before it found the variant, which does not appear in genomic data from more than 800,000 people."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini's own conclusion was a \"variant of uncertain significance.\" Experts at NICUnet, a newborn genomics research network, reviewed the evidence and rated the likelihood higher."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/0b0eab525bb39103ca5dd48f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Gemini's mistakes found in a post-hoc review (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Gemini's mistakes found in a post-hoc review (Google DeepMind)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is not yet a confirmed diagnosis. The parents' DNA was not tested, so it is not known whether the variant arose for the first time in the baby. More cases showing a link between LHX1 and kidney abnormalities are also needed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The report also contained errors. It said the fetus had produced no urine from week 16 of pregnancy, which was not in the source material. Some figures and paper citations were also wrong."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Google said these are results from testing a research model. It said they do not reflect the performance of the regular Gemini service or mean that the model is ready for use in patient care."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-28-gemini4-newborn-dna/142bafa32a444bfffbfe33b8-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Number of times prescription errors were flagged unprompted (Google DeepMind)",
+			"caption": [
+				{
+					"text": "Number of times prescription errors were flagged unprompted (Google DeepMind)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The same paper includes a prescription test. Practo, an Indian healthcare platform, inserted one error into each of 10 prescriptions. It then asked the models only to write a medication schedule or patient instructions, without mentioning that there was an error."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gemini 4 Argon flagged the error unprompted in 23 of 30 runs, compared with 15 for the earlier Gemini 3.1 Pro. The seven misses included a drug combination that can affect heart rhythm. Prescriptions without errors were not tested, so it is not known how often the model would wrongly flag a correct one."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In medicine, I think the approach that will spread quickly is not AI replacing diagnosis, but AI pointing out clues that people missed and doctors then checking them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are other problems when patients consult AI directly. One study found that in 83% of conversations, the AI withdrew its safe advice after the patient pushed back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Source: "
+				},
+				{
+					"text": "Paper (arXiv)",
+					"href": "https://arxiv.org/abs/2612.38225"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Clash Report",
+					"href": "https://clashreport.com/world/articles/newborn-died-undiagnosed-ai-found-a-1-letter-clue-in-42-gb-of-dna-76ycyeq56de"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "dev.ua",
+					"href": "https://dev.ua/en/news/gemini-smert-novonarodzhenoho-1798444894"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "How Gemini 4 Carbon analyzed the newborn's DNA (Google DeepMind)",
+			"url": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Gemini's mistakes found in a post-hoc review (Google DeepMind)",
+			"url": "/blog/2026-12-28-gemini4-newborn-dna/6e3cca79255560735c10cca3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Number of times prescription errors were flagged unprompted (Google DeepMind)",
+			"url": "/blog/2026-12-28-gemini4-newborn-dna/f1002f7f459a243dd8d7866b.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-28-gemini4-newborn-dna",
+	"sourceSha256": "826abb7b658e6a3b0b37c3596a347f27ba2a85ba7ee159b15d20632294aa5376",
+	"sourceUpdatedAt": "2026-12-28T10:27:06.414+00:00",
+	"translationPublishedAt": "2026-12-30T02:24:01.458Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-30T02:24:01.458Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-30T02:24:25.153Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-28-gemini4-newborn-dna/cdad4bfe17696ba4e86a0293.png",
+				"translated": "/blog/2026-12-28-gemini4-newborn-dna/1b278c0ee4f3e40071be1706-en.png",
+				"sourceSha256": "cdad4bfe17696ba4e86a0293415203df29b151c694ef8ad0b42d96f2b8ed5c0f",
+				"translatedSha256": "1b278c0ee4f3e40071be170671dbdba6d86894e2f4d2a8981016f63924cfc794"
+			},
+			{
+				"source": "/blog/2026-12-28-gemini4-newborn-dna/6e3cca79255560735c10cca3.png",
+				"translated": "/blog/2026-12-28-gemini4-newborn-dna/0b0eab525bb39103ca5dd48f-en.png",
+				"sourceSha256": "6e3cca79255560735c10cca3eb60e96025a5bc097bfba26097c34cfadaefda56",
+				"translatedSha256": "0b0eab525bb39103ca5dd48f23ffb0f7360870ef11b5bf3862bcb472d4730641"
+			},
+			{
+				"source": "/blog/2026-12-28-gemini4-newborn-dna/f1002f7f459a243dd8d7866b.png",
+				"translated": "/blog/2026-12-28-gemini4-newborn-dna/142bafa32a444bfffbfe33b8-en.png",
+				"sourceSha256": "f1002f7f459a243dd8d7866bb7d250c273fd2c48a8bcea7c24daafe26204a27b",
+				"translatedSha256": "142bafa32a444bfffbfe33b8435e4a6c79bcdd34517c1b3a615de69e3779e275"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
