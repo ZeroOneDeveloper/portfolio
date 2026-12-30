@@ -1,0 +1,263 @@
+{
+	"slug": "2026-12-30-ai-call-guideline",
+	"title": "South Korea issues guidelines on calls from AI assistants, letting public agency staff hang up after three or more on the same issue",
+	"description": "On December 30, the South Korean government announced guidelines for how public agencies handle calls from AI assistants. If an assistant calls three or more times about the same issue, staff can give notice and hang up. Information that requires identity verification, such as refunds, will not be given to an AI.",
+	"publishedAt": "2026-12-30T05:52:06.975Z",
+	"updatedAt": "2026-12-30T04:37:41.565+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-ai-call-guideline/3490edddef9afa728c95cef9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-ai-call-guideline/3490edddef9afa728c95cef9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-ai-call-guideline/8d8c6bb6d6d93d995bc369f4.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "A call created from the response examples in the guidelines (Ministry of the Interior and Safety)",
+			"caption": [
+				{
+					"text": "A call created from the response examples in the guidelines (Ministry of the Interior and Safety)"
+				}
+			],
+			"poster": "/blog/2026-12-30-ai-call-guideline/3490edddef9afa728c95cef9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you have an AI assistant call a public agency in Korea for you, the staff member can now be the first to hang up."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 30, the South Korean government announced its \"Emergency Guidelines on AI Agent Phone Inquiries in the Public Sector.\" They cover AI assistants that make calls on a user's behalf, such as Pickle and \"AI for All\" (Modu-ui AI)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If an AI calls three or more times about the same issue, staff can say they have nothing further to add, then end the call if it continues. Information that requires identity verification, such as a local tax refund, will not be shared even if the AI offers the person's name and date of birth first."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-ai-call-guideline/5c560e3b8789a83a48c6d0f8-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Questions staff will answer for an AI, and questions they will answer only for the person concerned (Ministry of the Interior and Safety)",
+			"caption": [
+				{
+					"text": "Questions staff will answer for an AI, and questions they will answer only for the person concerned (Ministry of the Interior and Safety)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some calls can still be handed to an AI. Staff will answer questions that have the same answer for everyone, such as the deadline for registering a change of address or the steps for getting a passport."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They will also pass a pothole report on to the agency in charge. To be told the outcome, you have to file the report yourself through Anjeon Sinmungo, the government's safety reporting service. Emergency reports where lives are at risk, such as disasters or infectious diseases, are accepted even when an AI makes the call."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-ai-call-guideline/5df208407d49313ccfbe8c37-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Four situations in which staff can end a call (Ministry of the Interior and Safety)",
+			"caption": [
+				{
+					"text": "Four situations in which staff can end a call (Ministry of the Interior and Safety)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are four situations in which staff can hang up: when the caller does not disclose that it is an AI, when it calls three or more times about the same thing, when the call runs excessively long, and when it uses insults or abusive language. Staff can also hang up if the AI keeps sighing or speaking in impolite, informal Korean."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Staff who end a call for a legitimate reason cannot be penalized, and completion and early-termination rates for AI calls are excluded from courtesy and satisfaction evaluations. The guidelines also prohibit requiring staff to offer perfunctory apologies or empathy to an AI."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-ai-call-guideline/a47a4b9e77ec6f20e50187ba-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What the guidelines recommend to users and AI companies (Ministry of the Interior and Safety)",
+			"caption": [
+				{
+					"text": "What the guidelines recommend to users and AI companies (Ministry of the Interior and Safety)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Users are advised not to place calls out of curiosity or to test performance, and not to tell the AI to hide the fact that it is an AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI companies are advised to have the assistant identify itself as an AI at the start of the call, and to hang up if the staff member refuses the call. The guidelines also give examples such as limiting the number of calls per day and blocking outgoing calls from 10 p.m. to 6 a.m."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, these are all recommendations, and the guidelines set no separate penalties for not following them."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The guidelines will be distributed to agencies and put into effect by early January 2027. They apply only to the public sector, so private call centers, such as those at banks, will continue to have standards that differ by company. The government plans to prepare a comprehensive response plan during 2027 that reviews the legal status and liability of AI assistants."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For calls to a district office, I think the way to save time is to give an AI only the questions that don't require sharing personal information."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a December survey by the Korean Confederation of Trade Unions (KCTU), 480 of 540 call center workers who had received calls from AI assistants said they had been negatively affected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Ministry of the Interior and Safety press release and guidelines",
+					"href": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132214"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Korea Economic Daily",
+					"href": "https://www.hankyung.com/article/202612300809i"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Kyunghyang Shinmun",
+					"href": "https://www.khan.co.kr/article/202612301239001"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A call created from the response examples in the guidelines (Ministry of the Interior and Safety)",
+			"url": "/blog/2026-12-30-ai-call-guideline/3490edddef9afa728c95cef9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Questions staff will answer for an AI, and questions they will answer only for the person concerned (Ministry of the Interior and Safety)",
+			"url": "/blog/2026-12-30-ai-call-guideline/5b27a5269fdb2cbab988ab4e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Four situations in which staff can end a call (Ministry of the Interior and Safety)",
+			"url": "/blog/2026-12-30-ai-call-guideline/0933d10657ac75933b5ed963.png"
+		},
+		{
+			"kind": "png",
+			"caption": "What the guidelines recommend to users and AI companies (Ministry of the Interior and Safety)",
+			"url": "/blog/2026-12-30-ai-call-guideline/cd209e2ab211390422b70ecc.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-30-ai-call-guideline",
+	"sourceSha256": "b6332ef6300e935ff80dad9423e1c1aec8441ddae254c0a5639c198a055a76eb",
+	"sourceUpdatedAt": "2026-12-30T04:37:41.565+00:00",
+	"translationPublishedAt": "2026-12-30T05:55:42.030Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-30T05:55:42.030Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-30T05:56:06.106Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-30-ai-call-guideline/5b27a5269fdb2cbab988ab4e.png",
+				"translated": "/blog/2026-12-30-ai-call-guideline/5c560e3b8789a83a48c6d0f8-en.png",
+				"sourceSha256": "5b27a5269fdb2cbab988ab4ed27313571f1c6b8a4259c2b54fa7527f00ebb5c4",
+				"translatedSha256": "5c560e3b8789a83a48c6d0f8968d4373b18d87ff3ebab8e00b415f0aabe8bc1e"
+			},
+			{
+				"source": "/blog/2026-12-30-ai-call-guideline/0933d10657ac75933b5ed963.png",
+				"translated": "/blog/2026-12-30-ai-call-guideline/5df208407d49313ccfbe8c37-en.png",
+				"sourceSha256": "0933d10657ac75933b5ed96390dbf1591b4ab238da1381406cf87648b3611337",
+				"translatedSha256": "5df208407d49313ccfbe8c377bbc3114d34aed936634d764da0564444621c9cb"
+			},
+			{
+				"source": "/blog/2026-12-30-ai-call-guideline/cd209e2ab211390422b70ecc.png",
+				"translated": "/blog/2026-12-30-ai-call-guideline/a47a4b9e77ec6f20e50187ba-en.png",
+				"sourceSha256": "cd209e2ab211390422b70ecc9aa3d85f33ca5bd0d47614d2b2a6894331f21d7d",
+				"translatedSha256": "a47a4b9e77ec6f20e50187ba566d4ab6bb3c465fec72a61e6393194325107a6a"
+			}
+		]
+	}
+}
