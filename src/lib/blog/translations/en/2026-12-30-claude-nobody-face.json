@@ -1,0 +1,255 @@
+{
+	"slug": "2026-12-30-claude-nobody-face",
+	"title": "Claude Opus 5.6 drew 'Nobody' in code, a virtual human with stretchable cheeks and an age range of 8 to 90",
+	"description": "'Nobody', a virtual human rendered in real time by the browser, was released on December 27. Claude Opus 5.6 wrote the roughly 17,000 lines of code. You can pull its cheeks, spray it with water and change its age from 8 to 90.",
+	"publishedAt": "2026-12-30T04:22:06.493Z",
+	"updatedAt": "2026-12-30T02:36:41.051+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg",
+		"width": 1600,
+		"height": 840,
+		"thumb": {
+			"src": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg",
+			"width": 1600,
+			"height": 840
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-claude-nobody-face/866de175f132fb347db2e731.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Introduction video for the virtual human 'Nobody' (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "Introduction video for the virtual human 'Nobody' (Ediz Ege Mercan)"
+				}
+			],
+			"poster": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pull his cheek and it stretches. Spray him with water and he closes his eyes. But this man does not exist."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is 'Nobody', a virtual human released by Ediz Ege Mercan on December 27. It is not footage that was filmed or generated in advance. The user's own computer renders the face in real time in the browser. Claude Opus 5.6 wrote the roughly 17,000 lines of code."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can change his age from 8 to 90, shine a flashlight on him or make it snow."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-claude-nobody-face/4257377dded575826c4880f9.jpg",
+			"width": 1600,
+			"height": 840,
+			"alt": "Nobody at ages 8, 24, 58 and 90 (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "Nobody at ages 8, 24, 58 and 90 (Ediz Ege Mercan)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can open it in Chrome or Edge with nothing to install. It needs a PC with a graphics card, and on a PC with an RTX 4060 Ti the first load takes about 25 seconds. On the latest high-end smartphones, a lighter version runs slowly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The code is public too. It is under the MIT license, so commercial use is allowed."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-claude-nobody-face/0b25f98b7e6c67882ac290f8-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How Nobody's face was made (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "How Nobody's face was made (Ediz Ege Mercan)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the first day, the face looked awkward. On the evening of December 23, the creator also said it looked 'like a tech demo from the 2010s'."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "So the code-drawn face was given to Gemini, which was asked to draw the same man as if in a real photo. Claude then measured the differences between the two images and turned 12,000 wrinkles and 17,196 spots into numbers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video's statement that there are 'no image files' means that the page does not load any photos. The creator explained separately that the face shape and skin were built from numbers measured from Gemini's image."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-claude-nobody-face/0bdc2bc817b5cbefc768826e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "'Likelihood of being a drawn image' as scored by AI judges (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "'Likelihood of being a drawn image' as scored by AI judges (Ediz Ege Mercan)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not good enough to be mistaken for a real person. When AI judges were asked how likely each image was to be drawn, a real photo scored 2.5, the portrait drawn by Gemini scored 34.2 and Nobody scored 89.2. In one test, 51 of the 96 reasons given for judging it to be drawn were about the ears."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the night of December 26, Claude revised the face to bring it closer to the target, but in judging, the face from before the changes won 25 to 0. In the end, most of that day's work was rolled back."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude wrote the code, but it was a person who spent five days looking at the face, handling it and pointing out what looked off. It was also a friend of the creator who noticed that the nostrils were blocked."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rather than only asking AI to make something 'more realistic', you can first create a target to compare against and then have the AI measure the difference. I think that approach could be useful for other kinds of work too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "How Nobody was made",
+					"href": "https://lab.edizegemercan.com/posts/how-nobody-was-made/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Demo page",
+					"href": "https://lab.edizegemercan.com/posts/nobody/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Public code (GitHub)",
+					"href": "https://github.com/EddizEge/nobody"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Introduction video for the virtual human 'Nobody' (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "Nobody at ages 8, 24, 58 and 90 (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/4257377dded575826c4880f9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How Nobody's face was made (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/996fb0a43ce643a21ff713d4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "'Likelihood of being a drawn image' as scored by AI judges (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/7c872d906163ac8ba7217fcf.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-30-claude-nobody-face",
+	"sourceSha256": "52603889213e0aae43472bf44ca8196a62ae4fa6e0fb7c57485e847f11eef930",
+	"sourceUpdatedAt": "2026-12-30T02:36:41.051+00:00",
+	"translationPublishedAt": "2026-12-30T04:27:15.252Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-30T04:27:15.252Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-30T04:27:37.225Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-30-claude-nobody-face/4257377dded575826c4880f9.jpg",
+				"translated": "/blog/2026-12-30-claude-nobody-face/4257377dded575826c4880f9.jpg",
+				"sourceSha256": "4257377dded575826c4880f9c2e8bf486f312264bc01d7e149208ca881d5e6e6",
+				"translatedSha256": "4257377dded575826c4880f9c2e8bf486f312264bc01d7e149208ca881d5e6e6"
+			},
+			{
+				"source": "/blog/2026-12-30-claude-nobody-face/996fb0a43ce643a21ff713d4.png",
+				"translated": "/blog/2026-12-30-claude-nobody-face/0b25f98b7e6c67882ac290f8-en.png",
+				"sourceSha256": "996fb0a43ce643a21ff713d436b417077df1f66126335e69565b6309e0653c05",
+				"translatedSha256": "0b25f98b7e6c67882ac290f8332def1affa64eedc2e85f95a3469d205ff3213c"
+			},
+			{
+				"source": "/blog/2026-12-30-claude-nobody-face/7c872d906163ac8ba7217fcf.png",
+				"translated": "/blog/2026-12-30-claude-nobody-face/0bdc2bc817b5cbefc768826e-en.png",
+				"sourceSha256": "7c872d906163ac8ba7217fcf2a62359d6850d3d92480bb7f34988ec1f1f798ca",
+				"translatedSha256": "0bdc2bc817b5cbefc768826ea19d6f06bb946df0d186e7155a7a1ed1651dfdc0"
+			}
+		]
+	}
+}
