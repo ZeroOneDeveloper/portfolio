@@ -1,0 +1,220 @@
+{
+	"slug": "2026-12-30-claude-nobody-face",
+	"title": "Claude Opus 5.6이 코드로 그린 가상 인간 'Nobody', 볼을 당기면 늘어나고 나이는 8세부터 90세까지",
+	"description": "브라우저가 실시간으로 그리는 가상 인간 'Nobody'가 12월 27일 공개됐습니다. 코드 약 1만 7,000줄을 Claude Opus 5.6이 썼고, 볼을 당기거나 물을 뿌리고 나이를 8세부터 90세까지 바꿀 수 있습니다.",
+	"publishedAt": "2026-12-30T04:22:06.493Z",
+	"updatedAt": "2026-12-30T02:36:41.051+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg",
+		"width": 1600,
+		"height": 840,
+		"thumb": {
+			"src": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg",
+			"width": 1600,
+			"height": 840
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-claude-nobody-face/866de175f132fb347db2e731.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "가상 인간 'Nobody' 소개 영상 (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "가상 인간 'Nobody' 소개 영상 (Ediz Ege Mercan)"
+				}
+			],
+			"poster": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "볼을 당기면 늘어나고, 물을 뿌리면 눈을 감습니다. 그런데 이 남자는 세상에 없는 사람입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ediz Ege Mercan이 12월 27일 공개한 가상 인간 'Nobody'입니다. 미리 찍거나 만들어 둔 영상이 아니라, 이용자의 컴퓨터가 브라우저에서 실시간으로 그리는 얼굴입니다. 코드 약 1만 7,000줄은 Claude Opus 5.6이 썼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "나이를 8세부터 90세까지 바꾸고, 손전등을 비추거나 눈을 내리게 할 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-claude-nobody-face/4257377dded575826c4880f9.jpg",
+			"width": 1600,
+			"height": 840,
+			"alt": "8세, 24세, 58세, 90세의 Nobody (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "8세, 24세, 58세, 90세의 Nobody (Ediz Ege Mercan)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "설치 없이 Chrome이나 Edge로 열어 볼 수 있습니다. 그래픽카드가 있는 PC가 필요하고, RTX 4060 Ti를 쓴 PC에서는 처음 여는 데 약 25초가 걸립니다. 최신 고급 스마트폰에서는 가벼운 버전이 느리게 실행됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코드도 공개돼 있습니다. MIT 라이선스라 상업적으로 써도 됩니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-claude-nobody-face/996fb0a43ce643a21ff713d4.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Nobody의 얼굴을 만든 과정 (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "Nobody의 얼굴을 만든 과정 (Ediz Ege Mercan)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "첫날 얼굴은 어색했습니다. 제작자도 12월 23일 저녁에 '2010년대 기술 데모 같다'고 평가했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래서 코드로 그린 얼굴을 Gemini에 주고, 같은 남자를 실제 사진처럼 그리게 했습니다. Claude는 두 그림의 차이를 재서 주름 1만 2,000개와 반점 1만 7,196개를 숫자로 옮겼습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상에 나오는 '이미지 파일이 없다'는 말은 페이지가 사진을 불러오지 않는다는 뜻입니다. 얼굴 모양과 피부는 Gemini의 그림에서 잰 숫자로 만들었다고 제작자가 따로 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-claude-nobody-face/7c872d906163ac8ba7217fcf.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 심사위원이 매긴 '그림일 가능성' (Ediz Ege Mercan)",
+			"caption": [
+				{
+					"text": "AI 심사위원이 매긴 '그림일 가능성' (Ediz Ege Mercan)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "진짜 사람으로 착각할 정도는 아닙니다. AI 심사위원에게 그림일 가능성을 물었더니 실제 사진은 2.5점, Gemini가 그린 초상화는 34.2점, Nobody는 89.2점이었습니다. 한 시험에서는 그림이라고 본 이유 96개 중 51개가 귀였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 26일 밤에는 Claude가 목표에 더 가깝게 고쳤지만, 심사에서는 고치기 전 얼굴이 25 대 0으로 이겼습니다. 결국 그날 작업은 대부분 되돌렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코드는 Claude가 썼지만, 5일 동안 보고 만지면서 어색한 곳을 짚어 준 건 사람이었습니다. 콧구멍이 막혀 있다는 것도 제작자의 친구가 보고 알려 줬습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI에게 '더 진짜처럼'이라고만 부탁하기보다, 비교할 목표를 먼저 만들고 차이를 재게 하는 방식은 다른 작업에도 쓸 만한 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "How Nobody was made",
+					"href": "https://lab.edizegemercan.com/posts/how-nobody-was-made/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "체험 페이지",
+					"href": "https://lab.edizegemercan.com/posts/nobody/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "공개 코드(GitHub)",
+					"href": "https://github.com/EddizEge/nobody"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "가상 인간 'Nobody' 소개 영상 (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/6f60c2973b2623445a123795.jpg"
+		},
+		{
+			"kind": "jpg",
+			"caption": "8세, 24세, 58세, 90세의 Nobody (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/4257377dded575826c4880f9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Nobody의 얼굴을 만든 과정 (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/996fb0a43ce643a21ff713d4.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 심사위원이 매긴 '그림일 가능성' (Ediz Ege Mercan)",
+			"url": "/blog/2026-12-30-claude-nobody-face/7c872d906163ac8ba7217fcf.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-30-claude-nobody-face",
+		"bodySha256": "5cba237d9b1a719bd99ada4e367c9d14b02f340fd4e939d2951b0505ae1882f1",
+		"source": "dashboard",
+		"savedAt": "2026-12-30T02:36:41.051+00:00"
+	}
+}
