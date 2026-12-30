@@ -1,0 +1,289 @@
+{
+	"slug": "2026-12-30-bytedance-seedworld",
+	"title": "ByteDance unveils SeedWorld, a virtual-world AI that freezes time in a video and moves only the camera",
+	"description": "On December 29, ByteDance, the company behind TikTok, unveiled SeedWorld 1.0 Preview, an AI that creates virtual worlds. It renders angles the original footage never captured, and when you type a sentence, the event happens inside the scene. For now, only invited companies can use it.",
+	"publishedAt": "2026-12-30T11:22:05.194Z",
+	"updatedAt": "2026-12-30T06:13:54.975+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-bytedance-seedworld/c59425ea2812212b72c41362.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-bytedance-seedworld/c59425ea2812212b72c41362.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-bytedance-seedworld/ac1cf5d06b917e30dc2de495.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "a crosswalk where time stops and only the camera moves (ByteDance)",
+			"caption": [
+				{
+					"text": "a crosswalk where time stops and only the camera moves (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-30-bytedance-seedworld/c59425ea2812212b72c41362.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can freeze time in a video and move only the camera inside it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 29, ByteDance, the company behind TikTok, unveiled SeedWorld 1.0 Preview, an AI that creates virtual worlds. Give it a video shot from a fixed position and a path for the camera to follow, and it renders the scene even from angles the original never captured."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the attached video, time stops when a person with a red umbrella reaches the middle of a crosswalk. The camera then passes in front of the person's face and rises into the sky. For now, only invited companies can use it."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-bytedance-seedworld/c72262cb6e59cfb3b6cd777e.mp4",
+			"width": 1080,
+			"height": 984,
+			"alt": "a dinner scene with events triggered by text (ByteDance)",
+			"caption": [
+				{
+					"text": "a dinner scene with events triggered by text (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-30-bytedance-seedworld/e018f31217083b4eb83bfb62.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also trigger events with text. In a dinner scene, the user moves the viewpoint with the keyboard, then types 'a frog jumps out of a napkin and everyone is startled', and that is what happens. One more sentence continues the scene, with a server running over to catch the frog."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The characters' dialogue and the surrounding sounds are generated along with the picture."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-bytedance-seedworld/c3995e683e4477474cf1e62a.mp4",
+			"width": 1080,
+			"height": 1080,
+			"alt": "a cat added to a tennis video (ByteDance)",
+			"caption": [
+				{
+					"text": "a cat added to a tennis video (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-30-bytedance-seedworld/aeefd45114183fdda5ff2411.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can also add things that were not in the footage you shot. When a box is used to mark where a cat should move in a tennis video, a large cat walks onto the court and even casts a shadow on the ground."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-bytedance-seedworld/8155eb0ae8db739d0a2e7a78.mp4",
+			"width": 1280,
+			"height": 720,
+			"alt": "an egg rolling along a path drawn with a mouse (ByteDance)",
+			"caption": [
+				{
+					"text": "an egg rolling along a path drawn with a mouse (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-30-bytedance-seedworld/41c48b6b798614d1c9815a30.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Drag an object with the mouse and it moves along that path. In this video, the only thing a person decided was the path the egg rolls along. ByteDance says SeedWorld came up with the cat's gaze and front paws following the egg on its own."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-bytedance-seedworld/0017b02ffdc52410d0ab2666-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AV-Phys Bench pass rates (ByteDance)",
+			"caption": [
+				{
+					"text": "AV-Phys Bench pass rates (ByteDance)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On AV-Phys Bench, which checks whether video and sound follow the laws of physics, SeedWorld had a pass rate of 82.5%. ByteDance's video AI Seedance 2.5 scored 63.4%, and Google Veo 3.1 scored 42.9%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, these are results as of December 15, published by ByteDance itself. Seedance 2.6, released on December 18, was not included in the comparison, and I have not yet found any independent evaluation."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-30-bytedance-seedworld/3fc34ff099be7f808a15e42d.mp4",
+			"width": 1080,
+			"height": 872,
+			"alt": "a virtual scene of a robot arm making coffee (ByteDance)",
+			"caption": [
+				{
+					"text": "a virtual scene of a robot arm making coffee (ByteDance)"
+				}
+			],
+			"poster": "/blog/2026-12-30-bytedance-seedworld/f00baa9b06149d87bebe8757.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ByteDance also used it to train robots. It says robots that practiced in virtual spaces made by SeedWorld raised their success rate on real-world tasks from 41.6% to as high as 71%. The success rate kept rising as the amount of training was increased up to 64 times."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video is a virtual scene of a robot arm making coffee, created by entering three sentences one after another."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ByteDance said it will further improve how quickly user controls are reflected on screen. Pricing and the timing of a general release have not been announced, and for now it is only taking waitlist sign-ups."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 22, Tencent also unveiled Hy World 3, which creates a 3D world from a single image. I think competition in video AI is widening from producing impressive scenes to stepping inside those scenes and changing them yourself."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "SeedWorld overview page (ByteDance Seed)",
+					"href": "https://seed.bytedance.com/en/seedworld"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "SeedWorld announcement post",
+					"href": "https://seed.bytedance.com/en/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AV-Phys Bench paper",
+					"href": "https://arxiv.org/abs/2605.07061"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "a crosswalk where time stops and only the camera moves (ByteDance)",
+			"url": "/blog/2026-12-30-bytedance-seedworld/c59425ea2812212b72c41362.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "a dinner scene with events triggered by text (ByteDance)",
+			"url": "/blog/2026-12-30-bytedance-seedworld/e018f31217083b4eb83bfb62.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "a cat added to a tennis video (ByteDance)",
+			"url": "/blog/2026-12-30-bytedance-seedworld/aeefd45114183fdda5ff2411.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "an egg rolling along a path drawn with a mouse (ByteDance)",
+			"url": "/blog/2026-12-30-bytedance-seedworld/41c48b6b798614d1c9815a30.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AV-Phys Bench pass rates (ByteDance)",
+			"url": "/blog/2026-12-30-bytedance-seedworld/2bea220d899733d9662ef309.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "a virtual scene of a robot arm making coffee (ByteDance)",
+			"url": "/blog/2026-12-30-bytedance-seedworld/f00baa9b06149d87bebe8757.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-30-bytedance-seedworld",
+	"sourceSha256": "45c70c0d65d4b734a3418fe9c0fca830e60adea3a6d74331e51b4b9336072998",
+	"sourceUpdatedAt": "2026-12-30T06:13:54.975+00:00",
+	"translationPublishedAt": "2026-12-30T11:26:17.550Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-30T11:26:17.550Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-30T11:26:45.702Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-30-bytedance-seedworld/2bea220d899733d9662ef309.png",
+				"translated": "/blog/2026-12-30-bytedance-seedworld/0017b02ffdc52410d0ab2666-en.png",
+				"sourceSha256": "2bea220d899733d9662ef309f6d0f41d6dce7d9e64844f077101ee9742e44fee",
+				"translatedSha256": "0017b02ffdc52410d0ab2666c9e0ae28d5290aef8d5826e81abdd32208f66064"
+			}
+		]
+	}
+}
