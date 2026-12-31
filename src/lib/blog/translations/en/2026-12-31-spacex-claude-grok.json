@@ -1,0 +1,276 @@
+{
+	"slug": "2026-12-31-spacex-claude-grok",
+	"title": "Musk's SpaceX trained Grok on Claude for over a year, New York Times reports; Musk calls it a tiny fraction",
+	"description": "Elon Musk's SpaceX trained Grok on answers from Claude, made by its competitor Anthropic, for more than a year, The New York Times reported on December 30. Musk countered that they made up only a tiny fraction of the training, and that he was the one who cut off access to Claude in November.",
+	"publishedAt": "2026-12-31T03:22:03.346Z",
+	"updatedAt": "2026-12-31T02:09:33.93+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/5a6b3919db37a172afcc775c-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How SpaceX's access to Claude was cut off and restored (The New York Times, Engadget)",
+			"caption": [
+				{
+					"text": "How SpaceX's access to Claude was cut off and restored (The New York Times, Engadget)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Elon Musk's SpaceX has been training Grok on answers from Claude, a competitor's AI, The New York Times reported."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the December 30 report, SpaceX engineers compared answers from Grok and Claude for more than a year, and in some cases fed Claude's answers directly into Grok. When access was blocked, they reportedly worked around it through personal accounts or outside services. The report is based on interviews with 12 or more current and former employees."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Training an AI on another AI's answers is called \"distillation.\" Anthropic's terms prohibit distillation without permission."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/6e406839b3ecf2f978d8f18c-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The New York Times report and Musk's rebuttal",
+			"caption": [
+				{
+					"text": "The New York Times report and Musk's rebuttal"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Musk responded on X the same day, calling the report \"half-truths and outright lies.\" He said that Anthropic did not cut off access. He said he cut it off himself and restored it within days."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The New York Times article also says it was SpaceX that cut off access in November. However, it says this came after Anthropic executives complained. Musk did not deny that Claude's answers were used for training."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/86b34dc4171b01e327f85012-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Grok's total training volume and the 100,000 Claude coding examples (Musk, The New York Times)",
+			"caption": [
+				{
+					"text": "Grok's total training volume and the 100,000 Claude coding examples (Musk, The New York Times)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Musk said Grok is trained on about 130 trillion tokens (the units in which AI reads text), and that Claude's coding examples are a tiny fraction of that."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to The New York Times, SpaceX set out to collect 1 million examples of Claude's coding process but stopped at 100,000. Based on the reported figures, that works out to about 50 billion tokens, or 0.04% of the total."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That share covers only this one project, though. Examples that show how a problem is solved can greatly improve an AI's coding ability, even in small amounts."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/ff47becbc36443b7159e1eb7-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The commercial terms that set out rights to outputs and limits on use (Anthropic)",
+			"caption": [
+				{
+					"text": "The commercial terms that set out rights to outputs and limits on use (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Musk also argued that a company's data cannot become Anthropic's just because it passed through Claude."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic's commercial terms say that customers own the rights to the answers Claude produces. In return, they prohibit using Claude to train competing AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using Claude to produce reports or code at work does not fall under this prohibition."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The two companies are also major customers of each other. Anthropic is set to pay about $3.1 billion a month to rent SpaceX's data centers, and Musk said Tesla recently signed a long-term usage agreement with Anthropic."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even companies that compete in AI now use a competitor's AI for their own development. I think the two have become hard to separate."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "The New York Times",
+					"href": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Engadget",
+					"href": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Musk's full rebuttal (IBTimes)",
+					"href": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Anthropic's commercial terms",
+					"href": "https://www.anthropic.com/legal/commercial-terms"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "How SpaceX's access to Claude was cut off and restored (The New York Times, Engadget)",
+			"url": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The New York Times report and Musk's rebuttal",
+			"url": "/blog/2026-12-31-spacex-claude-grok/352c3608172a0d3634fac0cc.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Grok's total training volume and the 100,000 Claude coding examples (Musk, The New York Times)",
+			"url": "/blog/2026-12-31-spacex-claude-grok/4dc20633a4b4e0e7fff17d45.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The commercial terms that set out rights to outputs and limits on use (Anthropic)",
+			"url": "/blog/2026-12-31-spacex-claude-grok/24bc214a848c81fdfc656eac.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-spacex-claude-grok",
+	"sourceSha256": "99f01ab93e569da548586b2840f36141aef8222c6eed23a1215f025afa57cb52",
+	"sourceUpdatedAt": "2026-12-31T02:09:33.93+00:00",
+	"translationPublishedAt": "2026-12-31T03:27:12.810Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-31T03:27:12.810Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-31T03:27:33.639Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png",
+				"translated": "/blog/2026-12-31-spacex-claude-grok/5a6b3919db37a172afcc775c-en.png",
+				"sourceSha256": "19f5305120ac2985a07c920ee3544a700c9847f5a24c196a810d262dc893be17",
+				"translatedSha256": "5a6b3919db37a172afcc775cb6be9e75720848c47cc6780eae6448272609718b"
+			},
+			{
+				"source": "/blog/2026-12-31-spacex-claude-grok/352c3608172a0d3634fac0cc.png",
+				"translated": "/blog/2026-12-31-spacex-claude-grok/6e406839b3ecf2f978d8f18c-en.png",
+				"sourceSha256": "352c3608172a0d3634fac0cc0fb236a5cb999beef3e812085b7d805536dc6d76",
+				"translatedSha256": "6e406839b3ecf2f978d8f18ca2f6793fa692170051945160d2bfc377629a3fc6"
+			},
+			{
+				"source": "/blog/2026-12-31-spacex-claude-grok/4dc20633a4b4e0e7fff17d45.png",
+				"translated": "/blog/2026-12-31-spacex-claude-grok/86b34dc4171b01e327f85012-en.png",
+				"sourceSha256": "4dc20633a4b4e0e7fff17d451d9c3edb33e91250e30b602ba869847ae915c1ce",
+				"translatedSha256": "86b34dc4171b01e327f8501246fd9307beb4a4341ac21dfbd6a6a509693f1b25"
+			},
+			{
+				"source": "/blog/2026-12-31-spacex-claude-grok/24bc214a848c81fdfc656eac.png",
+				"translated": "/blog/2026-12-31-spacex-claude-grok/ff47becbc36443b7159e1eb7-en.png",
+				"sourceSha256": "24bc214a848c81fdfc656eac69b558f2edf901c9ae3f92ea54ecc4385b3481eb",
+				"translatedSha256": "ff47becbc36443b7159e1eb77d7586eb096213ce47cb6b22a38703eec2227b97"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
