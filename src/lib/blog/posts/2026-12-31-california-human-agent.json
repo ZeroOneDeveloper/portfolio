@@ -1,0 +1,255 @@
+{
+	"slug": "2026-12-31-california-human-agent",
+	"title": "미국 캘리포니아, 1월 1일부터 AI 대신 사람 상담원을 요청할 권리, 연결 기준은 15분",
+	"description": "미국 캘리포니아에서 1월 1일부터 대기업 고객이 AI 대신 사람 상담원을 요청할 수 있는 법이 시행됩니다. 기업은 15분 안에 연결하도록 노력해야 하고, AI 챗봇을 사람인 척 내세울 수 없습니다. 한국에서도 비슷한 법안이 추진됩니다.",
+	"publishedAt": "2026-12-31T05:32:05.354Z",
+	"updatedAt": "2026-12-31T04:40:52.585+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-california-human-agent/5f059e79538e4d809df0a559.mp4",
+			"width": 1280,
+			"height": 890,
+			"alt": "캘리포니아의 새 소비자법을 소개한 뉴스 (ABC7 News)",
+			"caption": [
+				{
+					"text": "캘리포니아의 새 소비자법을 소개한 뉴스 (ABC7 News)"
+				}
+			],
+			"poster": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 캘리포니아에서 1월 1일부터 AI 대신 사람 상담원과 이야기할 권리가 법으로 생깁니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연 매출 5억 달러(약 6,665억 원)가 넘는 기업은 고객이 사람을 찾으면 15분 안에 상담원을 연결하거나, 1영업일 안에 통화할 시간을 잡도록 노력해야 합니다. AI 챗봇을 사람인 척 내세우는 것도 금지됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 법안을 검토한 주 상원 보고서의 요약은 이렇게 시작합니다. \"생성형 AI 챗봇은 갈수록 흔해졌고, 모두가 싫어한다.\""
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-california-human-agent/521c30f0d15b8493db5da368.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "1월 1일부터 적용되는 고객 상담 기준 (캘리포니아주 AB 1609)",
+			"caption": [
+				{
+					"text": "1월 1일부터 적용되는 고객 상담 기준 (캘리포니아주 AB 1609)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "상담원을 부르는 방법도 쉬워야 합니다. 메뉴를 누르거나 상담원을 바꿔 달라고 말하면 통해야 합니다. 연결된 뒤에는 한 번에 15분, 모두 합쳐 1시간 넘게 기다리지 않도록 노력해야 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어긴 기업은 처음에는 최대 5,000달러(약 667만 원), 그다음부터는 건마다 1만 달러(약 1,333만 원)를 물게 됩니다. 미국 경제 매체 TheStreet은 Amazon, Walmart, Netflix 등을 적용 대상으로 꼽았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-california-human-agent/9ef39a947b029ae16ce3bd5b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "상담원 연결 기준을 정한 조문 (캘리포니아주 의회)",
+			"caption": [
+				{
+					"text": "상담원 연결 기준을 정한 조문 (캘리포니아주 의회)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 15분이 보장되는 것은 아닙니다. 법에는 '성실하게 노력해야 한다'고 돼 있어서, 합리적인 기준을 갖춰 운영한 기업은 법을 지킨 것으로 봅니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "고객이 이 법으로 직접 소송을 낼 수도 없습니다. 소송은 검사만 낼 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "캘리포니아에 사는 고객만 해당하고, 이메일 문의와 영업시간이 아닌 때, 병원의 진료 관련 상담에는 적용되지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-california-human-agent/1a12dcc46cf086a4ba64a6db.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "캘리포니아 법과 한국 법안 비교 (캘리포니아주 의회, 박선원 의원실)",
+			"caption": [
+				{
+					"text": "캘리포니아 법과 한국 법안 비교 (캘리포니아주 의회, 박선원 의원실)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "한국에서도 비슷한 법안이 추진됩니다. 박선원 더불어민주당 의원은 12월 29일 '인간상담권 보장 4법'을 대표발의하겠다고 밝혔습니다. 고객이 원하면 기업이 상담원을 연결해야 하고, 이유 없이 거부하거나 미루면 과태료를 물 수 있다는 내용입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "서울시가 온라인쇼핑 이용자 1,000명을 조사한 결과, 피해를 입었을 때 고객센터 연결이 안 되거나 자동 응답만 나와 불편했다는 응답이 41.1%였습니다. AI 챗봇의 획일적인 답변이 불편했다는 응답은 39.4%였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "반대로 고객의 AI 비서가 대신 거는 전화도 늘고 있습니다. 정부는 12월 30일, 같은 용건으로 3번 이상 전화한 AI 비서와의 통화를 공공기관 상담사가 끝낼 수 있다는 기준을 발표했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "전화는 서로 AI에 맡기고 싶어 하면서도, 문제가 생겼을 때 찾는 것은 결국 사람인 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "캘리포니아주 AB 1609",
+					"href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "주 상원 법사위원회 보고서",
+					"href": "https://sjud.senate.ca.gov/media/2304"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "워싱턴포스트",
+					"href": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ABC7 News",
+					"href": "https://www.youtube.com/watch?v=HegDnjKj6rk"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "허프포스트코리아",
+					"href": "https://www.huffingtonpost.kr/article/263350"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "인천투데이",
+					"href": "https://www.incheontoday.com/news/articleView.html?idxno=328463"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "인공지능신문",
+					"href": "https://www.aitimes.kr/news/articleView.html?idxno=38852"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ZDNet Korea",
+					"href": "https://zdnet.co.kr/view/?no=20261225143351"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "캘리포니아의 새 소비자법을 소개한 뉴스 (ABC7 News)",
+			"url": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "1월 1일부터 적용되는 고객 상담 기준 (캘리포니아주 AB 1609)",
+			"url": "/blog/2026-12-31-california-human-agent/521c30f0d15b8493db5da368.png"
+		},
+		{
+			"kind": "png",
+			"caption": "상담원 연결 기준을 정한 조문 (캘리포니아주 의회)",
+			"url": "/blog/2026-12-31-california-human-agent/9ef39a947b029ae16ce3bd5b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "캘리포니아 법과 한국 법안 비교 (캘리포니아주 의회, 박선원 의원실)",
+			"url": "/blog/2026-12-31-california-human-agent/1a12dcc46cf086a4ba64a6db.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-31-california-human-agent",
+		"bodySha256": "caf734e273e136b83d15be20a629b496a1d7b3c2b736aa13c9df3051b9c72478",
+		"source": "dashboard",
+		"savedAt": "2026-12-31T04:40:52.585+00:00"
+	}
+}
