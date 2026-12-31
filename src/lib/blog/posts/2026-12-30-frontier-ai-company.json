@@ -1,0 +1,239 @@
+{
+	"slug": "2026-12-30-frontier-ai-company",
+	"title": "정부, AI 회사 한 곳에 4조 6,450억 원 출자, 최고 성능 모델은 국방에 먼저 쓰고 국민에게는 경량 모델",
+	"description": "과학기술정보통신부가 12월 30일 프론티어 AI 사업 추진계획을 확정했습니다. 한 팀을 뽑아 정부가 4조 6,450억 원을 출자하고, 2027년 7월 회사를 출범하는 것이 목표입니다. 최고 성능 모델은 국방, 통신, 에너지 분야에 먼저 쓰입니다.",
+	"publishedAt": "2026-12-31T00:02:07.059Z",
+	"updatedAt": "2026-12-30T08:07:12.089+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "프론티어 AI 사업 일정과 출자 규모 (과기정통부)",
+			"caption": [
+				{
+					"text": "프론티어 AI 사업 일정과 출자 규모 (과기정통부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "정부가 AI 회사 한 곳에 4조 6,450억 원을 출자합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "과학기술정보통신부는 12월 30일 '프론티어 AI 사업 추진계획'을 확정했습니다. 프론티어 AI는 GPT나 Claude의 최신 모델처럼 세계 최고 수준의 AI를 말합니다. 기업들이 팀을 꾸려 지원하면 한 팀만 뽑고, 2027년 7월 회사 출범이 목표입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 이렇게 만든 최고 성능 모델을 누구나 쓰게 되는 것은 아닙니다. 국방, 통신, 에너지 같은 분야에 먼저 쓰고, 국민에게는 크기를 줄인 경량 모델로 서비스를 제공한다는 구상입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/ca4526c92015e1e8ce427fef.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "모델 공개 방식 예시 (과기정통부)",
+			"caption": [
+				{
+					"text": "모델 공개 방식 예시 (과기정통부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "추진계획에 담긴 예시를 보면, 최고 성능 모델의 파일은 해외 유출을 막기 위해 공개하지 않습니다. 정부와 협의해 정한 국가기관, 연구기관, 일부 기업만 API(다른 프로그램에서 불러 쓰는 방식)로 쓸 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "경량 모델은 오픈소스로 공개하고, '모두의 AI' 같은 서비스에도 공급할 계획입니다. 어디까지 공개할지는 지원하는 기업이 제안하고 평가에 반영합니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/b3d4a4f8054d5ca59f5c4b90.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 모델 매개변수 수 (과기정통부, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "AI 모델 매개변수 수 (과기정통부, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "목표는 매개변수 2조 개에서 10조 개가 넘는 모델입니다. 매개변수는 AI의 크기를 나타내는 숫자인데, LG의 K-EXAONE 2.0은 7,500억 개, SK텔레콤의 A.X K2는 6,920억 개입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2027년에는 세계 최고 수준의 오픈소스 모델과 대등한 성능을 내는 것이 목표입니다. 배경훈 부총리는 첫 결과가 빠르면 2027년 말, 아니면 2028년 상반기에 나올 것으로 전망했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/7605a043a50b90a8bbd989ac.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "자국 AI 회사에 대한 나라별 투자와 지원 (과기정통부)",
+			"caption": [
+				{
+					"text": "자국 AI 회사에 대한 나라별 투자와 지원 (과기정통부)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일본은 소프트뱅크와 소니 등이 함께 세운 노에트라에 5년간 약 8조 5,000억 원을 지원할 전망이고, 캐나다는 Cohere에 최대 약 1조 5,000억 원을 투자합니다. 과기정통부가 추진계획에 함께 실은 자료입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "민간 투자까지 더하면 차이가 큽니다. 중국 DeepSeek은 올해 두 차례에 걸쳐 약 30조 원을 모았습니다. 한국의 새 회사는 민간이 내야 하는 최소 금액까지 더해 2027년에 9조 2,900억 원입니다. 중소기업이나 스타트업이 주관하는 팀이면 민간 몫은 절반으로 줄어듭니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "정부가 든 이유는 해외 AI 의존입니다. 3분기 국내 생성형 AI 결제액의 98%가 해외 서비스였고(한국경제), 6월에는 미국 정부가 Claude Fable 5와 Mythos 5의 외국인 이용을 한동안 막기도 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공모는 12월 31일부터 2027년 3월 30일까지입니다. 세금이 들어가는 만큼, 국민이 쓰게 될 경량 모델이 언제 어느 정도 성능으로 나올지도 함께 정해지면 좋겠습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "프론티어 AI 사업 추진계획 (과학기술정보통신부)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188171"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "보도참고자료",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188175"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴시스",
+					"href": "https://www.newsis.com/view/NISX20261230_0003929985"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "지디넷코리아",
+					"href": "https://zdnet.co.kr/view/?no=20261230120945"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "K-EXAONE 2.0",
+					"href": "https://artificialanalysis.ai/models/k-exaone-2-0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "A.X K2 (Artificial Analysis)",
+					"href": "https://artificialanalysis.ai/models/a-x-k2"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "UPI",
+					"href": "https://www.upi.com/Voices/2026/07/21/legally-or-not-US-controlling-access-most-powerful-AI/1921784642296/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "프론티어 AI 사업 일정과 출자 규모 (과기정통부)",
+			"url": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "모델 공개 방식 예시 (과기정통부)",
+			"url": "/blog/2026-12-30-frontier-ai-company/ca4526c92015e1e8ce427fef.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 모델 매개변수 수 (과기정통부, Artificial Analysis)",
+			"url": "/blog/2026-12-30-frontier-ai-company/b3d4a4f8054d5ca59f5c4b90.png"
+		},
+		{
+			"kind": "png",
+			"caption": "자국 AI 회사에 대한 나라별 투자와 지원 (과기정통부)",
+			"url": "/blog/2026-12-30-frontier-ai-company/7605a043a50b90a8bbd989ac.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-30-frontier-ai-company",
+		"bodySha256": "ef2cc102ca3619105dd8cbd05e568bc12bd27c6192e3edc81f1d8e930f5c7242",
+		"source": "dashboard",
+		"savedAt": "2026-12-30T08:07:12.089+00:00"
+	}
+}
