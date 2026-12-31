@@ -1,0 +1,281 @@
+{
+	"slug": "2026-12-30-frontier-ai-company",
+	"title": "South Korea to invest ₩4.645 trillion in a single AI company, with its top model going to defense first and a lightweight model to the public",
+	"description": "South Korea's Ministry of Science and ICT finalized its plan for the Frontier AI Project on December 30. The government will select one team and invest ₩4.645 trillion, with the goal of launching the company in July 2027. The top-performing model will be used first in defense, telecommunications and energy.",
+	"publishedAt": "2026-12-31T00:02:07.059Z",
+	"updatedAt": "2026-12-30T08:07:12.089+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/eb0b55d2b2f7501ce8693851-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Frontier AI Project schedule and investment size (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "Frontier AI Project schedule and investment size (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The South Korean government will invest ₩4.645 trillion in a single AI company."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Ministry of Science and ICT finalized its \"Frontier AI Project\" plan on December 30. Frontier AI refers to AI at the world's top level, like the latest GPT or Claude models. Companies will form teams to apply, only one team will be selected, and the goal is to launch the company in July 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, the top-performing model built this way will not be open to everyone. The idea is to use it first in fields such as defense, telecommunications and energy, and to offer services to the public with a smaller, lightweight model."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/7a8183ee20568524489b1dd2-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "example of how the models would be released (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "example of how the models would be released (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the example included in the plan, the files of the top-performing model are not released, to prevent them from leaking overseas. Only government agencies, research institutes and some companies, decided in consultation with the government, can use it through an API (a way to call it from other programs)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The lightweight model is to be released as open source and also supplied to services such as \"AI for All.\" Applicants will propose how much to release, and that will count in the evaluation."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/696fedd89fcdf44cc2786bb5-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "number of parameters in AI models (Ministry of Science and ICT, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "number of parameters in AI models (Ministry of Science and ICT, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The target is a model with 2 trillion to more than 10 trillion parameters. Parameters are a measure of an AI model's size. LG's K-EXAONE 2.0 has 750 billion, and SK Telecom's A.X K2 has 692 billion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The goal for 2027 is to match the performance of the world's best open-source models. Deputy Prime Minister Bae Kyung-hoon expects the first results at the end of 2027 at the earliest, or otherwise in the first half of 2028."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-30-frontier-ai-company/53a6e441016b196fee48df56-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "investment and support for domestic AI companies by country (Ministry of Science and ICT)",
+			"caption": [
+				{
+					"text": "investment and support for domestic AI companies by country (Ministry of Science and ICT)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Japan is expected to provide about ₩8.5 trillion over five years to Noetra, a company set up jointly by SoftBank, Sony and others, and Canada is investing up to about ₩1.5 trillion in Cohere. These figures come from material the ministry included in the plan."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gap is large once private investment is added. China's DeepSeek raised about ₩30 trillion over two rounds this year. South Korea's new company would have ₩9.29 trillion in 2027, including the minimum amount the private sector must contribute. If the team is led by a small or mid-sized company or a startup, the private share is cut in half."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The reason the government gives is dependence on foreign AI. Foreign services accounted for 98% of generative AI payments in Korea in the third quarter (Korea Economic Daily), and in June the U.S. government blocked foreign nationals from using Claude Fable 5 and Mythos 5 for a time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Applications are open from December 31 to March 30, 2027. Since taxpayer money is going into this, I hope it will also be decided when the lightweight model for the public will come out and how well it will perform."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Frontier AI Project plan (Ministry of Science and ICT)",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188171"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Press reference material",
+					"href": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188175"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261230_0003929985"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ZDNet Korea",
+					"href": "https://zdnet.co.kr/view/?no=20261230120945"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "K-EXAONE 2.0",
+					"href": "https://artificialanalysis.ai/models/k-exaone-2-0"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "A.X K2 (Artificial Analysis)",
+					"href": "https://artificialanalysis.ai/models/a-x-k2"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "UPI",
+					"href": "https://www.upi.com/Voices/2026/07/21/legally-or-not-US-controlling-access-most-powerful-AI/1921784642296/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Frontier AI Project schedule and investment size (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png"
+		},
+		{
+			"kind": "png",
+			"caption": "example of how the models would be released (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-30-frontier-ai-company/ca4526c92015e1e8ce427fef.png"
+		},
+		{
+			"kind": "png",
+			"caption": "number of parameters in AI models (Ministry of Science and ICT, Artificial Analysis)",
+			"url": "/blog/2026-12-30-frontier-ai-company/b3d4a4f8054d5ca59f5c4b90.png"
+		},
+		{
+			"kind": "png",
+			"caption": "investment and support for domestic AI companies by country (Ministry of Science and ICT)",
+			"url": "/blog/2026-12-30-frontier-ai-company/7605a043a50b90a8bbd989ac.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-30-frontier-ai-company",
+	"sourceSha256": "bea829b42f70758b4a70e07825bfcbcef78c37ee346e1505ddbed1b2960f4264",
+	"sourceUpdatedAt": "2026-12-30T08:07:12.089+00:00",
+	"translationPublishedAt": "2026-12-31T00:07:29.077Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-31T00:07:29.077Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-31T00:07:52.704Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-30-frontier-ai-company/73b40dd6cad283d4c6ff1ca3.png",
+				"translated": "/blog/2026-12-30-frontier-ai-company/eb0b55d2b2f7501ce8693851-en.png",
+				"sourceSha256": "73b40dd6cad283d4c6ff1ca33b8e551b2b19566f94add8ed8b9a7ef3b76993ef",
+				"translatedSha256": "eb0b55d2b2f7501ce86938517c9794bd58f50b672c849a020cbbda1872b63c6b"
+			},
+			{
+				"source": "/blog/2026-12-30-frontier-ai-company/ca4526c92015e1e8ce427fef.png",
+				"translated": "/blog/2026-12-30-frontier-ai-company/7a8183ee20568524489b1dd2-en.png",
+				"sourceSha256": "ca4526c92015e1e8ce427fef85e5885227384fbff512552063c8d3dcee5ff0c9",
+				"translatedSha256": "7a8183ee20568524489b1dd25ad5ba4a914ff8024e3636208d8198130e2cb887"
+			},
+			{
+				"source": "/blog/2026-12-30-frontier-ai-company/b3d4a4f8054d5ca59f5c4b90.png",
+				"translated": "/blog/2026-12-30-frontier-ai-company/696fedd89fcdf44cc2786bb5-en.png",
+				"sourceSha256": "b3d4a4f8054d5ca59f5c4b90b79713b7238c809927753bffe573206cae9c4a89",
+				"translatedSha256": "696fedd89fcdf44cc2786bb558388c73d7fa3ddc900af0d3d9d12797de98f67b"
+			},
+			{
+				"source": "/blog/2026-12-30-frontier-ai-company/7605a043a50b90a8bbd989ac.png",
+				"translated": "/blog/2026-12-30-frontier-ai-company/53a6e441016b196fee48df56-en.png",
+				"sourceSha256": "7605a043a50b90a8bbd989ac594043d17d722f1b91eec2f17705d4556d45d9b5",
+				"translatedSha256": "53a6e441016b196fee48df56e9f9716880678f4e437d2e11a342de8d4e943dbb"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
