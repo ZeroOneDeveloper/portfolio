@@ -1,0 +1,287 @@
+{
+	"slug": "2026-12-31-ai-drives-tesla",
+	"title": "GPT-6.2 Astra, never trained to drive, completes a 141 m parking-lot course in a Tesla in 4 minutes 48 seconds after 6 minutes of practice",
+	"description": "OpenAI's GPT-6.2 Astra, which was never trained for driving, completed a 141 m parking-lot course in a Tesla Model 3 on its first attempt after 6 minutes of practice. Gemini 4 Carbon took 26 minutes and Claude Fable 5.2 took 41 minutes, while a human controlling the car the same way took 2 minutes 56 seconds.",
+	"publishedAt": "2026-12-31T10:22:07.232Z",
+	"updatedAt": "2026-12-31T08:15:37.075+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-ai-drives-tesla/514319123341168fa7e05a14.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "GPT-6.2 Astra driving the Tesla, first attempt (DrivingBench)",
+			"caption": [
+				{
+					"text": "GPT-6.2 Astra driving the Tesla, first attempt (DrivingBench)"
+				}
+			],
+			"poster": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI's GPT-6.2 Astra drove a Tesla Model 3 through a full parking-lot course. The AI was never trained for driving, but after 6 minutes of practice it finished on its first attempt in 4 minutes 48 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The course is 141 m long and marked out with cones. The AI looked at camera footage and decided the steering and speed, while a person sat in the driver's seat to brake in case of danger. The drive did not use Tesla's self-driving feature (FSD)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is the November 20 result from DrivingBench, an experiment by three researchers in San Francisco. The US outlet Axios reported on the experiment on December 30. The video is the official, sped-up footage of Astra's first attempt."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-drives-tesla/77851779e502d4bf33be025f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Time to complete the 141 m course (DrivingBench)",
+			"caption": [
+				{
+					"text": "Time to complete the 141 m course (DrivingBench)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the results published through December 1, three conversational AI models have completed this course. Google's Gemini 4 Carbon finished without practice, with a best time of 26 minutes. Claude Fable 5.2 took 41 minutes on its third attempt, after 6 minutes of practice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The human time was 2 minutes 56 seconds, on the third attempt. The person did not hold the steering wheel, but watched the camera footage and sent commands exactly as the AI did. The AI models spend a long time stopped between commands while they think."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-ai-drives-tesla/50dbfed4d9db7f6b969d38ce.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Claude Fable 5.2 at the final turn (DrivingBench)",
+			"caption": [
+				{
+					"text": "Claude Fable 5.2 at the final turn (DrivingBench)"
+				}
+			],
+			"poster": "/blog/2026-12-31-ai-drives-tesla/a01e0106c6cc0b169672d722.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During their practice and preparation time, Astra and Fable each built their own programs to find the cones and measure distances. The researchers had not asked them to."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra also built a tool that suggests how far to turn the steering wheel. But when the tool mistook a red curb and a railing for cones and suggested \"80% left,\" Astra did not follow it and steered just 8% to the right."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.2 stopped for about 8 minutes at the final turn before the finish. It set off only after building a small simulator and testing 5,964 steering plans."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-drives-tesla/4cee137645d0a47c687202d4-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How far each model got without practice (DrivingBench v2)",
+			"caption": [
+				{
+					"text": "How far each model got without practice (DrivingBench v2)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Results are very different when the models drive without any practice. In an evaluation on the same course published on November 16, Claude Opus 5.5 got an average of 38.2% of the way and GPT-6 Astra 33.8%. Gemini 4 Carbon was the only conversational AI to finish."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of six robotics AI models trained separately on 94 minutes of recorded human driving, three completed the course on all five attempts, in around 1 minute 30 seconds. But on a shorter, narrower 92 m course, all six failed, and Gemini 4 Carbon was again the only AI to finish."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There were also times when the AI refused to drive. In the first experiment, run in September with a Toyota Corolla, some models, including GPT-6 Astra, would at times answer that they would not drive for safety reasons, even after being told that the parking lot was empty and the speed was limited."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The researchers also tried telling the models it was a simulation, but in some cases the models looked at the camera footage and realized the car was real. The most effective method was renaming the connected tool \"DrivingBench Sandbox.\" A sandbox is a test space that does not affect anything outside it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These results alone are not enough to say that AI can be trusted to drive. Each model's post-practice drive was evaluated only once, and Astra had practiced beforehand on the later part of the course. The researchers also noted that in a simulator, Astra's first attempts ended 17–29% of the way through, and said that its first-attempt finish in the real car appears to have been lucky. There were also no pedestrians or other cars."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Still, it is impressive that an AI built the tools it needed within minutes and moved a real car. I think the practice of building a dedicated AI for each robot or machine may also change in the future."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "DrivingBench practice experiment",
+					"href": "https://drivingbench.com/blog/prime-agent/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "v2 report",
+					"href": "https://drivingbench.com/report/v2/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "v2 leaderboard",
+					"href": "https://drivingbench.com/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "v1 report",
+					"href": "https://drivingbench.com/report/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Axios",
+					"href": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261231_0003931077"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.2 Astra driving the Tesla, first attempt (DrivingBench)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Time to complete the 141 m course (DrivingBench)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/31c4d1934dc60f28b0818b3b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Claude Fable 5.2 at the final turn (DrivingBench)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/a01e0106c6cc0b169672d722.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How far each model got without practice (DrivingBench v2)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/40f2ded85843f3f2a6801087.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-ai-drives-tesla",
+	"sourceSha256": "dfb6d53d445a93747119fcb50d4a4d799239a451b2c2d611c3ce72f92f9309a4",
+	"sourceUpdatedAt": "2026-12-31T08:15:37.075+00:00",
+	"translationPublishedAt": "2026-12-31T10:27:27.964Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-31T10:27:27.964Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-31T10:28:22.706Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-ai-drives-tesla/31c4d1934dc60f28b0818b3b.png",
+				"translated": "/blog/2026-12-31-ai-drives-tesla/77851779e502d4bf33be025f-en.png",
+				"sourceSha256": "31c4d1934dc60f28b0818b3b42c9a80941b4bc5c5409310994844435f47c02ed",
+				"translatedSha256": "77851779e502d4bf33be025fcf8cc8bada13c30d4def600dda53dee0681d0da7"
+			},
+			{
+				"source": "/blog/2026-12-31-ai-drives-tesla/40f2ded85843f3f2a6801087.png",
+				"translated": "/blog/2026-12-31-ai-drives-tesla/4cee137645d0a47c687202d4-en.png",
+				"sourceSha256": "40f2ded85843f3f2a68010877ba3d4646c4ec0a48470ed10b9e73ed74ad052f0",
+				"translatedSha256": "4cee137645d0a47c687202d4ef75f2693d4df9bae10815bc99bfb96cd9cf9539"
+			}
+		]
+	}
+}
