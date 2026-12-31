@@ -1,0 +1,262 @@
+{
+	"slug": "2026-12-31-p256-cutoff",
+	"title": "AI가 약점 찾은 인터넷 암호 P-256, 미국 정부 승인 종료 시점은 2035년에서 2027년으로",
+	"description": "미국 표준기술연구소(NIST)가 웹사이트와 인터넷뱅킹에 널리 쓰는 암호 P-256의 승인을 2035년이 아닌 2027년 말에 끝내기로 했습니다. AI 연구소들이 약점을 찾은 뒤 나온 조치로, 국내 5대 은행의 인터넷뱅킹 로그인도 아직 이 암호를 씁니다.",
+	"publishedAt": "2026-12-31T04:22:06.409Z",
+	"updatedAt": "2026-12-31T02:09:33.93+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "오래된 인터넷 암호가 퇴출되는 순서 (NIST, Google)",
+			"caption": [
+				{
+					"text": "오래된 인터넷 암호가 퇴출되는 순서 (NIST, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 약점을 찾아낸 인터넷 암호를 미국 정부가 예정보다 8년 일찍 퇴출합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 표준기술연구소(NIST)는 12월 30일, 암호 P-256의 승인을 2027년 말에 끝내기로 했습니다. 두 달 전인 10월 문서에서는 2035년 말이었습니다. P-256은 웹사이트와 메신저, 인터넷뱅킹에서 오가는 내용을 지키는 데 널리 쓰는 암호입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "국가안보국(NSA) 등 5개 기관도 같은 날 서둘러 바꿔야 할 암호 4종을 처음 공개했고, P-256이 포함됐습니다. 당장 광범위한 위협은 아니라는 판단은 그대로입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/60c8970ad5da28d853a4aab6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "12월 30일 바뀐 암호 교체 안내 (NIST)",
+			"caption": [
+				{
+					"text": "12월 30일 바뀐 암호 교체 안내 (NIST)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 정부는 AI 연구소들의 '수학적 발견'이 일부 암호를 위험하게 만들었다고 설명했습니다. OpenAI와 Anthropic은 12월 5일, 출시 전 모델을 테스트하다 약점을 찾았다고 확인했습니다. 자세한 방법은 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NIST 일정은 미국 정부 기관이 따르는 기준이지만 많은 기업도 함께 따릅니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/29398e4d6de9558a18a68296.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "P-256 키로 서명한 웹사이트 인증서의 비중 (CTLogs.dev)",
+			"caption": [
+				{
+					"text": "P-256 키로 서명한 웹사이트 인증서의 비중 (CTLogs.dev)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이용자가 가장 먼저 보게 될 변화는 Chrome의 경고 화면입니다. 2027년 3월 15일부터 P-256 키로 서명한 인증서(진짜 사이트라는 증명서)를 쓰는 사이트에는 전체 화면 경고가 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "인증서 통계 사이트 CTLogs.dev에 따르면 11월에 발급된 웹사이트 인증서의 27.5%가 여기에 해당합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사 홈페이지나 쇼핑몰을 운영한다면, 인증서를 바꿔야 하는지 3월 전에 호스팅 업체에 확인해 두는 게 좋습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/3192d2c72b5b8b8ffd325ab6.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "인터넷뱅킹 로그인에 양자내성암호를 적용한 은행 (PostQuantumSecurity.org)",
+			"caption": [
+				{
+					"text": "인터넷뱅킹 로그인에 양자내성암호를 적용한 은행 (PostQuantumSecurity.org)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "KB국민, 신한, 하나, 우리, NH농협은행의 인터넷뱅킹 로그인은 12월 31일에도 P-256으로 연결됩니다. 네이버와 쿠팡 로그인에는 양자컴퓨터로도 풀기 어렵게 만든 새 암호(양자내성암호)가 이미 적용돼 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "세계 100대 은행 가운데 영국은 6곳 모두, 미국은 11곳 중 10곳이 로그인에 새 암호를 적용했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지금 방식이라고 당장 거래가 위험한 것은 아닙니다. 금융위원회는 12월 28일 인터넷뱅킹과 카드결제 시스템부터 새 암호로 바꾸겠다고 발표했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이용자가 따로 바꿀 설정은 없습니다. 브라우저와 은행 앱, 스마트폰 운영체제를 최신 버전으로 업데이트해 두면 됩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 암호를 위협한다는 이야기는 아직 먼 일처럼 들렸는데, 정부 일정이 두 달 만에 8년이나 앞당겨질 만큼 급한 일이 된 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "NIST",
+					"href": "https://csrc.nist.gov/projects/crypto-transitions"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "5개 기관 공동성명(NSA)",
+					"href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NIST 10월 문서",
+					"href": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google",
+					"href": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CTLogs.dev",
+					"href": "https://ctlogs.dev/blog/post-quantum-tls-certificates"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PostQuantumSecurity.org",
+					"href": "https://postquantumsecurity.org/trackers/bank-adoption.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "금융위원회",
+					"href": "https://www.fsc.go.kr/no010101/88474"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "녹색경제신문",
+					"href": "https://www.greened.kr/news/articleView.html?idxno=358730"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "오래된 인터넷 암호가 퇴출되는 순서 (NIST, Google)",
+			"url": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png"
+		},
+		{
+			"kind": "png",
+			"caption": "12월 30일 바뀐 암호 교체 안내 (NIST)",
+			"url": "/blog/2026-12-31-p256-cutoff/60c8970ad5da28d853a4aab6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "P-256 키로 서명한 웹사이트 인증서의 비중 (CTLogs.dev)",
+			"url": "/blog/2026-12-31-p256-cutoff/29398e4d6de9558a18a68296.png"
+		},
+		{
+			"kind": "png",
+			"caption": "인터넷뱅킹 로그인에 양자내성암호를 적용한 은행 (PostQuantumSecurity.org)",
+			"url": "/blog/2026-12-31-p256-cutoff/3192d2c72b5b8b8ffd325ab6.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-31-p256-cutoff",
+		"bodySha256": "92f7cbc6a41da4c59a0496e5f63f8ce0e516edfe60b65f8eacd53c510181a658",
+		"source": "dashboard",
+		"savedAt": "2026-12-31T02:09:33.93+00:00"
+	}
+}
