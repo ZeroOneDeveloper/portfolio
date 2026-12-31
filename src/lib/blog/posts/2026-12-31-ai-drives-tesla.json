@@ -1,0 +1,258 @@
+{
+	"slug": "2026-12-31-ai-drives-tesla",
+	"title": "운전을 배운 적 없는 GPT-6.2 Astra, 6분 연습하고 테슬라로 141m 주차장 코스 완주, 기록은 4분 48초",
+	"description": "운전용으로 학습한 적 없는 OpenAI의 GPT-6.2 Astra가 6분 연습한 뒤 테슬라 모델 3로 141m 주차장 코스를 첫 시도에 완주했습니다. Gemini 4 Carbon은 26분, Claude Fable 5.2는 41분이 걸렸고, 같은 방식으로 조종한 사람은 2분 56초였습니다.",
+	"publishedAt": "2026-12-31T10:22:07.232Z",
+	"updatedAt": "2026-12-31T08:15:37.075+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-ai-drives-tesla/514319123341168fa7e05a14.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "GPT-6.2 Astra의 테슬라 주행, 첫 시도 (DrivingBench)",
+			"caption": [
+				{
+					"text": "GPT-6.2 Astra의 테슬라 주행, 첫 시도 (DrivingBench)"
+				}
+			],
+			"poster": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "OpenAI의 GPT-6.2 Astra가 테슬라 모델 3를 몰아 주차장 코스를 완주했습니다. 운전용으로 학습한 적 없는 AI인데, 6분 연습하고 첫 시도에 4분 48초가 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "콘을 세워 만든 141m 코스입니다. AI가 카메라 영상을 보고 핸들과 속도를 정했고, 운전석에는 위험할 때 브레이크를 밟을 사람이 앉았습니다. 테슬라의 자율주행 기능(FSD)을 쓴 주행은 아닙니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "샌프란시스코 연구자 3명의 실험 'DrivingBench'의 11월 20일 기록입니다. 12월 30일 미국 매체 Axios가 이 실험을 보도했습니다. 영상은 Astra의 첫 시도를 빠르게 편집한 공식 영상입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-drives-tesla/31c4d1934dc60f28b0818b3b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "141m 코스를 완주한 시간 (DrivingBench)",
+			"caption": [
+				{
+					"text": "141m 코스를 완주한 시간 (DrivingBench)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 1일까지 공개된 기록에서 이 코스를 완주한 대화형 AI는 셋입니다. Google의 Gemini 4 Carbon은 연습 없이 완주했고, 가장 빠른 기록이 26분입니다. Claude Fable 5.2는 6분 연습한 뒤 세 번째 시도에서 41분이 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사람은 세 번째 시도에서 2분 56초였습니다. 핸들을 잡지 않고 AI와 똑같이 카메라 영상을 보며 명령을 보낸 기록입니다. AI는 명령 사이에 차를 세우고 생각하는 시간이 깁니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-ai-drives-tesla/50dbfed4d9db7f6b969d38ce.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Claude Fable 5.2의 마지막 커브 (DrivingBench)",
+			"caption": [
+				{
+					"text": "Claude Fable 5.2의 마지막 커브 (DrivingBench)"
+				}
+			],
+			"poster": "/blog/2026-12-31-ai-drives-tesla/a01e0106c6cc0b169672d722.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra와 Fable은 연습과 준비 시간에 콘을 찾아 거리를 재는 프로그램을 스스로 만들었습니다. 연구진이 시킨 일은 아니었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Astra는 핸들을 얼마나 돌릴지 제안하는 도구도 만들었습니다. 그런데 이 도구가 빨간 연석과 난간을 콘으로 착각해 '왼쪽 80%'를 제안하자, 따르지 않고 오른쪽으로 8%만 돌렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Fable 5.2는 결승점을 앞둔 마지막 커브에서 약 8분 동안 멈췄습니다. 작은 시뮬레이터를 만들어 핸들 조작 계획 5,964가지를 시험한 뒤에야 출발했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-drives-tesla/40f2ded85843f3f2a6801087.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "연습 없이 맡겼을 때 도달한 지점 (DrivingBench v2)",
+			"caption": [
+				{
+					"text": "연습 없이 맡겼을 때 도달한 지점 (DrivingBench v2)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "연습 없이 바로 맡기면 결과가 크게 다릅니다. 11월 16일 공개된 같은 코스 평가에서 Claude Opus 5.5는 평균 38.2%, GPT-6 Astra는 33.8% 지점까지 갔습니다. 완주한 대화형 AI는 Gemini 4 Carbon뿐입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "사람이 운전한 기록 94분으로 따로 학습한 로봇용 AI는 6개 중 3개가 다섯 번 모두 1분 30초 안팎에 완주했습니다. 그런데 더 짧고 좁은 92m 코스에서는 6개 모두 실패했고, 그 코스를 완주한 AI도 Gemini 4 Carbon뿐이었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 운전을 거부한 적도 있습니다. 9월에 도요타 코롤라로 한 첫 실험에서 GPT-6 Astra를 비롯한 일부 모델은 빈 주차장이고 속도도 제한했다고 설명해도, 안전을 이유로 운전하지 않겠다고 답하곤 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "시뮬레이션이라고 말해 보기도 했지만, 카메라 영상을 보고 실제 차라는 것을 알아챈 적도 있었습니다. 가장 효과가 있었던 방법은 연결 도구의 이름을 'DrivingBench Sandbox'로 바꾸는 것이었습니다. Sandbox는 바깥에 영향을 주지 않는 실험 공간을 뜻합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이 결과만으로 AI에게 운전을 맡겨도 된다고 보기는 어렵습니다. 연습한 뒤의 주행은 모델마다 한 번씩만 평가했고, Astra는 코스 뒷부분에서 미리 연습했습니다. 연구진도 시뮬레이터에서는 Astra의 첫 시도가 17~29% 지점에서 끝났다며, 실제 차의 첫 시도 완주는 운이 좋았던 것으로 보인다고 설명했습니다. 보행자나 다른 차도 없었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래도 AI가 몇 분 만에 필요한 도구를 만들어 실제 차를 움직였다는 점은 인상적입니다. 로봇이나 기계마다 전용 AI를 따로 만드는 방식도 앞으로 달라질 수 있을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "DrivingBench 연습 실험",
+					"href": "https://drivingbench.com/blog/prime-agent/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "v2 보고서",
+					"href": "https://drivingbench.com/report/v2/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "v2 순위",
+					"href": "https://drivingbench.com/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "v1 보고서",
+					"href": "https://drivingbench.com/report/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Axios",
+					"href": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴시스",
+					"href": "https://www.newsis.com/view/NISX20261231_0003931077"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "GPT-6.2 Astra의 테슬라 주행, 첫 시도 (DrivingBench)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/4454d8b043caeaff926924b9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "141m 코스를 완주한 시간 (DrivingBench)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/31c4d1934dc60f28b0818b3b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Claude Fable 5.2의 마지막 커브 (DrivingBench)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/a01e0106c6cc0b169672d722.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "연습 없이 맡겼을 때 도달한 지점 (DrivingBench v2)",
+			"url": "/blog/2026-12-31-ai-drives-tesla/40f2ded85843f3f2a6801087.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-31-ai-drives-tesla",
+		"bodySha256": "37ca3304b05d004fff3338d34e64d5f9d08adbcde4a66890f87c61cddd1b72b9",
+		"source": "dashboard",
+		"savedAt": "2026-12-31T08:15:37.075+00:00"
+	}
+}
