@@ -1,0 +1,214 @@
+{
+	"slug": "2026-12-31-qwen-audio-4",
+	"title": "Alibaba 음성 AI Qwen-Audio-4 출시, 영어 목소리 평가 1위에 값은 ElevenLabs 최신 모델의 4분의 1",
+	"description": "Alibaba가 12월 30일 출시한 음성 합성 AI Qwen-Audio-4-TTS가 독립 평가의 영어 음성 부문 1위에 올랐습니다. 100만 자에 20달러로 Eleven v4의 4분의 1이고, 한국어를 포함해 138개 언어를 지원합니다.",
+	"publishedAt": "2026-12-31T11:22:05.439Z",
+	"updatedAt": "2026-12-31T06:13:58.178+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-qwen-audio-4/5353a977f2a7dff3590a1ae3.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "Qwen-Audio-4-TTS 공식 음성 샘플 (Alibaba Cloud)",
+			"caption": [
+				{
+					"text": "Qwen-Audio-4-TTS 공식 음성 샘플 (Alibaba Cloud)"
+				}
+			],
+			"poster": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba가 12월 30일 출시한 음성 AI가 영어 목소리 평가에서 1위에 올랐습니다. 값은 ElevenLabs의 최신 모델 Eleven v4의 4분의 1입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글을 목소리로 바꿔 주는 Qwen-Audio-4-TTS입니다. 한국어를 포함해 138개 언어를 지원하고, 녹음을 넣으면 그 목소리로 읽어 주는 복제 기능도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상은 공식 샘플 4개를 모은 것입니다. 뉴스 진행부터 친구와의 통화, 축구 중계까지 모두 AI 목소리입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-qwen-audio-4/1e33ae41a942d70491e1cb35.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "같은 목소리를 복제해 비교한 영어 음성 평가 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "같은 목소리를 복제해 비교한 영어 음성 평가 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "독립 평가 기관 Artificial Analysis는 같은 목소리 8개를 모델마다 복제하고, 어느 AI인지 모르는 상태로 사람들이 듣고 고르게 했습니다. Qwen-Audio-4-TTS가 1,274점으로 1위, Eleven v4는 1,159점으로 12위였습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사마다 직접 고른 목소리로 겨룬 평가에서는 차이가 작습니다. 1,370점으로 1위지만 Alibaba의 이전 모델(1,365점)과 비슷하고, Eleven v4도 1,343점으로 6위입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-qwen-audio-4/449ee59c9f45a6dfc65b15e7.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "100만 글자를 음성으로 바꾸는 값 (Alibaba Cloud, ElevenLabs, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "100만 글자를 음성으로 바꾸는 값 (Alibaba Cloud, ElevenLabs, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "글 100만 자를 음성으로 바꾸는 값은 20달러(약 2만 6,700원)로, Eleven v4는 80달러입니다. 한글 5,000자짜리 원고라면 약 130원과 530원의 차이입니다. Gemini 3.8 Flash TTS(16.49달러)보다는 조금 비쌉니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상 더빙에 쓸 만한 기능도 추가됐습니다. '5초'처럼 길이를 정하면 거기에 맞춰 읽고, 한 사람의 목소리에 다른 사람의 말투와 억양을 입힐 수도 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba Cloud에서 개발자용 API로 쓸 수 있고, 싱가포르 지역에서는 1만 자까지 무료입니다. 일반인이 쓰는 앱에 언제 도입될지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "순위는 모두 영어 기준입니다. 한국어 평가 점수와 공식 한국어 샘플은 아직 공개되지 않았습니다. 한국어까지 비슷한 수준이라면 내레이션이나 더빙을 AI로 만드는 비용이 크게 내려갈 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Alibaba Cloud 출시 안내",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "음성 샘플",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-voice-list"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "가격",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "기능 문서",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Artificial Analysis 복제 목소리 평가",
+					"href": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "자사 목소리 평가",
+					"href": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ElevenLabs 가격",
+					"href": "https://elevenlabs.io/pricing/api"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechNode",
+					"href": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Qwen-Audio-4-TTS 공식 음성 샘플 (Alibaba Cloud)",
+			"url": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "같은 목소리를 복제해 비교한 영어 음성 평가 (Artificial Analysis)",
+			"url": "/blog/2026-12-31-qwen-audio-4/1e33ae41a942d70491e1cb35.png"
+		},
+		{
+			"kind": "png",
+			"caption": "100만 글자를 음성으로 바꾸는 값 (Alibaba Cloud, ElevenLabs, Artificial Analysis)",
+			"url": "/blog/2026-12-31-qwen-audio-4/449ee59c9f45a6dfc65b15e7.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-31-qwen-audio-4",
+		"bodySha256": "2acadc545287854917798a5da4454ee97d68b3248ce0534fcfcd96e695d5721c",
+		"source": "dashboard",
+		"savedAt": "2026-12-31T06:13:58.178+00:00"
+	}
+}
