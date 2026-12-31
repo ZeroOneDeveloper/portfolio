@@ -1,0 +1,234 @@
+{
+	"slug": "2026-12-31-spacex-claude-grok",
+	"title": "뉴욕타임스 '머스크의 SpaceX, 1년 넘게 Claude로 Grok 학습', 머스크는 '극히 일부'",
+	"description": "일론 머스크의 SpaceX가 1년 넘게 경쟁사 Anthropic의 Claude 답변으로 Grok을 학습시켰다고 뉴욕타임스가 12월 30일 보도했습니다. 머스크는 비중이 극히 일부이고, 11월에 Claude 접속을 끊은 것도 자신이라고 반박했습니다.",
+	"publishedAt": "2026-12-31T03:22:03.346Z",
+	"updatedAt": "2026-12-31T02:09:33.93+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "SpaceX의 Claude 접속이 끊기고 다시 열린 과정 (뉴욕타임스, Engadget)",
+			"caption": [
+				{
+					"text": "SpaceX의 Claude 접속이 끊기고 다시 열린 과정 (뉴욕타임스, Engadget)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일론 머스크의 SpaceX가 경쟁사 AI인 Claude의 답변으로 Grok을 학습시켜 왔다고 뉴욕타임스가 보도했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 30일 보도에 따르면, SpaceX 엔지니어들은 1년 넘게 Grok과 Claude의 답변을 비교했고 Claude의 답변을 Grok에 그대로 넣기도 했습니다. 접속이 막히면 개인 계정이나 외부 서비스로 우회했다고 합니다. 전현직 직원 12명 이상을 인터뷰한 내용입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다른 AI의 답변으로 AI를 학습시키는 방식을 '증류'라고 합니다. Anthropic은 허락 없는 증류를 약관으로 금지하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/352c3608172a0d3634fac0cc.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "뉴욕타임스 보도와 머스크의 반박",
+			"caption": [
+				{
+					"text": "뉴욕타임스 보도와 머스크의 반박"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "머스크는 같은 날 X에서 보도가 '반쪽 진실과 노골적인 거짓말'이라고 반박했습니다. Anthropic이 끊은 게 아니라 자신이 접속을 끊었고, 며칠 만에 복구했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "뉴욕타임스 기사에도 11월에 접속을 끊은 쪽은 SpaceX로 나옵니다. 다만 Anthropic 경영진이 항의한 뒤였다고 설명합니다. Claude의 답변을 학습에 쓴 것 자체는 머스크도 부인하지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/4dc20633a4b4e0e7fff17d45.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Grok 전체 학습량과 Claude 코딩 예제 10만 건 (머스크, 뉴욕타임스)",
+			"caption": [
+				{
+					"text": "Grok 전체 학습량과 Claude 코딩 예제 10만 건 (머스크, 뉴욕타임스)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "머스크는 Grok을 약 130조 토큰(AI가 글을 읽는 단위)으로 학습시키며, 여기서 Claude의 코딩 예제는 극히 일부라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "뉴욕타임스에 따르면 SpaceX는 Claude의 코딩 과정을 100만 건 모으려다 10만 건에서 멈췄습니다. 보도된 수치로 계산하면 약 500억 토큰, 전체의 0.04%입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 이 프로젝트 하나만 계산한 비중입니다. 문제를 푸는 과정이 담긴 예제는 양이 적어도 AI의 코딩 실력을 크게 높일 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-spacex-claude-grok/24bc214a848c81fdfc656eac.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "답변의 권리와 사용 제한을 정한 기업용 약관 (Anthropic)",
+			"caption": [
+				{
+					"text": "답변의 권리와 사용 제한을 정한 기업용 약관 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "머스크는 Claude를 거쳤다는 이유로 회사 데이터가 Anthropic의 것이 될 수는 없다고도 주장했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic의 기업용 약관에는 Claude가 만든 답변의 권리가 고객에게 있다고 나옵니다. 대신 경쟁 AI를 학습시키는 데 Claude를 쓰는 것은 금지합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사에서 Claude로 보고서나 코드를 만들어 쓰는 일은 이 금지 조항에 해당하지 않습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사는 서로 큰 고객이기도 합니다. Anthropic은 SpaceX의 데이터센터를 빌리는 데 한 달에 약 31억 달러(약 4조 1,000억 원)를 낼 예정이고, 머스크는 테슬라가 최근 Anthropic과 장기 이용 계약을 맺었다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI로 경쟁하는 회사도 개발은 경쟁사 AI로 할 만큼, 서로 떼어 놓기 어려운 관계가 된 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "뉴욕타임스",
+					"href": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Engadget",
+					"href": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "머스크의 반박 전문(IBTimes)",
+					"href": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Anthropic 기업용 약관",
+					"href": "https://www.anthropic.com/legal/commercial-terms"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "SpaceX의 Claude 접속이 끊기고 다시 열린 과정 (뉴욕타임스, Engadget)",
+			"url": "/blog/2026-12-31-spacex-claude-grok/19f5305120ac2985a07c920e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "뉴욕타임스 보도와 머스크의 반박",
+			"url": "/blog/2026-12-31-spacex-claude-grok/352c3608172a0d3634fac0cc.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Grok 전체 학습량과 Claude 코딩 예제 10만 건 (머스크, 뉴욕타임스)",
+			"url": "/blog/2026-12-31-spacex-claude-grok/4dc20633a4b4e0e7fff17d45.png"
+		},
+		{
+			"kind": "png",
+			"caption": "답변의 권리와 사용 제한을 정한 기업용 약관 (Anthropic)",
+			"url": "/blog/2026-12-31-spacex-claude-grok/24bc214a848c81fdfc656eac.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2026-12-31-spacex-claude-grok",
+		"bodySha256": "d3eb267021e5fdaface3fadf0f1cdf2ff49c8b2b206f2964bb6e53c3d80d1240",
+		"source": "dashboard",
+		"savedAt": "2026-12-31T02:09:33.93+00:00"
+	}
+}
