@@ -1,0 +1,304 @@
+{
+	"slug": "2026-12-31-p256-cutoff",
+	"title": "US government to end approval of P-256 cryptography in 2027, not 2035, after AI found a weakness",
+	"description": "The US National Institute of Standards and Technology (NIST) will end its approval of P-256, a form of cryptography widely used for websites and internet banking, at the end of 2027 instead of 2035. The move comes after AI labs found a weakness. Internet banking logins at Korea's five largest banks also still use it.",
+	"publishedAt": "2026-12-31T04:22:06.409Z",
+	"updatedAt": "2026-12-31T02:09:33.93+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/669655574a0c865868504271-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The order in which older internet cryptography is being retired (NIST, Google)",
+			"caption": [
+				{
+					"text": "The order in which older internet cryptography is being retired (NIST, Google)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The US government is retiring a form of internet cryptography in which AI found a weakness, eight years ahead of schedule."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 30, the US National Institute of Standards and Technology (NIST) decided to end its approval of P-256 at the end of 2027. In a document from October, two months earlier, the date was the end of 2035. P-256 is widely used to protect what is sent through websites, messengers and internet banking."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, five agencies including the National Security Agency (NSA) published for the first time a list of four cryptographic methods that need to be replaced quickly, and P-256 is on it. Their assessment that there is no immediate, widespread threat is unchanged."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/23b505c1f35f72fe095b2f58-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The cryptography transition guidance as revised on December 30 (NIST)",
+			"caption": [
+				{
+					"text": "The cryptography transition guidance as revised on December 30 (NIST)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The US government said \"mathematical discoveries\" by AI labs have put some cryptography at risk. On December 5, OpenAI and Anthropic confirmed that they had found the weakness while testing pre-release models. The detailed method has not been made public yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "NIST's schedule is a standard for US government agencies, but many companies follow it too."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/3f53afdaf386e571313fa027-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of website certificates signed with P-256 keys (CTLogs.dev)",
+			"caption": [
+				{
+					"text": "Share of website certificates signed with P-256 keys (CTLogs.dev)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first change users will see is a warning screen in Chrome. From March 15, 2027, a full-page warning will appear on sites that use certificates (proof that a site is genuine) signed with P-256 keys."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to CTLogs.dev, a certificate statistics site, 27.5% of the website certificates issued in November fall into this group."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you run a company website or an online store, it is a good idea to check with your hosting provider before March whether your certificate needs to be replaced."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-p256-cutoff/64aa563bbe4697d8117f311c-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Banks that have applied post-quantum cryptography to internet banking logins (PostQuantumSecurity.org)",
+			"caption": [
+				{
+					"text": "Banks that have applied post-quantum cryptography to internet banking logins (PostQuantumSecurity.org)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In Korea, internet banking logins at KB Kookmin, Shinhan, Hana, Woori and NH NongHyup Bank were still connecting with P-256 on December 31. Naver and Coupang logins already use new cryptography designed to be hard to break even with a quantum computer (post-quantum cryptography)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Among the world's 100 largest banks, all six in the UK and 10 of the 11 in the US have applied the new cryptography to their logins."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The current method does not mean transactions are at risk right now. On December 28, Korea's Financial Services Commission announced that it will move to the new cryptography, starting with internet banking and card payment systems."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There is no setting users need to change themselves. Keeping your browser, banking apps and smartphone operating system updated to the latest version is enough."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The idea of AI threatening cryptography still sounded like something far off, but I think it has now become urgent enough for a government schedule to move up by eight years in just two months."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "NIST",
+					"href": "https://csrc.nist.gov/projects/crypto-transitions"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Joint statement by five agencies (NSA)",
+					"href": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NIST October document",
+					"href": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Google",
+					"href": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "CTLogs.dev",
+					"href": "https://ctlogs.dev/blog/post-quantum-tls-certificates"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "PostQuantumSecurity.org",
+					"href": "https://postquantumsecurity.org/trackers/bank-adoption.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Financial Services Commission (Korea)",
+					"href": "https://www.fsc.go.kr/no010101/88474"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Green Economy News",
+					"href": "https://www.greened.kr/news/articleView.html?idxno=358730"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "The order in which older internet cryptography is being retired (NIST, Google)",
+			"url": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The cryptography transition guidance as revised on December 30 (NIST)",
+			"url": "/blog/2026-12-31-p256-cutoff/60c8970ad5da28d853a4aab6.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Share of website certificates signed with P-256 keys (CTLogs.dev)",
+			"url": "/blog/2026-12-31-p256-cutoff/29398e4d6de9558a18a68296.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Banks that have applied post-quantum cryptography to internet banking logins (PostQuantumSecurity.org)",
+			"url": "/blog/2026-12-31-p256-cutoff/3192d2c72b5b8b8ffd325ab6.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-p256-cutoff",
+	"sourceSha256": "3431c0385dafacae9d81c9a88ac3428fc2cc4bf9a505ffc671bf6d42a8ba9cb3",
+	"sourceUpdatedAt": "2026-12-31T02:09:33.93+00:00",
+	"translationPublishedAt": "2026-12-31T04:27:46.636Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-31T04:27:46.636Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-31T04:28:07.892Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-p256-cutoff/5f3d6eae574e835cd6f3cf05.png",
+				"translated": "/blog/2026-12-31-p256-cutoff/669655574a0c865868504271-en.png",
+				"sourceSha256": "5f3d6eae574e835cd6f3cf056c488cd81762b266405d725eec32133f433ef8ed",
+				"translatedSha256": "669655574a0c8658685042715132ea953636a47b4f959517c0aed598d1dcd018"
+			},
+			{
+				"source": "/blog/2026-12-31-p256-cutoff/60c8970ad5da28d853a4aab6.png",
+				"translated": "/blog/2026-12-31-p256-cutoff/23b505c1f35f72fe095b2f58-en.png",
+				"sourceSha256": "60c8970ad5da28d853a4aab6866930b1802da0f96f966be509c4d8e52368a553",
+				"translatedSha256": "23b505c1f35f72fe095b2f580e73b038fe76c034f9ff6a2e12c6d3f8228556c2"
+			},
+			{
+				"source": "/blog/2026-12-31-p256-cutoff/29398e4d6de9558a18a68296.png",
+				"translated": "/blog/2026-12-31-p256-cutoff/3f53afdaf386e571313fa027-en.png",
+				"sourceSha256": "29398e4d6de9558a18a6829662ad676b06e0c561aeafc3082e5ddace45bc744f",
+				"translatedSha256": "3f53afdaf386e571313fa027e489f33f281312cdcbe023d39987fcedf64dee64"
+			},
+			{
+				"source": "/blog/2026-12-31-p256-cutoff/3192d2c72b5b8b8ffd325ab6.png",
+				"translated": "/blog/2026-12-31-p256-cutoff/64aa563bbe4697d8117f311c-en.png",
+				"sourceSha256": "3192d2c72b5b8b8ffd325ab602e031030b74951d54a53321429c6c19dbb164e9",
+				"translatedSha256": "64aa563bbe4697d8117f311c4c9ae42e87d88a7adcc2b198e07fea3eeffb3a3c"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
