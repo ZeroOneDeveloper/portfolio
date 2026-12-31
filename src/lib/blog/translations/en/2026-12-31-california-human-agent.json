@@ -1,0 +1,290 @@
+{
+	"slug": "2026-12-31-california-human-agent",
+	"title": "California gives customers the right to ask for a human agent instead of AI from January 1, with a 15-minute standard for connecting them",
+	"description": "From January 1, a California law lets customers of large companies ask for a human agent instead of AI. Companies must make an effort to connect them within 15 minutes, and they cannot pass off an AI chatbot as a human. Similar bills are being pursued in Korea.",
+	"publishedAt": "2026-12-31T05:32:05.354Z",
+	"updatedAt": "2026-12-31T04:40:52.585+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-california-human-agent/5f059e79538e4d809df0a559.mp4",
+			"width": 1280,
+			"height": 890,
+			"alt": "News report on California's new consumer law (ABC7 News)",
+			"caption": [
+				{
+					"text": "News report on California's new consumer law (ABC7 News)"
+				}
+			],
+			"poster": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From January 1, people in California will have a legal right to talk to a human agent instead of AI."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When a customer asks for a human, companies with more than $500 million in annual revenue must make an effort to connect them to an agent within 15 minutes or schedule a call within one business day. They are also barred from passing off an AI chatbot as a human."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The summary of a state Senate report on the bill opens with this line: \"Generative AI chatbots have become increasingly prevalent, and everybody hates them.\""
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-california-human-agent/b02e135e2f3eb7b9e4e91a5e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Customer service standards that apply from January 1 (California AB 1609)",
+			"caption": [
+				{
+					"text": "Customer service standards that apply from January 1 (California AB 1609)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Reaching an agent also has to be easy. Pressing a menu option or asking to be transferred to an agent has to work. Once a customer is connected, companies must make an effort not to keep them on hold for more than 15 minutes at a time, or more than one hour in total."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Companies that break the law face a penalty of up to $5,000 for the first violation and $10,000 for each one after that. TheStreet, a US business news outlet, named Amazon, Walmart and Netflix among the companies covered."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-california-human-agent/28e8ba77c6dad4bc828ec635-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "The provision that sets the standard for reaching an agent (California Legislature)",
+			"caption": [
+				{
+					"text": "The provision that sets the standard for reaching an agent (California Legislature)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 15 minutes is not guaranteed, however. The law requires a \"good faith effort,\" so a company that sets reasonable standards and operates by them is considered to be in compliance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Customers also cannot sue under this law themselves. Only public prosecutors can bring a case."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The law covers only customers who live in California. It does not apply to email inquiries, to times outside business hours, or to hospital conversations about medical care."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-california-human-agent/257bce3ad0b2849d397203c5-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "California's law and the Korean bills compared (California Legislature, office of Rep. Park Sun-won)",
+			"caption": [
+				{
+					"text": "California's law and the Korean bills compared (California Legislature, office of Rep. Park Sun-won)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Similar bills are being pursued in Korea. On December 29, Rep. Park Sun-won of the Democratic Party of Korea announced plans to introduce, as lead sponsor, four bills to guarantee the right to human customer service. Under the bills, companies would have to connect customers to an agent on request, and could be fined for refusing or delaying without good reason."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In a Seoul city government survey of 1,000 online shoppers, 41.1% said that when they ran into a problem, they were frustrated because they could not reach customer service or got only automated responses. Another figure, 39.4%, was the share who said they were frustrated by one-size-fits-all answers from AI chatbots."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In the other direction, more calls are now being made by customers' AI assistants on their behalf. On December 30, the Korean government announced guidelines that allow agents at public institutions to end a call with an AI assistant that has phoned three or more times about the same matter."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both sides seem to want to leave phone calls to AI, but when something goes wrong, I think it is still a human that people look for."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "California AB 1609",
+					"href": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Senate Judiciary Committee report",
+					"href": "https://sjud.senate.ca.gov/media/2304"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Washington Post",
+					"href": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ABC7 News",
+					"href": "https://www.youtube.com/watch?v=HegDnjKj6rk"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "HuffPost Korea",
+					"href": "https://www.huffingtonpost.kr/article/263350"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Incheon Today",
+					"href": "https://www.incheontoday.com/news/articleView.html?idxno=328463"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AI Newspaper",
+					"href": "https://www.aitimes.kr/news/articleView.html?idxno=38852"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ZDNet Korea",
+					"href": "https://zdnet.co.kr/view/?no=20261225143351"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "News report on California's new consumer law (ABC7 News)",
+			"url": "/blog/2026-12-31-california-human-agent/a8bf86af8a724c68d28b0c30.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Customer service standards that apply from January 1 (California AB 1609)",
+			"url": "/blog/2026-12-31-california-human-agent/521c30f0d15b8493db5da368.png"
+		},
+		{
+			"kind": "png",
+			"caption": "The provision that sets the standard for reaching an agent (California Legislature)",
+			"url": "/blog/2026-12-31-california-human-agent/9ef39a947b029ae16ce3bd5b.png"
+		},
+		{
+			"kind": "png",
+			"caption": "California's law and the Korean bills compared (California Legislature, office of Rep. Park Sun-won)",
+			"url": "/blog/2026-12-31-california-human-agent/1a12dcc46cf086a4ba64a6db.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-california-human-agent",
+	"sourceSha256": "e46a89313c430e8587c0391d237a2216253a5cd2c3695a81a3450eeede2372b1",
+	"sourceUpdatedAt": "2026-12-31T04:40:52.585+00:00",
+	"translationPublishedAt": "2026-12-31T05:35:47.739Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-31T05:35:47.739Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-31T05:36:12.568Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-california-human-agent/521c30f0d15b8493db5da368.png",
+				"translated": "/blog/2026-12-31-california-human-agent/b02e135e2f3eb7b9e4e91a5e-en.png",
+				"sourceSha256": "521c30f0d15b8493db5da368be21cf4604fb255dd938f684f4c0f08c484293d6",
+				"translatedSha256": "b02e135e2f3eb7b9e4e91a5e5fc75ccc658325ee876d668127c0ff0195ca4b63"
+			},
+			{
+				"source": "/blog/2026-12-31-california-human-agent/9ef39a947b029ae16ce3bd5b.png",
+				"translated": "/blog/2026-12-31-california-human-agent/28e8ba77c6dad4bc828ec635-en.png",
+				"sourceSha256": "9ef39a947b029ae16ce3bd5bc5cac4b8bcb731904b1f0e557151713f2a1f0285",
+				"translatedSha256": "28e8ba77c6dad4bc828ec635590c237f83ff9ea056d4ca62e3be62cdc09e1bbb"
+			},
+			{
+				"source": "/blog/2026-12-31-california-human-agent/1a12dcc46cf086a4ba64a6db.png",
+				"translated": "/blog/2026-12-31-california-human-agent/257bce3ad0b2849d397203c5-en.png",
+				"sourceSha256": "1a12dcc46cf086a4ba64a6db3de5a4aa11eaa46dbf073c5749f29163d6d59c6c",
+				"translatedSha256": "257bce3ad0b2849d397203c50f6f2346fc998d3fdb69b7dae0c954b86ded795c"
+			}
+		]
+	}
+}
