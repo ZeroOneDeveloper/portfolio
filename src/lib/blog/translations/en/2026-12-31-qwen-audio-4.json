@@ -1,0 +1,243 @@
+{
+	"slug": "2026-12-31-qwen-audio-4",
+	"title": "Alibaba releases Qwen-Audio-4 voice AI, ranked first for English voices at a quarter of the price of ElevenLabs' latest model",
+	"description": "Qwen-Audio-4-TTS, the speech synthesis AI Alibaba released on December 30, ranked first for English speech in an independent evaluation. It costs $20 per million characters, a quarter of the price of Eleven v4, and supports 138 languages, including Korean.",
+	"publishedAt": "2026-12-31T11:22:05.439Z",
+	"updatedAt": "2026-12-31T06:13:58.178+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-qwen-audio-4/5353a977f2a7dff3590a1ae3.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "official Qwen-Audio-4-TTS voice samples (Alibaba Cloud)",
+			"caption": [
+				{
+					"text": "official Qwen-Audio-4-TTS voice samples (Alibaba Cloud)"
+				}
+			],
+			"poster": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A voice AI that Alibaba released on December 30 has ranked first in an evaluation of English voices. It costs a quarter as much as Eleven v4, the latest model from ElevenLabs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The model is Qwen-Audio-4-TTS, which turns text into speech. It supports 138 languages, including Korean. It can also clone a voice: give it a recording, and it reads text in that voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video combines four official samples. From a news broadcast to a phone call with a friend to soccer commentary, every voice is AI."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-qwen-audio-4/d1539259d60a5a831ea3fce4-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "English speech evaluation comparing clones of the same voices (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "English speech evaluation comparing clones of the same voices (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Artificial Analysis, an independent evaluation firm, cloned the same eight voices with each model. People then listened and chose between them without knowing which AI they were hearing. Qwen-Audio-4-TTS came first with 1,274 points, while Eleven v4 was 12th with 1,159."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The gap is smaller in the evaluation where each company competes with voices it chose itself. Qwen-Audio-4-TTS is first with 1,370 points, but that is close to Alibaba's previous model (1,365 points), and Eleven v4 is sixth with 1,343."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-qwen-audio-4/3188acd0503f7b725feeeeec-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "cost of converting 1 million characters to speech (Alibaba Cloud, ElevenLabs, Artificial Analysis)",
+			"caption": [
+				{
+					"text": "cost of converting 1 million characters to speech (Alibaba Cloud, ElevenLabs, Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Converting 1 million characters of text to speech costs $20, compared with $80 for Eleven v4. For a 5,000-character script in Korean, that is roughly ₩130 versus ₩530. It is slightly more expensive than Gemini 3.8 Flash TTS ($16.49)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Alibaba also added features that could be useful for video dubbing. If you set a length, such as '5 seconds', the model reads the text to fit it. You can also apply one person's speaking style and intonation to another person's voice."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is available to developers as an API on Alibaba Cloud, and the first 10,000 characters are free in the Singapore region. It is not yet known when it will come to consumer apps."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "All of these rankings are for English. No Korean evaluation scores or official Korean samples have been released yet. If the quality is similar in Korean, I think the cost of producing narration and dubbing with AI will fall significantly."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Alibaba Cloud launch announcement",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Voice samples",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-voice-list"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Pricing",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Feature documentation",
+					"href": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Artificial Analysis cloned-voice evaluation",
+					"href": "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Evaluation of companies' own voices",
+					"href": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ElevenLabs pricing",
+					"href": "https://elevenlabs.io/pricing/api"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TechNode",
+					"href": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "official Qwen-Audio-4-TTS voice samples (Alibaba Cloud)",
+			"url": "/blog/2026-12-31-qwen-audio-4/9a968709d9e74775bbccf76f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "English speech evaluation comparing clones of the same voices (Artificial Analysis)",
+			"url": "/blog/2026-12-31-qwen-audio-4/1e33ae41a942d70491e1cb35.png"
+		},
+		{
+			"kind": "png",
+			"caption": "cost of converting 1 million characters to speech (Alibaba Cloud, ElevenLabs, Artificial Analysis)",
+			"url": "/blog/2026-12-31-qwen-audio-4/449ee59c9f45a6dfc65b15e7.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-qwen-audio-4",
+	"sourceSha256": "7df08c582af915f9156815de3a0888d0f6d86792330ef578fa27daba49489fad",
+	"sourceUpdatedAt": "2026-12-31T06:13:58.178+00:00",
+	"translationPublishedAt": "2026-12-31T11:26:54.941Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2026-12-31T11:26:54.941Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2026-12-31T11:27:20.064Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-qwen-audio-4/1e33ae41a942d70491e1cb35.png",
+				"translated": "/blog/2026-12-31-qwen-audio-4/d1539259d60a5a831ea3fce4-en.png",
+				"sourceSha256": "1e33ae41a942d70491e1cb35aaad59e02e0f2e6c1a0e5ac72e5575a450c81127",
+				"translatedSha256": "d1539259d60a5a831ea3fce452a4b20b0f3c9c25e2824a70d71d7e370982714b"
+			},
+			{
+				"source": "/blog/2026-12-31-qwen-audio-4/449ee59c9f45a6dfc65b15e7.png",
+				"translated": "/blog/2026-12-31-qwen-audio-4/3188acd0503f7b725feeeeec-en.png",
+				"sourceSha256": "449ee59c9f45a6dfc65b15e7a37f5c544b21abf887ecaaa888a6e490793b2ecc",
+				"translatedSha256": "3188acd0503f7b725feeeeecfc2c3094b84b293a60528494d40f5714923dc512"
+			}
+		]
+	}
+}
