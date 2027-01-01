@@ -1,0 +1,300 @@
+{
+	"slug": "2027-01-01-talk-schneier",
+	"title": "Cryptographer Bruce Schneier says to assume spy agencies immediately know the cryptographic weaknesses Anthropic finds",
+	"description": "On the Lex Fridman Podcast, security expert Bruce Schneier said we have to assume that the moment Anthropic discovers something, multiple intelligence agencies around the world know it too. He also warned that AI makes bulk eavesdropping on every phone call possible, and explained why he is pessimistic in the short term and optimistic in the long term.",
+	"publishedAt": "2027-01-01T09:12:03.644Z",
+	"updatedAt": "2027-01-01T08:45:08.091+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-talk-schneier/03a6f149293269ef90f28ad8.mp4",
+			"width": 1660,
+			"height": 1080,
+			"alt": "Bruce Schneier on security at AI companies (Lex Fridman Podcast)",
+			"caption": [
+				{
+					"text": "Bruce Schneier on security at AI companies (Lex Fridman Podcast)"
+				}
+			],
+			"poster": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Security expert Bruce Schneier said we have to assume that the moment Anthropic discovers something, multiple intelligence agencies around the world know it too."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He said this in episode 508 of the Lex Fridman Podcast, a conversation of 2 hours and 40 minutes released on December 31 (local time). Schneier has worked on cryptography and security for more than 30 years and wrote Applied Cryptography, regarded as a classic in the field. He teaches cybersecurity policy at the Harvard Kennedy School and the University of Toronto."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The starting point was "
+				},
+				{
+					"text": "the December 5 joint statement by Anthropic and OpenAI",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				},
+				{
+					"text": ". The two companies confirmed that researchers testing pre-release models had separately found mathematical weaknesses in the cryptography that protects the internet. Schneier said it is hard to give these companies high marks, and that a private company without military-grade security has no way to keep this kind of information from the world's top dozen or so countries."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Fridman asked in return who is better at AI, Anthropic or the most powerful intelligence agencies in the world. Schneier answered that this is a question of network security, not AI. Noting that he was making up an example, he asked whether Fridman believed the Chinese military was not already inside Anthropic's network. He also said that the US National Security Agency (NSA), if it follows the law, cannot spy on American companies and so would find out when Anthropic tells it, but that other countries do not follow US law."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He did not offer evidence of a leak. His point is that it may not have happened, but we have to assume it did. In their joint statement, the two companies said they had limited who can see the findings and tightened security around their most powerful models."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The video also shows how long foreign government hackers stayed inside networks undetected: at least 32 days at Microsoft, at least 681 days at SolarWinds, and at least 793 days at the Belgian telecom company Belgacom. More recently, Google's cloud test environment was hacked on December 24–25, and the company "
+				},
+				{
+					"text": "announced that the code for two Gemini 4 models had been stolen",
+					"href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+				},
+				{
+					"text": ". It is not yet known who took it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think that when we choose an AI to trust with company data, we will end up reviewing the provider's security as closely as the model's performance."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-talk-schneier/945f978887e2c8051039ca08.mp4",
+			"width": 1660,
+			"height": 1080,
+			"alt": "Bruce Schneier on the bulk eavesdropping AI makes possible (Lex Fridman Podcast)",
+			"caption": [
+				{
+					"text": "Bruce Schneier on the bulk eavesdropping AI makes possible (Lex Fridman Podcast)"
+				}
+			],
+			"poster": "/blog/2027-01-01-talk-schneier/fe935beb39491683002200f0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Schneier said that just as the internet made mass surveillance possible, AI makes bulk eavesdropping possible."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Collecting who called whom was already easy. But to know what was said, a person had to listen in on each call, one at a time. AI can understand and summarize the content, so that limit disappears."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to a calculation shown in the video, US mobile phone calls in 2024 came to at least 1.2 trillion minutes. One person whose full-time job is listening gets through 120,000 minutes a year, so having humans listen to everything would take more than 10 million full-time listeners."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "As an example, Schneier described a country like China listening in on every call and, when something objectionable is said, passing a summary to the official in charge. He said this was impossible before AI, and that we should worry about this step from surveillance to eavesdropping."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Just knowing they are being watched makes people careful about what they say and do. Schneier said this chilling effect holds back social change, and that privacy is essential for society to progress."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-talk-schneier/80268324356b50d599524790.mp4",
+			"width": 1660,
+			"height": 1080,
+			"alt": "Bruce Schneier on the future of attack and defense (Lex Fridman Podcast)",
+			"caption": [
+				{
+					"text": "Bruce Schneier on the future of attack and defense (Lex Fridman Podcast)"
+				}
+			],
+			"poster": "/blog/2027-01-01-talk-schneier/792c48eaa9b467d1c88e580b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even so, Schneier said he is pessimistic in the short term and optimistic in the long term. He expects defenders to have a large advantage in the end, but the period in between to be a mess because attackers are more agile."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also sees the cryptographic attacks found by AI as a chance to learn. He put the probability of new research on attacks against major public-key cryptography appearing in 2027 at 100%, but said that whether it will threaten the key lengths in use today is a separate question. He considers it unlikely that we will lose public-key cryptography altogether, and said he would be very surprised if that happened."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "His reason is that cryptography is structured to favor the defender. Adding 10 bits to a 128-bit encryption key makes encryption about 8% slower, but multiplies the work needed to break it by 1,000."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Bitcoin, however, he called borderline. He said that if he were designing it now, he would not use the 256-bit elliptic curve cryptography that Bitcoin uses, and that if it could be changed, he would switch to something larger right away. It may hold up or it may not, he said, but so much money is at stake that he expects people to find a way in the end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He did not agree with the doomsday view that AI threatens humanity. He said he worries less about what AI does on its own than about what people made far more powerful by AI will do."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "He also gave advice on passwords. He said a password a person can memorize is unlikely to hold up against today's computers, and recommended two-factor authentication and a password manager. Schneier himself created a password manager called Password Safe."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For passwords you do have to memorize, he recommended choosing a sentence, joining the first letters of its words, and mixing in a few symbols. He said a slightly embarrassing sentence is easier to remember, and you will not be tempted to write it down anywhere."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "NljjYWP_4g0",
+			"title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+			"thumbnail": {
+				"src": "/blog/2027-01-01-talk-schneier/27b47329ead03bf050102b85.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Video: "
+				},
+				{
+					"text": "Lex Fridman YouTube",
+					"href": "https://www.youtube.com/watch?v=NljjYWP_4g0"
+				},
+				{
+					"text": ", joint statement: "
+				},
+				{
+					"text": "Anthropic",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				},
+				{
+					"text": ", Gemini 4 code theft: "
+				},
+				{
+					"text": "Google blog",
+					"href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+				},
+				{
+					"text": ", bio: "
+				},
+				{
+					"text": "Schneier on Security",
+					"href": "https://www.schneier.com/blog/about/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Bruce Schneier on security at AI companies (Lex Fridman Podcast)",
+			"url": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Bruce Schneier on the bulk eavesdropping AI makes possible (Lex Fridman Podcast)",
+			"url": "/blog/2027-01-01-talk-schneier/fe935beb39491683002200f0.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Bruce Schneier on the future of attack and defense (Lex Fridman Podcast)",
+			"url": "/blog/2027-01-01-talk-schneier/792c48eaa9b467d1c88e580b.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-01-talk-schneier",
+	"sourceSha256": "deb5be1d46e26544c6624eab92104b05b7f5c8b9eae592a581bc4ee4746d9471",
+	"sourceUpdatedAt": "2027-01-01T08:45:08.091+00:00",
+	"translationPublishedAt": "2027-01-01T09:15:16.594Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-01T09:15:16.594Z"
+	}
+}
