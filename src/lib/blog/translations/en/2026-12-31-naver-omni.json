@@ -1,0 +1,276 @@
+{
+	"slug": "2026-12-31-naver-omni",
+	"title": "Naver unveils HyperCLOVA X OMNI, an AI that operates websites for you, at about ₩6 per task with an 88.3% success rate",
+	"description": "Naver has unveiled HyperCLOVA X OMNI, an AI that operates websites such as maps and shopping on the user's behalf. It completed 88.3% of the tasks it was given on 24 Korean sites, and each task cost about ₩6 on an at-cost basis.",
+	"publishedAt": "2027-01-01T10:12:06.917Z",
+	"updatedAt": "2026-12-31T12:16:56.759+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-naver-omni/c8f3c6ce7fae74516109d85f.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-naver-omni/c8f3c6ce7fae74516109d85f.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-naver-omni/b01ec17803bc8312496c5ab4.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Day-out planning demo (Naver)",
+			"caption": [
+				{
+					"text": "Day-out planning demo (Naver)"
+				}
+			],
+			"poster": "/blog/2026-12-31-naver-omni/c8f3c6ce7fae74516109d85f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver unveiled HyperCLOVA X OMNI, an AI that operates websites on the user's behalf, on December 30. In its own tests, handling one task cost an average of 0.46 cents."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tell it you are going to Gyeongbokgung Palace on Saturday, and three browsers work at the same time to look up the weather, the route and the prices at three hanbok rental shops, then organize them in a table. Getting this far took 2 minutes and 23 seconds."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Pick one shop and ask it to book, and it selects the number of people, the date and the time, then stops at the login screen. The video is an official demo that shows this process in shortened form, and some scenes were run separately and edited in."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-naver-omni/83087f19f86f614765448d8f-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Cost per task for operating websites on the user's behalf (Naver Cloud)",
+			"caption": [
+				{
+					"text": "Cost per task for operating websites on the user's behalf (Naver Cloud)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "These results come from testing 692 tasks on 24 Korean websites, including Naver Map, Naver Shopping, YES24 and Asan Medical Center in Seoul. HyperCLOVA X OMNI completed 88.3% of them, compared with 92.2% for GPT-6.1 Terra and 81.5% for GPT-6 Luna."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost per task is about ₩122 for GPT-6.1 Terra and about ₩17 for GPT-6 Luna. However, Naver's figure is its own cost calculated from GPU rental fees, while the figures for the other models are API prices, so this is not a like-for-like comparison."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-naver-omni/cca789e9593d53b32ca4ee0d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Cake design demo (Naver)",
+			"caption": [
+				{
+					"text": "Cake design demo (Naver)"
+				}
+			],
+			"poster": "/blog/2026-12-31-naver-omni/967d2a962ab357a875ad00c6.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "After searching for cake designs, you can say \"draw it with this kind of feel\" and it draws a new image. It then revises the image to add a sign and goes on to post it to a blog, all in one conversation. The demo took 8 minutes and 18 seconds in real time."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Here too, it stops at the login screen. Naver has set the principle that users handle logins, identity verification and payment approval themselves, and that the AI checks with the user right before publishing a post or confirming a booking."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-naver-omni/97b373f33d1000819ceeccb7-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Share of tasks completed, by site (Naver Cloud)",
+			"caption": [
+				{
+					"text": "Share of tasks completed, by site (Naver Cloud)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Results vary widely by site. It completed every task it was given on Naver Map, Naver Shopping and YES24, but only 43.5% on Lotte Hi-Mart and 54.5% on Weather Nuri, the Korea Meteorological Administration's weather site. Naver says screens that require reading small text and clicking buttons precisely still need improvement."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When it was asked for more than necessary, it followed the criteria set by the service operator 34.4% of the time. Having it lay out the facts first raised that to 47.2%. For this reason, Naver explained that booking confirmations and payments should not be left to the AI's judgment alone."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2026-12-31-naver-omni/d675f2275624db84341c105d.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Indoor drone demo, 8x speed (Naver)",
+			"caption": [
+				{
+					"text": "Indoor drone demo, 8x speed (Naver)"
+				}
+			],
+			"poster": "/blog/2026-12-31-naver-omni/e7a817257bf3305fa2428e76.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Naver also tested it beyond websites. In one demo, two drones fly indoors to build a 3D map, and HyperCLOVA X OMNI looks at the map and tells each drone in words where to go next."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During the flight, one drone hit a wall and stopped, and the remaining drone went on filling in the map. The video shows the collision as it happened."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not available to try yet. Naver says it plans to apply it to its own services and to its Naver Cloud business. The company has not disclosed which model it uses in Bird, the AI assistant it launched in December (ChosunBiz)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "An AI assistant calls a model more than 10 times to finish a single task, so costs have to be low to keep offering it to many people. Naver runs maps, shopping and reservations itself, so I think that difference will show in Bird."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "HyperCLOVA X OMNI technical report",
+					"href": "https://arxiv.org/abs/2612.43893"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Naver tech blog",
+					"href": "https://clova.ai/tech-blog/hyperclova-x-omni-%ED%98%BC%EC%9E%90-%EC%9D%BC%ED%95%98%EB%8A%94-ai%EC%97%90%EC%84%9C-%ED%8C%80%EC%9D%84-%EC%9D%B4%EB%81%84%EB%8A%94-ai%EB%A1%9C"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "ChosunBiz",
+					"href": "https://biz.chosun.com/it-science/ict/2026/12/31/ZL2PPZV2ZJEYRB7OY2JF4QVALA/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Day-out planning demo (Naver)",
+			"url": "/blog/2026-12-31-naver-omni/c8f3c6ce7fae74516109d85f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Cost per task for operating websites on the user's behalf (Naver Cloud)",
+			"url": "/blog/2026-12-31-naver-omni/3325f6d1761ed7682740dd0b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Cake design demo (Naver)",
+			"url": "/blog/2026-12-31-naver-omni/967d2a962ab357a875ad00c6.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Share of tasks completed, by site (Naver Cloud)",
+			"url": "/blog/2026-12-31-naver-omni/b70327110ded1a4487287d02.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Indoor drone demo, 8x speed (Naver)",
+			"url": "/blog/2026-12-31-naver-omni/e7a817257bf3305fa2428e76.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-naver-omni",
+	"sourceSha256": "c2a04a71b9ff137a34af81939a39b4410307b07561068870af14a75b265b43c7",
+	"sourceUpdatedAt": "2026-12-31T12:16:56.759+00:00",
+	"translationPublishedAt": "2027-01-01T10:17:22.329Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-01T10:17:22.329Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-01T10:17:48.975Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-naver-omni/3325f6d1761ed7682740dd0b.png",
+				"translated": "/blog/2026-12-31-naver-omni/83087f19f86f614765448d8f-en.png",
+				"sourceSha256": "3325f6d1761ed7682740dd0bb1c0c205f7ef2b831c9de29cfc54acf8114146dc",
+				"translatedSha256": "83087f19f86f614765448d8f1b2891c6578526251b9f46d5b949211ebb85fcb6"
+			},
+			{
+				"source": "/blog/2026-12-31-naver-omni/b70327110ded1a4487287d02.png",
+				"translated": "/blog/2026-12-31-naver-omni/97b373f33d1000819ceeccb7-en.png",
+				"sourceSha256": "b70327110ded1a4487287d028b11a74e5b5e4367fd7d9ad3ba3b08d716435bd0",
+				"translatedSha256": "97b373f33d1000819ceeccb7be60921ec3317a0e6d3bb6b4f1a2811839bb04b0"
+			}
+		]
+	}
+}
