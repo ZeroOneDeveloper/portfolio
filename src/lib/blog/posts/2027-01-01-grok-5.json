@@ -1,0 +1,478 @@
+{
+	"slug": "2027-01-01-grok-5",
+	"title": "머스크의 Grok 5 베타 공개, AI 종합 평가 34점에서 60점으로 올라 4위",
+	"description": "일론 머스크의 SpaceX가 새 AI 모델 Grok 5를 베타로 공개했습니다. 독립 평가 기관 Artificial Analysis의 종합 점수는 60점으로 Claude Opus 5.6, Claude Fable 5.2, GPT-6.3 Astra 다음입니다. 토큰값은 싸지만, 같은 설정에서 과제 하나를 끝내는 비용은 Claude Opus 5.6보다 높습니다.",
+	"publishedAt": "2027-01-01T03:52:07.427Z",
+	"updatedAt": "2027-01-01T03:11:57.193+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/0a1d61da3aa4765b98a11e5c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Grok 5가 만든 맨해튼, 공식 예고편 (SpaceX)",
+			"caption": [
+				{
+					"text": "Grok 5가 만든 맨해튼, 공식 예고편 (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일론 머스크의 SpaceX가 새 AI 모델 Grok 5를 베타로 공개했습니다. 독립 평가 기관 Artificial Analysis의 종합 점수가 이전 모델 Grok 4.7의 34점에서 60점으로 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude Opus 5.6(65점), Claude Fable 5.2(62점), GPT-6.3 Astra(61점) 다음인 4위입니다. Google의 Gemini 4 Neon은 59점입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 시간 12월 31일에 공개됐고, 지금은 월 200달러(약 27만 원)인 Ultra 구독자와 베타 신청이 승인된 사람만 쓸 수 있습니다. 영상은 Grok 5가 3D로 만든 뉴욕 맨해튼입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/2abc3c728e19ce5dbf1ad86f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI 모델 종합 점수 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "AI 모델 종합 점수 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "종합 점수는 코딩, 업무 문서, 과학 문제 등 9개 평가를 합친 결과입니다. 보고서와 분석 자료를 만드는 업무 평가(AA-Briefcase)에서는 Grok 5가 1위입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "모르는 문제에 '모른다'고 하지 않고 틀린 답을 내는 비율도 6%로 낮습니다. Claude Opus 5.6은 31%, GPT-6.3 Astra는 64%입니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/699c76c57834c4ddaa9db45f.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Grok 5의 분야별 점수 (SpaceX)",
+			"caption": [
+				{
+					"text": "Grok 5의 분야별 점수 (SpaceX)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "분야별로는 차이가 큽니다. SpaceX가 공개한 점수를 보면 전문가 수준의 추론 문제(HLE-Diamond)에서 Grok 5는 60.2%, Claude Opus 5.6은 75.9%입니다. 금융 조사도 Claude가 앞서고, 코딩은 GPT-6.3 Astra와 거의 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 연구 평가는 Grok 5가 1위입니다. 다만 Claude Opus 5.6은 24개 과제 중 4개를 거부해 0점을 받았습니다. Anthropic은 Opus 5.6부터 AI 모델 개발 연구를 제한하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/9e7c69c335fb632ae82b40ce.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "같은 설정에서 점수와 비용 (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "같은 설정에서 점수와 비용 (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "API 값은 100만 토큰(AI가 글을 읽는 단위)에 입력 2달러(약 2,700원), 출력 6달러(약 8,000원)입니다. Claude Opus 5.6의 절반 이하이고, 베타 기간에는 여기서 50%를 할인합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그런데 과제 하나를 끝내는 비용은 다릅니다. 같은 high 설정에서 Grok 5는 60점에 2.98달러, Claude Opus 5.6은 61점에 2.20달러입니다. 토큰값은 싸도 과제 하나에 쓰는 토큰이 Claude의 1.8배 정도이기 때문입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "베타 할인을 적용하면 Grok 5가 더 쌉니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/808072a70bc4720b6df924f1.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "샌프란시스코 레이싱 게임 (SpaceX)",
+			"caption": [
+				{
+					"text": "샌프란시스코 레이싱 게임 (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/d7632248e9d597469d5d5e50.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "샌프란시스코 시내를 달리는 레이싱 게임도 Grok 5가 만들었습니다. 도시 설계도와 상점 1만 1,000곳의 위치를 참고했고, 보조 AI(에이전트)를 350개 이상 지휘했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "맨해튼과 샌프란시스코는 베타 권한이 없어도 PC 브라우저에서 돌아다닐 수 있습니다. 컴퓨터 사양에 따라 실행되지 않을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "체험 주소: "
+				},
+				{
+					"text": "맨해튼",
+					"href": "https://the-manhattan-project-grok.com"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "샌프란시스코",
+					"href": "https://sf-racing-sigma.vercel.app"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/db0d81213f6f282cc5da9db7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "휴대폰 영상으로 만든 3D 사무실 (SpaceX)",
+			"caption": [
+				{
+					"text": "휴대폰 영상으로 만든 3D 사무실 (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/cc3ee44c49d8ac5165e08b83.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "82초 분량의 휴대폰 영상으로 사무실을 3D로 옮긴 데모입니다. 왼쪽이 실제 영상, 오른쪽이 Grok 5가 만든 3D입니다. 물건의 모양과 질감을 모두 새로 만들었고, 브라우저에서 실시간으로 볼 수 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "매장이나 사무실을 3D로 만들 때 휴대폰 촬영만으로 시작할 수 있을 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/f773591502a3f63e78f776fe.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "파쇄한 잡지 복원 (SpaceX)",
+			"caption": [
+				{
+					"text": "파쇄한 잡지 복원 (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/28226c3f63b252800cd332ac.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "조각 540개로 파쇄한 1923년 잡지도 되돌렸습니다. 화가 모네의 수련 그림을 다룬 두 쪽짜리 기사입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Grok 5가 짠 프로그램에 새로 파쇄한 조각을 넣었더니, 12초 만에 모든 조각을 제자리에 맞췄다고 합니다. 12월에는 GPT-6.3 Astra로 실제 파쇄 문서를 맞춘 사례도 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/c3335a53e387e14081e8dc3a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Starship 부스터 사진과 렌더링 (SpaceX)",
+			"caption": [
+				{
+					"text": "Starship 부스터 사진과 렌더링 (SpaceX)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SpaceX와 테슬라의 엔지니어링 평가도 공개했습니다. 재사용 로켓의 비행 제어를 설계할 때 SpaceX 엔지니어가 실제로 풀었던 문제에서, 같은 high 설정의 점수가 33.1%에서 94.8%로 올랐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테슬라 차량과 로봇의 소프트웨어를 다루는 평가에서는 85.3%로 Claude Opus 5.6(82.7%)과 GPT-6.3 Astra(82.0%)를 앞섰습니다. 두 평가 모두 회사가 만든 자체 테스트입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이미지는 Starship 부스터의 실제 사진과 Grok 5가 코드로 재현한 렌더링입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/45bac314d71e5aeba52181d9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "브라우저에서 실행되는 온실 (SpaceX)",
+			"caption": [
+				{
+					"text": "브라우저에서 실행되는 온실 (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/233a54ec19c756becd46a891.jpg"
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/d04124715ac7b5c26cac36c8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "칩에서 실리콘 원자까지 (SpaceX)",
+			"caption": [
+				{
+					"text": "칩에서 실리콘 원자까지 (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/5922db35e49dbf80dfc6a33a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "브라우저에서 실시간으로 실행되는 온실과, 반도체 칩 전체에서 실리콘 원자까지 내려가는 영상도 공개했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "온실은 외부 라이브러리 없이 3D 엔진부터 새로 만들었고, 분수의 물은 유체 시뮬레이션으로 계산했다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "학습에는 엔비디아 GPU 22만 개를 11일 동안 썼습니다. 모델 크기를 나타내는 매개변수는 1조 8,000억 개이고, 머스크는 두 배 크기인 3조 6,000억 개 모델도 학습하고 있다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공개 하루 전에는 SpaceX가 1년 넘게 Claude의 답변으로 Grok을 학습시켰다는 뉴욕타임스 보도가 나왔습니다. 머스크는 전체 학습량의 극히 일부라고 반박했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "정식 출시일은 아직 공개되지 않았습니다. API도 지금은 일부 기업만 쓸 수 있고, 안전성 평가를 자세히 담은 문서(모델 카드)는 앞으로 나올 예정입니다. 베타 신청은 grok.com/grok-5-beta에서 받고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Grok 4.7은 34점으로 선두권과 차이가 컸는데, 이제는 Claude, GPT, Gemini와 함께 검토할 만한 모델이 된 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "SpaceX 발표",
+					"href": "https://x.ai/news/grok-5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "개발자 문서",
+					"href": "https://docs.x.ai/developers/grok-5-beta"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/articles/grok-5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AA-Omniscience",
+					"href": "https://artificialanalysis.ai/evaluations/omniscience"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "FrontierRSI",
+					"href": "https://frontier-rsi.org/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Latent Space",
+					"href": "https://latent.space/p/ainews-grok-5/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Grok 5가 만든 맨해튼, 공식 예고편 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "AI 모델 종합 점수 (Artificial Analysis)",
+			"url": "/blog/2027-01-01-grok-5/2abc3c728e19ce5dbf1ad86f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Grok 5의 분야별 점수 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/699c76c57834c4ddaa9db45f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "같은 설정에서 점수와 비용 (Artificial Analysis)",
+			"url": "/blog/2027-01-01-grok-5/9e7c69c335fb632ae82b40ce.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "샌프란시스코 레이싱 게임 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/d7632248e9d597469d5d5e50.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "휴대폰 영상으로 만든 3D 사무실 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/cc3ee44c49d8ac5165e08b83.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "파쇄한 잡지 복원 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/28226c3f63b252800cd332ac.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Starship 부스터 사진과 렌더링 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/c3335a53e387e14081e8dc3a.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "브라우저에서 실행되는 온실 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/233a54ec19c756becd46a891.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "칩에서 실리콘 원자까지 (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/5922db35e49dbf80dfc6a33a.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2027-01-01-grok-5",
+		"bodySha256": "f5df99ab69938f4c9ab8231cdb640523e3b2d7153bc78991066569686e9dd598",
+		"source": "dashboard",
+		"savedAt": "2027-01-01T03:11:57.193+00:00"
+	}
+}
