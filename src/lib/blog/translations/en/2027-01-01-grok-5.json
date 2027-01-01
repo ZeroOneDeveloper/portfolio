@@ -1,0 +1,519 @@
+{
+	"slug": "2027-01-01-grok-5",
+	"title": "Musk's SpaceX releases Grok 5 in beta, moving up to fourth in an overall AI evaluation with a score of 60, up from 34",
+	"description": "Elon Musk's SpaceX has released its new AI model, Grok 5, in beta. Its overall score from the independent evaluator Artificial Analysis is 60, behind Claude Opus 5.6, Claude Fable 5.2 and GPT-6.3 Astra. Its token prices are low, but at the same setting it costs more than Claude Opus 5.6 to finish a task.",
+	"publishedAt": "2027-01-01T03:52:07.427Z",
+	"updatedAt": "2027-01-01T03:11:57.193+00:00",
+	"readingMinutes": 5,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/0a1d61da3aa4765b98a11e5c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Manhattan built by Grok 5, official trailer (SpaceX)",
+			"caption": [
+				{
+					"text": "Manhattan built by Grok 5, official trailer (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Elon Musk's SpaceX has released its new AI model, Grok 5, in beta. Its overall score from the independent evaluator Artificial Analysis rose to 60, from 34 for the previous model, Grok 4.7."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That puts it fourth, behind Claude Opus 5.6 (65), Claude Fable 5.2 (62) and GPT-6.3 Astra (61). Google's Gemini 4 Neon scored 59."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It was released on December 31, US time. For now, only subscribers to the $200-a-month Ultra plan and people whose beta applications have been approved can use it. The video shows New York's Manhattan, built in 3D by Grok 5."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/17cf68d44f8c0229f7a8f9b0-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Overall scores of AI models (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Overall scores of AI models (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The overall score combines nine evaluations, including coding, business documents and science problems. Grok 5 ranks first in AA-Briefcase, an evaluation of work tasks such as producing reports and analysis."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When it does not know the answer to a question, it gives a wrong answer instead of saying \"I don't know\" only 6% of the time. The rate is 31% for Claude Opus 5.6 and 64% for GPT-6.3 Astra."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/c0ee1ddf76fa00fd9c412ba2-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Grok 5 scores by field (SpaceX)",
+			"caption": [
+				{
+					"text": "Grok 5 scores by field (SpaceX)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Results vary widely by field. In the scores SpaceX published, Grok 5 gets 60.2% on expert-level reasoning problems (HLE-Diamond), while Claude Opus 5.6 gets 75.9%. Claude also leads in financial research, and in coding Grok 5 is nearly level with GPT-6.3 Astra."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Grok 5 ranks first in the AI research evaluation. However, Claude Opus 5.6 refused 4 of the 24 tasks and received zero points for them. Starting with Opus 5.6, Anthropic restricts research on AI model development."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/36c8d446dbf1d344b4d70435-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Score and cost at the same setting (Artificial Analysis)",
+			"caption": [
+				{
+					"text": "Score and cost at the same setting (Artificial Analysis)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The API costs $2 for input and $6 for output per million tokens (the units in which AI reads text). That is half the price of Claude Opus 5.6 or less, and a further 50% discount applies during the beta."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cost of finishing a task is a different story. At the same high setting, Grok 5 scores 60 at $2.98 per task, while Claude Opus 5.6 scores 61 at $2.20. Grok 5's tokens are cheaper, but it uses about 1.8 times as many per task as Claude."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "With the beta discount applied, Grok 5 is cheaper."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/808072a70bc4720b6df924f1.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "San Francisco racing game (SpaceX)",
+			"caption": [
+				{
+					"text": "San Francisco racing game (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/d7632248e9d597469d5d5e50.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Grok 5 also made a racing game set in downtown San Francisco. SpaceX says it drew on city plans and the locations of 11,000 shops, and directed more than 350 helper AIs (agents)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "You can explore Manhattan and San Francisco in a PC browser even without beta access. They may not run on some computers, depending on the specs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Try them here: "
+				},
+				{
+					"text": "Manhattan",
+					"href": "https://the-manhattan-project-grok.com"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "San Francisco",
+					"href": "https://sf-racing-sigma.vercel.app"
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/db0d81213f6f282cc5da9db7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "3D office built from phone video (SpaceX)",
+			"caption": [
+				{
+					"text": "3D office built from phone video (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/cc3ee44c49d8ac5165e08b83.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This demo recreates an office in 3D from 82 seconds of phone video. The real footage is on the left, and the 3D version made by Grok 5 is on the right. SpaceX says the shapes and textures of the objects were all created from scratch, and that the scene can be viewed in real time in a browser."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I think phone footage alone could be enough to start building a 3D version of a store or office."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/f773591502a3f63e78f776fe.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Reconstructing a shredded magazine (SpaceX)",
+			"caption": [
+				{
+					"text": "Reconstructing a shredded magazine (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/28226c3f63b252800cd332ac.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Grok 5 also restored a 1923 magazine that had been shredded into 540 pieces. It is a two-page article about Monet's water lily paintings."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SpaceX says that when newly shredded pieces were fed into the program Grok 5 wrote, it put every piece in its place in 12 seconds. In December, there was also a case of GPT-6.3 Astra being used to piece together real shredded documents."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-grok-5/c144020d6975535d2973546b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Starship booster, photo and rendering (SpaceX)",
+			"caption": [
+				{
+					"text": "Starship booster, photo and rendering (SpaceX)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SpaceX also published engineering evaluations from SpaceX and Tesla. On problems that SpaceX engineers actually solved when designing flight control for reusable rockets, the score at the same high setting rose from 33.1% to 94.8%."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In an evaluation covering software for Tesla's vehicles and robots, it scored 85.3%, ahead of Claude Opus 5.6 (82.7%) and GPT-6.3 Astra (82.0%). Both evaluations are in-house tests created by the companies."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The image shows a real photo of the Starship booster and a rendering that Grok 5 reproduced in code."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/45bac314d71e5aeba52181d9.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Greenhouse running in a browser (SpaceX)",
+			"caption": [
+				{
+					"text": "Greenhouse running in a browser (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/233a54ec19c756becd46a891.jpg"
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-grok-5/d04124715ac7b5c26cac36c8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From a chip down to silicon atoms (SpaceX)",
+			"caption": [
+				{
+					"text": "From a chip down to silicon atoms (SpaceX)"
+				}
+			],
+			"poster": "/blog/2027-01-01-grok-5/5922db35e49dbf80dfc6a33a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SpaceX also released a greenhouse that runs in real time in a browser, and a video that zooms from an entire semiconductor chip down to its silicon atoms."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "SpaceX says the greenhouse was built from scratch without external libraries, starting with the 3D engine, and that the water in the fountain was computed with a fluid simulation."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Training used 220,000 Nvidia GPUs for 11 days. The model has 1.8 trillion parameters, a measure of model size, and Musk says a model twice as large, with 3.6 trillion, is also being trained."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The day before the release, The New York Times reported that SpaceX had trained Grok on Claude's answers for more than a year. Musk countered that they made up only a tiny fraction of the total training."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The date of the full release has not been announced. The API is also limited to some companies for now, and the document detailing the safety evaluations (the model card) is still to come. Beta applications are open at grok.com/grok-5-beta."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At 34 points, Grok 4.7 was far behind the leading group. I think Grok 5 is now a model worth considering alongside Claude, GPT and Gemini."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "SpaceX announcement",
+					"href": "https://x.ai/news/grok-5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Developer documentation",
+					"href": "https://docs.x.ai/developers/grok-5-beta"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Artificial Analysis",
+					"href": "https://artificialanalysis.ai/articles/grok-5"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AA-Omniscience",
+					"href": "https://artificialanalysis.ai/evaluations/omniscience"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "FrontierRSI",
+					"href": "https://frontier-rsi.org/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "9to5Mac",
+					"href": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Latent Space",
+					"href": "https://latent.space/p/ainews-grok-5/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Manhattan built by Grok 5, official trailer (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/d94ae21dbdd0aff87fff6166.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Overall scores of AI models (Artificial Analysis)",
+			"url": "/blog/2027-01-01-grok-5/2abc3c728e19ce5dbf1ad86f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Grok 5 scores by field (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/699c76c57834c4ddaa9db45f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Score and cost at the same setting (Artificial Analysis)",
+			"url": "/blog/2027-01-01-grok-5/9e7c69c335fb632ae82b40ce.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "San Francisco racing game (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/d7632248e9d597469d5d5e50.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "3D office built from phone video (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/cc3ee44c49d8ac5165e08b83.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Reconstructing a shredded magazine (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/28226c3f63b252800cd332ac.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Starship booster, photo and rendering (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/c3335a53e387e14081e8dc3a.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Greenhouse running in a browser (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/233a54ec19c756becd46a891.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "From a chip down to silicon atoms (SpaceX)",
+			"url": "/blog/2027-01-01-grok-5/5922db35e49dbf80dfc6a33a.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-01-grok-5",
+	"sourceSha256": "f90243a7fc6e5cbb741bc72d4c0cb9b4a090c45a4e9bacba490de47682cd8cec",
+	"sourceUpdatedAt": "2027-01-01T03:11:57.193+00:00",
+	"translationPublishedAt": "2027-01-01T04:04:50.300Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-01T04:04:50.300Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-01T04:05:09.731Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-01-grok-5/2abc3c728e19ce5dbf1ad86f.png",
+				"translated": "/blog/2027-01-01-grok-5/17cf68d44f8c0229f7a8f9b0-en.png",
+				"sourceSha256": "2abc3c728e19ce5dbf1ad86f04e42e8be51f15ccc187d09118798dc875a8d057",
+				"translatedSha256": "17cf68d44f8c0229f7a8f9b0ce5019532166e15019e68f84a15b4aaa27496ab4"
+			},
+			{
+				"source": "/blog/2027-01-01-grok-5/699c76c57834c4ddaa9db45f.png",
+				"translated": "/blog/2027-01-01-grok-5/c0ee1ddf76fa00fd9c412ba2-en.png",
+				"sourceSha256": "699c76c57834c4ddaa9db45f7810ad62797789956ba66556e65faf09330e9dd1",
+				"translatedSha256": "c0ee1ddf76fa00fd9c412ba257bac7c3b65d8a993a0df7be94acc3c9b874c236"
+			},
+			{
+				"source": "/blog/2027-01-01-grok-5/9e7c69c335fb632ae82b40ce.png",
+				"translated": "/blog/2027-01-01-grok-5/36c8d446dbf1d344b4d70435-en.png",
+				"sourceSha256": "9e7c69c335fb632ae82b40ceba326b327fb2c533e57ca0dc5157723643018fdc",
+				"translatedSha256": "36c8d446dbf1d344b4d70435f6c0f5811e951f1d8e7481793dd6badfe22dc34d"
+			},
+			{
+				"source": "/blog/2027-01-01-grok-5/c3335a53e387e14081e8dc3a.png",
+				"translated": "/blog/2027-01-01-grok-5/c144020d6975535d2973546b-en.png",
+				"sourceSha256": "c3335a53e387e14081e8dc3a21c9de5c8efb1337bf4fafa24ecb2ac6adf597fe",
+				"translatedSha256": "c144020d6975535d2973546bbba4103e9174f2ca8f5933b8670bee392cf9fd44"
+			}
+		]
+	}
+}
