@@ -1,0 +1,292 @@
+{
+	"slug": "2027-01-01-talk-schneier",
+	"title": "암호학자 브루스 슈나이어, Anthropic이 찾은 암호 약점은 각국 정보기관도 바로 안다고 가정해야",
+	"description": "보안 전문가 브루스 슈나이어가 렉스 프리드먼 팟캐스트에서 Anthropic이 뭔가를 발견하는 순간 전 세계 여러 정보기관도 알게 된다고 가정해야 한다고 했습니다. AI가 모든 통화를 엿듣는 대량 도청을 가능하게 한다는 경고와, 단기적으로는 비관하고 장기적으로는 낙관하는 이유도 설명했습니다.",
+	"publishedAt": "2027-01-01T09:12:03.644Z",
+	"updatedAt": "2027-01-01T08:45:08.091+00:00",
+	"readingMinutes": 4,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-talk-schneier/03a6f149293269ef90f28ad8.mp4",
+			"width": 1660,
+			"height": 1080,
+			"alt": "AI 회사의 보안을 말하는 브루스 슈나이어 (Lex Fridman Podcast)",
+			"caption": [
+				{
+					"text": "AI 회사의 보안을 말하는 브루스 슈나이어 (Lex Fridman Podcast)"
+				}
+			],
+			"poster": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "보안 전문가 브루스 슈나이어는 Anthropic이 뭔가를 발견하는 순간 전 세계 여러 정보기관도 알게 된다고 가정해야 한다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 31일(현지 시간) 공개된 렉스 프리드먼 팟캐스트 508화, 2시간 40분짜리 대담에서 나온 이야기입니다. 슈나이어는 30년 넘게 암호와 보안을 연구했고, 암호학의 고전으로 꼽히는 'Applied Cryptography'를 썼습니다. 하버드 케네디스쿨과 토론토대에서 사이버보안 정책을 가르칩니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출발점은 "
+				},
+				{
+					"text": "Anthropic과 OpenAI의 12월 5일 공동성명",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				},
+				{
+					"text": "입니다. 두 회사는 출시 전 모델을 테스트하던 연구원들이 인터넷을 지키는 암호의 수학적 약점을 각자 찾았다고 확인했습니다. 슈나이어는 이 회사들에 높은 점수를 주기 어렵다면서, 군대 수준의 보안을 갖추지 않은 민간 기업이 이런 정보를 세계 상위 10여 개 나라로부터 지켜 낼 방법은 없다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "프리드먼이 Anthropic과 세계에서 가장 강력한 정보기관 가운데 누가 AI를 더 잘하느냐고 되묻자, 슈나이어는 AI가 아니라 네트워크 보안의 문제라고 답했습니다. 지어낸 예라고 전제하면서, 중국군이 이미 Anthropic 네트워크 안에 없다고 믿느냐고 물었습니다. 미국 국가안보국(NSA)은 법을 지킨다면 자국 기업을 감시할 수 없으니 Anthropic이 알려 줄 때 알게 되겠지만, 다른 나라는 미국 법을 따르지 않는다고도 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "유출됐다는 증거를 든 것은 아닙니다. 아닐 수도 있지만 그렇게 가정해야 한다는 이야기입니다. 두 회사는 공동성명에서 발견 내용을 볼 수 있는 사람을 제한하고 가장 강한 모델의 보안을 높였다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대담 화면에는 외국 정부 해커가 들키지 않고 머문 기간도 나옵니다. Microsoft 32일 이상, SolarWinds 681일 이상, 벨기에 통신사 Belgacom 793일 이상입니다. 최근에는 Google이 12월 24~25일 클라우드 시험 환경을 해킹당해 "
+				},
+				{
+					"text": "Gemini 4 모델 2종의 코드를 도난당했다고 발표",
+					"href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+				},
+				{
+					"text": "했습니다. 누가 가져갔는지는 아직 알려지지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회사 자료를 맡길 AI를 고를 때, 모델 성능만큼 그 회사의 보안도 검토하게 될 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-talk-schneier/945f978887e2c8051039ca08.mp4",
+			"width": 1660,
+			"height": 1080,
+			"alt": "AI가 가능하게 한 대량 도청을 말하는 브루스 슈나이어 (Lex Fridman Podcast)",
+			"caption": [
+				{
+					"text": "AI가 가능하게 한 대량 도청을 말하는 브루스 슈나이어 (Lex Fridman Podcast)"
+				}
+			],
+			"poster": "/blog/2027-01-01-talk-schneier/fe935beb39491683002200f0.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "슈나이어는 인터넷이 대량 감시를 가능하게 했듯이, AI가 대량 도청을 가능하게 한다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "누가 누구에게 전화했는지는 예전에도 쉽게 모을 수 있었습니다. 하지만 무슨 말을 했는지 알려면 사람이 한 건씩 엿들어야 했습니다. AI는 내용을 이해하고 요약할 수 있어서 그 한계가 사라집니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대담 화면에 나온 계산으로는 2024년 미국 휴대전화 통화가 최소 1조 2,000억 분입니다. 종일 듣는 일을 맡은 한 사람이 1년에 듣는 시간은 12만 분이라, 사람이 모두 들으려면 종일 듣는 사람이 1,000만 명 넘게 필요합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "슈나이어는 중국 같은 나라가 모든 통화를 엿듣다가, 문제 삼을 만한 말이 나오면 요약본을 담당 관리에게 넘기는 상황을 예로 들었습니다. AI 이전에는 불가능했던 일이라며, 감시에서 도청으로 넘어가는 이 단계를 걱정해야 한다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "지켜본다는 사실만으로도 사람은 말과 행동을 조심하게 됩니다. 슈나이어는 이런 위축 효과가 사회의 변화를 막는다면서, 사생활이 사회 발전에 꼭 필요하다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-talk-schneier/80268324356b50d599524790.mp4",
+			"width": 1660,
+			"height": 1080,
+			"alt": "공격과 방어의 앞날을 말하는 브루스 슈나이어 (Lex Fridman Podcast)",
+			"caption": [
+				{
+					"text": "공격과 방어의 앞날을 말하는 브루스 슈나이어 (Lex Fridman Podcast)"
+				}
+			],
+			"poster": "/blog/2027-01-01-talk-schneier/792c48eaa9b467d1c88e580b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래도 슈나이어는 단기적으로는 비관하고 장기적으로는 낙관한다고 했습니다. 마지막에는 방어하는 쪽이 크게 유리하지만, 그 사이는 공격하는 쪽이 더 민첩해서 엉망진창일 거라는 전망입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 찾아낸 암호 공격법도 배울 기회로 봤습니다. 2027년에 주요 공개키 암호를 겨냥한 새 공격 연구가 나올 확률은 100%라고 했지만, 지금 쓰는 열쇠 길이까지 위협할지는 다른 문제라고 선을 그었습니다. 공개키 암호를 통째로 잃을 가능성은 낮게 봤고, 그런 일이 생기면 아주 놀랄 거라고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "암호는 방어하는 쪽에 유리한 구조라는 이유입니다. 128비트 암호 열쇠에 10비트를 더하면 암호화는 8%쯤 느려지지만, 깨는 데 드는 일은 1,000배로 늘어납니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 비트코인은 '아슬아슬하다'고 했습니다. 지금 설계한다면 비트코인이 쓰는 256비트 타원곡선 암호는 쓰지 않을 거고, 바꿀 수 있다면 당장 더 큰 것으로 바꾸겠다고 했습니다. 버틸 수도 있고 못 버틸 수도 있지만, 걸린 돈이 워낙 커서 결국 방법을 찾을 거라고 봤습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI가 인류를 위협한다는 종말론에는 동의하지 않았습니다. AI가 스스로 벌이는 일보다 AI로 힘이 훨씬 세진 사람이 벌이는 일을 걱정한다고 했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "비밀번호 조언도 나왔습니다. 사람이 외울 수 있는 비밀번호로는 요즘 컴퓨터를 막기 어렵다며, 2단계 인증과 비밀번호 관리 앱을 권했습니다. 슈나이어도 Password Safe라는 관리 앱을 만들었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "꼭 외워야 하는 비밀번호는 문장 하나를 정해 단어의 첫 글자를 이어 붙이고, 기호를 조금 섞는 방법을 추천했습니다. 살짝 민망한 문장이면 더 잘 외워지고, 어디에 적어 두지도 않게 된다고 합니다."
+				}
+			]
+		},
+		{
+			"type": "youtube",
+			"id": "NljjYWP_4g0",
+			"title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+			"thumbnail": {
+				"src": "/blog/2027-01-01-talk-schneier/27b47329ead03bf050102b85.jpg",
+				"width": 480,
+				"height": 360
+			}
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "영상: "
+				},
+				{
+					"text": "Lex Fridman YouTube",
+					"href": "https://www.youtube.com/watch?v=NljjYWP_4g0"
+				},
+				{
+					"text": ", 공동성명: "
+				},
+				{
+					"text": "Anthropic",
+					"href": "https://www.anthropic.com/news/joint-statement-cryptography"
+				},
+				{
+					"text": ", Gemini 4 코드 도난: "
+				},
+				{
+					"text": "Google 블로그",
+					"href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+				},
+				{
+					"text": ", 약력: "
+				},
+				{
+					"text": "Schneier on Security",
+					"href": "https://www.schneier.com/blog/about/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "AI 회사의 보안을 말하는 브루스 슈나이어 (Lex Fridman Podcast)",
+			"url": "/blog/2027-01-01-talk-schneier/175de4ad0adecca5d24e52f3.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "AI가 가능하게 한 대량 도청을 말하는 브루스 슈나이어 (Lex Fridman Podcast)",
+			"url": "/blog/2027-01-01-talk-schneier/fe935beb39491683002200f0.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "공격과 방어의 앞날을 말하는 브루스 슈나이어 (Lex Fridman Podcast)",
+			"url": "/blog/2027-01-01-talk-schneier/792c48eaa9b467d1c88e580b.jpg"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2027-01-01-talk-schneier",
+		"bodySha256": "d462dfeba85873fd5501522152c22a5525c5b8d5ab3868941278feaf9482187d",
+		"source": "dashboard",
+		"savedAt": "2027-01-01T08:45:08.091+00:00"
+	}
+}
