@@ -1,0 +1,262 @@
+{
+	"slug": "2026-12-31-ai-policy-2027",
+	"title": "South Korea to subsidize AI subscriptions for creators in six fields, including video and webtoons, from the first half of 2027",
+	"description": "From the first half of 2027, the South Korean government will subsidize AI tool subscriptions for creators and content companies in six fields, including video, webtoons and publishing. This post also covers what you can try right away, such as online AI training that takes more people from January and an AI guide at Gyeongbokgung Palace.",
+	"publishedAt": "2027-01-01T11:22:05.835Z",
+	"updatedAt": "2026-12-31T10:39:17.578862+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2026-12-31-ai-policy-2027/cf88860a151c682933ca3171.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2026-12-31-ai-policy-2027/cf88860a151c682933ca3171.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-policy-2027/06e3b62c8d43431564d40215-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI subscription support for creators (Ministry of Culture, Sports and Tourism)",
+			"caption": [
+				{
+					"text": "AI subscription support for creators (Ministry of Culture, Sports and Tourism)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From the first half of 2027, individual creators and content companies in Korea that make videos, webtoons and other content can get government support for their AI subscriptions."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The government announced this on December 31 as it published a booklet of policies that change in the new year. Until now, the program provided ₩7.5 billion and covered only companies that produce or distribute games."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "From 2027, it expands to six fields in all: video, film, webtoons, animation, characters and publishing. The budget also rises to ₩14.9 billion."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The support will cover about 1,100 companies and 900 creative works. The amount will vary by company size and by work."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The program subsidizes subscriptions so that creators and companies can choose for themselves the AI tools they need to produce content. It also encourages them to share the prompts and work processes they used."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Music, however, is not among the supported fields. The amount each person will receive and the specific application process have not been released yet either."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-policy-2027/b10328e48d90f69fd79f8d5e-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "AI training and job support (Ministry of Finance and Economy)",
+			"caption": [
+				{
+					"text": "AI training and job support (Ministry of Finance and Economy)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Support that people in Korea apply for themselves, to learn AI or find a job, also changes from January 1."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The National Tomorrow Learning Card program, which supports online training in generative AI and coding, will expand from 66,600 to 100,000 people a year. Participants can use an additional ₩500,000 over one year, separate from the existing limit. They pay only 10% of the cost themselves. Some people, such as civil servants and employees of large companies, are not eligible."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Another program starts the same day. It pays companies up to ₩2.25 million a month toward labor costs when they hire unemployed young people who have completed government AI training. In 2027, it will cover 1,000 young people."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2026-12-31-ai-policy-2027/db774d79be7cbc211d9308a4-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Public AI services coming in 2027 (Ministry of Finance and Economy)",
+			"caption": [
+				{
+					"text": "Public AI services coming in 2027 (Ministry of Finance and Economy)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Public AI services that anyone in Korea can use are also on the way."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "At Gyeongbokgung Palace, a pilot of the \"AI National Heritage Guide\" began on December 30. Scan the QR code on an information banner with your smartphone, and you can hear explanations of the palace buildings that follow your route, even if you miss the scheduled guided tours. It supports four languages, including Korean. From April 2027, it will expand to Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The Gyeongbokgung guide is one of 10 everyday AI services the government is preparing. Others, including grocery price comparison, tax advice, guidance on police civil services and commercial area analysis for small business owners, will roll out in stages from June 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI legal search will also come to the Korean Law Information Center in July 2027."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Even if you don't know the legal terms, you can ask a question in everyday language, and the AI will summarize the relevant laws and court precedents. If you ask, \"When can I receive my wages and severance pay after leaving a job?\", it shows a summary saying they must be paid within 14 days, along with the laws it is based on. The AI's answers are checked against the original text of the law, and a direct link to that text is provided."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "For the creator subscription support, we will have to wait for detailed guidance ahead of its launch in the first half of 2027. But I think the online AI training that expands from January and the Gyeongbokgung AI guide now in its pilot are worth looking into right away."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Ministry of Finance and Economy, \"What Changes from 2027\"",
+					"href": "https://whatsnew.mofe.go.kr"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261230_0003930146"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Financial News",
+					"href": "https://www.fnnews.com/news/202612310921356603"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "AI subscription support for creators (Ministry of Culture, Sports and Tourism)",
+			"url": "/blog/2026-12-31-ai-policy-2027/cf88860a151c682933ca3171.png"
+		},
+		{
+			"kind": "png",
+			"caption": "AI training and job support (Ministry of Finance and Economy)",
+			"url": "/blog/2026-12-31-ai-policy-2027/79660d3edb670fe7ddd48f4f.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Public AI services coming in 2027 (Ministry of Finance and Economy)",
+			"url": "/blog/2026-12-31-ai-policy-2027/ff8437630a2dce1c58f102c5.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2026-12-31-ai-policy-2027",
+	"sourceSha256": "e476defe7293a17e2034e99930722670bd0b82bbe1ef253a5f24b9d82402b033",
+	"sourceUpdatedAt": "2026-12-31T10:39:17.578862+00:00",
+	"translationPublishedAt": "2027-01-01T11:25:27.883Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-01T11:25:27.883Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-01T11:25:52.824Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2026-12-31-ai-policy-2027/cf88860a151c682933ca3171.png",
+				"translated": "/blog/2026-12-31-ai-policy-2027/06e3b62c8d43431564d40215-en.png",
+				"sourceSha256": "cf88860a151c682933ca31713fdebcd7e8967cbed7d0526c416547c5700c0e91",
+				"translatedSha256": "06e3b62c8d43431564d402159d3e536463b13771276442e70dca8b4ad04b6e8e"
+			},
+			{
+				"source": "/blog/2026-12-31-ai-policy-2027/79660d3edb670fe7ddd48f4f.png",
+				"translated": "/blog/2026-12-31-ai-policy-2027/b10328e48d90f69fd79f8d5e-en.png",
+				"sourceSha256": "79660d3edb670fe7ddd48f4fcfbaeb9eb29e0b954934241feca7ded68924e3c3",
+				"translatedSha256": "b10328e48d90f69fd79f8d5e37a6e5baeba05cf5b787bfb2dfad1666601b2448"
+			},
+			{
+				"source": "/blog/2026-12-31-ai-policy-2027/ff8437630a2dce1c58f102c5.png",
+				"translated": "/blog/2026-12-31-ai-policy-2027/db774d79be7cbc211d9308a4-en.png",
+				"sourceSha256": "ff8437630a2dce1c58f102c51f9e70eca25c494c082c3179d738721e34cebe51",
+				"translatedSha256": "db774d79be7cbc211d9308a45b0f9bc1753342a787cb67bca8f63f089702c6cf"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
