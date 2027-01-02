@@ -1,0 +1,292 @@
+{
+	"slug": "2027-01-01-optimus-gen3",
+	"title": "Tesla unveils third-generation Optimus robot, with two playing soccer and carrying a sofa together without remote control",
+	"description": "Tesla has unveiled the third generation of its humanoid robot Optimus. Two of the robots play one-on-one soccer and carry a three-seat sofa together. The target for supplying outside companies is the end of 2027.",
+	"publishedAt": "2027-01-02T10:02:07.310Z",
+	"updatedAt": "2027-01-01T12:15:59.469+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/4a299227548402ba62c0abf7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Third-generation Optimus robots playing one-on-one soccer (Tesla)",
+			"caption": [
+				{
+					"text": "Third-generation Optimus robots playing one-on-one soccer (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 31, Tesla unveiled the third generation of its humanoid robot Optimus. Two of the robots play one-on-one soccer on a grass field."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "They dribble, jostle for the ball and even pull off a nutmeg, slipping the ball between the opponent's legs. Tesla said every movement was done without remote control, using only the cameras and AI computer on the robot."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It comes three years after the second generation in December 2023. It is not a product on sale yet, and the target for supplying outside companies is the end of 2027."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/2e0193bb7f3cfcbe3109d7fa.mp4",
+			"width": 1920,
+			"height": 1012,
+			"alt": "The last two goals of the match (Tesla)",
+			"caption": [
+				{
+					"text": "The last two goals of the match (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/56b48e6b295fecd86ff7f550.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tesla also posted a separate video of the match that runs for three minutes without a cut. The score is 4-1, and the last two goals come 10 seconds apart just before the end."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Elon Musk predicted that Optimus will be able to play soccer at the level of a world-class player in about a year."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/e0bd07e68c9f79924e2424e8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Two Optimus robots carrying a sofa together (Tesla)",
+			"caption": [
+				{
+					"text": "Two Optimus robots carrying a sofa together (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/7563e0c1dd346cfeea5c652a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Inside a factory, two robots hold a three-seat sofa from either end and walk with it. After setting it down, they swap places, bend their knees and lift it again."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Tesla plans to put the robots to work first at physically demanding sites such as manufacturing and construction, with homes coming after that."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/85a28597e2d9460f29067806.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Picking up a dropped apple and packing items from a shelf (Tesla)",
+			"caption": [
+				{
+					"text": "Picking up a dropped apple and packing items from a shelf (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/1c0d23e118bf752bbc9860d9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The footage also shows a mistake. When an engineer drops an apple on the floor, the robot bends down to pick it up. It misses once, then adjusts its posture and picks it up on the next try."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Next, it picks items from a shelf and packs them into a box. This is a common task at many companies, but Tesla's engineers say there is still work to do. So the robots practice the same task over and over at a training facility called Optimus Academy."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-optimus-gen3/0459c7f65285856c2517eb37-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Timeline for the third-generation Optimus (based on Tesla's announcements)",
+			"caption": [
+				{
+					"text": "Timeline for the third-generation Optimus (based on Tesla's announcements)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "There are a few points to weigh. The absence of remote control is Tesla's own account. No outside verification is known so far, nor is it known how many attempts the scenes took. At an event in October 2024, there was controversy over employees remotely controlling some of the robots."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The schedule has slipped before, too. The third generation was originally due to be unveiled in the first quarter of 2026. Initial production began in October, but reaching the target of 20,000 units a week is expected to take more than a year. The height, weight and price have not been disclosed yet."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In December, US robotics company Figure also unveiled a facility where 400 humanoid robots practice washing dishes around the clock. At CES 2027, which opens on January 6, Samsung Electronics will also unveil its first humanoid robot (Newsis)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The soccer is the flashiest part, but I was more impressed by the scene where the robot misses the apple and then picks it up again. In the workplace, I think the ability to recover on your own matters as much as not making mistakes."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Tesla, Optimus Gen 3",
+					"href": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tesla, Optimus Soccer Match",
+					"href": "https://www.youtube.com/watch?v=KdCq9suNQmk"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TECHi",
+					"href": "https://www.techi.com/tesla-optimus-gen-3-video-outside-customers-2027/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Not a Tesla App",
+					"href": "https://www.notateslaapp.com/news/4866/tesla-optimus-delivery-late-2027-hands-ai-problems"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsclaim",
+					"href": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089660"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Newsis",
+					"href": "https://www.newsis.com/view/NISX20261231_0003931684"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Third-generation Optimus robots playing one-on-one soccer (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "The last two goals of the match (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/56b48e6b295fecd86ff7f550.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Two Optimus robots carrying a sofa together (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/7563e0c1dd346cfeea5c652a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Picking up a dropped apple and packing items from a shelf (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/1c0d23e118bf752bbc9860d9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Timeline for the third-generation Optimus (based on Tesla's announcements)",
+			"url": "/blog/2027-01-01-optimus-gen3/2418d4df499f5311c8131c1c.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-01-optimus-gen3",
+	"sourceSha256": "00a7b2e61f74ebc06e5dca7c556f5e5f41d92100299d8e873e3352c409101262",
+	"sourceUpdatedAt": "2027-01-01T12:15:59.469+00:00",
+	"translationPublishedAt": "2027-01-02T10:07:49.996Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-02T10:07:49.996Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-02T10:08:15.139Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-01-optimus-gen3/2418d4df499f5311c8131c1c.png",
+				"translated": "/blog/2027-01-01-optimus-gen3/0459c7f65285856c2517eb37-en.png",
+				"sourceSha256": "2418d4df499f5311c8131c1c88aed1f7a435140224306b09425975742a6b0a29",
+				"translatedSha256": "0459c7f65285856c2517eb370d70812c6599835c146f1dfe5dbe04bae2acd66d"
+			}
+		]
+	}
+}
