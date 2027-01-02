@@ -1,0 +1,264 @@
+{
+	"slug": "2027-01-02-pewdiepie-ajax",
+	"title": "YouTuber PewDiePie, with 109 million subscribers, trains an AI called Ajax and releases it for free, with a 7GB version that runs on personal computers",
+	"description": "YouTuber PewDiePie has released Ajax, a free AI that runs on personal computers. Further training of an open-source model from Alibaba raised its score from 26.2 to 54.7 in PewDiePie's own evaluation. This post covers the hardware it needs, its limits, and how PewDiePie's OpenAI account came to be suspended.",
+	"publishedAt": "2027-01-02T12:52:06.756Z",
+	"updatedAt": "2027-01-02T12:18:42.301+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-02-pewdiepie-ajax/e58b9f9dba2e0990ef65a970.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-02-pewdiepie-ajax/e58b9f9dba2e0990ef65a970.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-02-pewdiepie-ajax/4d3f1aab73eda9c2ab28f904.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "From the Ajax release video (PewDiePie)",
+			"caption": [
+				{
+					"text": "From the Ajax release video (PewDiePie)"
+				}
+			],
+			"poster": "/blog/2027-01-02-pewdiepie-ajax/e58b9f9dba2e0990ef65a970.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "PewDiePie, the YouTuber with 109 million subscribers, has personally trained an AI called Ajax and released it for free."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It runs on a personal computer, not on a server. The smallest version is a 7GB download and runs on Macs and most graphics cards. Conversations and files are also stored on the computer."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The release video, posted on January 1 Korean time, passed 4.3 million views in less than two days."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-pewdiepie-ajax/5e9be709d5c31b9b64b036ec-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Scores of the original model and Ajax (PewDiePie)",
+			"caption": [
+				{
+					"text": "Scores of the original model and Ajax (PewDiePie)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ajax was not built from scratch. It is Qwen 3.5 9B, an open-source model from Alibaba, with further training for web search and computer tasks. PewDiePie also said that 99.99% of it came from Qwen."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On GAIA, an evaluation that uses tools such as search to solve real-life questions, the score rose from 26.2 to 54.7. Nearly half of the gain came from changing the program that runs the AI, and the rest came from training. All of these results were measured by PewDiePie."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-pewdiepie-ajax/ff2e5484734b41ae698463ce-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Ajax versions by size and required hardware (Odysseus)",
+			"caption": [
+				{
+					"text": "Ajax versions by size and required hardware (Odysseus)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Using Ajax requires Odysseus, a free program made by PewDiePie. It recommends a version that fits the computer's specs, then handles the download and launch."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The 7GB version scored 49.7 in a single GAIA run, 5 points lower than the largest version. On a Mac with 16GB of memory, the Mac-only 8GB version requires closing every other app."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ajax can be used commercially, and there is no usage fee. However, installing Odysseus requires typing commands. PewDiePie also acknowledged that installation is too difficult right now."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-02-pewdiepie-ajax/e1b281f113ea0104ce96501a.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "PewDiePie showing the OpenAI account suspension notice (PewDiePie)",
+			"caption": [
+				{
+					"text": "PewDiePie showing the OpenAI account suspension notice (PewDiePie)"
+				}
+			],
+			"poster": "/blog/2027-01-02-pewdiepie-ajax/8eb98c58708d74803f811b8d.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "During development, PewDiePie's OpenAI account was suspended several times. It was suspended for \"distillation\" after an attempt to decode the hidden reasoning of an OpenAI model, and PewDiePie says at least 12 more suspensions followed. Distillation means using another AI's answers as training data."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Of the 5,360 examples in the final training data, 98% are problems solved by DeepSeek V4 Flash, an open-source model from China."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Ajax is also an AI with its ability to refuse requests removed. PewDiePie said it will answer anything you ask, and called releasing the model a terrible idea while expressing trust in viewers. PewDiePie also said that it makes up many answers, so they need to be checked with a search."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I find it impressive that a YouTuber who professed not to know what they were doing used an open-source model to complete an AI suited to their own work. I think more people will also choose an AI because it runs on their own computer, rather than for its performance."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Ajax release page",
+					"href": "https://data.pewdiepie.com/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Release video",
+					"href": "https://www.youtube.com/watch?v=49tQU4oochw"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Hugging Face model card",
+					"href": "https://huggingface.co/pewdsiepie/Ajax-9B"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "7GB version details",
+					"href": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Odysseus installation guide",
+					"href": "https://github.com/odysseus-dev/odysseus/blob/main/website/setup.md"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "From the Ajax release video (PewDiePie)",
+			"url": "/blog/2027-01-02-pewdiepie-ajax/e58b9f9dba2e0990ef65a970.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Scores of the original model and Ajax (PewDiePie)",
+			"url": "/blog/2027-01-02-pewdiepie-ajax/4636788c015e86a443e27448.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Ajax versions by size and required hardware (Odysseus)",
+			"url": "/blog/2027-01-02-pewdiepie-ajax/0b6929c151a1364053ffe910.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "PewDiePie showing the OpenAI account suspension notice (PewDiePie)",
+			"url": "/blog/2027-01-02-pewdiepie-ajax/8eb98c58708d74803f811b8d.jpg"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-02-pewdiepie-ajax",
+	"sourceSha256": "46e4ec4db5a0b3b299291ba43702f3ef9c65000da951df2b1b46f4ea1c740c3d",
+	"sourceUpdatedAt": "2027-01-02T12:18:42.301+00:00",
+	"translationPublishedAt": "2027-01-02T12:55:36.658Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-02T12:55:36.658Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-02T12:56:04.619Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-02-pewdiepie-ajax/4636788c015e86a443e27448.png",
+				"translated": "/blog/2027-01-02-pewdiepie-ajax/5e9be709d5c31b9b64b036ec-en.png",
+				"sourceSha256": "4636788c015e86a443e2744801f8677853b8ee05a8f1260a08ee22cc24afadea",
+				"translatedSha256": "5e9be709d5c31b9b64b036ec4cd0f08e4e490bfc27a494ace4aaf94b60a48e80"
+			},
+			{
+				"source": "/blog/2027-01-02-pewdiepie-ajax/0b6929c151a1364053ffe910.png",
+				"translated": "/blog/2027-01-02-pewdiepie-ajax/ff2e5484734b41ae698463ce-en.png",
+				"sourceSha256": "0b6929c151a1364053ffe910f84d75548cb37f9fec3cc2482340bb1498857ae2",
+				"translatedSha256": "ff2e5484734b41ae698463ceef4d7dd6fc1be59680bc7f68445fe27a04427b61"
+			}
+		]
+	}
+}
