@@ -1,0 +1,305 @@
+{
+	"slug": "2027-01-02-plaud-breach",
+	"title": "AI 녹음기 Plaud 클라우드 해킹, 일부 고객의 녹음과 녹취록, AI 요약까지 열람, 안내는 16일 뒤",
+	"description": "AI 녹음기 Plaud의 클라우드에 무단 접근이 발생해 일부 고객의 녹음 파일과 녹취록, AI 요약이 열람됐습니다. 피해 고객 수는 공개되지 않았습니다. 피해 여부를 확인하는 방법과 앱에서 확인할 설정을 담았습니다.",
+	"publishedAt": "2027-01-02T09:02:04.015Z",
+	"updatedAt": "2027-01-02T00:16:13.602+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Plaud 해킹에서 공개된 것과 공개되지 않은 것 (Plaud 공지)",
+			"caption": [
+				{
+					"text": "Plaud 해킹에서 공개된 것과 공개되지 않은 것 (Plaud 공지)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 녹음기 Plaud의 클라우드가 해킹돼 일부 고객의 녹음 파일과 녹취록, AI 요약이 열람됐습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud는 12월 15일에 무단 접근 가능성을 발견했고, 31일에 피해 고객을 확인해 이메일로 알리기 시작했습니다. 발견부터 안내까지 16일이 걸렸습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "피해를 입은 고객 수는 아직 공개되지 않았습니다. 미국 IT 매체 The Verge가 직접 물었지만 Plaud는 답변을 거절했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-02-plaud-breach/ba68dcc6bb5aa8f01a401e84.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Plaud Note Pro 소개 영상 (Plaud)",
+			"caption": [
+				{
+					"text": "Plaud Note Pro 소개 영상 (Plaud)"
+				}
+			],
+			"poster": "/blog/2027-01-02-plaud-breach/8744c91863d8f28bda18be55.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud는 신용카드 크기의 기기로 회의나 통화를 녹음하면 AI가 글로 옮기고 요약해 주는 서비스입니다. 전 세계 이용자가 300만 명이 넘고, 국내에서도 정식으로 판매합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "열람된 정보는 사람마다 다릅니다. Plaud는 기기 자체는 안전하고, 열람된 정보가 악용된 증거는 지금까지 확인되지 않았다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/761433b55e6e155313e1bc5e.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "12월 31일 공지의 피해 내용 (Plaud)",
+			"caption": [
+				{
+					"text": "12월 31일 공지의 피해 내용 (Plaud)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "피해 여부는 no-reply@plaud.ai에서 보내는 이메일로 알 수 있습니다. 여러 번에 나눠 보내는 중이라, 메일을 받지 못했다고 해서 피해가 없다는 뜻은 아닙니다. 팀 요금제는 관리자에게 안내합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "어떤 파일이 열람됐는지는 아직 알 수 없습니다. Plaud는 앱에서 파일별로 확인하는 기능을 준비하고 있습니다. 비밀번호나 인증번호를 묻는 메일은 사칭입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공지는 영어와 일본어로만 올라와 있고, 한국 이용자가 포함됐는지는 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/44f4b90a966407ca9626002a.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "계정별 녹음 보관 위치 (Plaud)",
+			"caption": [
+				{
+					"text": "계정별 녹음 보관 위치 (Plaud)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "먼저 확인할 설정은 녹음을 클라우드에 보관하는 'Private Cloud Sync'입니다. 개인 계정은 기본으로 꺼져 있고, 직접 켠 사람의 파일만 클라우드에 남습니다. 팀 계정은 항상 켜져 있고 끌 수 없습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "개인 계정에서 이 기능을 끄면 클라우드에 있던 녹음과 녹취록, 요약이 삭제됩니다. 필요한 파일은 먼저 내려받아 두는 편이 안전합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "다만 이 기능을 꺼 둔 이용자는 피해가 없는지, Plaud의 설명은 아직 나오지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/19d74b1660b8be493a861c26.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Plaud 앱에서 확인할 설정 4가지 (Plaud 고객센터)",
+			"caption": [
+				{
+					"text": "Plaud 앱에서 확인할 설정 4가지 (Plaud 고객센터)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "회의록만 필요하다면 음성만 지우는 설정도 있습니다. Auto-delete audio를 켜면 새 녹음은 글로 옮긴 뒤 클라우드의 음성이 자동으로 삭제되고, 녹취록과 요약은 그대로 남습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2단계 인증도 추가 비용 없이 켤 수 있습니다. 녹음에 비밀번호 같은 인증 정보가 담겨 있다면 바로 바꾸는 것이 안전하다고 합니다(금융소비자뉴스)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "기업 고객 계약서에는 침해를 확인하면 72시간 안에 알린다는 조항이 있습니다. Plaud는 12월 15일에는 '가능성'만 발견했고, 피해는 31일에 확인했다고 설명합니다. 그사이 한국을 포함한 여러 지역에서 연말 할인 판매가 계속됐습니다(금융소비자뉴스)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud는 점점 흔해지는 AI 활용 공격을 막기 위해 보안 조치를 추가했다고 합니다. 12월 관세청 여행자 세관신고 웹 해킹에서도 AI를 활용한 정황이 나왔습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud를 쓰지 않는 사람의 목소리도 담겨 있을 수 있습니다. 안내는 계정 주인과 팀 관리자에게만 가기 때문에, 함께 회의하거나 통화한 상대방은 알기 어렵습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 녹음기를 고를 때는 요약 품질만큼 녹음이 어디에 얼마나 오래 남는지도 중요해 보입니다. 저라면 회의록을 만든 뒤에 음성은 바로 지울 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Plaud 보안 공지",
+					"href": "https://security.plaud.ai/notice"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Verge",
+					"href": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Plaud AI 데이터 정책",
+					"href": "https://www.plaud.ai/pages/ai-data-usage-transparency-policy"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Private Cloud Sync 안내",
+					"href": "https://support.plaud.ai/hc/en-us/articles/63429909571993-Private-Cloud-Sync"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "음성 삭제 안내",
+					"href": "https://support.plaud.ai/hc/en-us/articles/65898715599129-Manage-audio-deletion-in-the-Plaud-App"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "기업 고객 데이터 처리 계약",
+					"href": "https://www.plaud.ai/pages/data-processing-addendum"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "금융소비자뉴스",
+					"href": "https://www.newsfc.co.kr/news/articleView.html?idxno=83580"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Plaud 해킹에서 공개된 것과 공개되지 않은 것 (Plaud 공지)",
+			"url": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Plaud Note Pro 소개 영상 (Plaud)",
+			"url": "/blog/2027-01-02-plaud-breach/8744c91863d8f28bda18be55.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "12월 31일 공지의 피해 내용 (Plaud)",
+			"url": "/blog/2027-01-02-plaud-breach/761433b55e6e155313e1bc5e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "계정별 녹음 보관 위치 (Plaud)",
+			"url": "/blog/2027-01-02-plaud-breach/44f4b90a966407ca9626002a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Plaud 앱에서 확인할 설정 4가지 (Plaud 고객센터)",
+			"url": "/blog/2027-01-02-plaud-breach/19d74b1660b8be493a861c26.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2027-01-02-plaud-breach",
+		"bodySha256": "ca6414ba9dc82c35282bea5b741a8003df1788a13a2be54d4e08370ec2e94a6e",
+		"source": "dashboard",
+		"savedAt": "2027-01-02T00:16:13.602+00:00"
+	}
+}
