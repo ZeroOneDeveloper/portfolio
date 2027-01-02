@@ -1,0 +1,347 @@
+{
+	"slug": "2027-01-02-plaud-breach",
+	"title": "Hackers breached AI recorder maker Plaud's cloud and accessed some customers' recordings, transcripts and AI summaries, with notices starting 16 days later",
+	"description": "Unauthorized access to the cloud of AI recorder maker Plaud exposed some customers' recordings, transcripts and AI summaries. The number of affected customers has not been disclosed. This post covers how to find out whether you are affected and which settings to check in the app.",
+	"publishedAt": "2027-01-02T09:02:04.015Z",
+	"updatedAt": "2027-01-02T00:16:13.602+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/1f5ac2b17eeba97a5c5e6f14-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What is and is not known about the Plaud hack (Plaud notice)",
+			"caption": [
+				{
+					"text": "What is and is not known about the Plaud hack (Plaud notice)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The cloud of AI recorder maker Plaud was hacked, and some customers' recordings, transcripts and AI summaries were accessed."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud found possible unauthorized access on December 15. On December 31, it confirmed which customers were affected and began notifying them by email. It took 16 days to get from discovery to notification."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The number of affected customers has not been disclosed. The US tech outlet The Verge asked directly, but Plaud declined to answer."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-02-plaud-breach/ba68dcc6bb5aa8f01a401e84.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Plaud Note Pro introduction video (Plaud)",
+			"caption": [
+				{
+					"text": "Plaud Note Pro introduction video (Plaud)"
+				}
+			],
+			"poster": "/blog/2027-01-02-plaud-breach/8744c91863d8f28bda18be55.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud is a service that records meetings or calls on a credit card-sized device, then uses AI to transcribe and summarize them. It has more than 3 million users worldwide and is officially sold in Korea."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The information accessed differs from person to person. Plaud said the devices themselves are secure and that it has so far found no evidence that the accessed information was misused."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/8a57fc95af1f090e22ab4f74-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What was exposed, according to the December 31 notice (Plaud)",
+			"caption": [
+				{
+					"text": "What was exposed, according to the December 31 notice (Plaud)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Affected customers are being notified by email from no-reply@plaud.ai. The emails are going out in batches, so not having received one does not mean you were unaffected. For team plans, the notice goes to the administrator."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is not yet possible to tell which files were accessed. Plaud is preparing a feature that will let users check file by file in the app. Any email asking for a password or verification code is a scam."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The notice has been posted only in English and Japanese, and Plaud has not disclosed whether Korean users are among those affected."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/7acfea1595ea6bebfe2f8118-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Where recordings are stored, by account type (Plaud)",
+			"caption": [
+				{
+					"text": "Where recordings are stored, by account type (Plaud)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The first setting to check is Private Cloud Sync, which stores recordings in the cloud. On personal accounts it is off by default, and files stay in the cloud only for people who turned it on themselves. On team accounts it is always on and cannot be turned off."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Turning it off on a personal account deletes the recordings, transcripts and summaries stored in the cloud. It is safer to download any files you need first."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "However, Plaud has not yet said whether users who kept this feature off were unaffected."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-plaud-breach/533fb3d13c5a6b524d964176-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Four settings to check in the Plaud app (Plaud help center)",
+			"caption": [
+				{
+					"text": "Four settings to check in the Plaud app (Plaud help center)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you only need the meeting notes, there is also a setting that deletes just the audio. With Auto-delete audio on, the cloud audio of each new recording is deleted automatically after transcription, while the transcript and summary remain."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Two-factor authentication can also be turned on at no extra cost. If a recording contains credentials such as passwords, it is safest to change them right away, according to one report (Financial Consumer News)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud's contract for enterprise customers includes a clause saying it will notify them within 72 hours of confirming a breach. Plaud says it found only a \"possibility\" on December 15 and confirmed the breach's impact on December 31. In the meantime, its year-end sales continued in several regions, including Korea (Financial Consumer News)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Plaud says it has added security measures to counter AI-assisted attacks, which are becoming more common. There were also signs that AI was used in the December hack of the Korea Customs Service's traveler customs declaration website."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The recordings may also contain the voices of people who do not use Plaud. Notices go only to account owners and team administrators, so the other people in those meetings or calls are unlikely to find out."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When choosing an AI recorder, where recordings are kept and for how long seems to matter as much as the quality of the summaries. If it were me, I would delete the audio as soon as the meeting notes were done."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Plaud security notice",
+					"href": "https://security.plaud.ai/notice"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Verge",
+					"href": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Plaud AI data policy",
+					"href": "https://www.plaud.ai/pages/ai-data-usage-transparency-policy"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Private Cloud Sync help article",
+					"href": "https://support.plaud.ai/hc/en-us/articles/63429909571993-Private-Cloud-Sync"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Audio deletion help article",
+					"href": "https://support.plaud.ai/hc/en-us/articles/65898715599129-Manage-audio-deletion-in-the-Plaud-App"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Data processing agreement for enterprise customers",
+					"href": "https://www.plaud.ai/pages/data-processing-addendum"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Financial Consumer News",
+					"href": "https://www.newsfc.co.kr/news/articleView.html?idxno=83580"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "What is and is not known about the Plaud hack (Plaud notice)",
+			"url": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Plaud Note Pro introduction video (Plaud)",
+			"url": "/blog/2027-01-02-plaud-breach/8744c91863d8f28bda18be55.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "What was exposed, according to the December 31 notice (Plaud)",
+			"url": "/blog/2027-01-02-plaud-breach/761433b55e6e155313e1bc5e.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Where recordings are stored, by account type (Plaud)",
+			"url": "/blog/2027-01-02-plaud-breach/44f4b90a966407ca9626002a.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Four settings to check in the Plaud app (Plaud help center)",
+			"url": "/blog/2027-01-02-plaud-breach/19d74b1660b8be493a861c26.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-02-plaud-breach",
+	"sourceSha256": "f992aea7665f0a55f2b027c0c46d15a2d295f33177e5e543c23dac8de133f896",
+	"sourceUpdatedAt": "2027-01-02T00:16:13.602+00:00",
+	"translationPublishedAt": "2027-01-02T09:06:05.072Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-02T09:06:05.072Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-02T09:06:33.038Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-02-plaud-breach/e9f7f3a78750fef72d34815b.png",
+				"translated": "/blog/2027-01-02-plaud-breach/1f5ac2b17eeba97a5c5e6f14-en.png",
+				"sourceSha256": "e9f7f3a78750fef72d34815ba0ebcd91bfdb6ab43b2b517b3d72d300d1285103",
+				"translatedSha256": "1f5ac2b17eeba97a5c5e6f14176de94c25966f1a794ebca8b2b58e57771d78b5"
+			},
+			{
+				"source": "/blog/2027-01-02-plaud-breach/761433b55e6e155313e1bc5e.png",
+				"translated": "/blog/2027-01-02-plaud-breach/8a57fc95af1f090e22ab4f74-en.png",
+				"sourceSha256": "761433b55e6e155313e1bc5e57e1d0d508dc2d0945730ccd52649512305442ff",
+				"translatedSha256": "8a57fc95af1f090e22ab4f740c8ffe7faa773ad5d70483994102f783f2c79094"
+			},
+			{
+				"source": "/blog/2027-01-02-plaud-breach/44f4b90a966407ca9626002a.png",
+				"translated": "/blog/2027-01-02-plaud-breach/7acfea1595ea6bebfe2f8118-en.png",
+				"sourceSha256": "44f4b90a966407ca9626002ab4b81a72ff7f4e57a31a894c6347d5527bf16fa5",
+				"translatedSha256": "7acfea1595ea6bebfe2f81187d71776f63d296253405d73925eaf337e15681dc"
+			},
+			{
+				"source": "/blog/2027-01-02-plaud-breach/19d74b1660b8be493a861c26.png",
+				"translated": "/blog/2027-01-02-plaud-breach/533fb3d13c5a6b524d964176-en.png",
+				"sourceSha256": "19d74b1660b8be493a861c26660523406a9339f7ab26332279ca03083f80aa89",
+				"translatedSha256": "533fb3d13c5a6b524d9641763007e38ebf68fc231a59b105f5fd127d5c27908a"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
