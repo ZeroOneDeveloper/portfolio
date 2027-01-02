@@ -1,0 +1,258 @@
+{
+	"slug": "2027-01-01-claude-titles-notice",
+	"title": "Anthropic, Claude 대화 제목 2년 6개월간 외부 업체 전송 인정, 웹과 데스크톱 앱의 모든 요금제가 대상",
+	"description": "Anthropic이 2024년 6월부터 2026년 12월까지 Claude의 대화 제목을 사기 방지 업체 Sift에 의도치 않게 전송했다고 인정했습니다. 대화 전체는 전송되지 않았고, 전송된 정보는 삭제하고 있습니다.",
+	"publishedAt": "2027-01-02T11:12:06.053Z",
+	"updatedAt": "2027-01-01T12:15:59.469+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "서비스별 대화 제목 전송 기간 (Anthropic)",
+			"caption": [
+				{
+					"text": "서비스별 대화 제목 전송 기간 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic이 Claude의 대화 제목을 2년 6개월 동안 외부 업체에 전송했다고 12월 31일 인정했습니다. 의도한 일이 아니었고, 전송하지 말았어야 했다는 설명입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "받은 곳은 가짜 계정과 사기를 찾아내는 미국 업체 Sift입니다. 기간은 2024년 6월부터 2026년 12월까지이고, 웹과 데스크톱 앱에서는 모든 요금제가 대상입니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "대화 전체는 전송되지 않았습니다. 하지만 제목은 대부분 Claude가 대화를 요약해 붙인 것이고, 입력한 문장이 그대로 들어가기도 합니다. 건강이나 회사 일을 상담했다면 제목만으로도 내용을 짐작할 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/273a9b0c12c9d33c7de1632c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "12월 31일 공지의 첫 문단 (Anthropic)",
+			"caption": [
+				{
+					"text": "12월 31일 공지의 첫 문단 (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "질문이 미리 입력된 링크로 Claude를 열었다면, 그 질문이 담긴 페이지 주소도 함께 전송됐을 수 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2025년 9월부터 2026년 7월 사이에 나온 모바일 앱에서 위치 권한을 허용했다면, Sift가 기기 위치를 수집했을 수도 있습니다. API와 터미널용 Claude Code에서는 제목이 전송되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/46b76db404b4d6cc3ed88669.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Sift로 전송된 요청의 내용 (David Bellamy)",
+			"caption": [
+				{
+					"text": "Sift로 전송된 요청의 내용 (David Bellamy)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AI 연구자 David Bellamy가 자신의 Mac에 남은 전송 기록을 공개하면서 알려졌습니다. 'B12와 손발 저림 완화'라는 뜻의 영어 제목이 계정 ID와 함께 그대로 담겨 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic의 최고기술책임자 Rahul Patil은 이용자에게 알리는 일이 너무 늦었다고 사과했습니다. 모든 협력 업체와 공유하는 정보를 점검하고 결과를 공개하겠다고 합니다. 몇 명의 제목이 전송됐는지는 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/f2fc1eb1488d1c83e756df2c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "코드 수정 전과 후에 전송되는 정보 (자체 테스트)",
+			"caption": [
+				{
+					"text": "코드 수정 전과 후에 전송되는 정보 (자체 테스트)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic은 웹에서 열어 둔 Claude 탭은 새로고침하고, 데스크톱 앱은 다시 시작하라고 안내했습니다. 아이폰과 안드로이드 앱은 1.260709 버전 이상이어야 합니다. 이미 전송된 정보는 Sift와 함께 삭제하고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "12월 31일 저녁에 확인한 claude.ai의 코드는 제목 대신 'Claude'라는 글자만 전송하도록 바뀌어 있었습니다. 계정 ID와 기기 정보는 그대로 전송됩니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/e0448e1cf6c3bd255d9747aa.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Anthropic과 OpenAI가 인정한 내용 (각 사)",
+			"caption": [
+				{
+					"text": "Anthropic과 OpenAI가 인정한 내용 (각 사)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "같은 날 OpenAI도 비슷한 문제를 인정했습니다. ChatGPT 데스크톱 앱의 코딩 도구 Codex가, 사용 정보 수집을 꺼 둔 이용자의 코드 변경 내용까지 OpenAI 서버로 보내고 있었습니다. 6월에 생긴 버그라고 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "코드 저장소를 열어 작업할 때 생긴 일이라 일반 대화는 해당하지 않습니다. OpenAI는 이 정보를 쓰지 않았고, 기능을 중단한 뒤 삭제하고 있다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "두 회사 모두 외부에서 먼저 찾아낸 뒤에 인정했습니다. 회사가 정한 설정과 약속이 실제로 지켜지는지 이용자가 직접 확인하기는 어렵습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "그래서 협력 업체 점검 결과를 정말 공개하는지가 중요해 보입니다. 그때까지 고객 이름이나 건강 이야기가 담긴 대화는 제목부터 평범하게 바꿔 두는 편이 안전할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Anthropic 공지",
+					"href": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "David Bellamy 공개 기록",
+					"href": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "StockAnalysis",
+					"href": "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Decoder",
+					"href": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Hacker News",
+					"href": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "서비스별 대화 제목 전송 기간 (Anthropic)",
+			"url": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png"
+		},
+		{
+			"kind": "png",
+			"caption": "12월 31일 공지의 첫 문단 (Anthropic)",
+			"url": "/blog/2027-01-01-claude-titles-notice/273a9b0c12c9d33c7de1632c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Sift로 전송된 요청의 내용 (David Bellamy)",
+			"url": "/blog/2027-01-01-claude-titles-notice/46b76db404b4d6cc3ed88669.png"
+		},
+		{
+			"kind": "png",
+			"caption": "코드 수정 전과 후에 전송되는 정보 (자체 테스트)",
+			"url": "/blog/2027-01-01-claude-titles-notice/f2fc1eb1488d1c83e756df2c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Anthropic과 OpenAI가 인정한 내용 (각 사)",
+			"url": "/blog/2027-01-01-claude-titles-notice/e0448e1cf6c3bd255d9747aa.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2027-01-01-claude-titles-notice",
+		"bodySha256": "68ae4a20cde1bd368cd31625a759f641de047d6bdd7cd2531f548c67ba19c1c3",
+		"source": "dashboard",
+		"savedAt": "2027-01-01T12:15:59.469+00:00"
+	}
+}
