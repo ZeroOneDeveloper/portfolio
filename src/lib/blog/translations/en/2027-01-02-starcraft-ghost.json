@@ -1,0 +1,233 @@
+{
+	"slug": "2027-01-02-starcraft-ghost",
+	"title": "A developer used Claude to restore Blizzard's canceled 'StarCraft: Ghost' through to its ending, 20 years later",
+	"description": "A developer worked with Claude to restore 'StarCraft: Ghost', which was canceled in 2006. They rebuilt 33 missing levels and added them to the 7 that survived in an unfinished 2004 build. This post covers how the restoration was done, what Claude handled, and the problems that remain.",
+	"publishedAt": "2027-01-02T13:52:09.335Z",
+	"updatedAt": "2027-01-02T12:18:42.301+00:00",
+	"readingMinutes": 2,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-02-starcraft-ghost/994f60adc03029b1c3d65410.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-02-starcraft-ghost/994f60adc03029b1c3d65410.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-02-starcraft-ghost/42c9e3f5a081dc878101f68b.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "StarCraft: Ghost restoration video (Hack Build)",
+			"caption": [
+				{
+					"text": "StarCraft: Ghost restoration video (Hack Build)"
+				}
+			],
+			"poster": "/blog/2027-01-02-starcraft-ghost/994f60adc03029b1c3d65410.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "'StarCraft: Ghost', which Blizzard stopped developing in 2006, has been restored 20 years later as a game that runs all the way to an ending."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It is a stealth action game in which you play as Nova, a Ghost operative. It was announced in 2002 but never released. Only an unfinished Xbox build from 2004 surfaced online, in 2019."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That build contained just 7 levels. A developer rebuilt the 33 missing levels with Claude and released the result on January 1 as a game with 47 story parts, playable in a web browser."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-02-starcraft-ghost/9f9be6f9cc25816c3d729f39.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "How the missing levels were restored (Hack Build)",
+			"caption": [
+				{
+					"text": "How the missing levels were restored (Hack Build)"
+				}
+			],
+			"poster": "/blog/2027-01-02-starcraft-ghost/eb6f40f1e88b7da9d29f094f.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The levels were restored by piecing together what was left. The developer extracted 1,403 3D models and about 2,600 sounds from the files, then estimated the original layouts from previously released screenshots."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Gaps in the story were filled in with text, using the novel as a reference. The restored levels also indicate which parts are confirmed and which are guesswork."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-02-starcraft-ghost/d63cbb6d3b6b0bdc972e31e9-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "How Claude and the developer divided the work (GitHub)",
+			"caption": [
+				{
+					"text": "How Claude and the developer divided the work (GitHub)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Claude wrote most of the code. It also analyzed the 2004 program to find the game's rules and values, and worked out the layouts of the missing levels."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The developer set the goals, played the game to point out what was wrong, and decided what to include. None of the art, 3D models, music or voices were made with AI. All of them are the 2004 originals."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Some parts still need polish. The developer says they have not played the whole game from start to finish since the latest changes, and that there are still rooms that are too dark and boss fights where the camera gets stuck."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "This is an unofficial fan project, so the rights to StarCraft and the original files belong to Blizzard. Blizzard's position is not yet known."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "In September 2026, Blizzard announced that it is developing an open-world shooter set in the StarCraft universe, with a 2030 release as the target."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "I find it impressive that, before that game arrives, a single developer working with AI has carried a game that stopped 20 years ago through to its end. I think we will also see more fans restoring old games that were never released."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Restoration video",
+					"href": "https://www.youtube.com/watch?v=4QhM3-1iMF4"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Restoration process video",
+					"href": "https://www.youtube.com/watch?v=vri-b_EOLQE"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Developer's project description",
+					"href": "https://github.com/virgilvox/starcraft-ghost-restored"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Wikipedia, StarCraft: Ghost",
+					"href": "https://en.wikipedia.org/wiki/StarCraft:_Ghost"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "NewsWhoPlus",
+					"href": "https://www.newswhoplus.com/news/articleView.html?idxno=69566"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "StarCraft: Ghost restoration video (Hack Build)",
+			"url": "/blog/2027-01-02-starcraft-ghost/994f60adc03029b1c3d65410.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "How the missing levels were restored (Hack Build)",
+			"url": "/blog/2027-01-02-starcraft-ghost/eb6f40f1e88b7da9d29f094f.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "How Claude and the developer divided the work (GitHub)",
+			"url": "/blog/2027-01-02-starcraft-ghost/085f66f0ecb688997a5d4eb2.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-02-starcraft-ghost",
+	"sourceSha256": "65e31639ee7cb752cc09b5c21bfed131b05de518b2ba2ae9bbc91550edce32e2",
+	"sourceUpdatedAt": "2027-01-02T12:18:42.301+00:00",
+	"translationPublishedAt": "2027-01-02T13:56:49.196Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-02T13:56:49.196Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-02T13:57:16.855Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-02-starcraft-ghost/085f66f0ecb688997a5d4eb2.png",
+				"translated": "/blog/2027-01-02-starcraft-ghost/d63cbb6d3b6b0bdc972e31e9-en.png",
+				"sourceSha256": "085f66f0ecb688997a5d4eb2297fbbf057784108bb8e80e42c8d7f51ff991cdc",
+				"translatedSha256": "d63cbb6d3b6b0bdc972e31e978c21f6e91788cb1aa0ca2e08563c6829e8958ea"
+			}
+		]
+	}
+}
