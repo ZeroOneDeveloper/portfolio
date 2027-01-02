@@ -1,0 +1,269 @@
+{
+	"slug": "2027-01-01-optimus-gen3",
+	"title": "테슬라 로봇 Optimus 3세대 공개, 원격 조종 없이 둘이 축구하고 소파도 함께 운반",
+	"description": "테슬라가 사람 모양 로봇 Optimus 3세대를 공개했습니다. 두 대가 1대1로 축구를 하고 3인용 소파를 함께 옮깁니다. 외부 기업에 공급하는 목표 시점은 2027년 말입니다.",
+	"publishedAt": "2027-01-02T10:02:07.310Z",
+	"updatedAt": "2027-01-01T12:15:59.469+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/4a299227548402ba62c0abf7.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Optimus 3세대의 1대1 축구 (Tesla)",
+			"caption": [
+				{
+					"text": "Optimus 3세대의 1대1 축구 (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테슬라가 12월 31일 사람 모양 로봇 Optimus 3세대를 공개했습니다. 로봇 두 대가 잔디 구장에서 1대1로 축구를 합니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "드리블하다 몸싸움을 벌이고, 상대 다리 사이로 공을 빼내는 '알까기'도 합니다. 테슬라는 모든 동작이 원격 조종 없이 로봇에 달린 카메라와 AI 컴퓨터만으로 이뤄졌다고 설명했습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "2023년 12월 2세대 이후 3년 만입니다. 아직 판매하는 제품은 아니고, 외부 기업에 공급하는 목표 시점은 2027년 말입니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/2e0193bb7f3cfcbe3109d7fa.mp4",
+			"width": 1920,
+			"height": 1012,
+			"alt": "경기 마지막 두 골 (Tesla)",
+			"caption": [
+				{
+					"text": "경기 마지막 두 골 (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/56b48e6b295fecd86ff7f550.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "3분 동안 컷 없이 이어지는 경기 영상도 따로 올렸습니다. 결과는 4대 1이고, 마지막 두 골은 종료 직전에 10초 간격으로 나옵니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일론 머스크는 1년 정도면 Optimus가 세계 정상급 선수 수준으로 축구를 할 수 있을 것으로 전망했습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/e0bd07e68c9f79924e2424e8.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "소파를 함께 옮기는 Optimus 두 대 (Tesla)",
+			"caption": [
+				{
+					"text": "소파를 함께 옮기는 Optimus 두 대 (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/7563e0c1dd346cfeea5c652a.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "공장 안에서는 두 대가 3인용 소파를 양쪽에서 들고 걸어갑니다. 내려놓은 뒤에는 서로 자리를 바꾸고, 다시 무릎을 굽혀 들어 올립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "테슬라는 제조업과 건설업처럼 힘든 작업 현장에 먼저 투입하고, 가정은 그다음으로 보고 있습니다."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-optimus-gen3/85a28597e2d9460f29067806.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "떨어진 사과 줍기와 선반 물건 담기 (Tesla)",
+			"caption": [
+				{
+					"text": "떨어진 사과 줍기와 선반 물건 담기 (Tesla)"
+				}
+			],
+			"poster": "/blog/2027-01-01-optimus-gen3/1c0d23e118bf752bbc9860d9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "실수하는 장면도 나옵니다. 엔지니어가 사과를 바닥에 떨어뜨리자 로봇이 몸을 숙여 줍는데, 한 번 놓친 뒤 자세를 고쳐 다시 집어 올립니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "이어서 선반의 물건을 골라 상자에 담습니다. 많은 회사에서 흔히 하는 일이지만, 테슬라 엔지니어도 아직 할 일이 남았다고 합니다. 그래서 훈련장인 Optimus Academy에서 같은 작업을 반복해 연습시킵니다."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-optimus-gen3/2418d4df499f5311c8131c1c.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Optimus 3세대 일정 (테슬라 발표 기준)",
+			"caption": [
+				{
+					"text": "Optimus 3세대 일정 (테슬라 발표 기준)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "따져 볼 포인트가 몇 가지 있습니다. 원격 조종이 없다는 것은 테슬라의 설명이고, 외부에서 검증한 결과나 몇 번 시도해서 찍은 장면인지는 아직 알려지지 않았습니다. 2024년 10월 행사에서는 일부 로봇을 직원이 원격으로 조종했다는 논란이 있었습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "일정도 밀린 적이 있습니다. 3세대는 원래 2026년 1분기에 공개할 예정이었습니다. 10월에 초기 생산을 시작했지만, 목표인 주당 2만 대까지는 1년 이상 걸릴 것으로 전망됩니다. 키와 무게, 가격은 아직 공개되지 않았습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "미국 로봇 회사 Figure도 12월에 휴머노이드 로봇 400대가 24시간 설거지를 연습하는 시설을 공개했습니다. 1월 6일 개막하는 CES 2027에서는 삼성전자도 첫 휴머노이드 로봇을 공개합니다(뉴시스)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "축구가 가장 화려하지만, 저는 사과를 놓쳤다가 다시 집는 장면이 더 인상적이었습니다. 일터에서는 실수하지 않는 것만큼 스스로 만회하는 능력이 중요할 것 같습니다."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "출처: "
+				},
+				{
+					"text": "Tesla, Optimus Gen 3",
+					"href": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Tesla, Optimus Soccer Match",
+					"href": "https://www.youtube.com/watch?v=KdCq9suNQmk"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "TECHi",
+					"href": "https://www.techi.com/tesla-optimus-gen-3-video-outside-customers-2027/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Not a Tesla App",
+					"href": "https://www.notateslaapp.com/news/4866/tesla-optimus-delivery-late-2027-hands-ai-problems"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴스클레임",
+					"href": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089660"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "뉴시스",
+					"href": "https://www.newsis.com/view/NISX20261231_0003931684"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "Optimus 3세대의 1대1 축구 (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/833b7e610d824db36f21199c.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "경기 마지막 두 골 (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/56b48e6b295fecd86ff7f550.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "소파를 함께 옮기는 Optimus 두 대 (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/7563e0c1dd346cfeea5c652a.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "떨어진 사과 줍기와 선반 물건 담기 (Tesla)",
+			"url": "/blog/2027-01-01-optimus-gen3/1c0d23e118bf752bbc9860d9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "Optimus 3세대 일정 (테슬라 발표 기준)",
+			"url": "/blog/2027-01-01-optimus-gen3/2418d4df499f5311c8131c1c.png"
+		}
+	],
+	"provenance": {
+		"dashboardId": "2027-01-01-optimus-gen3",
+		"bodySha256": "b93325e8770640c03b98d384ba52c11810718f381d5a8f1dd0721dd7df1b9628",
+		"source": "dashboard",
+		"savedAt": "2027-01-01T12:15:59.469+00:00"
+	}
+}
