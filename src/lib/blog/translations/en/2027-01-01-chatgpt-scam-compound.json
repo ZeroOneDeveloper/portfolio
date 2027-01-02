@@ -1,0 +1,256 @@
+{
+	"slug": "2027-01-01-chatgpt-scam-compound",
+	"title": "Man nearly sold for $15,000 at a Cambodian scam compound sought AP's help with an English message written by ChatGPT",
+	"description": "A Chinese man trapped in an online scam compound in Cambodia secretly asked ChatGPT how to escape. ChatGPT wrote an English message for him to send to AP, but it also gave him inaccurate information about rescue groups.",
+	"publishedAt": "2027-01-02T00:02:03.483Z",
+	"updatedAt": "2027-01-01T14:11:57.357+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-chatgpt-scam-compound/3696859ce82448d09b8fc09b.jpg",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-chatgpt-scam-compound/3696859ce82448d09b8fc09b.jpg",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-chatgpt-scam-compound/c803e2c6f58437f2f4667505.mp4",
+			"width": 1080,
+			"height": 1350,
+			"alt": "A reconstruction of Cheng's conversation with ChatGPT (AP, FRONTLINE)",
+			"caption": [
+				{
+					"text": "A reconstruction of Cheng's conversation with ChatGPT (AP, FRONTLINE)"
+				}
+			],
+			"poster": "/blog/2027-01-01-chatgpt-scam-compound/3696859ce82448d09b8fc09b.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A Chinese man trapped in a Cambodian compound that runs online scams secretly asked ChatGPT on his phone: \"I came because I had no money, and now I've become a slave in debt. What should I do?\""
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT replied that he was a victim, not a debtor, and that getting out alive mattered most. Two days later, it named AP among the news organizations to contact and wrote the message in English for him. The message reached AP the day he sent it."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The price the scam organization had set to sell him was $15,000. AP and FRONTLINE, from the U.S. public broadcaster PBS, reviewed more than 250 pages of his ChatGPT conversations and published their report on December 31."
+				}
+			]
+		},
+		{
+			"type": "video",
+			"src": "/blog/2027-01-01-chatgpt-scam-compound/fed8a9789c4dde304750579c.mp4",
+			"width": 1920,
+			"height": 1080,
+			"alt": "Inside an emptied scam compound in Cambodia (AP)",
+			"caption": [
+				{
+					"text": "Inside an emptied scam compound in Cambodia (AP)"
+				}
+			],
+			"poster": "/blog/2027-01-01-chatgpt-scam-compound/d92b826186df3b8da5beeef9.jpg"
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The man, who gave only his surname, Cheng, was not tricked into going. He went to Cambodia himself, intending to make money from scams. Within a month he had run up a debt of about 100,000 yuan, including transportation and visa costs."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "AP also released footage from inside a compound that was hurriedly emptied ahead of a crackdown in early 2026. A gong was struck when workers brought in results, and about 8 to 12 people reportedly lived in each room."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "What directly allowed him to get out was the Cambodian government's crackdown. One night in mid-January 2026, the organization, which appeared to have been tipped off about the crackdown, suddenly disbanded."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cheng left a message for an activist AP had connected him with, saying he would go to the front gate and ask. Twenty-six minutes later, he was outside the compound. On his way out he took the storage drive from his work computer, and the more than 250,000 files on it became the basis for this report."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-chatgpt-scam-compound/bec6407c4c59f2605bef06cd-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What Cheng asked AI and the answers he got (AP)",
+			"caption": [
+				{
+					"text": "What Cheng asked AI and the answers he got (AP)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A few points deserve a closer look. When ChatGPT introduced rescue groups, it stated flatly that they do not pass information to local police. That was not true. One of them works with Cambodian authorities, and another helps only children."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "A later ChatGPT model assessed that this advice could be dangerous. OpenAI said it has been reducing overconfident or inaccurate answers."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Cheng also used AI to look for scam targets. ChatGPT described the traits of people vulnerable to scams, along with ways to prevent them. It refused to calculate profit splits and money laundering, saying that would be helping a crime."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When he took this material to Gemini and asked there, Gemini sorted people by their vulnerabilities and even suggested ways to approach them. When AP asked again in December 2026, the answers were similar. Google responded that because the request was written like market research, it was hard to judge whether it violated its policies."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "According to the Korean National Police Agency, reports of Koreans abducted or confined by online scam organizations in Cambodia covered 33 people in the 11 months after a dedicated task force was set up, down sharply from 477 in the previous 11 months (OhmyNews). For Koreans in danger abroad, the place to contact is the Korean Ministry of Foreign Affairs' Consular Safety Call Center (+82-2-3210-0404)."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "ChatGPT was genuinely useful for making sense of the situation and writing a request for help. Still, when safety is at stake, I think the organizations and contact details AI provides need to be checked once more."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "AP",
+					"href": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "AP, storage drive analysis",
+					"href": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-takeaways-b1d2677a2f4d23a78653bc71b4aebb95"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "December 23 conversation",
+					"href": "https://d3922lp750f0h6.cloudfront.net/dec23-first-plea.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "December 25 conversation",
+					"href": "https://d3922lp750f0h6.cloudfront.net/dec25-ap-referral.html"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "OhmyNews",
+					"href": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292965"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "Korean Ministry of Foreign Affairs, Overseas Travel Safety",
+					"href": "https://www.0404.go.kr/"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "mp4",
+			"caption": "A reconstruction of Cheng's conversation with ChatGPT (AP, FRONTLINE)",
+			"url": "/blog/2027-01-01-chatgpt-scam-compound/3696859ce82448d09b8fc09b.jpg"
+		},
+		{
+			"kind": "mp4",
+			"caption": "Inside an emptied scam compound in Cambodia (AP)",
+			"url": "/blog/2027-01-01-chatgpt-scam-compound/d92b826186df3b8da5beeef9.jpg"
+		},
+		{
+			"kind": "png",
+			"caption": "What Cheng asked AI and the answers he got (AP)",
+			"url": "/blog/2027-01-01-chatgpt-scam-compound/aabc87b764a288d431f57ed3.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-01-chatgpt-scam-compound",
+	"sourceSha256": "d13c71f73ed5fa16c54fa4895c0bc06bbb43766f4b63274f825b1ec7affadd34",
+	"sourceUpdatedAt": "2027-01-01T14:11:57.357+00:00",
+	"translationPublishedAt": "2027-01-02T00:05:41.034Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-02T00:05:41.034Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-02T00:06:07.111Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-01-chatgpt-scam-compound/aabc87b764a288d431f57ed3.png",
+				"translated": "/blog/2027-01-01-chatgpt-scam-compound/bec6407c4c59f2605bef06cd-en.png",
+				"sourceSha256": "aabc87b764a288d431f57ed321b4cff3ba2a08b2e684919acee567191b24122f",
+				"translatedSha256": "bec6407c4c59f2605bef06cd8ccb73cad789789d16f56c02ba8cba65a4700f6f"
+			}
+		]
+	}
+}
