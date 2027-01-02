@@ -1,0 +1,306 @@
+{
+	"slug": "2027-01-01-claude-titles-notice",
+	"title": "Anthropic admits it sent Claude chat titles to an outside company for two and a half years, across all plans on web and desktop",
+	"description": "Anthropic has acknowledged that it unintentionally sent Claude chat titles to Sift, a fraud prevention company, from June 2024 to December 2026. Full conversations were not sent, and the data that was sent is being deleted.",
+	"publishedAt": "2027-01-02T11:12:06.053Z",
+	"updatedAt": "2027-01-01T12:15:59.469+00:00",
+	"readingMinutes": 3,
+	"tags": [],
+	"cover": {
+		"src": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png",
+		"width": 1600,
+		"height": 900,
+		"thumb": {
+			"src": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png",
+			"width": 1600,
+			"height": 900
+		}
+	},
+	"blocks": [
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/30417d5ded8192e5fd21554b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Periods when chat titles were sent, by service (Anthropic)",
+			"caption": [
+				{
+					"text": "Periods when chat titles were sent, by service (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On December 31, Anthropic acknowledged that it had sent Claude chat titles to an outside company for two and a half years. It said this was not intended and that the titles should not have been sent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The recipient was Sift, a US company that detects fake accounts and fraud. The period runs from June 2024 to December 2026, and on the web and desktop apps it covers every plan."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Full conversations were not sent. But most titles are Claude's own summaries of the conversation, and sometimes they contain the exact sentence the user typed. If you asked about your health or your work, the title alone could suggest what you discussed."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/c5004b1affe3fb3240bb553b-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "First paragraph of the December 31 notice (Anthropic)",
+			"caption": [
+				{
+					"text": "First paragraph of the December 31 notice (Anthropic)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you opened Claude through a link with a question already filled in, the page address containing that question may also have been sent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "If you granted location permission in a version of the mobile app released between September 2025 and July 2026, Sift may also have collected your device's location. Titles were not sent from the API or from Claude Code in the terminal."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/9921a7ce775ba95421b9275a-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Contents of a request sent to Sift (David Bellamy)",
+			"caption": [
+				{
+					"text": "Contents of a request sent to Sift (David Bellamy)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "The issue came to light when AI researcher David Bellamy published transmission records left on his Mac. They included, unaltered, an English title about B12 and relieving numbness in the hands and feet, together with his account ID."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Rahul Patil, Anthropic's chief technology officer, apologized for taking too long to tell users. He said the company will review the information it shares with all of its vendors and publish the results. Anthropic has not yet disclosed how many people's titles were sent."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/54b5d5040cc381cbd7b5fb60-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "Information sent before and after the code change (own test)",
+			"caption": [
+				{
+					"text": "Information sent before and after the code change (own test)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Anthropic advises users to refresh any Claude tabs open on the web and restart the desktop app. The iPhone and Android apps need to be version 1.260709 or later. Anthropic is working with Sift to delete the data already sent."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "When I checked the claude.ai code on the evening of December 31, it had been changed to send only the word \"Claude\" instead of the title. The account ID and device information are still sent."
+				}
+			]
+		},
+		{
+			"type": "image",
+			"src": "/blog/2027-01-01-claude-titles-notice/8c680899f3c673432356e554-en.png",
+			"width": 1600,
+			"height": 900,
+			"alt": "What Anthropic and OpenAI acknowledged (each company)",
+			"caption": [
+				{
+					"text": "What Anthropic and OpenAI acknowledged (each company)"
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "On the same day, OpenAI acknowledged a similar problem. Codex, the coding tool in the ChatGPT desktop app, had been sending code changes to OpenAI's servers even for users who had turned off usage data collection. OpenAI says the bug was introduced in June."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "It happened when users opened a code repository to work in, so ordinary chats are not affected. OpenAI said it did not use the data, and that it has disabled the feature and is deleting what was collected."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Both companies acknowledged the problems only after outsiders had found them. It is hard for users to check for themselves whether a company's settings and promises are actually being honored."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "That is why I think it matters whether Anthropic really does publish the results of its vendor review. Until then, it seems safer to change the titles of conversations that involve customer names or health matters to something ordinary."
+				}
+			]
+		},
+		{
+			"type": "p",
+			"spans": [
+				{
+					"text": "Sources: "
+				},
+				{
+					"text": "Anthropic notice",
+					"href": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "David Bellamy's published records",
+					"href": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "StockAnalysis",
+					"href": "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Decoder",
+					"href": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+				},
+				{
+					"text": ", "
+				},
+				{
+					"text": "The Hacker News",
+					"href": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+				}
+			]
+		}
+	],
+	"media": [
+		{
+			"kind": "png",
+			"caption": "Periods when chat titles were sent, by service (Anthropic)",
+			"url": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png"
+		},
+		{
+			"kind": "png",
+			"caption": "First paragraph of the December 31 notice (Anthropic)",
+			"url": "/blog/2027-01-01-claude-titles-notice/273a9b0c12c9d33c7de1632c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Contents of a request sent to Sift (David Bellamy)",
+			"url": "/blog/2027-01-01-claude-titles-notice/46b76db404b4d6cc3ed88669.png"
+		},
+		{
+			"kind": "png",
+			"caption": "Information sent before and after the code change (own test)",
+			"url": "/blog/2027-01-01-claude-titles-notice/f2fc1eb1488d1c83e756df2c.png"
+		},
+		{
+			"kind": "png",
+			"caption": "What Anthropic and OpenAI acknowledged (each company)",
+			"url": "/blog/2027-01-01-claude-titles-notice/e0448e1cf6c3bd255d9747aa.png"
+		}
+	],
+	"provenance": {
+		"writer": "Claude Opus 5.5",
+		"artifact": "zerone-dash scripts/translate-blog.mjs, Discord DM 2026-12-03 10:03 KST: 지금까지 올린 거랑 앞으로 올린 건 모두 영어 버전으로도 준비해야 함"
+	},
+	"language": "en",
+	"translationOf": "2027-01-01-claude-titles-notice",
+	"sourceSha256": "e790fc03c596d9b57b8e1ff7aeea3bea8ac61036c6dabf2d2d4ce5c205b41020",
+	"sourceUpdatedAt": "2027-01-01T12:15:59.469+00:00",
+	"translationPublishedAt": "2027-01-02T11:16:45.262Z",
+	"review": {
+		"status": "approved",
+		"approvedBy": "ZerOne",
+		"approvedAt": "2027-01-02T11:16:45.262Z"
+	},
+	"localizedMedia": {
+		"review": {
+			"status": "approved",
+			"approvedBy": "ZerOne",
+			"approvedAt": "2027-01-02T11:17:15.011Z"
+		},
+		"images": [
+			{
+				"source": "/blog/2027-01-01-claude-titles-notice/9d3ceefc2b8e9fd8cfa5f111.png",
+				"translated": "/blog/2027-01-01-claude-titles-notice/30417d5ded8192e5fd21554b-en.png",
+				"sourceSha256": "9d3ceefc2b8e9fd8cfa5f111926f84f20f35c7cd3d3513149e1aaa5a7888921e",
+				"translatedSha256": "30417d5ded8192e5fd21554b72e5aa0ef7d3f4a4cb1f2680591b0d6b3d6e9f19"
+			},
+			{
+				"source": "/blog/2027-01-01-claude-titles-notice/273a9b0c12c9d33c7de1632c.png",
+				"translated": "/blog/2027-01-01-claude-titles-notice/c5004b1affe3fb3240bb553b-en.png",
+				"sourceSha256": "273a9b0c12c9d33c7de1632cfd44ba2d058ea26918bcdd3f9a30764ab5daf4b7",
+				"translatedSha256": "c5004b1affe3fb3240bb553b8267b2b661c9c6779552321c58cb0b8a7c19a668"
+			},
+			{
+				"source": "/blog/2027-01-01-claude-titles-notice/46b76db404b4d6cc3ed88669.png",
+				"translated": "/blog/2027-01-01-claude-titles-notice/9921a7ce775ba95421b9275a-en.png",
+				"sourceSha256": "46b76db404b4d6cc3ed886691d269faa398fc8a2c0e8e5cd7931fd8999af3aef",
+				"translatedSha256": "9921a7ce775ba95421b9275aba4db83760d742e3592b2d01d0435bd445bd7a10"
+			},
+			{
+				"source": "/blog/2027-01-01-claude-titles-notice/f2fc1eb1488d1c83e756df2c.png",
+				"translated": "/blog/2027-01-01-claude-titles-notice/54b5d5040cc381cbd7b5fb60-en.png",
+				"sourceSha256": "f2fc1eb1488d1c83e756df2c444f15085c354671b0df4d320156b3f469ceb091",
+				"translatedSha256": "54b5d5040cc381cbd7b5fb60e9ff0d143d52eb1ccfb3f199c9939c17c4d14fae"
+			},
+			{
+				"source": "/blog/2027-01-01-claude-titles-notice/e0448e1cf6c3bd255d9747aa.png",
+				"translated": "/blog/2027-01-01-claude-titles-notice/8c680899f3c673432356e554-en.png",
+				"sourceSha256": "e0448e1cf6c3bd255d9747aa3f3714f97fc5ba5b53b222ecc6b9db74760a36ef",
+				"translatedSha256": "8c680899f3c673432356e5547f80ec40bbe17b8504e6da95274dedfe52c4e8bc"
+			}
+		]
+	},
+	"useLocalizedCover": true
+}
